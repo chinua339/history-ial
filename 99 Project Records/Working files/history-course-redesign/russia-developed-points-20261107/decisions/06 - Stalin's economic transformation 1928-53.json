@@ -1,0 +1,22 @@
+{
+  "file": "06 - Stalin's economic transformation 1928-53.html",
+  "converted_paragraphs": [
+    7,
+    8,
+    9,
+    10,
+    15,
+    16,
+    33,
+    34,
+    36,
+    37
+  ],
+  "new_bullet_groups": 5,
+  "new_bullets": 10,
+  "existing_list_selectors": [
+    "section > ul:not(.russia-points)"
+  ],
+  "all_original_text_retained": true,
+  "editorial_reason": "Keep the opening reasons, Gosplan explanation, plan sequence, coercion/resistance/retreat sequence, famine narrative and interpretation, rural institutions and final judgement in connected prose. Select separate industrial projects/workforce, labour methods, outcomes by 1941, wartime achievement/cost and uneven post-war recovery. Retain and restyle the existing four developed reasons for collectivisation. The chronological return to 1928 agriculture remains explicitly dated in the original text. Stalinist party direction, ministries and Gosplan remain distinct."
+}

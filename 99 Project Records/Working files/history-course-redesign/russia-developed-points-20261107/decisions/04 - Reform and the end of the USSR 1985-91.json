@@ -1,0 +1,18 @@
+{
+  "file": "04 - Reform and the end of the USSR 1985-91.html",
+  "converted_paragraphs": [
+    16,
+    17,
+    42,
+    43,
+    47,
+    48
+  ],
+  "new_bullet_groups": 3,
+  "new_bullets": 6,
+  "existing_list_selectors": [
+    "section > ul:not([class])"
+  ],
+  "all_original_text_retained": true,
+  "editorial_reason": "The chapter depends heavily on an unfolding sequence and on the difference between party, Union-state and Russian-republic authority. Preserve that sequence: inheritance, acceleration/perestroika, glasnost, Article 6, Yeltsin's earlier offices, republics, treaty and the August–December dissolution remain prose. The Congress's design and electoral limits stay as prose/gloss before points on elections and public debate. Separate two effects of the June presidency, then two reasons for coup failure; preserve the election's limits and coup aftermath in prose. The existing dated list of Gorbachev's offices gets developed spacing. The final structure/choice discussion remains prose."
+}

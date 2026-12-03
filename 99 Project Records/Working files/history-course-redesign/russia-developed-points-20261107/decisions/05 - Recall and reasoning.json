@@ -1,0 +1,16 @@
+{
+  "file": "05 - Recall and reasoning.html",
+  "converted_paragraphs": [
+    5,
+    6,
+    28,
+    29
+  ],
+  "new_bullet_groups": 2,
+  "new_bullets": 4,
+  "existing_list_selectors": [
+    "ul.evidence-chain"
+  ],
+  "all_original_text_retained": true,
+  "editorial_reason": "Separate each question's decision and criterion into existing-label planning steps. Retain the first question's three tests of success and the second's aims/methods distinction in full. Existing evidence and alternative-route lists get developed spacing, without replacing or abbreviating their explanations. Preserve all full model introductions and conclusions, evaluation and mini-judgements as prose; recall stays separate."
+}

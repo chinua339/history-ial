@@ -1,0 +1,17 @@
+{
+  "number": 4,
+  "reading": "04 - Reform and the end of the USSR 1985-91",
+  "companion": "04 - Recall and reasoning",
+  "status": "Released after independent content and all-page visual review",
+  "source_sha256": {
+    "reading": "5129fd445991af5da7c4d2c5927c0c4805811caba0f31f8a377b2c406d0678f9",
+    "companion": "36ef6c133480cead8efc5b1dcf2b91fbd09f2b5d3e9a36b091fbb03e7ccb6a88"
+  },
+  "design_version": "1.2.0",
+  "review_note": "Claude-authored; independent Claude-subagent content review applied (RUSSIA-CH04-REVIEW.md); text retention passed; all 34 pages inspected",
+  "released_at": "2026-11-05T23:08:43.874806",
+  "files": {
+    "04 - Recall and reasoning.pdf": "253363291e3564ac5f85b4cd4abf6342e4f4d3420e99da6cb1e2a340e154850b",
+    "04 - Reform and the end of the USSR 1985-91.pdf": "1882f4c6c30c8330606058aa280f3fb373b68234913e4c787c5247ffd630e0c6"
+  }
+}

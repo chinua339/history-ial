@@ -1,0 +1,77 @@
+{
+  "source": "/home/claude/hc/britain/ch03-modernisation-and-crisis.html",
+  "source_sha256": "9e052e10ccd0ce537ff7985260a39eefb80ea06c117ff37ba2c3e8592a1a36b5",
+  "output": "/home/claude/hc/britain/ch03.pdf",
+  "output_sha256": "b88114f799da041a6e11e49eb108cc94f950960183ea9733dfb7672b9dd20841",
+  "pages": 16,
+  "title": "Britain 1964–90: Chapter 3 Modernisation and crisis",
+  "browser": "153.0.8010.12",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1491,
+    2135,
+    1870,
+    1948,
+    1944,
+    1595,
+    1918,
+    1695,
+    2007,
+    1953,
+    1729,
+    1695,
+    1591,
+    2556,
+    1030,
+    1101
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

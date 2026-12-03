@@ -1,0 +1,77 @@
+{
+  "source": "/home/claude/hc/britain/ch05-world-role-and-1970.html",
+  "source_sha256": "9a01017e7df1adac5c403ab6b6ac7a60f2e6970c18bd26a446235ffab5a0e624",
+  "output": "/home/claude/hc/britain/ch05.pdf",
+  "output_sha256": "a865efb423d3fd4b665b258e009fd9ebbb14d708c6264892245af6187fba227d",
+  "pages": 16,
+  "title": "Britain 1964–90: Chapter 5 World role and the 1970 defeat",
+  "browser": "153.0.8010.12",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1438,
+    1902,
+    1924,
+    1713,
+    1723,
+    1801,
+    1652,
+    2023,
+    1726,
+    1891,
+    2013,
+    1665,
+    672,
+    2522,
+    1439,
+    1007
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

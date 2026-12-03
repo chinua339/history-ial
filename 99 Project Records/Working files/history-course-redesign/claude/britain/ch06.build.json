@@ -1,0 +1,79 @@
+{
+  "source": "/home/claude/hc/britain/ch06-heath.html",
+  "source_sha256": "3625eb0efb7f015f42677cc5bafe79bb2460104938e8945aad11179560225fe9",
+  "output": "/home/claude/hc/britain/ch06.pdf",
+  "output_sha256": "5712bc26fcdd0afdaa293529a3a629e5196a1104300dc34ffdc65650979ffc31",
+  "pages": 18,
+  "title": "Britain 1964–90: Chapter 6 Heath, 1970–74",
+  "browser": "153.0.8010.12",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1695,
+    1812,
+    1559,
+    1912,
+    1608,
+    1654,
+    1677,
+    2246,
+    1680,
+    1803,
+    1819,
+    1677,
+    1792,
+    1773,
+    1041,
+    2635,
+    1564,
+    919
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

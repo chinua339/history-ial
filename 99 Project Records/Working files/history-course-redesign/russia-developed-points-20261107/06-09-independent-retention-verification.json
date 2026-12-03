@@ -1,0 +1,110 @@
+[
+  {
+    "file": "06 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 48,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion",
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 11
+  },
+  {
+    "file": "06 - Stalin's economic transformation 1928-53.html",
+    "paragraphs_retained_in_order": 42,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 5,
+    "all_developed_lists": 6
+  },
+  {
+    "file": "07 - Economic reform and its limits 1953-91.html",
+    "paragraphs_retained_in_order": 37,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 3,
+    "all_developed_lists": 5
+  },
+  {
+    "file": "07 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 45,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion",
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 12
+  },
+  {
+    "file": "08 - Media, propaganda and religion 1917-91.html",
+    "paragraphs_retained_in_order": 39,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 4,
+    "all_developed_lists": 5
+  },
+  {
+    "file": "08 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 43,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion",
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 11
+  },
+  {
+    "file": "09 - Police, terror and dissent 1917-91.html",
+    "paragraphs_retained_in_order": 29,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 6
+  },
+  {
+    "file": "09 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 38,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "headings_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion",
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 10
+  }
+]

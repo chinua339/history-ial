@@ -1,0 +1,74 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\05 - War Communism and the NEP 1917-28.html",
+  "source_sha256": "2942b8ae4799e94388970638c8fc96f71dcee8c026b7d68cfd54bbc6af023671",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\05 - War Communism and the NEP 1917-28.pdf",
+  "output_sha256": "ca055bf1b8a7d6107aa95bf9980bee37470623fa58e2a24befa2f93792918869",
+  "pages": 13,
+  "title": "05 - War Communism and the NEP 1917-28",
+  "browser": "157.0.4341.42",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1685,
+    1946,
+    1783,
+    1772,
+    1646,
+    1708,
+    1742,
+    1741,
+    1425,
+    1661,
+    1882,
+    1511,
+    741
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

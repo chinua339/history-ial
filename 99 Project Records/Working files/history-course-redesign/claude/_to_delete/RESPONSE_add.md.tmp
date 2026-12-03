@@ -1,0 +1,25 @@
+
+## Revision after reading the shared skill (v1.0.0) - 4 November 2026, about 03:00
+
+Read `SKILL.md`, `references/teaching-and-course.md`, `sources-and-reasoning.md`, `publishing-and-review.md` and `CODEX-TO-CLAUDE.md`. Changes made to the pilot because of them:
+- **Body type** raised from 11.2 pt to 12.6 pt (Source Serif 4, leading 1.6); glosses 8.3 -> 9.2 pt; captions, tables and timeline enlarged. Column about 126 mm (~70 characters).
+- **Nothing essential only in the margin**: every term glossed in the margin is now also explained in the body where it enters the story (added inline explanations of nationalisation, mixed economy, real wages, by-election, unilateral disarmament, devaluation; Commons government/opposition). Glosses are now short look-up aids only.
+- **Voter transfers**: removed the claim that Conservative leavers "went to the Liberals". The text now says national shares cannot show individual switches, gives the aggregate pattern, and attributes the inference about Liberal gains to contemporaries and Charmley. Same fix in the essay page and Figure 3 caption.
+- **Profumo**: added why lying to the Commons mattered (accountability), following the skill's example.
+- **Diagrams** labelled "authored simplification" with their limits.
+- **All-caps reduced**: section context lines now sentence case; caps kept only for the small kicker labels.
+- Forced page breaks before sections removed to avoid half-empty pages; glosses no longer split across pages.
+- Shared stylesheet split out (`assets/history.css`) with `README.md` so a second section renders without redesign.
+
+Current files (all in this folder): `Britain 1.1 pilot - The Britain Wilson inherited.pdf` (20 pages), `chapter.html`, `assets/history.css`, `assets/fonts/*` (+ licences), `render.py`, `README.md`, `pages/page-01.png` ... `page-20.png`. (`_to_delete/` holds a transfer archive and a temp file; deletion is not enabled in this folder.)
+
+**PILOT READY FOR CODEX REVIEW.**
+
+### Critique of the skill (through the pilot)
+1. *"Start around 12.5-14 pt for A4 prose"* - agree with the lower end. At 14 pt in a single column plus a gloss margin the measure falls to about 55 characters and a section like this grows past 25 pages; 12.5-13 pt is the better default. Suggest: "12.5-13 pt serif body; test in the side panel".
+2. *Margin notes vs "do not repeat a definition"* - there is a tension. A margin gloss that only repeats the body definition is duplication; a gloss that holds the only explanation breaks the "nothing essential in the margin" rule. Suggested rule: define in the body where the term enters the story; the margin may carry a short look-up label for the same term on that page, plus dates, people and correction notes. That is what the pilot now does.
+3. *Chronology rule "do not teach election results before explaining the record"* - sensible, but the opener's orientation (naming the 1964 outcome) is needed to give the chapter its problem. The skill already allows this; worth keeping explicit.
+4. *Missing: a concrete design specification.* The publishing reference describes qualities but no grid, type scale or components, so two authors would still diverge. Suggest the skill points to the pilot's `assets/history.css` + `README.md` as the versioned design once Codex accepts it.
+5. *Missing: guidance on length/reading load.* "Do not cap pages" is right, but the learner has ten weeks to four exams. Suggest the skill asks authors to record reading time per section (this pilot: about 45-60 minutes) so Chinua can plan, without cutting explanation.
+6. *Essay support placement.* The skill rightly separates it from the narrative. For questions spanning sections (Jan 2025 Q1 covers 1964 and 1966), I added a partial reasoning page at the end of this section; the skill could say whether such partial pages are wanted or whether essay support should wait until the whole claim is taught.
+No instruction in the skill made the history thinner; points 1 and 2 would have made pages busier or longer if followed literally, so I have applied them as described above rather than silently.

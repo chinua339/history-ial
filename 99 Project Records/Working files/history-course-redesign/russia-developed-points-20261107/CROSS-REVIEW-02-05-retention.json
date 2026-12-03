@@ -1,0 +1,130 @@
+[
+  {
+    "file": "02 - How Stalin built personal rule 1928-53.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 51,
+    "model_prose_blocks": 0
+  },
+  {
+    "file": "02 - Recall and reasoning.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 26,
+    "model_prose_blocks": 2
+  },
+  {
+    "file": "03 - Recall and reasoning.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 49,
+    "model_prose_blocks": 4
+  },
+  {
+    "file": "03 - Reform, stability and stagnation 1953-85.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 66,
+    "model_prose_blocks": 0
+  },
+  {
+    "file": "04 - Recall and reasoning.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 48,
+    "model_prose_blocks": 4
+  },
+  {
+    "file": "04 - Reform and the end of the USSR 1985-91.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 59,
+    "model_prose_blocks": 0
+  },
+  {
+    "file": "05 - Recall and reasoning.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 48,
+    "model_prose_blocks": 4
+  },
+  {
+    "file": "05 - War Communism and the NEP 1917-28.html",
+    "checks": {
+      "all_text_in_original_order": true,
+      "paragraphs": true,
+      "headings": true,
+      "asides": true,
+      "tables": true,
+      "superscripts": true,
+      "links": true,
+      "models_remain_prose": true
+    },
+    "passed": true,
+    "original_paragraphs": 41,
+    "model_prose_blocks": 0
+  }
+]

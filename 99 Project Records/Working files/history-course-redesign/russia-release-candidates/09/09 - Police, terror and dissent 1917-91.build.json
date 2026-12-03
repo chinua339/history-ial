@@ -1,0 +1,73 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\russia-release-candidates\\09\\09 - Police, terror and dissent 1917-91.html",
+  "source_sha256": "bb246aa7f88445592114261d9b58698b89cece5dd843884167a32519bde024be",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\russia-release-candidates\\09\\09 - Police, terror and dissent 1917-91.pdf",
+  "output_sha256": "6554641fa1e9793c8a9792c9f1c4cd5a30e8e7322d3fea0625c79cfe78518351",
+  "pages": 12,
+  "title": "09 - Police, terror and dissent 1917-91",
+  "browser": "156.0.4314.58",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1803,
+    1835,
+    1961,
+    1692,
+    1620,
+    1521,
+    1775,
+    1664,
+    1788,
+    1641,
+    1835,
+    2142
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "file": "06 - Stalin's economic transformation 1928-53.html",
+    "converted_paragraphs": [
+      7,
+      8,
+      9,
+      10,
+      15,
+      16,
+      33,
+      34,
+      36,
+      37
+    ],
+    "new_bullet_groups": 5,
+    "new_bullets": 10,
+    "existing_list_selectors": [
+      "section > ul:not(.russia-points)"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "Keep the opening reasons, Gosplan explanation, plan sequence, coercion/resistance/retreat sequence, famine narrative and interpretation, rural institutions and final judgement in connected prose. Select separate industrial projects/workforce, labour methods, outcomes by 1941, wartime achievement/cost and uneven post-war recovery. Retain and restyle the existing four developed reasons for collectivisation. The chronological return to 1928 agriculture remains explicitly dated in the original text. Stalinist party direction, ministries and Gosplan remain distinct.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  },
+  {
+    "file": "07 - Economic reform and its limits 1953-91.html",
+    "converted_paragraphs": [
+      6,
+      7,
+      8,
+      19,
+      20,
+      29,
+      30
+    ],
+    "new_bullet_groups": 3,
+    "new_bullets": 7,
+    "existing_list_selectors": [
+      "section > ul:not(.russia-points)"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "Retain the 1953 inheritance, Khrushchev and Virgin Lands chronology, Kosygin reform and dilution, Brezhnev initiatives, Andropov transition, 1985–86 policies, 1990–91 crisis and overall judgement in prose. Select distinct Khrushchev achievements, the contrast between Brezhnev living standards and underlying weakness, and two mechanisms limiting perestroika. The framing explanation of the half-reformed system and the accumulating crisis stay prose. Keep and restyle the original slowdown causes and perestroika law lists; do not turn the leader sequence into an election-style framework.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  },
+  {
+    "file": "08 - Media, propaganda and religion 1917-91.html",
+    "converted_paragraphs": [
+      5,
+      6,
+      9,
+      10,
+      11,
+      18,
+      19,
+      33,
+      34
+    ],
+    "new_bullet_groups": 4,
+    "new_bullets": 9,
+    "existing_list_selectors": [
+      "section > ul:not(.russia-points)"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "Select distinct media channels and print mechanisms, the two later cults and the two areas of freedom under Gorbachev. Preserve the ideological setting, Lenin-to-Stalin succession, purposes and limits of the cult, the dated religious-policy narrative including the thematic return to Lenin, Islam comparison, and final synthesis in prose. Retain the four original methods of building Stalin’s cult as developed points. The distinction between party Pravda and state Izvestiya stays intact.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  },
+  {
+    "file": "09 - Police, terror and dissent 1917-91.html",
+    "converted_paragraphs": [
+      7,
+      8,
+      23,
+      24
+    ],
+    "new_bullet_groups": 2,
+    "new_bullets": 4,
+    "existing_list_selectors": [
+      "section > ul:not(.russia-points)"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "This chapter already has well-developed lists for Khrushchev’s changes and limits, dissident groups and Andropov’s methods. Restyle those rather than duplicating them. Add only two comparative groups: elite/mass targets under Yezhov and relaxation/continued monitoring under Gorbachev. Keep the Cheka-to-Beria institutional and chronological narrative, Stalin/Politburo responsibility, dissidents’ development, Andropov’s significance, 1991 collapse and final change/continuity argument in prose.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  },
+  {
+    "file": "06 - Recall and reasoning.html",
+    "converted_paragraphs": [
+      5,
+      6,
+      24,
+      25
+    ],
+    "new_bullet_groups": 2,
+    "new_bullets": 4,
+    "existing_list_selectors": [
+      "ul.evidence-chain"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "Keep recall as an ordered, separate task. The existing evidence-and-link lists already contain explained examples; restyle them, including the existing alternative routes. Present only each question’s decision and criterion as two analytical steps, preserving their original bold labels. Keep all model introductions, the Point → Explanation prose, evaluation, mini-judgements, recommended arrangement and complete conclusions unchanged as prose. Source-link boxes retain the Q1(a) value/Q1(b) weight distinction.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  },
+  {
+    "file": "07 - Recall and reasoning.html",
+    "converted_paragraphs": [
+      5,
+      6,
+      25,
+      26
+    ],
+    "new_bullet_groups": 2,
+    "new_bullets": 4,
+    "existing_list_selectors": [
+      "ul.evidence-chain"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "Keep recall as an ordered, separate task. The existing evidence-and-link lists already contain explained examples; restyle them, including the existing alternative routes. Present only each question’s decision and criterion as two analytical steps, preserving their original bold labels. Keep all model introductions, the Point → Explanation prose, evaluation, mini-judgements, recommended arrangement and complete conclusions unchanged as prose. Source-link boxes retain the Q1(a) value/Q1(b) weight distinction.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  },
+  {
+    "file": "08 - Recall and reasoning.html",
+    "converted_paragraphs": [
+      5,
+      6,
+      23,
+      24
+    ],
+    "new_bullet_groups": 2,
+    "new_bullets": 4,
+    "existing_list_selectors": [
+      "ul.evidence-chain"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "Keep recall as an ordered, separate task. The existing evidence-and-link lists already contain explained examples; restyle them, including the existing alternative routes. Present only each question’s decision and criterion as two analytical steps, preserving their original bold labels. Keep all model introductions, the Point → Explanation prose, evaluation, mini-judgements, recommended arrangement and complete conclusions unchanged as prose. Source-link boxes retain the Q1(a) value/Q1(b) weight distinction.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  },
+  {
+    "file": "09 - Recall and reasoning.html",
+    "converted_paragraphs": [
+      5,
+      6,
+      21,
+      22
+    ],
+    "new_bullet_groups": 2,
+    "new_bullets": 4,
+    "existing_list_selectors": [
+      "ul.evidence-chain"
+    ],
+    "all_original_text_retained": true,
+    "editorial_reason": "Keep recall as an ordered, separate task. The existing evidence-and-link lists already contain explained examples; restyle them, including the existing alternative routes. Present only each question’s decision and criterion as two analytical steps, preserving their original bold labels. Keep all model introductions, the Point → Explanation prose, evaluation, mini-judgements, recommended arrangement and complete conclusions unchanged as prose. Source-link boxes retain the Q1(a) value/Q1(b) weight distinction.",
+    "paragraph_heading_link_and_model_prose_checks": true
+  }
+]

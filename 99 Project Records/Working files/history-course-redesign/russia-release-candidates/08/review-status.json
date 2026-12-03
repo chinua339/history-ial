@@ -1,0 +1,17 @@
+{
+  "number": 8,
+  "reading": "08 - Media, propaganda and religion 1917-91",
+  "companion": "08 - Recall and reasoning",
+  "status": "Released after independent content and all-page visual review",
+  "source_sha256": {
+    "reading": "828e7f867d8f36d1b3ec7153a572f6264d624e88744c5643a9488936f461587d",
+    "companion": "4046a6c4c0cc733f2eb9041b1755db31334200b289011d9e4063e4dd28f0c612"
+  },
+  "design_version": "1.2.0",
+  "review_note": "Claude-authored; independent Claude-subagent review applied (RUSSIA-CH08-REVIEW.md); text retention passed; all pages inspected",
+  "released_at": "2026-11-05T23:32:03.936797",
+  "files": {
+    "08 - Media, propaganda and religion 1917-91.pdf": "1d6ed556b21995552a4a34a3ac9380b318e410a4904ad1a4edddbe3c9e120277",
+    "08 - Recall and reasoning.pdf": "fddd758fa6106c5e37ef8cf00931f0d6c023ce52fbea1e50e028ed66b37e5bab"
+  }
+}

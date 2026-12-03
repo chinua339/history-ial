@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\russia-release-candidates\\04\\04 - Reform and the end of the USSR 1985-91.html",
+  "source_sha256": "76571c22f4af3450c17d010e0a994a538d34aa4e02e9d43207c52b59d52a71cc",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\russia-release-candidates\\04\\04 - Reform and the end of the USSR 1985-91.pdf",
+  "output_sha256": "1882f4c6c30c8330606058aa280f3fb373b68234913e4c787c5247ffd630e0c6",
+  "pages": 17,
+  "title": "04 - Reform and the end of the USSR 1985-91",
+  "browser": "156.0.4314.58",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1708,
+    2052,
+    1970,
+    1860,
+    1952,
+    1451,
+    1876,
+    1809,
+    1897,
+    1828,
+    1793,
+    1763,
+    1938,
+    1651,
+    1844,
+    1757,
+    3226
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

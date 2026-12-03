@@ -1,0 +1,16 @@
+{
+  "file": "09 - Recall and reasoning.html",
+  "converted_paragraphs": [
+    5,
+    6,
+    21,
+    22
+  ],
+  "new_bullet_groups": 2,
+  "new_bullets": 4,
+  "existing_list_selectors": [
+    "ul.evidence-chain"
+  ],
+  "all_original_text_retained": true,
+  "editorial_reason": "Keep recall as an ordered, separate task. The existing evidence-and-link lists already contain explained examples; restyle them, including the existing alternative routes. Present only each question’s decision and criterion as two analytical steps, preserving their original bold labels. Keep all model introductions, the Point → Explanation prose, evaluation, mini-judgements, recommended arrangement and complete conclusions unchanged as prose. Source-link boxes retain the Q1(a) value/Q1(b) weight distinction."
+}

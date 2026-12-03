@@ -1,0 +1,16 @@
+{
+  "file": "09 - Police, terror and dissent 1917-91.html",
+  "converted_paragraphs": [
+    7,
+    8,
+    23,
+    24
+  ],
+  "new_bullet_groups": 2,
+  "new_bullets": 4,
+  "existing_list_selectors": [
+    "section > ul:not(.russia-points)"
+  ],
+  "all_original_text_retained": true,
+  "editorial_reason": "This chapter already has well-developed lists for Khrushchev’s changes and limits, dissident groups and Andropov’s methods. Restyle those rather than duplicating them. Add only two comparative groups: elite/mass targets under Yezhov and relaxation/continued monitoring under Gorbachev. Keep the Cheka-to-Beria institutional and chronological narrative, Stalin/Politburo responsibility, dissidents’ development, Andropov’s significance, 1991 collapse and final change/continuity argument in prose."
+}

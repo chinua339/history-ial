@@ -1,0 +1,17 @@
+{
+  "number": 1,
+  "reading": "01 - From revolution to one-party rule 1917-24",
+  "companion": "01 - Recall and reasoning",
+  "status": "Released after independent content and all-page visual review",
+  "source_sha256": {
+    "reading": "43517f2bd2ee18571d6133959c9213c21c2682a3c6e4f2a6a941fcff2c8591bd",
+    "companion": "cf1e293ff8a591eac8d3916bb1e9a5c3d232a6647bb675efbb035bcc18ac1778"
+  },
+  "design_version": "1.2.0",
+  "review_note": "Independent content repairs verified; final 14 reading and 10 companion pages inspected. See RUSSIA-CH01-INDEPENDENT-REVIEW.md and RUSSIA-CH01-FINAL-VISUAL-REVIEW.md.",
+  "released_at": "2026-11-04T05:31:02.188374",
+  "files": {
+    "01 - From revolution to one-party rule 1917-24.pdf": "1e4bd67b5a8e420b463c2d9bc31e0343297632538b181e185c2d58c758bc16d5",
+    "01 - Recall and reasoning.pdf": "519a4e675f9aa89d89beb1f0ed43fef64026dab880e60c12d386602727c7fbaf"
+  }
+}

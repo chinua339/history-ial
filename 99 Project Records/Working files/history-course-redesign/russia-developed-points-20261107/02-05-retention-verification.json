@@ -1,0 +1,100 @@
+[
+  {
+    "file": "02 - How Stalin built personal rule 1928-53.html",
+    "paragraphs_retained_in_order": 51,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 6,
+    "all_developed_lists": 6
+  },
+  {
+    "file": "02 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 26,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 1,
+    "all_developed_lists": 5
+  },
+  {
+    "file": "03 - Reform, stability and stagnation 1953-85.html",
+    "paragraphs_retained_in_order": 66,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 3
+  },
+  {
+    "file": "03 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 49,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion",
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 11
+  },
+  {
+    "file": "04 - Reform and the end of the USSR 1985-91.html",
+    "paragraphs_retained_in_order": 59,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 3,
+    "all_developed_lists": 4
+  },
+  {
+    "file": "04 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 48,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion",
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 11
+  },
+  {
+    "file": "05 - War Communism and the NEP 1917-28.html",
+    "paragraphs_retained_in_order": 41,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [],
+    "new_bullet_groups": 3,
+    "all_developed_lists": 5
+  },
+  {
+    "file": "05 - Recall and reasoning.html",
+    "paragraphs_retained_in_order": 48,
+    "all_text_retained": true,
+    "all_links_retained": true,
+    "glosses_tables_and_footnote_markers_retained": true,
+    "complete_models_kept_as_prose": [
+      "Model introduction",
+      "Weighted conclusion",
+      "Model introduction",
+      "Weighted conclusion"
+    ],
+    "new_bullet_groups": 2,
+    "all_developed_lists": 11
+  }
+]

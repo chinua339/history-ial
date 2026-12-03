@@ -1,0 +1,76 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\01 - From revolution to one-party rule 1917-24.html",
+  "source_sha256": "9392fa15b9d15bababaf7b346cf08a46c542a616c433cb4065811ec1cf449070",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\01 - From revolution to one-party rule 1917-24.pdf",
+  "output_sha256": "961e591d91266954c35825f161192da1417c8ce456074e29170bf0a515591802",
+  "pages": 15,
+  "title": "01 - From revolution to one-party rule 1917-24",
+  "browser": "157.0.4341.42",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1551,
+    1702,
+    1741,
+    1971,
+    1747,
+    1776,
+    1766,
+    1686,
+    1625,
+    1356,
+    1731,
+    1795,
+    1359,
+    1727,
+    2045
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

@@ -1,0 +1,76 @@
+{
+  "source": "/home/claude/hc/britain/ch04-permissive-society.html",
+  "source_sha256": "5a48ecbccc9d48072b75f4321ab3c86b00e4932ce8a3541e38577f15ed1b7ad8",
+  "output": "/home/claude/hc/britain/ch04.pdf",
+  "output_sha256": "6d1ec5ef59c31221375833db69feccbcd037a8191efcaad2da4770a259ecf5bf",
+  "pages": 15,
+  "title": "Britain 1964–90: Chapter 4 Private lives and the permissive society",
+  "browser": "153.0.8010.12",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1743,
+    1990,
+    1883,
+    1778,
+    1850,
+    1509,
+    1919,
+    1771,
+    1935,
+    1417,
+    1841,
+    1181,
+    2668,
+    970,
+    1390
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

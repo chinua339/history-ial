@@ -1,0 +1,79 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\03 - Recall and reasoning.html",
+  "source_sha256": "12516281525e1c19c659ef28c5eb638d7621df2c3c692c7111a10d91a7a0ca75",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\03 - Recall and reasoning.pdf",
+  "output_sha256": "a3afc5baf2f80104e8b4f17d8c4cc54075d9200ffdd6ee8e780057b073742f5f",
+  "pages": 18,
+  "title": "03 - Recall and reasoning",
+  "browser": "157.0.4341.42",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1489,
+    1518,
+    827,
+    1586,
+    1444,
+    1697,
+    1460,
+    1503,
+    1682,
+    1129,
+    1525,
+    1307,
+    1603,
+    1492,
+    1368,
+    1459,
+    1480,
+    1006
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

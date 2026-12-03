@@ -1,0 +1,17 @@
+{
+  "number": 3,
+  "reading": "03 - Reform, stability and stagnation 1953-85",
+  "companion": "03 - Recall and reasoning",
+  "status": "Released after independent content and all-page visual review",
+  "source_sha256": {
+    "reading": "e00a23cc1e514e72e7d82b8e8fd5f1c334a4299ecf8ee439b1fee39c790a3fd3",
+    "companion": "983e6a7bc554a09dd8620efc279c97aebd750de0be509d5962c4f3b88834c622"
+  },
+  "design_version": "1.2.0",
+  "review_note": "Claude-authored; independent Claude-subagent content review applied (RUSSIA-CH03-REVIEW.md); text retention passed; all 38 pages inspected",
+  "released_at": "2026-11-05T23:00:43.970371",
+  "files": {
+    "03 - Recall and reasoning.pdf": "537f4e9124607cd22efb8a158ff5358b90e32dfdb94da1c44629bbeeb6179a4e",
+    "03 - Reform, stability and stagnation 1953-85.pdf": "6eb50f2f82def83eb6eff05c81c0012b50ad5660bbdc89d4c2680e608d436582"
+  }
+}
