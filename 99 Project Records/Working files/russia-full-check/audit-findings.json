@@ -1,0 +1,618 @@
+{
+  "issues": [
+    {
+      "id": "F01",
+      "priority": "1",
+      "where": "4.2 pp. 2, 5, 7; Bank 4.2f p. 27",
+      "correction": "Replace the claim that the 1968 Family Code made divorce harder again. The 1965–66 and 1968 reforms simplified divorce, while policy continued to value stable families. Distinguish the Union-wide 1968 Fundamentals from the RSFSR code of 1969. Rebuild the Khrushchev–Brezhnev comparison; a straightforward relaxed/tightened contrast is misleading.",
+      "evidence": "Textbook printed pp. 97, 102–103 supplies the misleading framing; family.",
+      "items": [
+        "4.2f"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F02",
+      "priority": "1",
+      "where": "4.1 pp. 3, 5; Bank 4.1d p. 24",
+      "correction": "178m square metres in 1951 and 394m in 1961 are not annual housing output. The matching official figures are 178.1m for 1951–55 and 394.4m for 1961–65, in the table’s non-collective-farm construction category. Prefer a simple, accurately labelled five-year comparison or remove these figures from compulsory recall.",
+      "evidence": "Textbook printed p. 95 repeats the annual error; stats, printed p. 249.",
+      "items": [
+        "4.1d"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F03",
+      "priority": "1",
+      "where": "1.3 pp. 2–3, 8; 3.2 pp. 3–4, 6, 8; Bank C6 p. 3; answer guide p. 3",
+      "correction": "Do not memorise “two million political prisoners released, 1953–60” as a securely established count. It conflates categories unless a definition and source are supplied. Separate the 1953 amnesty of mainly non-political prisoners from later political releases and rehabilitation. Retain the major reduction in repression; use a defensible, explicitly defined count only after checking it.",
+      "evidence": "Textbook printed p. 31 does say two million political prisoners; archival camp statistics and amnesty sources raise a substantial category problem: gulag; amnesty.",
+      "items": [
+        "C6"
+      ],
+      "kind": "Source conflict / qualification required"
+    },
+    {
+      "id": "F04",
+      "priority": "1",
+      "where": "2.3 pp. 3–4; Bank 2.3f p. 17",
+      "correction": "Remove the claim that Soviet agriculture produced only one-sixth of total US agricultural output. Very low US-relative fractions refer to productivity measures, not aggregate output. Do not silently relabel the fraction as productivity without a year and definition. Keep the supported point: large labour/investment inputs and weak productivity.",
+      "evidence": "Textbook printed p. 58 contains the aggregate-output claim; agriculture distinguishes output per worker from total output.",
+      "items": [
+        "2.3f"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F05",
+      "priority": "1",
+      "where": "1.2 pp. 6, 9; Bank 1.2e p. 10",
+      "correction": "Replace “only Communist/Party candidates could stand” with Party-controlled selection of Communist and approved non-Party candidates. The absence of genuine opposition is the relevant limitation of the 1936 Constitution.",
+      "evidence": "constitution: the contemporary official appeal explicitly asks electors to support non-Party candidates.",
+      "items": [
+        "1.2e"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F06",
+      "priority": "1",
+      "where": "Bank C13 p. 5",
+      "correction": "Separate increased criticism by 1989 from the Soviet admission of responsibility for Katyn on 13 April 1990. Booklets 3.2 and 3.3 already give 1990 correctly.",
+      "evidence": "katyn.",
+      "items": [
+        "C13"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F07",
+      "priority": "1",
+      "where": "Answer guide p. 1; 1.1 p. 12; 1.3 p. 8",
+      "correction": "Replace the rule that omissions can be criticised only if the author knew about them. Pearson permits relevant omissions through ignorance as well as deliberate omission; it rejects criticising a source for failing to describe events that had not yet happened. Always relate an omission to the enquiry and justified limits of the author’s knowledge.",
+      "evidence": "June 2025 Russia examiner report PDF pp. 3, 7; June 2024 report PDF p. 3. Local archive.",
+      "items": [],
+      "kind": "Correction"
+    },
+    {
+      "id": "F08",
+      "priority": "1",
+      "where": "Answer guide p. 2, January 2025 Q3; 1.3 p. 3 judgement box",
+      "correction": "Do not present the ending of mass terror as an alternative to de-Stalinisation. It is one of its central dimensions. Assess de-Stalinisation’s impact against administrative and Party reforms, with clearly defined criteria.",
+      "evidence": "January 2025 Q3 mark scheme explicitly includes the terror legacy and legal reform under de-Stalinisation.",
+      "items": [],
+      "kind": "Correction"
+    },
+    {
+      "id": "F09",
+      "priority": "1",
+      "where": "1.1 pp. 6–7, 9, 13; 4.3 p. 2",
+      "correction": "Repair stale Evidence Bank IDs. 1.1 p.6: Kronstadt/Tambov 1.1c → 1.1d; Party growth 1.1b → 1.1e. p.7: Politburo 1.1d → 1.1c. p.9: Constitution 1.1e → 1.1g; Lenin’s illness 1.1g → 1.1h. Repeat those fixes in the p.13 table; its limits row should point to 1.1h. In 4.3 p.2, enrolment 14m→20m is in 4.3c, not 4.3d (which covers the Great Retreat).",
+      "evidence": "Current bank IDs, checked in rendered PDF and bank/data2.py.",
+      "items": [
+        "1.1c",
+        "1.1d",
+        "1.1e",
+        "1.1g",
+        "1.1h",
+        "4.3c",
+        "4.3d"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F10",
+      "priority": "1",
+      "where": "4.3 p. 7; Bank 4.3c p. 28",
+      "correction": "Remove June 2017 Q4 as a direct practice link for the 1929 quota/1929–31 enrolment figures. That essay covers higher education in 1945–91. Use the early evidence for a 1920s–30s question, and use 4.3h plus repaired later coverage for June 2017 Q4. The series and question number exist; the evidence falls outside its required dates.",
+      "evidence": "June 2017 question paper Q4; current bank 4.3c.",
+      "items": [
+        "4.3c"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F11",
+      "priority": "2",
+      "where": "1.2 p. 4",
+      "correction": "Qualify the assertion that the show-trial defendants were all shot: in the 1937 trial, Radek and Sokolnikov received ten-year prison sentences. Many others were executed. Do not collapse different sentences into one outcome.",
+      "evidence": "trial. Booklet p.4 names Radek immediately before the blanket assertion.",
+      "items": [],
+      "kind": "Correction"
+    },
+    {
+      "id": "F12",
+      "priority": "2",
+      "where": "1.2 p. 4; Bank C5 p. 3 is already more careful",
+      "correction": "Use “about 35,000 officers purged/dismissed” with an estimate label, not “35,000 shot or imprisoned”. Dismissal, arrest, execution and later reinstatement are different categories.",
+      "evidence": "army; the research distinguishes over 34,000 discharged from smaller arrest totals and later reinstatements.",
+      "items": [
+        "C5"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F13",
+      "priority": "2",
+      "where": "1.2 p. 6 and model p. 9",
+      "correction": "“Stalin was the only survivor of the 1924 Politburo by the end of the 1930s” is too early if survivor means alive: Trotsky lived until 1940. Say Stalin was the only one still in the Soviet leadership, or date the literal survival claim after Trotsky’s death.",
+      "evidence": "The same booklet p.5 correctly dates Trotsky’s murder to 1940; textbook printed pp. 26–27.",
+      "items": [],
+      "kind": "Correction"
+    },
+    {
+      "id": "F14",
+      "priority": "2",
+      "where": "1.3 pp. 7–8, 10; Bank C17 p. 6",
+      "correction": "Make the coup’s duration consistent. The public coup ran 19–21 August 1991 (three calendar days); the four-day sequence includes Gorbachev’s detention on 18 August. Either give dates only or explain the distinction.",
+      "evidence": "Textbook printed pp. 134–135 uses four days; coup.",
+      "items": [
+        "C17"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F15",
+      "priority": "2",
+      "where": "1.1 p. 7",
+      "correction": "Change “Congress still met every year until 1926” to annual congresses through 1925; the next was in December 1927. Do not confuse the 1926 Party Conference with a Party Congress.",
+      "evidence": "Textbook printed p.17 contains the error; congress.",
+      "items": [],
+      "kind": "Correction"
+    },
+    {
+      "id": "F16",
+      "priority": "2",
+      "where": "1.1 p. 9; Bank 1.1h p. 8",
+      "correction": "Remove quotation marks around “pulled from below” when attributing it to Robert Service (1997), unless the original wording and page are found. It is a useful paraphrase of the textbook’s interpretation, not a quotation established by the cited textbook passage.",
+      "evidence": "Textbook printed p.18 describes local members welcoming direction; that phrase is absent. 1.1 p.10 correctly presents the explanation as a paraphrase.",
+      "items": [
+        "1.1h"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F17",
+      "priority": "2",
+      "where": "4.3 pp. 1–2, 4–5, 7–8; Bank 4.3f p. 29",
+      "correction": "Specify which parts of Khrushchev’s 1958 education reform were reversed in 1964–66. Eight-year compulsory schooling survived; “the reform was dropped in 1964” is too sweeping. Retain the distinction between general schooling and compulsory production/work-training requirements.",
+      "evidence": "Textbook printed pp.110–113 is compressed; school.",
+      "items": [
+        "4.3f"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F18",
+      "priority": "2",
+      "where": "3.1 pp. 1, 4, 7; Bank 3.1b p. 18",
+      "correction": "Distinguish the League of the Godless founded in 1925 from its renaming as the League of the Militant Godless in 1929. Retain 1929 as the intensified anti-religious drive, not the beginning of the organisation.",
+      "evidence": "league; textbook printed pp.68–69.",
+      "items": [
+        "3.1b"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F19",
+      "priority": "2",
+      "where": "3.1 p. 4 Must know; Bank 3.1d p. 18",
+      "correction": "Replace “wartime concessions withdrawn” with renewed pressure after the war. The restored patriarchate survived; not every element of the wartime accommodation was reversed. The booklet’s later wording “controls tightened again” is better.",
+      "evidence": "Textbook printed p.69 and the continued Orthodox patriarchate; distinguish the institution from the fluctuating level of repression.",
+      "items": [
+        "3.1d"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F20",
+      "priority": "2",
+      "where": "4.1 pp. 4–5",
+      "correction": "Qualify “no mass unrest” in 1953–82: Novocherkassk in 1962 is a counterexample already taught in 3.2. For the 1989 miners’ strikes, teach conditions, shortages and pay grievances; the specific claim that these miners were unpaid needs evidence and risks importing the much later wage-arrears story.",
+      "evidence": "3.2 p.4; miners. Preserve the overall argument for relative stability, with limits.",
+      "items": [],
+      "kind": "Correction"
+    },
+    {
+      "id": "F21",
+      "priority": "2",
+      "where": "Timeline 0 pp. 2–3; Bank 1.3a p. 11 and 4.1a p. 24",
+      "correction": "Split March 1985 appointment from the May 1985 anti-alcohol drive. The Great Retreat in schooling began before the 1936 family decree; label it the 1930s. Expand Bank 1.3a’s Mar–Jun 1953 heading to include September appointment/December execution; expand 4.1a’s 1926–39 heading to include its 1940 absenteeism fact.",
+      "evidence": "alcohol; the bank text itself gives September and 1940; textbook printed pp.105–107.",
+      "items": [
+        "1.3a",
+        "4.1a"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F22",
+      "priority": "2",
+      "where": "2.3 pp. 2–3; Bank 2.3c p. 16; answer guide p. 2, June 2023 Q3",
+      "correction": "Label 7.1% as the textbook’s average growth of the Soviet economy in the 1950s. It is not a measured industrial-growth rate for Khrushchev’s full tenure or the 1959–65 Seven-Year Plan. Use relevant industrial output evidence from the textbook’s plan table for that claim.",
+      "evidence": "Textbook printed p.54 explicitly says economy and 1950s.",
+      "items": [
+        "2.3c"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F23",
+      "priority": "2",
+      "where": "2.2 p. 2; Bank 2.2e p. 14",
+      "correction": "Standardise Stakhanov’s record as about 15 times the norm (102 tonnes against a norm of about seven). The booklet currently says fourteen, the bank about fifteen. Explain the organised assistance rather than treating the record as ordinary solo productivity.",
+      "evidence": "Textbook printed pp.44–45; constitution source also recounts the 1935 record.",
+      "items": [
+        "2.2e"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "F24",
+      "priority": "2",
+      "where": "Answer guide p. 3, June 2025 Q4; 1.3 pp. 6, 10; Bank C12 and 1.3f",
+      "correction": "Keep the argued judgement but remove the blanket “firm until 1987 / accurate only 1988–91” division and “Party powerless by end 1990”. Assess early resistance to Andropov/Chernenko and Gorbachev’s later presidential powers alongside decline. End of the legal monopoly did not immediately remove the Party/KGB’s practical power.",
+      "evidence": "June 2025 Q4 mark scheme and report identify both early weakness and powers gained by the 1990 presidency.",
+      "items": [
+        "C12",
+        "1.3f"
+      ],
+      "kind": "Correction"
+    },
+    {
+      "id": "U01",
+      "priority": "2",
+      "where": "4.3 pp. 3, 7; Bank 4.3a p. 28",
+      "correction": "Do not make “14m of 17m illiterate people in 1917 were women” a compulsory fact until its population and source are established. It is inconsistent as a whole-country total alongside a roughly 65% illiterate population. Keep the supported gender/rural disparity; remove the unsupported precise denominator.",
+      "evidence": "Textbook printed p.108 contains the same statement; no adequate denominator is supplied.",
+      "items": [
+        "4.3a"
+      ],
+      "kind": "Unresolved precision"
+    },
+    {
+      "id": "U02",
+      "priority": "2",
+      "where": "4.3 pp. 3–4, 7–8; Bank 4.3e p. 29; answer guide p. 4",
+      "correction": "Add the age band and geography to census literacy percentages. The official USSR series for ages 9–49 gives 1939 urban 93.8%, rural 84.0%; 1959 98.7% and 98.2%. The textbook’s 1939 rural 86% differs. Use one clearly identified series rather than unexplained rounded figures or a claim about every age.",
+      "evidence": "Textbook printed pp.108–109; stats printed p.277, visually checked.",
+      "items": [
+        "4.3e"
+      ],
+      "kind": "Source conflict / definition required"
+    },
+    {
+      "id": "U03",
+      "priority": "2",
+      "where": "Bank C3 p. 2; 1.2 pp. 1–2; 1.1 p. 13",
+      "correction": "Separate the named Lenin enrolment after Lenin’s death in 1924 from wider recruitment over 1923–25. The textbook’s 500,000 is a broad total; a contemporary June 1924 account refers to about 250,000. Do not simply replace the larger figure with the smaller one: they refer to different intervals. Prefer a dated, defined statement about recruitment and patronage.",
+      "evidence": "Textbook printed p.21; lenin.",
+      "items": [
+        "C3"
+      ],
+      "kind": "Chronology / definition to qualify"
+    },
+    {
+      "id": "U04",
+      "priority": "2",
+      "where": "Bank C7 p. 3; 2.2 p. 2",
+      "correction": "The very precise Magnitogorsk population jump of 25 in 1929 to 250,000 in 1932 is reproduced from the textbook but remains insufficiently secure. Estimates vary by date, temporary population and settlement boundary. Remove the exact comparison from must-learn recall pending a traceable demographic source; retain rapid construction and population growth.",
+      "evidence": "Textbook printed pp.44, 91. No verified like-for-like independent population series established in this review.",
+      "items": [
+        "C7"
+      ],
+      "kind": "Unresolved precision"
+    },
+    {
+      "id": "U05",
+      "priority": "2",
+      "where": "Bank 4.2b p. 26; 4.2 p. 2",
+      "correction": "Qualify the Moscow divorce statistic: a ratio of divorces to new marriages in a particular year does not establish that half of all marriages eventually ended in divorce. Preserve the scale of marital instability without making an unsupported lifetime/cohort claim.",
+      "evidence": "Textbook printed pp.98–99 supplies the statistic; the denominator and measurement period require clarification.",
+      "items": [
+        "4.2b"
+      ],
+      "kind": "Statistical wording to qualify"
+    }
+  ],
+  "coverage": [
+    [
+      "1.1",
+      "12–20",
+      "One-party state; 1921 congress; Lenin government; centralisation are taught.",
+      "Correct the IDs, Congress date and Service attribution. The 1924–29 succession bridge is useful, but distinguish it from this bullet’s 1917–24 scope."
+    ],
+    [
+      "1.2",
+      "20–31",
+      "Opponents in Party/government; 1930s purges; power over Party/state all present.",
+      "Fix candidates/sentences/army categories. Strengthen direct examples of wartime and postwar constraints, rather than treating personal rule as absolute throughout."
+    ],
+    [
+      "1.3",
+      "31–35 + 114–138",
+      "Khrushchev; Brezhnev/stagnation; Gorbachev; Yeltsin and coup all present.",
+      "Expand the legal and institutional significance of the 1990 presidency. Show limits to each leader’s control, and distinguish de-Stalinisation from the Secret Speech alone. Correct coup/count claims."
+    ],
+    [
+      "2.1",
+      "36–43",
+      "Nationalisation; War Communism; NEP; state control of both sectors covered.",
+      "Explain that war damage, disruption and drought also contributed to the 1921–22 famine. Avoid treating all collapse as the effect of one policy."
+    ],
+    [
+      "2.2",
+      "43–52",
+      "Plans, industrial change, war preparation, collectivisation/kulaks and recovery present.",
+      "Add a short Fifth Plan 1951–53 bridge: armaments/Cold War priorities and continued agricultural weakness. Fourth Plan alone leaves the end of Stalin’s rule thin. Textbook p.52 supplies it."
+    ],
+    [
+      "2.3",
+      "52–61 + 117–120",
+      "Light industry/chemicals/consumer goods; agriculture/Virgin Lands; Kosygin; Brezhnev economy; Gorbachev all present.",
+      "Repair attempts at reform 1964–91: add the later Brezhnev initiatives (e.g. 1973 associations) and Andropov’s 1982–84 measures from textbook p.56. Do not teach 1965 as the last serious attempt before Gorbachev. Explain agricultural incentives under late reform as well as enterprise laws."
+    ],
+    [
+      "3.1",
+      "62–69; later controls in 122–125",
+      "Media, Stalin cult, religion under the named leaders and Brezhnev controls are present.",
+      "Give one concrete example of Brezhnev’s censorship/religious restriction to support the general explanation. Link to 3.3 for glasnost; do not duplicate a new religion chapter to 1991, which the bullet does not explicitly demand."
+    ],
+    [
+      "3.2",
+      "70–79; later controls in 122–125, 134–138",
+      "Police heads; attacks; Khrushchev liberalisation; dissidents/Andropov; monitoring to 1991 all mentioned.",
+      "Monitoring 1982–91 is too compressed. Teach continuity of surveillance/repressive capacity alongside release of dissidents, with one verified late example. Keep the 1965–67 start of the dissident period distinct from Andropov’s KGB tenure from 1967."
+    ],
+    [
+      "3.3",
+      "80–89 + 122–125",
+      "Proletkult, avant-garde, Socialist Realism; nonconformity; clashes to 1985; breakdown 1985–91 covered.",
+      "Strong overall thematic redistribution. Explicitly distinguish permitted criticism from abolition of controls; add one dated legal turning point if needed rather than another long narrative."
+    ],
+    [
+      "4.1",
+      "88–96 + 117–121",
+      "Employment, housing, benefits; stability 1953–85; 1985–91 effects all covered at headline level.",
+      "1985–91 mostly repeats economic crisis. Add one distinct social-policy change and balance initial anti-alcohol health gains against revenue loss, shortages and social damage. Correct housing and strike claims."
+    ],
+    [
+      "4.2",
+      "97–103; supplementary late-period evidence needed",
+      "Lenin/Stalin status; urban/rural differences; WWII; post-1953 family policy covered to Brezhnev.",
+      "Substantial gap: attitudes and family policy in 1985–91. Add a compact, sourced late-period section on women’s work/domestic roles, childcare/leave and policy outcomes. Repair 1968 before using the Khrushchev/Brezhnev comparison."
+    ],
+    [
+      "4.3",
+      "105–113; supplementary late-period evidence needed",
+      "1920s/30s methods; literacy; postwar ideology; higher-education growth included.",
+      "Substantial gap: real chronological coverage to 1991, including later school/higher-education reform and changing ideological control under glasnost. “Always ideological” and a 1980 enrolment figure do not cover 1985–91. Explain uneven access/quality and achievements with correctly dated evidence."
+    ]
+  ],
+  "source_areas": [
+    [
+      "Lenin: nature of government and centralisation",
+      "1.1",
+      "Institutional diagram, chronology and contextual links are useful; repair IDs/quote.",
+      "June 2016; June 2017; October 2018; October 2019; June 2021; June 2022; January 2024; June 2025"
+    ],
+    [
+      "Yeltsin election / August coup",
+      "1.3",
+      "Clearly flagged; retain the warning against importing August events into a June-source judgement.",
+      "June 2016; October 2017; June 2019; January 2021; January 2024; June 2024"
+    ],
+    [
+      "Collectivisation and destruction of kulaks",
+      "2.2",
+      "Well developed; keep effects, methods and reasons distinct.",
+      "January 2017; January 2018; January 2019; June 2021; January 2022; June 2023"
+    ],
+    [
+      "Brezhnev economy",
+      "2.3",
+      "Present; repair aggregate-output claim and add later reform attempts.",
+      "January 2017; October 2018; January 2021; June 2025"
+    ],
+    [
+      "Gorbachev economic reform 1985–91",
+      "2.3",
+      "Measures and consequences present; separate aim/reason/outcome questions.",
+      "October 2016; October 2019; January 2023"
+    ],
+    [
+      "Liberalisation under Khrushchev 1953–64",
+      "3.2",
+      "Present; correct the prisoner category and retain clear limits.",
+      "June 2018; January 2019; October 2020; June 2023"
+    ],
+    [
+      "Breakdown of traditional controls 1985–91",
+      "3.3",
+      "Present; chronology is mostly good, with Bank C13 requiring the 1990 Katyn fix.",
+      "June 2017; June 2019; June 2022; January 2025"
+    ],
+    [
+      "Status of women under Lenin and Stalin",
+      "4.2",
+      "Present; distinguish formal rights, work, family experience and political power.",
+      "October 2016; October 2017; June 2018; January 2020; October 2020; January 2022; January 2025"
+    ],
+    [
+      "Education in the 1920s and 1930s",
+      "4.3",
+      "Present; question-date focus is clear, but statistical claims need repair.",
+      "January 2018; January 2020; January 2023; June 2024"
+    ]
+  ],
+  "sources": {
+    "stats": [
+      "USSR official statistical handbook, Fifty Years (1967), printed pp. 249 and 277; PDF pp. 241 and 267",
+      "https://www.marxists.org/history/ussr/overview/sovietunion50years.pdf"
+    ],
+    "family": [
+      "UN Commission on the Status of Women, 1969, E/CN.6/SR.538, p. 67: Soviet representative explains the 1968 reform",
+      "https://digitallibrary.un.org/record/4080678/files/E_CN.6_SR.534-545-EN.pdf"
+    ],
+    "katyn": [
+      "Institute of National Remembrance: Katyn chronology, 13 April 1990",
+      "https://eng.ipn.gov.pl/en/news/8009,The-Katyn-Massacre-timeline.html"
+    ],
+    "constitution": [
+      "CPSU official history (1939), ch. 12, reproducing the December 1937 election appeal to support Communist and non-Party candidates",
+      "https://www.marxists.org/reference/archive/stalin/works/1939/x01/ch12.htm"
+    ],
+    "trial": [
+      "US diplomatic account of the January 1937 trial and its sentences",
+      "https://history.state.gov/historicaldocuments/frus1933-39/d338"
+    ],
+    "congress": [
+      "Proceedings of the Fifteenth Party Congress, December 1927; notes identify the Fourteenth Congress in December 1925",
+      "https://www.marxists.org/reference/archive/stalin/works/1927/12/02.htm"
+    ],
+    "coup": [
+      "Gorbachev Foundation: August 1991 chronology, including detention on 18 August",
+      "https://www.gorby.ru/en/gorbi_fund/meropriyatiya/event_2273"
+    ],
+    "agriculture": [
+      "US Joint Economic Committee, Soviet Economic Growth: comparison with the USA, printed p. 105; low fractions concern labour productivity",
+      "https://www.jec.senate.gov/reports/85th%20Congress/Soviet%20Economic%20Growth%20-%20A%20Comparison%20with%20the%20United%20States%20%28100%29.pdf"
+    ],
+    "gulag": [
+      "Warwick CAGE working paper 218 (2015), archival prisoner statistics, Table A1",
+      "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/218-2015_miller.pdf"
+    ],
+    "amnesty": [
+      "George Mason University / National Park Service Gulag exhibition: March 1953 amnesty mainly non-political",
+      "https://gulaghistory.org/nps/onlineexhibit/dissidents/death.php.html"
+    ],
+    "army": [
+      "Peter Whitewood, archival research on the Red Army purge, University of Leeds thesis; discharged and reinstated officers distinguished",
+      "https://etheses.whiterose.ac.uk/id/eprint/4447/1/The_Red_Army_and_the_Terror.pdf"
+    ],
+    "school": [
+      "Canadian Institute of Ukrainian Studies, Education: eight-year compulsory education retained after the reversal of other reforms",
+      "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CD%5CEducation.htm"
+    ],
+    "league": [
+      "Encyclopedia of Russian History: League founded in 1925; Militant added in 1929",
+      "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/league-militant-godless"
+    ],
+    "lenin": [
+      "Stalin report, June 1924: approximately 250,000 in the Lenin enrolment by that point",
+      "https://www.marxists.org/reference/archive/stalin/works/1924/06/17.htm"
+    ],
+    "alcohol": [
+      "Reagan Presidential Library contemporary briefing: anti-alcohol campaign intensified in May 1985",
+      "https://www.reaganlibrary.gov/public/digitallibrary/smof/cos/regan/box-005/40-468-7257737-005-017-2017.pdf"
+    ],
+    "miners": [
+      "Contemporary Associated Press report, 2 November 1989, reproduced in Notre Dame Observer, 3 November, p. 9",
+      "https://archives.nd.edu/observer/1989-11-03_v23_044.pdf"
+    ],
+    "nobel": [
+      "Nobel Foundation: Pasternak, 1958 award and enforced refusal",
+      "https://www.nobelprize.org/prizes/literature/1958/summary/"
+    ],
+    "yeltsin": [
+      "US Congressional Record, 13 June 1991, contemporary report of Yeltsin winning over 57%",
+      "https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt10/pdf/GPO-CRECB-1991-pt10-7-2.pdf"
+    ]
+  },
+  "inputs": [
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 0 - The whole story 1917-91.pdf",
+      "pages": 3,
+      "sha256": "9cef646d132d422808d9388e6a5ab9d2c7b69dd0071cdb5e5d2ba76c2069ec86",
+      "chars": 3578
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 1.1 Establishing Communist Party control.pdf",
+      "pages": 15,
+      "sha256": "0428df2651dffb00fb284334f9d9d8304e3b0d00c5a91900a17fdf811b933a40",
+      "chars": 32680
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 1.2 Stalin in power 1928-53.pdf",
+      "pages": 9,
+      "sha256": "ee5bf868676933448f1899eb9ea444ce227f0b9e5f9288a5d8344c4c820087b1",
+      "chars": 19473
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 1.3 Reform, stability, stagnation and collapse 1953-91.pdf",
+      "pages": 10,
+      "sha256": "46319ec4b3463bf8a3f66875fb888a31418437dd071e1f9210196eb834f81fdd",
+      "chars": 20912
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 2.1 Towards a command economy 1917-28.pdf",
+      "pages": 7,
+      "sha256": "eb08fde28ef0e47e9cd23a04d551fac51e8ed322b9da8443873b6d1b4753099f",
+      "chars": 12444
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 2.2 Industry and agriculture in the Stalin era.pdf",
+      "pages": 9,
+      "sha256": "60bf556785477bb821f0ac77e8c50cb12e3c32b07b56e0848321fc655342b682",
+      "chars": 16302
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 2.3 Changing priorities 1953-91.pdf",
+      "pages": 8,
+      "sha256": "8d89f878c0f1bde1586650bd3c66996f22d6ba467f480b59254f53f5093452fb",
+      "chars": 15370
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 3.1 Media, propaganda and religion.pdf",
+      "pages": 7,
+      "sha256": "1aa129ef679cc7dc6c12d2800cde01aedb8915fca42457fcfb4f94afaef81390",
+      "chars": 12865
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 3.2 Secret police and opponents.pdf",
+      "pages": 8,
+      "sha256": "81e8e138f84549be1c9a68dc847387dee684011d71919efe6a78781080dea46a",
+      "chars": 14291
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 3.3 The state and cultural change.pdf",
+      "pages": 7,
+      "sha256": "dd1bb5b2f84e21fd56a01d4b4a218c03c5ef350547361887fac174df0cd8f4ef",
+      "chars": 13267
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 4.1 Social security.pdf",
+      "pages": 6,
+      "sha256": "be6beef8743d0975e8a0f1ddb65cc87102427735d489e8fa92f106e19f39d671",
+      "chars": 11700
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 4.2 Women and the family.pdf",
+      "pages": 7,
+      "sha256": "253360508d4d27f074af0bea5b776a17f3fd2b421ce46693cff208346c4be3d1",
+      "chars": 13279
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia 4.3 Education and young people.pdf",
+      "pages": 8,
+      "sha256": "818f3bbd74aa2617489725ba66a13d6a340c72746f2b1c5be4ad1f36fefc0914",
+      "chars": 14884
+    },
+    {
+      "file": "04 Revision Booklets\\Russia\\Russia answer guide.pdf",
+      "pages": 4,
+      "sha256": "9e2720199081ec18ff30ed6061061136a1cb0acb87d0ff814ef869d90a2e64f1",
+      "chars": 7596
+    },
+    {
+      "file": "05 Recall and Workbooks\\Russia Evidence Bank.pdf",
+      "pages": 29,
+      "sha256": "83a40b53a0f5f8db6a9810708dfd9374b5dc04aa542d64b807f4f6c7d8b0e7f3",
+      "chars": 28845
+    }
+  ],
+  "bank_items": 94,
+  "explicit_references": 216,
+  "pages": 137
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#f3dcb5; --navy:#111111; --page:#fff8ea;
+  --sec:#ef233c; --sec-soft:#ffe1dc;
+  --def:#111111; --def-bg:#fbead0;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#ef233c; --lim-bg:#ffe1dc;
+  --jud:#111111; --jud-bg:#ffe7b3;
+  --trap:#f2a900; --trap-bg:#fff1c2;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#fff2dc;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.must{background:#ffe9a8;border:1px solid #f5c84c;border-left:6px solid #f2a900;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#9a6700} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#fff2dc}
+.srcbox{break-inside:avoid}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm} .lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-radius:0 2mm 2mm 0;border-left:4px solid var(--jud);padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .fill{color:#9a8466;font-style:italic}
+.tl{margin:2mm 0 4mm;break-inside:auto} .tl div{display:flex;gap:4mm;padding:1.4mm 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec)} .tl.big b{font-size:12pt} .tl.big span{font-size:11pt}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>4 | A changing society, 1964–90</h1><div class="meta">Textbooks: Clayton, <i>Mass Media, Popular Culture and Social Change</i> (Pearson, 2010), Units 3–6 and 8–9; Stewart ch. 6 (permissive laws); education and crime strands mainly beyond the textbooks (†) | Specification: Theme 4 (printed p. 22): the feminist revolution; education; crime and punishment; culture and entertainment</div>
+<div class="target"><span class="lab">Your target · how to use this booklet</span><b>Read one subsection → do its “Close the book” box from memory → check. Learn the yellow “Must know” boxes cold; they match the Evidence Bank.</b><br>Explain the feminist revolution (the pill, the sexual revolution, equal pay and divorce laws, new opportunities for women); the transformation of education (comprehensives and Crosland, higher education and the Open University, changes in the 1970s and 1980s); crime and punishment (rising crime, Jenkins’s reforms, the continuing debate); and culture and entertainment (the “swinging sixties”, pop music from the Beatles to punk, BBC and ITV, satire, sport, permissiveness and the backlash led by Mary Whitehouse).</div>
+<div class="plainbox"><span class="lab">The idea in plain English</span>Between 1964 and 1990 British society changed fast. Women gained new legal rights and far more control over their lives, though inequality persisted. Most grammar and secondary modern schools were replaced by comprehensives, and universities expanded. Crime rose steeply, and arguments over punishment never settled. Popular culture exploded: the Beatles, the “swinging sixties”, television in every home, satire and, in the 1970s, punk, while campaigners such as Mary Whitehouse fought back against “permissiveness”.</div>
+<div class="cards"><div><b>01 · Women</b>Pill, sexual revolution, equal pay, divorce, opportunities.</div><div><b>02 · Education</b>Comprehensives, Crosland, universities, Open University.</div><div><b>03 · Crime and culture</b>Crime rates, punishment; music, TV, satire, sport, backlash.</div></div><div class="legend"><span><i style="background:var(--def)"></i>Black bar: key term</span><span><i style="background:var(--ben)"></i>Grey bar: cause → consequence</span><span><i style="background:var(--lim)"></i>Red bar: limits and counter-evidence</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Tan box: what the judgement depends on</span><span><i style="background:var(--trap)"></i>Yellow: common confusion</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Interpretation to assess</span></div>
+<h3>Key dates</h3><div class="tl"><div><b>1961</b><span>Pill available (to married women on the NHS)</span></div><div><b>1962–63</b><span>That Was The Week That Was; Beatlemania</span></div><div><b>1963</b><span>Robbins Report on higher education</span></div><div><b>1964</b><span>Mary Whitehouse launches Clean-Up TV</span></div><div><b>1965</b><span>Circular 10/65 (Crosland); death penalty suspended</span></div><div><b>1966</b><span>England win the World Cup</span></div><div><b>1967</b><span>Abortion Act; Family Planning Act; colour TV; Radio 1</span></div><div><b>1968</b><span>Ford Dagenham machinists’ strike</span></div><div><b>1969</b><span>Open University founded (first students 1971); Divorce Reform Act</span></div><div><b>1970</b><span>Equal Pay Act (in force 1975); Women’s Liberation conference, Ruskin</span></div><div><b>1975</b><span>Sex Discrimination Act; Equal Opportunities Commission</span></div><div><b>1976–77</b><span>Punk: Sex Pistols</span></div><div><b>1979</b><span>First woman Prime Minister</span></div><div><b>1988</b><span>Education Reform Act: National Curriculum</span></div></div>
+<h2><span class="n">4.1</span> The feminist revolution</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘Laws relating to women had the main impact on the feminist revolution in the 1970s and 1980s.’ Assess this view.</p><span class="small">January 2022 Q4: official (also January 2018 Q4, January 2020 Q4, January 2023 Q3)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Pill from 1961; free on the NHS to all women from 1974† [B4a]</li><li>Abortion Act 1967; Divorce Reform Act 1969 [B1g]</li><li>Ford Dagenham strike 1968 → Equal Pay Act 1970 (in force 1975) [B4b]</li><li>Sex Discrimination Act 1975; Equal Opportunities Commission [B4b]</li><li>Women’s Liberation Movement: Ruskin conference 1970; Greer’s The Female Eunuch (1970) [B4c]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Women gained control over pregnancy, the right to equal pay and protection from discrimination in law; the reality of work, pay and home life changed more slowly.</p>
+<p>The <b>contraceptive pill</b> (available from 1961, at first mainly to married women; free on the NHS from 1974†) gave women control over pregnancy and helped drive the <b>sexual revolution</b>: attitudes to sex before marriage loosened, especially among the young. The <b>Abortion Act</b> (1967) and <b>Divorce Reform Act</b> (1969) changed women’s legal options.</p>
+<p>In 1968 women sewing machinists at Ford in <b>Dagenham</b> struck for equal pay, helping push Barbara Castle’s <b>Equal Pay Act</b> (1970, in force 1975). The <b>Sex Discrimination Act</b> (1975) outlawed discrimination in jobs, education and services, enforced by the Equal Opportunities Commission. The <b>Women’s Liberation Movement</b> (first national conference at Ruskin College, Oxford, 1970) campaigned on equal pay, education, childcare and contraception; Germaine Greer’s <i>The Female Eunuch</i> (1970) became a landmark.</p>
+<div class="bar ben"><span class="lab">New opportunities in the 1970s and 1980s</span><p>More women stayed in education; women’s share of university places rose steadily.</p><p>Women’s employment rose, especially part-time and in services.</p><p>Margaret Thatcher became the first woman Prime Minister (1979), though she appointed few women.</p></div>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>A gender pay gap persisted; many women worked part-time in low-paid jobs and still did most housework and childcare (the “double shift”). Laws were weakly enforced. Change was greatest for younger, middle-class, urban women.</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Laws or other factors? Laws set rights, but the <b>pill</b>, <b>education</b>, <b>economic change</b> (service jobs) and the <b>women’s movement</b> changed lives as much. “Transformed the lives of women” (January 2023) is accurate for opportunities, less so for pay and the home.</p></div>
+<div class="scaffold"><span class="lab">Write it in your tutor’s structure: finish the grey parts (8 minutes, closed book)</span><p><b>Question:</b> ‘Laws relating to women had the main impact on the feminist revolution in the 1970s and 1980s.’ Assess this view.</p><p><b>One reason why</b> the Equal Pay Act and Sex Discrimination Act gave women legal rights at work.</p><p>– <b>For example,</b> <span class="fill">[your evidence…]</span></p><p><b>This was important as</b> <span class="fill">[link back to the question…]</span></p><p><b>Another reason why</b> the Abortion and Divorce Acts gave women more control over their lives.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[…]</span></p><p><b>However, its importance was limited as</b> the pill, expanding education and service-sector jobs did more to change daily life than laws that were often weakly enforced.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[… → your judgement]</span></p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. List four laws affecting women with dates.</p><div class="lines"></div><p>2. Give two limits to the feminist revolution by 1990.</p><div class="lines"></div></div>
+<h2><span class="n">4.2</span> The transformation of education</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘In the years 1964–90, the most significant change in British society was reform of the education system.’ Assess this view.</p><span class="small">January 2024 Q4: official (also June 2017 Q4, June 2021 Q4)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Circular 10/65 (Crosland, 1965): councils asked to plan comprehensives [B4d]</li><li>Comprehensive pupils about 10% (1965) → about 80% (1975)† [B4d]</li><li>Robbins Report 1963; new universities and polytechnics; Open University founded 1969, first students 1971 [B4e]</li><li>Participation in higher education about 4–5% (early 1960s) → about 15% (1980s)† [B4e]</li><li>1970s–80s: Thatcher’s cuts (1981); Education Reform Act 1988 (National Curriculum, testing) [B4f]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Labour pushed most areas to scrap the 11-plus and build comprehensives, universities doubled, and the Open University let adults study; in the 1980s the Conservatives tightened central control.</p>
+<h3>Comprehensives</h3>
+<p>The <b>11-plus</b> exam sorted children into grammar schools (about a fifth) or secondary moderns. Critics argued it wasted talent and entrenched class division. As Education Secretary (1965–67), <b>Anthony Crosland</b> issued <b>Circular 10/65</b>, asking councils to submit plans for comprehensive schools (he reportedly vowed to destroy “every grammar school”). Conservative governments did not reverse the trend: Margaret Thatcher, as Education Secretary (1970–74), approved more comprehensive schemes than any other minister. By the mid-1970s most secondary pupils were in comprehensives†.</p>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>Comprehensives were criticised (the “Black Papers” from 1969) for falling standards; selection survived in some areas and through private schools; outcomes depended on catchment areas.</p></div>
+<h3>Higher education</h3>
+<p>The <b>Robbins Report</b> (1963) recommended university places for all qualified to benefit. New universities (Sussex, York, Warwick and others) and around 30 polytechnics (from 1966†) expanded places. Harold Wilson’s <b>Open University</b> (founded 1969, first students 1971) used television and correspondence to offer degrees to adults without entry qualifications. Participation in higher education rose from about one in twenty in the early 1960s to about one in seven by the late 1980s†.</p>
+<h3>The 1970s and 1980s</h3>
+<p>Callaghan’s Ruskin speech (1976) began a debate on standards. Thatcher’s governments cut university funding (1981) and passed the <b>Education Reform Act</b> (1988): a National Curriculum, national testing, and the right of schools to leave council control.</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>The most significant social change? Education changed opportunity for millions, especially women and working-class students, but changes in <b>women’s lives</b> and <b>popular culture</b> touched more people directly. Choose criteria: reach, depth, durability.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Explain Circular 10/65 and what happened to comprehensives.</p><div class="lines"></div><p>2. Give three changes in higher education.</p><div class="lines"></div><p>3. What did the 1988 Act do?</p><div class="lines"></div></div>
+<h2><span class="n">4.3</span> Crime and punishment</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘The main reason for the rising rate of crime in the 1970s and 1980s was new types of criminal activity.’ Assess this view.</p><span class="small">June 2024 Q4: official (also January 2017 Q4)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Recorded crime roughly doubled in the 1960s and more than doubled again by 1990 (about 5.5m offences in 1992)† [B4g]</li><li>Jenkins as Home Secretary 1965–67: hanging suspended 1965, majority verdicts, parole (1967), suspended sentences [B4h]</li><li>Debate: Thatcher’s law-and-order stance; Police and Criminal Evidence Act 1984; more prisons [B4i]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Recorded crime rose year after year from the 1960s; liberal reforms in the 1960s were followed by a tougher, still unresolved, argument about punishment.</p>
+<h3>Why crime rose</h3>
+<ul><li><b>More to steal and more opportunity</b>: cars, consumer goods, empty homes during the day</li><li><b>More reporting and recording</b>: telephones, insurance claims and police recording practices</li><li><b>Social change</b>: more young people, urban decline, unemployment in the 1980s</li><li><b>New types of crime</b>: car crime, credit-card and computer fraud, drug offences, football hooliganism</li></ul>
+<p>Recorded crime rose steeply: roughly doubling during the 1960s and doubling again by the late 1980s†.</p>
+<h3>Changing patterns of punishment in the 1960s</h3>
+<p>As Home Secretary (1965–67), <b>Roy Jenkins</b> supported abolition of hanging (suspended 1965, abolished 1969), introduced majority jury verdicts and <b>parole</b> (Criminal Justice Act 1967) and suspended sentences. The aim was a more humane system focused on rehabilitation; corporal punishment had already been abolished in prisons (1967†).</p>
+<h3>The continuing debate, 1970s and 1980s</h3>
+<p>Rising crime, terrorism and riots fuelled demands for tougher policing and sentences. Thatcher promised law and order in 1979; police pay and numbers rose, and the <b>Police and Criminal Evidence Act</b> (1984) set new rules on police powers. Calls to restore hanging were repeatedly defeated in the Commons. Miscarriages of justice (Guildford Four, Birmingham Six) raised doubts about the police and courts.</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>New crime types or other causes? New crimes added to the totals, but <b>opportunity</b>, <b>recording</b> and <b>social and economic change</b> explain more of the rise. Use more than one cause and weigh them.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give four reasons why recorded crime rose.</p><div class="lines"></div><p>2. Give three reforms Jenkins backed.</p><div class="lines"></div></div>
+<h2><span class="n">4.4</span> Culture and entertainment and the swinging sixties</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘In the years 1964–90, the British popular music scene was the most significant feature of a changing British society.’ Assess this view.</p><span class="small">January 2025 Q4: official (also June 2021 Q4, June 2016/2025 Q4, January 2021 Q4, June 2023 Q4)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Beatles: Beatlemania 1963; global success; Sgt Pepper 1967 [B4j]</li><li>Punk 1976–77: Sex Pistols; DIY and anti-establishment [B4j]</li><li>BBC and ITV (from 1955); colour TV 1967; Radio 1 1967 after pirate radio [B4k]</li><li>Satire: That Was The Week That Was (1962–63), Private Eye; sport: 1966 World Cup [B4l]</li><li>Backlash: Mary Whitehouse, Clean-Up TV 1964, National Viewers’ and Listeners’ Association 1965 [B4m]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Britain became a centre of youth culture: pop music, fashion and television made the sixties “swing” for many young people, while critics led by Mary Whitehouse argued permissiveness had gone too far.</p>
+<h3>The swinging sixties</h3>
+<p>“Swinging London” (Time magazine, 1966) described a fashionable, youthful scene: Carnaby Street and the mini-skirt, the Beatles and the Rolling Stones, photography and film. Affluence, full employment and a large teenage market made it possible.</p>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>The phrase describes mainly London and the young middle class; many people’s lives changed little, and historians such as Dominic Sandbrook argue the change has been exaggerated (June 2016, January 2021, June 2025 questions).</p></div>
+<h3>Popular music</h3>
+<p>The <b>Beatles</b> made British pop a world force (Beatlemania from 1963; <i>Sgt Pepper</i>, 1967). Pirate radio forced the BBC to launch <b>Radio 1</b> (1967). In the 1970s glam rock and then <b>punk</b> (the Sex Pistols, 1976–77) expressed anger, unemployment and rejection of the establishment; the 1980s brought new romantics, two-tone and charity events such as Live Aid (1985).</p>
+<h3>Television, satire and sport</h3>
+<p>Television became the main leisure activity: the BBC was joined by commercial <b>ITV</b> (1955), BBC2 (1964), colour (1967) and Channel 4 (1982). <b>Satire</b> such as <i>That Was The Week That Was</i> (1962–63) and <i>Private Eye</i> mocked politicians and weakened deference. <b>Sport</b> held a strong grip: England’s 1966 World Cup win; football on TV; but also hooliganism and the Heysel (1985) and Hillsborough (1989) disasters.</p>
+<h3>Permissiveness and the backlash</h3>
+<p>Television, film and theatre showed more sex and swearing as censorship eased. <b>Mary Whitehouse</b> launched the Clean-Up TV campaign (1964) and the National Viewers’ and Listeners’ Association (1965), attacking the BBC under Hugh Greene; she brought a private prosecution for blasphemy against <i>Gay News</i> (1977) and campaigned against “video nasties”, leading to the Video Recordings Act (1984).</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Pop music the most significant feature? It was the most <b>visible</b> and global; but television reached almost every home, and changes in women’s lives and education went deeper. Judge by reach, depth and durability.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three features of the “swinging sixties” and one reason it may be exaggerated.</p><div class="lines"></div><p>2. Give two developments in TV and one in satire.</p><div class="lines"></div><p>3. What did Mary Whitehouse do?</p><div class="lines"></div></div>
+<div class="keyev"><span class="lab">Key evidence from 4: reuse these across topics (all in the Evidence Bank)</span><table class="plainfirst"><thead><tr><th style="width:9%">Ref</th><th style="width:46%">Evidence</th><th>Also proves…</th></tr></thead><tbody><tr><td>B1g</td><td>Permissive laws 1965–69</td><td>Women, crime, culture</td></tr><tr><td>B4b</td><td>Equal Pay Act 1970; Sex Discrimination Act 1975</td><td>Feminist revolution questions</td></tr><tr><td>B4d</td><td>Circular 10/65; comprehensives</td><td>Education questions</td></tr><tr><td>B4e</td><td>Robbins 1963; Open University 1969</td><td>Wilson’s modernisation (Theme 1)</td></tr><tr><td>B4h</td><td>Jenkins’s penal reforms</td><td>Permissive society (Theme 1)</td></tr><tr><td>B4j</td><td>Beatles; punk 1976–77</td><td>Swinging sixties; 1970s decline</td></tr><tr><td>B4m</td><td>Whitehouse, 1964–</td><td>Backlash; limits of permissiveness</td></tr></tbody></table></div>
+<h2>Section 4 summary</h2><div class="sum"><div class="cols"><p><b>Women:</b> Pill, sexual revolution, Abortion and Divorce Acts, Equal Pay and Sex Discrimination Acts; limits persist.</p><p><b>Education:</b> Circular 10/65; comprehensives; Robbins, polytechnics, Open University; 1988 Act.</p><p><b>Crime:</b> Rising recorded crime; Jenkins’s reforms; tougher 1980s debate; PACE 1984.</p><p><b>Culture:</b> Swinging sixties; Beatles to punk; BBC and ITV; satire; sport; Whitehouse’s backlash.</p></div></div>
+<h2>Recall: answer from memory, then check</h2><ol><li>Give four laws affecting women with dates.</li><li>What was Circular 10/65?</li><li>When was the Open University founded?</li><li>Give two of Jenkins’s penal reforms.</li><li>Give three causes of rising crime.</li><li>Name two satirical outlets.</li><li>What did Mary Whitehouse found?</li></ol>
+<h3>Real past questions on this section (in <i>03 Past Papers/Unit 1 Britain</i>)</h3><table class="plainfirst"><thead><tr><th style="width:24%">Paper</th><th>Question focus</th></tr></thead><tbody><tr><td>January 2018 Q4</td><td>Women gained much greater equality 1964–75?</td></tr><tr><td>January 2020 Q4</td><td>The feminist revolution the most significant feature 1964–80?</td></tr><tr><td>January 2022 Q4</td><td>Laws the main impact on the feminist revolution?</td></tr><tr><td>January 2023 Q3</td><td>The feminist revolution transformed women’s lives 1970–90?</td></tr><tr><td>June 2017 Q4</td><td>Comprehensives transformed education for the better 1964–80?</td></tr><tr><td>January 2024 Q4</td><td>Education reform the most significant change 1964–90?</td></tr><tr><td>June 2021 Q4 / January 2025 Q4</td><td>Pop music more significant than education / the most significant feature?</td></tr><tr><td>January 2017 / June 2024 Q4</td><td>Causes of rising crime</td></tr><tr><td>June 2016 / January 2021 / June 2025 Q4</td><td>The swinging sixties exaggerated / limited impact?</td></tr><tr><td>June 2018 Q4</td><td>Permissive legislation changed society for the better 1964–90?</td></tr><tr><td>January 2019 Q4</td><td>Limited change in British society 1964–79?</td></tr><tr><td>June 2023 Q4</td><td>Television the most significant feature 1964–90?</td></tr></tbody></table>
+<div class="eg"><span class="lab">Try it: June 2025 Q4, 25 marks (official question)</span><p class="q">‘In the years 1964–79, the ‘swinging sixties’ had only a limited impact on British society.’ Assess this view.</p><p>Criteria: who was affected (age, class, region), what changed (attitudes, behaviour, law), how long it lasted. 40 minutes.</p></div>
+<h3>Recall answers</h3><ol class="small"><li>Abortion 1967; Divorce Reform 1969; Equal Pay 1970; Sex Discrimination 1975.</li><li>Crosland’s 1965 request to councils to plan comprehensive schools.</li><li>1969 (first students 1971).</li><li>Hanging suspended 1965; parole and majority verdicts 1967.</li><li>More opportunity; more reporting/recording; social change (also new crime types).</li><li>That Was The Week That Was; Private Eye.</li><li>Clean-Up TV (1964), then the National Viewers’ and Listeners’ Association (1965).</li></ol>
+<p class="small"><b>Coverage:</b> Clayton Units 3–6 and 8–9 and Stewart ch. 6. Every point in Theme 4 is taught. The textbooks are thin on education and crime (as Codex’s mapping noted), so those strands use standard facts marked †; figures are given as approximate. Not reproduced: song lyrics, long quotations or source exercises. Self-checked; awaiting ChatGPT review.</p></body></html>

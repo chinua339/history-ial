@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#f3dcb5; --navy:#111111; --page:#fff8ea;
+  --sec:#ef233c; --sec-soft:#ffe1dc;
+  --def:#111111; --def-bg:#fbead0;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#ef233c; --lim-bg:#ffe1dc;
+  --jud:#111111; --jud-bg:#ffe7b3;
+  --trap:#f2a900; --trap-bg:#fff1c2;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--ink);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#fff2dc;break-inside:avoid}
+.scaffold{border:1.5px solid #111;border-left:4px solid #111;border-radius:0 2mm 2mm 0;padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid;background:#ffe7b3}
+.scaffold p{margin:0 0 1.4mm} .fill{color:#8a7356;font-style:italic}
+.tl{margin:2mm 0 4mm} .tl div{display:flex;gap:4mm;padding:1.5mm 0;border-bottom:1px solid #f3dcb5;break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec);font-size:12pt} .tl span{font-size:11pt} .tl i{font-style:normal;width:22mm;text-align:right;color:#5a5248;font-size:9pt;font-weight:bold}
+.plans td{vertical-align:top} .plans{font-size:9.4pt;line-height:13pt}
+</style><h1>Britain answer guide</h1><div class="meta">How to answer a Paper 1 essay, and judgement plans for 20 real questions. Use with the theme booklets (content) and the Evidence Bank (facts). Plans are authored teaching sketches, not official mark schemes.</div><h2>The paper</h2><div class="plainbox"><span class="lab">What you do</span>2 hours. Answer <b>two</b> of the four essay questions (one per theme). Each is 25 marks: a historian’s claim to <b>“Assess this view using your own knowledge”</b>. About 55 minutes per essay, with 5 minutes to plan. The mark scheme rewards AO1 (10 marks: knowledge, analysis, judgement) and AO3 (15 marks: analysing the <b>interpretation</b> in the claim). Top level is 19–25.</div><div class="def"><span class="lab">What the top level asks for (official Level 4, paraphrased)</span><p>1. Explore the issues of interpretation raised by the claim: what is being argued and what the alternatives are.</p><p>2. Enough accurate knowledge to meet most of the question’s demands, across its full date range.</p><p>3. <b>Valid criteria</b> for judgement, stated and then applied to reach a supported overall judgement.</p></div><div class="trap"><span class="lab">The examiners’ warnings</span>Knowledge on its own is not enough: apply it to the claim. Saying a factor is “most important” without explaining the basis (the criterion) does not count as a judgement. Cover the whole date range in the question.</div><h2>The plan (5 minutes)</h2><div class="scaffold"><span class="lab">Plan in this order</span><p><b>1. The claim.</b> Underline the factor or verdict and the dates.</p><p><b>2. Criteria.</b> How will you decide? (Lasting effect, number of people affected, what caused what, the government’s own aims, start vs end of the period.)</p><p><b>3. For the claim:</b> 2 points with Bank evidence.</p><p><b>4. Against:</b> 2 alternatives or limits with evidence.</p><p><b>5. Judgement:</b> one sentence that applies the criteria.</p></div><h2>Paragraph frame (your tutor’s structure)</h2><div class="scaffold"><p><b>One reason why</b> <span class="fill">[the claim]</span> is valid is… <b>For example,</b> <span class="fill">[date, name, number from the Bank]</span>. <b>This was important as</b> <span class="fill">[link back to the claim]</span>. <b>However, its importance was limited as</b> <span class="fill">[counter-evidence]</span>.</p><p>For “how far did X change / succeed” questions, swap the opening: “A major change was…”, “One success was…”.</p><p><b>Conclusion:</b> “Judged by <span class="fill">[criterion]</span>, the view is <span class="fill">largely / partly / not</span> valid, because…”.</p></div><h2>Judgement plans: 20 real questions</h2><table class="plans"><thead><tr><th style="width:21mm">Paper</th><th>Claim</th><th style="width:34mm">Criterion</th><th>One defensible judgement</th></tr></thead><tbody><tr><td><b>Jan 2017 Q1</b></td><td>Wilson’s leadership the main reason for 1964 and 1966 wins?</td><td>Which factor created the conditions vs which turned them into votes</td><td>1964: Tory weakness (13 years, Profumo, Douglas-Home) made the win possible; Wilson’s image tipped a narrow result. 1966: Wilson’s timing and leadership decisive. Leadership main reason in 1966, shared in 1964.</td></tr><tr><td><b>Jun 2025 Q1</b></td><td>Poor economic management the main reason for the 1970 defeat?</td><td>Long-term damage vs late trigger</td><td>Devaluation and the wage freeze damaged trust, but Jenkins had restored the surplus. Bad trade figures, complacency and low turnout decided a close race. Economy the background; late campaign factors the trigger.</td></tr><tr><td><b>Jan 2018 Q1</b></td><td>Labour managed the economy successfully 1964–70?</td><td>Labour’s own aims vs end position</td><td>Failed its aims: National Plan abandoned, devaluation forced. End position: surplus by 1969. Partly successful by 1970, not by its own standard.</td></tr><tr><td><b>Jun 2024 Q1</b></td><td>Legislation the most significant change 1964–70 (permissive society)?</td><td>Lasting change vs change in attitudes</td><td>Laws changed what the state allowed and lasted; but attitudes were changing first through affluence, youth and the pill. Laws most significant as the lasting framework, not as the only cause.</td></tr><tr><td><b>Jan 2024 Q1</b></td><td>Britain still played a major world role 1964–70?</td><td>Military reach, influence, choice</td><td>UN seat, nuclear weapons, special relationship; but east of Suez withdrawal, Rhodesia, EEC veto. Significantly reduced role.</td></tr><tr><td><b>Jun 2016 Q2</b></td><td>Strike action the main reason for economic problems 1970–79?</td><td>Root cause vs symptom</td><td>Strikes visible and damaging (1972, 1974, 1978–79), but the oil crisis and inflation were external roots. Strikes a main reason, not the only one.</td></tr><tr><td><b>Jan 2024 Q2</b></td><td>Lib-Lab Pact the most significant decision 1974–79?</td><td>Survival vs direction</td><td>The Pact kept Labour in office; the IMF decision (1976) and the 5% limit shaped the decade. IMF/5% more significant.</td></tr><tr><td><b>Jan 2018 Q2</b></td><td>Winter of Discontent the main reason for the 1979 Conservative win?</td><td>Proximity and visibility vs long-term record</td><td>It destroyed Labour’s claim to manage the unions; but inflation, the IMF and Saatchi campaign mattered. Main reason as the event that crystallised the rest.</td></tr><tr><td><b>Jan 2025 Q2</b></td><td>Paramilitaries the main reason Northern Ireland was so hard to solve in the 1970s?</td><td>Who blocked a solution</td><td>Paramilitary violence (IRA, loyalists) plus the UWC strike destroyed Sunningdale; British errors (internment, Bloody Sunday) fed the IRA. Paramilitaries and unionist vetoes the main block.</td></tr><tr><td><b>Jan 2017 Q2</b></td><td>Britain in terminal decline in the 1970s?</td><td>Absolute vs relative</td><td>Living standards still rose and North Sea oil arrived; decline relative to Europe. “Terminal” an exaggeration.</td></tr><tr><td><b>Jan 2024 Q3</b></td><td>Divided opposition the main reason for Conservative success in the 1980s?</td><td>Each election separately</td><td>1983: Labour/SDP split decisive; 1987: the boom and Thatcher’s appeal more. Main reason in 1983, less in 1987.</td></tr><tr><td><b>Jun 2016 Q3</b></td><td>Poll tax the main reason Thatcher fell in 1990?</td><td>Trigger vs underlying</td><td>Poll tax lost the voters; Europe and her style lost the cabinet (Howe). MPs removed her because she looked like an election loser: poll tax main reason, Europe the trigger.</td></tr><tr><td><b>Jun 2022 Q3</b></td><td>Privatisation the most important domestic achievement?</td><td>Durability and reach</td><td>Privatisation and Right to Buy lasted and changed ownership; taming inflation and unions also central. Privatisation the most durable.</td></tr><tr><td><b>Jan 2017 Q3</b></td><td>Economic policy created major social division 1979–90?</td><td>Who gained, who lost, where</td><td>Unemployment over 3m, riots, North–South gap vs home-owning and share-owning gains. Yes, major division.</td></tr><tr><td><b>Jun 2023 Q3</b></td><td>Protest and riot the main consequence of Conservative government 1979–90?</td><td>Scale and durability of consequences</td><td>Riots 1981/85 and the miners’ strike were real but short; structural change (privatisation, union decline) was the lasting consequence.</td></tr><tr><td><b>Jan 2020 Q3</b></td><td>The Falklands the most significant achievement?</td><td>Political effect vs long-term effect</td><td>Transformed her popularity and the 1983 win; Hong Kong, the rebate and the Cold War had longer effects. Most significant politically.</td></tr><tr><td><b>Jan 2022 Q4</b></td><td>Laws relating to women had the main impact on the feminist revolution in the 1970s–80s?</td><td>Law vs economic and social change</td><td>Equal Pay and Sex Discrimination Acts gave rights but were weakly enforced; the pill, education, work and campaigning changed more. Laws one important factor, not the main one.</td></tr><tr><td><b>Jun 2017 Q4</b></td><td>Growth of comprehensives transformed education for the better 1964–80?</td><td>“Transformed” and “for the better”: scale vs quality</td><td>Comprehensives reached most pupils by the mid-1970s and ended the 11-plus for most; but grammar schools survived in places, standards were debated (Ruskin speech 1976). Transformed structure; “for the better” only partly.</td></tr><tr><td><b>Jun 2024 Q4</b></td><td>New types of criminal activity the main reason for rising crime in the 1970s–80s?</td><td>Share of the rise each cause explains</td><td>New crimes (car crime, drugs, card fraud) added a lot; but more goods to steal, social change, and better reporting and recording explain more. Partly valid.</td></tr><tr><td><b>Jun 2016 Q4</b></td><td>Impact of the “swinging sixties” limited 1964–79?</td><td>Who, where, how lasting</td><td>Mainly young, urban, London; backlash (Whitehouse); but law and attitudes changed for good. Limited in reach at the time, significant in the long run.</td></tr></tbody></table><p class="small">Each plan is one defensible line of argument, not the only correct answer. Full questions are in <i>03 Past Papers/Unit 1 Britain</i>; mark against the official mark scheme.</p></body></html>

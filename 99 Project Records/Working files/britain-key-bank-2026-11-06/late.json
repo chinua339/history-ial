@@ -1,0 +1,1252 @@
+[
+  {
+    "topic": "3.1",
+    "term": "Thatcherism; Joseph; Hayek",
+    "date": "1975–79",
+    "evidence": "Thatcher became Conservative leader in February 1975. Markets, incentives, lower direct taxes, monetary restraint and weaker union power formed a connected programme. Keith Joseph promoted market-oriented reform; economist F. A. Hayek influenced her opposition to extensive state planning.",
+    "use": "Explain appeal after inflation and industrial conflict.",
+    "limit": "Smaller economic government did not mean weak policing or abolishing the NHS.",
+    "source": "Rebuilt Britain ch.12, ch.09 §1; Stewart pp.149–153",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "1979 victory",
+    "date": "1979",
+    "evidence": "Conservatives won 43.9% and 339 seats; Labour 36.9% and 269. Winter of Discontent and economic difficulties damaged Labour.",
+    "use": "Compare government failure with Thatcher's positive appeal.",
+    "limit": "Falklands and the SDP cannot explain 1979.",
+    "source": "Rebuilt Britain ch.12, §§1–3; Commons Library election tables",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Foot and Labour division",
+    "date": "1980–83",
+    "evidence": "Foot became leader November 1980; the 1981 Healey–Benn deputy contest exposed division.",
+    "use": "Explain why recession did not guarantee Labour victory.",
+    "limit": "Credibility involved policies and organisation, not just appearance.",
+    "source": "Rebuilt Britain ch.12, §2; Stewart",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "SDP–Liberal Alliance",
+    "date": "1981–87",
+    "evidence": "Jenkins, Owen, Williams and Rodgers founded the SDP; alliance with Liberals fragmented the opposition.",
+    "use": "Explain votes and seat distribution.",
+    "limit": "Do not simply transfer all Alliance votes to Labour in a counterfactual.",
+    "source": "Rebuilt Britain ch.12, §§1–2",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Labour programme",
+    "date": "1983",
+    "evidence": "EC withdrawal, unilateral nuclear disarmament and wider public ownership generated concern about policy risk.",
+    "use": "Specific evidence for opposition weakness.",
+    "limit": "Disarmament did not necessarily mean leaving NATO.",
+    "source": "Rebuilt Britain ch.12, §2, notes 3–4",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Landslide without majority assent",
+    "date": "9 June 1983",
+    "evidence": "Conservatives: 397 seats, 42.4%; Labour: 209, 27.6%; Alliance: 23, 25.4%.",
+    "use": "Distinguish reasons for support from reasons for the size of victory.",
+    "limit": "Conservative vote share was lower than in 1979.",
+    "source": "Rebuilt Britain ch.12, §§1, 3; Commons Library",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Falklands and recovery",
+    "date": "1982–83",
+    "evidence": "Military victory projected effective resolve; lower inflation and economic recovery reinforced it.",
+    "use": "Weigh war, economy and alternatives together.",
+    "limit": "The election came a year after victory; national totals cannot identify exact motives.",
+    "source": "Rebuilt Britain ch.12, §3",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Kinnock and 1987",
+    "date": "1983–87",
+    "evidence": "Kinnock challenged Militant, notably in 1985; Labour recovered to 30.8% and 229 seats in 1987.",
+    "use": "An improved opposition still lacked sufficient credibility.",
+    "limit": "Not an instant move to Labour's later-1990s programme.",
+    "source": "Rebuilt Britain ch.12, §4",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Third Conservative term",
+    "date": "11 June 1987",
+    "evidence": "376 seats on 42.3%; growth, ownership and perceived authority supported Thatcher.",
+    "use": "Compare prosperity in 1987 with war / recovery in 1983.",
+    "limit": "Share barely changed; regional damage and unemployment persisted.",
+    "source": "Rebuilt Britain ch.12, §4; Commons Library",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Westland affair",
+    "date": "1986",
+    "evidence": "Heseltine and Leon Brittan resigned amid a helicopter-company dispute and handling of a leaked letter.",
+    "use": "Evidence of Cabinet alienation and a future challenger.",
+    "limit": "Not the immediate cause of removal.",
+    "source": "Rebuilt Britain ch.12, §5",
+    "priority": "support"
+  },
+  {
+    "topic": "3.1",
+    "term": "Poll tax / community charge",
+    "date": "1989–90",
+    "evidence": "Per-adult charge began Scotland 1989, England / Wales 1990; non-payment and protest intensified electoral fears.",
+    "use": "Explain fairness objections and MPs' incentives to act.",
+    "limit": "Rebates / exemptions existed; not every adult paid an identical full bill.",
+    "source": "Rebuilt Britain ch.12, §6; UK Data Service",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "Lawson, Howe and Europe",
+    "date": "1989–90",
+    "evidence": "Lawson resigned October 1989; Howe resigned 1 November 1990 and criticised Thatcher publicly on 13 November.",
+    "use": "Link substantive disagreements to ministerial loss of trust.",
+    "limit": "Long-term divisions differed from immediate triggers.",
+    "source": "Rebuilt Britain ch.12, §7; Howe's Commons statement",
+    "priority": "core"
+  },
+  {
+    "topic": "3.1",
+    "term": "ERM entry",
+    "date": "8 October 1990",
+    "evidence": "Britain joined at central rate DM 2.95 per pound.",
+    "use": "Concrete monetary-policy compromise and European conflict.",
+    "limit": "1992 exit cannot explain her 1990 fall.",
+    "source": "Rebuilt Britain ch.12, §7; Bank of England November 1990",
+    "priority": "support"
+  },
+  {
+    "topic": "3.1",
+    "term": "Heseltine challenge and withdrawal",
+    "date": "20–28 November 1990",
+    "evidence": "Ballot: Thatcher 204, Heseltine 152, 16 abstentions. She missed the required margin, withdrew 22 November; Major became PM 28 November.",
+    "use": "Explain the party mechanism linking pressure to removal.",
+    "limit": "Not a general-election defeat; Heseltine did not become PM.",
+    "source": "Rebuilt Britain ch.12, §8; Commons Library leadership history",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Monetarism and MTFS",
+    "date": "1980",
+    "evidence": "Medium-Term Financial Strategy targeted slower monetary growth and lower borrowing; high interest rates restrained credit and demand.",
+    "use": "Explain inflation policy and unemployment mechanism.",
+    "limit": "Changing banking practices made money measures difficult to control; policy instruments shifted while lower inflation remained the aim.",
+    "source": "Rebuilt Britain ch.09, §3, notes 6, 23",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Howe's first Budget",
+    "date": "June 1979",
+    "evidence": "Basic income tax 33% to 30%; top earned-income rate 83% to 60%; standard VAT became 15% instead of 8%/12.5%.",
+    "use": "Incentives and shift from direct to indirect taxation.",
+    "limit": "Not a cut for everyone; income-tax figures are marginal rates.",
+    "source": "Rebuilt Britain ch.09, §3; Stewart p.153; Hansard",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Interest rates and sterling",
+    "date": "1979–81",
+    "evidence": "Rates reached 17% in November 1979; stronger sterling made exports dearer and imports cheaper.",
+    "use": "Connect restraint with manufacturing losses.",
+    "limit": "Oil shock and international recession also mattered; exchange-control removal did not automatically raise sterling.",
+    "source": "Rebuilt Britain ch.09, §3, notes 8, 25",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "1981 Budget; 364 economists",
+    "date": "March 1981",
+    "evidence": "About £4 bn extra taxes during recession; 364 economists criticised the strategy in The Times.",
+    "use": "Refusal to reverse restraint; competing views of recovery.",
+    "limit": "Recovery after the Budget does not prove causation.",
+    "source": "Rebuilt Britain ch.09, §3; Stewart pp.154–156",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Inflation comparison",
+    "date": "1979–90",
+    "evidence": "Annual RPI inflation: 13.4% in 1979, 4.6% in 1983, 9.5% in 1990.",
+    "use": "Improvement followed by renewed instability.",
+    "limit": "Do not mix annual figures with the 21.9% monthly annual-rate peak in May 1980.",
+    "source": "Rebuilt Britain ch.09, §4; ONS CZBH",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Unemployment and deindustrialisation",
+    "date": "1979–90",
+    "evidence": "Annual UK LFS unemployment: about 1.4 m in 1979, over 3 m in 1983–86, about 2.1 m in 1990.",
+    "use": "Weigh inflation control against enduring regional costs.",
+    "limit": "Different from contemporary registered / claimant counts; losses varied geographically.",
+    "source": "Rebuilt Britain ch.09, §4; ONS MGSC",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Brixton, Toxteth, Scarman",
+    "date": "1981",
+    "evidence": "April Brixton and summer disturbances occurred amid deprivation, unemployment, racial disadvantage and damaged police-community relations.",
+    "use": "Test economic explanations of unrest.",
+    "limit": "Not every riot had the same causes; unemployment alone is insufficient.",
+    "source": "Rebuilt Britain ch.09, §4; Stewart pp.157–158; Scarman",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Growth and Lawson boom",
+    "date": "1984–88",
+    "evidence": "Real GDP grew 5.5% in 1987 and 5.4% in 1988; credit, consumption, services and productivity contributed.",
+    "use": "Evidence of prosperity and electoral appeal.",
+    "limit": "Benefits were uneven; borrowing and inflation made growth vulnerable.",
+    "source": "Rebuilt Britain ch.09, §5; ONS IHYP",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Overheating",
+    "date": "1988–90",
+    "evidence": "Demand / credit pressures and tax reductions contributed to renewed inflation; growth slowed to 0.6% in 1990.",
+    "use": "Challenge permanently-successful transformation claims.",
+    "limit": "One Budget alone does not explain every later problem.",
+    "source": "Rebuilt Britain ch.09, §5; ONS; Stewart pp.170–177",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Privatisation sequence",
+    "date": "1984–89",
+    "evidence": "BT 1984; British Gas 1986; BA and Rolls-Royce 1987; British Steel 1988; England / Wales water 1989.",
+    "use": "Show breadth and transfer of ownership.",
+    "limit": "Electricity flotation followed Thatcher's departure in December 1990; ownership is not competition.",
+    "source": "Rebuilt Britain ch.09, §6; Commons Library RP 14/61",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Popular capitalism",
+    "date": "1979–late 1980s",
+    "evidence": "Individual shareholders rose from about 3 m to 9 m according to Stewart; sales sought a wider stake in enterprise.",
+    "use": "Economic, social and political significance.",
+    "limit": "Small holdings did not confer control or prove Conservative voting.",
+    "source": "Rebuilt Britain ch.09, §6; Stewart p.170",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Right to Buy",
+    "date": "1980s",
+    "evidence": "Discounted purchases for qualifying tenants; over a million council homes sold during the decade.",
+    "use": "Property-owning democracy with visible beneficiaries.",
+    "limit": "No extra dwelling was created; unreplaced sales reduced future rental stock.",
+    "source": "Rebuilt Britain ch.09, §6; Housing Act 1980; Stewart p.171",
+    "priority": "core"
+  },
+  {
+    "topic": "3.2",
+    "term": "Utility regulators",
+    "date": "1984–89",
+    "evidence": "Oftel 1984, Ofgas 1986, Ofwat 1989 supervised privatised utilities.",
+    "use": "State shifted from ownership towards regulation.",
+    "limit": "Private monopoly need not improve choice or service.",
+    "source": "Rebuilt Britain ch.09, §6, note 33",
+    "priority": "support"
+  },
+  {
+    "topic": "3.2",
+    "term": "Big Bang",
+    "date": "27 October 1986",
+    "evidence": "Stock Exchange reforms removed fixed commissions and relaxed old trading divisions.",
+    "use": "Strengthened international finance and service growth.",
+    "limit": "London already mattered; City jobs did not directly replace northern industrial jobs.",
+    "source": "Rebuilt Britain ch.09, §5; HMRC history",
+    "priority": "support"
+  },
+  {
+    "topic": "3.2",
+    "term": "Pragmatism and spending",
+    "date": "1979–81",
+    "evidence": "British Leyland received £990 m support; benefits / service demands meant restraint did not imply falling total real public spending.",
+    "use": "Counter pure free-market consistency claims.",
+    "limit": "Distinguish actual spending from cuts against earlier plans.",
+    "source": "Rebuilt Britain ch.09, §§3–4; Stewart pp.156–157; IFS",
+    "priority": "support"
+  },
+  {
+    "topic": "3.3",
+    "term": "Employment Acts; Prior and Tebbit",
+    "date": "1980; 1982",
+    "evidence": "1980 restricted picketing / secondary-action protections and closed-shop rules; 1982 exposed unions to civil liability and narrowed protected disputes.",
+    "use": "Explain gradual legal restraint compared with Heath.",
+    "limit": "Loss of civil immunity did not criminalise every strike.",
+    "source": "Rebuilt Britain ch.10, §2; original Acts",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Trade Union Act",
+    "date": "July 1984",
+    "evidence": "Secret ballots conditioned industrial-action immunity and important internal decisions.",
+    "use": "Members' rights plus procedural / legal pressure.",
+    "limit": "Miners' strike began in March before this Act; do not project it backwards.",
+    "source": "Rebuilt Britain ch.10, §2; original Act",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Later union restrictions",
+    "date": "1988; 1990",
+    "evidence": "1988 protected members against unjustifiable discipline; 1990 ended remaining secondary-action immunity and pre-entry closed shop.",
+    "use": "Cumulative change across the decade.",
+    "limit": "Law worked with unemployment and restructuring.",
+    "source": "Rebuilt Britain ch.10, §2, notes 2–5",
+    "priority": "support"
+  },
+  {
+    "topic": "3.3",
+    "term": "NCB, NUM, MacGregor, Scargill",
+    "date": "1983–84",
+    "evidence": "MacGregor became National Coal Board (NCB) chairman 1983; Scargill led NUM. Management sought lower costs / closures; miners defended jobs and communities.",
+    "use": "Identify institutions, aims and disputed priorities.",
+    "limit": "Coal was nationalised; dispute was not simply a wage claim.",
+    "source": "Rebuilt Britain ch.10, §3, notes 6–8",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Government preparation",
+    "date": "1981–84",
+    "evidence": "After retreat in 1981, coal stocks, alternative supplies and energy arrangements improved; Peter Walker was important.",
+    "use": "Ability to outlast stoppage without Heath's electricity crisis.",
+    "limit": "Working pits and other unions also mattered.",
+    "source": "Rebuilt Britain ch.10, §3, note 7",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Cortonwood",
+    "date": "March 1984",
+    "evidence": "Closure announcement helped trigger action; wider programme involved roughly 20 pits and 20,000 jobs.",
+    "use": "Immediate cause and community threat.",
+    "limit": "Closures predated Thatcher; pace and control were disputed.",
+    "source": "Rebuilt Britain ch.10, §3, note 8",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "No fresh national ballot",
+    "date": "March–April 1984",
+    "evidence": "Area action spread; April delegate conference rejected a national ballot.",
+    "use": "Explain legitimacy disputes and divisions.",
+    "limit": "Some area / local votes occurred; not 'no miners voted'.",
+    "source": "Rebuilt Britain ch.10, §4",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Nottinghamshire working miners",
+    "date": "1984–85",
+    "evidence": "Many miners opposed action and continued producing coal.",
+    "use": "Divisions materially sustained supplies.",
+    "limit": "Different pit prospects and preferences mattered, not publicity alone.",
+    "source": "Rebuilt Britain ch.10, §4",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Orgreave",
+    "date": "18 June 1984",
+    "evidence": "Major police / picket confrontation at the coking plant became a defining image.",
+    "use": "Policing, supply and public opinion.",
+    "limit": "95 arrests did not prove guilt; prosecutions collapsed after police evidence was discredited.",
+    "source": "Rebuilt Britain ch.10, §5, note 10",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "NACODS agreement",
+    "date": "October 1984",
+    "evidence": "Essential supervisors' threatened action was averted by negotiation and closure-review arrangements.",
+    "use": "Government endurance required compromise as well as firmness.",
+    "limit": "Review did not guarantee no closures.",
+    "source": "Rebuilt Britain ch.10, §5, note 12",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Defeat and return",
+    "date": "March 1985",
+    "evidence": "NUM ended action without securing central demands after winter passed without the necessary electricity crisis.",
+    "use": "Outcome and strengthened government authority.",
+    "limit": "Defeat did not end solidarity or prove closures socially just.",
+    "source": "Rebuilt Britain ch.10, §6",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Law versus economic change",
+    "date": "1980s",
+    "evidence": "Unemployment and shrinking unionised industries weakened bargaining alongside law.",
+    "use": "Weigh rival explanations of declining power.",
+    "limit": "A legally compliant union might still lack leverage.",
+    "source": "Rebuilt Britain ch.10, §2 and conclusion",
+    "priority": "core"
+  },
+  {
+    "topic": "3.3",
+    "term": "Women Against Pit Closures",
+    "date": "1984–85",
+    "evidence": "Support groups organised food, fundraising and public campaigning.",
+    "use": "Explain endurance and women's agency.",
+    "limit": "Community loyalty was not unanimous and could not replace wages indefinitely.",
+    "source": "Rebuilt Britain ch.10, §5, note 11",
+    "priority": "support"
+  },
+  {
+    "topic": "3.3",
+    "term": "GCHQ",
+    "date": "January 1984",
+    "evidence": "Staff excluded from national unions on security grounds; departmental association allowed.",
+    "use": "State authority over union organisation.",
+    "limit": "Not a ban on all civil-service / British unions.",
+    "source": "Rebuilt Britain ch.10, §2, note 16",
+    "priority": "support"
+  },
+  {
+    "topic": "3.3",
+    "term": "Wapping; Rupert Murdoch",
+    "date": "1986–87",
+    "evidence": "News International moved production to Wapping in January 1986, using new technology and working arrangements; about 5,500 staff were dismissed. The dispute lasted into February 1987.",
+    "use": "Compare how technology, replacement labour and distribution weakened established union leverage outside coal.",
+    "limit": "Not simply resistance to all technology: jobs, bargaining rights and conditions of change were disputed.",
+    "source": "Rebuilt Britain ch.10 §7; Stewart pp.167–169; London Museum Wapping collection",
+    "priority": "support"
+  },
+  {
+    "topic": "3.4",
+    "term": "Carrington; Lancaster House",
+    "date": "21 December 1979",
+    "evidence": "Negotiations produced constitutional, transition and ceasefire agreements with Rhodesian administration and Patriotic Front.",
+    "use": "Diplomatic success through pragmatic compromise.",
+    "limit": "Zimbabwe independence was 1980, not 1979.",
+    "source": "Rebuilt Britain ch.11, §2; FCO historians",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Soames, Mugabe and Zimbabwe",
+    "date": "18 April 1980",
+    "evidence": "Temporary British administration supervised transition; February elections brought Mugabe victory; independence followed April.",
+    "use": "Recognised route out of war / minority rule.",
+    "limit": "Credit African / Commonwealth actors; not all later disputes resolved.",
+    "source": "Rebuilt Britain ch.11, §2; National Archives of Australia",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Falklands invasion; Galtieri",
+    "date": "2 April 1982",
+    "evidence": "Argentina occupied islands; Carrington resigned after failure to prevent invasion.",
+    "use": "Immediate crisis and sovereignty.",
+    "limit": "Success was not a planned political triumph; Endurance withdrawal signals were not an invitation.",
+    "source": "Rebuilt Britain ch.11, §3; Stewart pp.158–165",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Falklands sequence",
+    "date": "May–June 1982",
+    "evidence": "Belgrano sunk 2 May; Sheffield hit 4 May; San Carlos landings 21 May; Stanley surrender 14 June.",
+    "use": "Risk, logistics and eventual recovery.",
+    "limit": "Avoid battle narrative without judgement; Belgrano necessity remains contested.",
+    "source": "Rebuilt Britain ch.11, §3; Navy / Legion histories",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Costs and allies",
+    "date": "1982",
+    "evidence": "255 British personnel, 649 Argentine personnel and three islanders died; US supported Britain after initial mediation failed.",
+    "use": "Weigh success, cost and dependence.",
+    "limit": "A limited victory did not restore empire or remove economic constraints.",
+    "source": "Rebuilt Britain ch.11, §3, notes 5–7",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Reagan and Grenada",
+    "date": "1981–83",
+    "evidence": "Shared outlook strengthened access, but US invaded Grenada in October 1983 despite Thatcher's objections.",
+    "use": "Success and limits of special relationship.",
+    "limit": "Personal influence did not give Britain a veto.",
+    "source": "Rebuilt Britain ch.11, §4; Reagan–Thatcher call",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Libya",
+    "date": "April 1986",
+    "evidence": "Thatcher allowed US aircraft to use British bases for attacks.",
+    "use": "Concrete allied cooperation and domestic controversy.",
+    "limit": "Legality and civilian cost disputed; permission was not automatic.",
+    "source": "Rebuilt Britain ch.11, §4; Hansard",
+    "priority": "support"
+  },
+  {
+    "topic": "3.4",
+    "term": "Trident and cruise",
+    "date": "1980–83",
+    "evidence": "Trident chosen 1980, D5 in 1982; American cruise deployments began 1983 under NATO dual-track policy.",
+    "use": "Firm deterrence alongside negotiations.",
+    "limit": "Trident entered service later; distinguish submarine missiles from US land-based cruise.",
+    "source": "Rebuilt Britain ch.11, §4, notes 10–11",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Gorbachev at Chequers",
+    "date": "December 1984",
+    "evidence": "Thatcher met Gorbachev before his accession and conveyed a favourable assessment to Reagan.",
+    "use": "Anti-communism could coexist with engagement.",
+    "limit": "Supporting contribution, not sole cause of Cold War ending.",
+    "source": "Rebuilt Britain ch.11, §4; BBC interview; Camp David record",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Reykjavik and INF",
+    "date": "1986–87",
+    "evidence": "Thatcher worried about sweeping reductions; US / USSR signed INF December 1987.",
+    "use": "Differentiate talks from support for every bargain.",
+    "limit": "INF removed a defined missile class, not all nuclear arms.",
+    "source": "Rebuilt Britain ch.11, §4, notes 14–15",
+    "priority": "support"
+  },
+  {
+    "topic": "3.4",
+    "term": "European rebate",
+    "date": "June 1984",
+    "evidence": "Fontainebleau established a correction rebating 66% of the defined budget imbalance.",
+    "use": "Measurable bargaining achievement within membership.",
+    "limit": "Not repayment of every contribution; part of a negotiated package.",
+    "source": "Rebuilt Britain ch.11, §5; Commons 27 June 1984",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Single European Act",
+    "date": "1986–87",
+    "evidence": "Supported internal-market completion by end-1992 and wider qualified-majority voting.",
+    "use": "Market-opening versus sovereignty tension.",
+    "limit": "Not uniformly anti-European; completion lay beyond 1990.",
+    "source": "Rebuilt Britain ch.11, §5, notes 18–19",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Bruges speech",
+    "date": "20 September 1988",
+    "evidence": "Advocated sovereign-state cooperation against centralisation while placing Britain within the Community.",
+    "use": "Explain late European division.",
+    "limit": "Not an announcement of withdrawal.",
+    "source": "Rebuilt Britain ch.11, §5; primary speech",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Hong Kong Joint Declaration",
+    "date": "19 December 1984",
+    "evidence": "Agreed transfer in 1997, autonomy and preservation of system for fifty years; New Territories lease created deadline.",
+    "use": "Pragmatic diplomacy under power / geographical constraints.",
+    "limit": "Handover outside period; autonomy not independence; not all territory held on identical lease.",
+    "source": "Rebuilt Britain ch.11, §6; treaty; Commons Library",
+    "priority": "core"
+  },
+  {
+    "topic": "3.4",
+    "term": "Sands and hunger strikes",
+    "date": "1981",
+    "evidence": "Sands died May after election as MP; ten republican prisoners died before strike ended October.",
+    "use": "Firmness also encouraged republican electoral mobilisation.",
+    "limit": "Practical changes followed without formal status restoration; not uncomplicated victory.",
+    "source": "Rebuilt Britain ch.11, §7; CAIN",
+    "priority": "support"
+  },
+  {
+    "topic": "3.4",
+    "term": "Brighton and Anglo-Irish Agreement",
+    "date": "1984–85",
+    "evidence": "Brighton bombing killed five; 1985 agreement gave Dublin consultation and affirmed majority consent on status.",
+    "use": "Resolve alongside cooperation.",
+    "limit": "No joint sovereignty; unionist opposition and violence continued.",
+    "source": "Rebuilt Britain ch.11, §7; agreement Articles 1–4",
+    "priority": "support"
+  },
+  {
+    "topic": "4.1",
+    "term": "Pill and access",
+    "date": "1961–75",
+    "evidence": "Pill available from 1961; the 1967 Act widened local provision; free England and Wales NHS clinic services began in April 1974, GP provision in July 1975.",
+    "use": "Planning births could support education / employment.",
+    "limit": "Access and relationships remained unequal; no protection against infections.",
+    "source": "Rebuilt Britain ch.13, §2, notes 2–3",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Divorce Reform Act",
+    "date": "1969; effective 1971",
+    "evidence": "Irretrievable breakdown in England / Wales, including two-year separation with consent or five without.",
+    "use": "Legal exit from failed marriage.",
+    "limit": "Not instant divorce on request; money / housing still mattered.",
+    "source": "Rebuilt Britain ch.13, §3; ch.04 sources",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Matrimonial Proceedings and Property Act",
+    "date": "1970",
+    "evidence": "Relevant financial orders considered home-making contributions to family welfare.",
+    "use": "Recognition of unpaid work.",
+    "limit": "Not automatic equal division of assets.",
+    "source": "Rebuilt Britain ch.13, §3; Act §5",
+    "priority": "support"
+  },
+  {
+    "topic": "4.1",
+    "term": "Divorce trend",
+    "date": "1965–85",
+    "evidence": "England and Wales divorces: about 38,000 in 1965; 121,000 in 1975; 160,000 in 1985.",
+    "use": "Major change across decades.",
+    "limit": "Counts not rates or UK totals; law, income and attitudes interacted.",
+    "source": "Rebuilt Britain ch.13, §3; Clayton p.162 corrected geography",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Dagenham and Barbara Castle",
+    "date": "1968",
+    "evidence": "Women machinists struck over grading / pay; Castle intervened; pay rose from 85% to 92% of male rate.",
+    "use": "Women's agency and pressure for equal-pay law.",
+    "limit": "Not immediate full equality.",
+    "source": "Rebuilt Britain ch.13, §4; Parliament Ford record",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Women's liberation; Ruskin; Greer",
+    "date": "1970",
+    "evidence": "Ruskin conference linked pay / opportunities with contraception, abortion and childcare; The Female Eunuch appeared.",
+    "use": "Explain why formal rights alone seemed insufficient.",
+    "limit": "Movement was diverse; not all women shared its programme.",
+    "source": "Rebuilt Britain ch.13, §4; LSE; Clayton",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Equal Pay Act",
+    "date": "1970; effective 1975",
+    "evidence": "Legal equal contractual treatment for like work or work rated equivalent in same employment.",
+    "use": "Enforceable right, not employer goodwill alone.",
+    "limit": "Average gender pay gap across jobs / hours is a different measure.",
+    "source": "Rebuilt Britain ch.13, §5; original Act",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Sex Discrimination Act; EOC",
+    "date": "1975",
+    "evidence": "Prohibited specified discrimination in employment, education and services in Great Britain; created Equal Opportunities Commission.",
+    "use": "Access to jobs / training distinct from pay within a job.",
+    "limit": "Exceptions, enforcement and practical barriers remained.",
+    "source": "Rebuilt Britain ch.13, §5; original Act",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Equal-value claims",
+    "date": "January 1984",
+    "evidence": "Regulations widened routes following European legal pressure.",
+    "use": "Continued progress beyond 1970s.",
+    "limit": "Occupational segregation did not disappear.",
+    "source": "Rebuilt Britain ch.13, §5; Hansard July 1983",
+    "priority": "support"
+  },
+  {
+    "topic": "4.1",
+    "term": "Maternity protection",
+    "date": "1975–77",
+    "evidence": "1975 Act introduced conditional return-to-work / pay protections, implemented 1976–77.",
+    "use": "Helped reconcile employment and motherhood.",
+    "limit": "Service / hours conditions excluded some; childcare separate.",
+    "source": "Rebuilt Britain ch.13, §5; OECD history",
+    "priority": "support"
+  },
+  {
+    "topic": "4.1",
+    "term": "Female employment trend",
+    "date": "1971–90",
+    "evidence": "UK employment rate for women aged 16–64: 52.7% in 1971 and 63.3% in 1990, interrupted by the early-1980s recession.",
+    "use": "Wider participation and potential independence.",
+    "limit": "Includes part-time; not married-women rate or equality of careers.",
+    "source": "Rebuilt Britain ch.13, §6; ONS LF 25",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Occupational segregation; double burden",
+    "date": "1970s–80s",
+    "evidence": "Concentration in clerical / retail / caring jobs coexisted with substantial unpaid domestic work.",
+    "use": "Explain limits to liberation and earnings equality.",
+    "limit": "A mechanism, not identical experience of all women.",
+    "source": "Rebuilt Britain ch.13, §6; Clayton pp.158–159",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Women's higher education",
+    "date": "1979–89",
+    "evidence": "Women were 37% of Great Britain home full-time and part-time higher-education students in 1979–80, rising to 44% in 1988–89.",
+    "use": "Precise later-period access evidence.",
+    "limit": "Share of students, not all women entering HE; subjects / careers unequal.",
+    "source": "Rebuilt Britain ch.13, §7; DES 10 July 1990",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Women in public power",
+    "date": "1964–87",
+    "evidence": "Women MPs: 29 in 1964, 19 in 1979, 41 in 1987 (6.3% of MPs). Thatcher became the first woman prime minister in 1979.",
+    "use": "Symbolic breakthrough versus institutional inequality.",
+    "limit": "Thatcher did not share all feminist priorities.",
+    "source": "Rebuilt Britain ch.13, §8; Commons Library table",
+    "priority": "core"
+  },
+  {
+    "topic": "4.1",
+    "term": "Grunwick and Greenham",
+    "date": "1976–82",
+    "evidence": "Desai's Grunwick strike 1976–78 ended without victory; Greenham began 1981 and became women-only 1982.",
+    "use": "Diverse activism outside Parliament.",
+    "limit": "Mobilisation / visibility did not mean all demands achieved.",
+    "source": "Rebuilt Britain ch.13, §§4, 8; PHM; NLS",
+    "priority": "support"
+  },
+  {
+    "topic": "4.2",
+    "term": "Eleven-plus and comprehensive principle",
+    "date": "1964 baseline",
+    "evidence": "Selection divided grammar / secondary-modern routes; comprehensives aimed to admit across abilities.",
+    "use": "Why reform targeted selection at eleven.",
+    "limit": "Comprehensives could still group by attainment; policy differed territorially.",
+    "source": "Rebuilt Britain ch.14, §1",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Crosland; Circular 10/65",
+    "date": "July 1965",
+    "evidence": "Requested local-authority comprehensive plans and accelerated an existing movement.",
+    "use": "National leadership and modernisation.",
+    "limit": "Not instant legal abolition of grammar schools; practical / local constraints mattered.",
+    "source": "Rebuilt Britain ch.14, §2; original circular",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Cross-party expansion",
+    "date": "1970–79",
+    "evidence": "Circular 10/70 removed planning requirement but expansion continued; 1976 provisions repealed 1979.",
+    "use": "Policy reversals did not reset existing schools.",
+    "limit": "Not all growth happened under Labour.",
+    "source": "Rebuilt Britain ch.14, §3; Education Act 1979",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Comprehensive pupil share",
+    "date": "1971–88",
+    "evidence": "Share of England's maintained secondary pupils in comprehensives: 34% in 1971, 56% in 1974, 81% in 1980 and 86% in 1988.",
+    "use": "Scale and durability of change.",
+    "limit": "Not all British pupils; private / grammar schools survived.",
+    "source": "Rebuilt Britain ch.14, §3; Commons 14 November 1988",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Leaving age sixteen",
+    "date": "1972–73",
+    "evidence": "Age rose September 1972; affected pupils stayed beyond old leaving point in 1973.",
+    "use": "Longer educational participation.",
+    "limit": "Extra year did not automatically guarantee qualifications / jobs.",
+    "source": "Rebuilt Britain ch.14, §3",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Robbins and polytechnics",
+    "date": "1963 background; 1960s",
+    "evidence": "Robbins supported qualified applicants; polytechnics widened technical / professional and sandwich-course routes.",
+    "use": "Skills and opportunity alongside universities.",
+    "limit": "Expansion predated Labour; university conversion came 1992 outside scope.",
+    "source": "Rebuilt Britain ch.14, §4; Robbins; Commons Library",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Jennie Lee; Open University",
+    "date": "1969; 1971",
+    "evidence": "Charter 1969; teaching 1971 with about 24,000 students; print, broadcasting and tutoring supported open entry.",
+    "use": "Different route for adults with work / family duties.",
+    "limit": "Demanding study remained; middle-class recruitment qualified social aims.",
+    "source": "Rebuilt Britain ch.14, §5; OU histories; Stewart p.109",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "HE young-entry participation",
+    "date": "1964–90",
+    "evidence": "Rounded Great Britain age participation index: 8% in 1964, 14% in 1970, 13% in 1980 and 19% in 1990.",
+    "use": "Expansion interrupted by stagnation.",
+    "limit": "Defined under 21 initial full-time / sandwich entry; not all adults or most OU students.",
+    "source": "Rebuilt Britain ch.14, §7; RP 04/08 Appendix 2",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Callaghan at Ruskin",
+    "date": "October 1976",
+    "evidence": "Raised skills, standards and industry links while also praising teachers.",
+    "use": "Standards agenda predated Thatcher.",
+    "limit": "Not blanket condemnation of comprehensives.",
+    "source": "Rebuilt Britain ch.14, §6; primary speech",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Warnock and special needs",
+    "date": "1978–83",
+    "evidence": "1978 report informed 1981 Act, implemented 1983, with assessed needs / statements.",
+    "use": "Opportunity needed support not merely access.",
+    "limit": "Resources / conditions limited implementation.",
+    "source": "Rebuilt Britain ch.14, §6; original Act",
+    "priority": "support"
+  },
+  {
+    "topic": "4.2",
+    "term": "GCSE",
+    "date": "1986–88",
+    "evidence": "Courses began 1986, first exams 1988, replacing O-level / CSE routes in England, Wales, NI.",
+    "use": "Common qualification framework.",
+    "limit": "Not created by 1988 Reform Act; not identical papers / results.",
+    "source": "Rebuilt Britain ch.14, §6; Commons 23 July 1985",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "Baker; Education Reform Act",
+    "date": "1988",
+    "evidence": "National Curriculum centralised content; delegated budgets / grant-maintained schools reduced local-authority control.",
+    "use": "Simultaneous centralisation and managerial decentralisation.",
+    "limit": "Grant-maintained meant state-funded, not fee-paying; implementation gradual.",
+    "source": "Rebuilt Britain ch.14, §6; original Act",
+    "priority": "core"
+  },
+  {
+    "topic": "4.2",
+    "term": "University Grants Committee funding restraint",
+    "date": "1981",
+    "evidence": "Allocations forced adjustments in university resources, subjects and student numbers.",
+    "use": "Counter uninterrupted-expansion claims.",
+    "limit": "No blanket percentage describes every university / all HE.",
+    "source": "Rebuilt Britain ch.14, §7; Commons 2 July 1981",
+    "priority": "support"
+  },
+  {
+    "topic": "4.2",
+    "term": "Institutions and student finance",
+    "date": "1989–90",
+    "evidence": "English polytechnics / major colleges left local control 1989; maintenance loans supplemented grants 1990.",
+    "use": "Changing accountability and cost sharing.",
+    "limit": "Not 1998 tuition fees, immediate abolition of grants or 1992 conversion.",
+    "source": "Rebuilt Britain ch.14, §7; Act; DfE history",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Recorded-crime trend",
+    "date": "1964–90",
+    "evidence": "England and Wales recorded about 1.07 million offences in 1964, 1.56 million in 1970, 2.69 million in 1980 and 4.54 million in 1990.",
+    "use": "Establish broad rise.",
+    "limit": "Counts not population-adjusted rates; reporting / definitions changed.",
+    "source": "Rebuilt Britain ch.15, §1; Home Office historical series",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Property crime and affluence",
+    "date": "1960s–80s",
+    "evidence": "Theft / handling and burglary were roughly three quarters of 1990 recorded total; possessions offered targets, insurance encouraged reporting.",
+    "use": "Why crime records rose alongside prosperity.",
+    "limit": "Not every recorded increase means more underlying offending.",
+    "source": "Rebuilt Britain ch.15, §§1–2; Home Office; Commons Library",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "British Crime Survey",
+    "date": "1982 covering 1981",
+    "evidence": "Survey included victim experiences not reported to police.",
+    "use": "Compare victimisation and police records.",
+    "limit": "Neither sample nor police series covers all crime.",
+    "source": "Rebuilt Britain ch.15, §1; ONS guide",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Insecurity and moral explanations",
+    "date": "1970s–80s",
+    "evidence": "Unemployment could weaken routines / opportunities; commentators blamed discipline / family change.",
+    "use": "Competing causal explanations.",
+    "limit": "Unemployed people not inherently criminal; correlation is not proof; rise predated recession.",
+    "source": "Rebuilt Britain ch.15, §2",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Retribution, deterrence, rehabilitation",
+    "date": "1964–90",
+    "evidence": "Retribution punishes deserved wrongdoing; deterrence discourages offences; rehabilitation aims to prevent reoffending; custody can protect public.",
+    "use": "Criteria to judge reform.",
+    "limit": "Purposes can conflict; aims do not prove results.",
+    "source": "Rebuilt Britain ch.15, §3",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Silverman; murder abolition",
+    "date": "1965; 1969",
+    "evidence": "1965 Act suspended murder death penalty in Great Britain; permanent December 1969.",
+    "use": "Lasting liberal reform, protection against irreversible error.",
+    "limit": "Not all capital offences / all UK; Jenkins became Home Secretary after 1965 Act.",
+    "source": "Rebuilt Britain ch.15, §4; Lords Library",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Jenkins; Criminal Justice Act",
+    "date": "1967",
+    "evidence": "Suspended sentences, parole machinery and trial reforms sought more flexible justice.",
+    "use": "Direct humane but enforceable reform.",
+    "limit": "Imprisonment / conviction remained; not simply private-behaviour legalisation.",
+    "source": "Rebuilt Britain ch.15, §5; original Act",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Suspension versus parole",
+    "date": "1967–68",
+    "evidence": "Suspension postpones imprisonment; parole conditionally releases after part served; first releases April 1968.",
+    "use": "Precise mechanism of reform.",
+    "limit": "Neither acquittal nor unconditional freedom; recall possible.",
+    "source": "Rebuilt Britain ch.15, §5; Act; Parole Board",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Corporal punishment; jury verdicts",
+    "date": "1967",
+    "evidence": "Ended remaining relevant prison corporal punishment; normally allowed 10–2 jury verdicts after deliberation.",
+    "use": "Both restraint and reliable conviction.",
+    "limit": "Capital means execution; judicial corporal punishment ended 1948; not 7–5 majority.",
+    "source": "Rebuilt Britain ch.15, §5; original Act",
+    "priority": "support"
+  },
+  {
+    "topic": "4.3",
+    "term": "Community service",
+    "date": "1972–79",
+    "evidence": "The 1972 Act introduced orders, with pilots from 1973 and availability in all England and Wales probation areas by 1979.",
+    "use": "Cross-party continuity in non-custodial alternatives.",
+    "limit": "Not every order necessarily replaced prison.",
+    "source": "Rebuilt Britain ch.15, §6; Hansard history",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Short, sharp shock",
+    "date": "From 1980",
+    "evidence": "Strict detention-centre regimes emphasised discipline and deterrence.",
+    "use": "Tougher 1980s emphasis.",
+    "limit": "Severe appearance did not prove reduced reoffending.",
+    "source": "Rebuilt Britain ch.15, §6; Hansard 1980/84/86",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Parole in two directions",
+    "date": "1983–88",
+    "evidence": "Restrictions for serious violent / drug offenders coexisted with reduced minimum eligibility to six months in 1984.",
+    "use": "Avoid uniformly tougher / liberal verdict.",
+    "limit": "Eligibility not release; Carlisle recommendations not fully implemented by 1990.",
+    "source": "Rebuilt Britain ch.15, §6; Parole Board history",
+    "priority": "support"
+  },
+  {
+    "topic": "4.3",
+    "term": "Scarman and sus repeal",
+    "date": "1981",
+    "evidence": "Brixton inquiry addressed policing / racial disadvantage; Criminal Attempts Act repealed sus provisions.",
+    "use": "Legitimacy, tension and reform.",
+    "limit": "Repeal bill predated Brixton; not Macpherson's 1999 finding.",
+    "source": "Rebuilt Britain ch.15, §7; National Archives; Act",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Police and Criminal Evidence Act (PACE)",
+    "date": "1984; 1986/88",
+    "evidence": "Clearer search / detention framework with legal-advice / evidence safeguards; codes phased in.",
+    "use": "Powers and rights together.",
+    "limit": "Not immediate end to misconduct.",
+    "source": "Rebuilt Britain ch.15, §7; original Act",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Guildford Four; Strangeways",
+    "date": "1989–90",
+    "evidence": "Convictions quashed October 1989; April 1990 prison disorder exposed unresolved conditions.",
+    "use": "Limits to success in justice / prisons.",
+    "limit": "Guildford release did not cause earlier PACE; Woolf report 1991 outside scope.",
+    "source": "Rebuilt Britain ch.15, §§6–7; Hansard",
+    "priority": "core"
+  },
+  {
+    "topic": "4.3",
+    "term": "Hanging not restored",
+    "date": "April 1987",
+    "evidence": "Commons rejected restoration for specified grave killings 342–230.",
+    "use": "Enduring abolition amid tougher demands.",
+    "limit": "Parliamentary vote not complete public-opinion measure.",
+    "source": "Rebuilt Britain ch.15, §6; division 1 April 1987",
+    "priority": "support"
+  },
+  {
+    "topic": "4.3",
+    "term": "Technology and new criminal opportunities",
+    "date": "1970s–1980s",
+    "evidence": "Computers, credit cards and motor vehicles created opportunities for fraud, hacking and vehicle crime; expanding travel also assisted smuggling.",
+    "use": "Tests technology and new criminal activities as explanations for rising crime, not just affluence.",
+    "limit": "New opportunities cannot explain every offence; reporting and police recording also changed.",
+    "source": "January 2017 Q4 and June 2024 Q4 mark schemes, PDF p.8 in each",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Youth market and subculture",
+    "date": "1960s–80s",
+    "evidence": "Purchasing power, records, radio and TV spread identities; subcultures offered distinctive belonging.",
+    "use": "Enabling causes of cultural change.",
+    "limit": "Not all youth affluent / similar; rebellion could be commercial.",
+    "source": "Rebuilt Britain ch.16, §1; Clayton pp.30–46",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Beatles; Epstein; Martin",
+    "date": "1964–69",
+    "evidence": "American breakthrough 1964 and A Hard Day's Night linked music / image / media; Epstein managed, Martin produced.",
+    "use": "Provincial youth influence and cultural exports.",
+    "limit": "Accelerated / symbolised existing change, not sole cause of permissiveness.",
+    "source": "Rebuilt Britain ch.16, §2; Clayton; Beatles chronology",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Swinging Sixties; Quant, Biba, Twiggy",
+    "date": "1960s",
+    "evidence": "Fashion, boutiques, mail order and publicity made youthful identity visible and marketable.",
+    "use": "How images reached beyond a small elite.",
+    "limit": "Swinging London not every region / class / household.",
+    "source": "Rebuilt Britain ch.16, §2; Clayton p.53",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Radio Caroline; Radio 1",
+    "date": "1964; 1967",
+    "evidence": "Caroline served unmet pop demand; 1967 offshore restrictions coincided with BBC Radio 1 launch.",
+    "use": "Control and institutional adaptation to youth demand.",
+    "limit": "Not every pirate station instantly silenced.",
+    "source": "Rebuilt Britain ch.16, §2; Clayton",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "BBC, ITV, BBC 2",
+    "date": "1964 onward",
+    "evidence": "Licence-funded BBC coexisted with regulated commercial ITV; BBC 2 launched 1964.",
+    "use": "Choice and different funding pressures.",
+    "limit": "ITV made serious work including The World at War 1973–74; commercial not necessarily trivial.",
+    "source": "Rebuilt Britain ch.16, §3; Clayton; BBC",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Social realism",
+    "date": "1965–66",
+    "evidence": "Up the Junction 1965 addressed working-class women; Cathy Come Home 1966 exposed homelessness.",
+    "use": "TV brought private / social problems into homes.",
+    "limit": "Drama not survey; Cathy did not single-handedly found Shelter.",
+    "source": "Rebuilt Britain ch.16, §3; Clayton pp.50–63",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Satire and deference",
+    "date": "1980; 1984",
+    "evidence": "Yes Minister began 1980; Spitting Image 1984 ridiculed leaders / institutions.",
+    "use": "Changed representation of authority.",
+    "limit": "No exact voting / trust effect established; TW3 ran 1962–63, background only.",
+    "source": "Rebuilt Britain ch.16, §4; Clayton; BBC",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Punk; Sex Pistols",
+    "date": "1976–77",
+    "evidence": "Anarchy in the UK 1976, God Save the Queen 1977 and provocative style expressed opposition.",
+    "use": "Weigh economic frustration against novelty / promotion.",
+    "limit": "Not all youth; commerce and protest coexisted.",
+    "source": "Rebuilt Britain ch.16, §5; Clayton pp.68, 76–77",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Rock Against Racism; 2 Tone",
+    "date": "1978–81",
+    "evidence": "Carnivals 1978 joined music / anti-racism; Dammers's 2 Tone 1979 mixed ska / punk and musicians; Ghost Town 1981 reflected decline.",
+    "use": "Political culture and cooperation.",
+    "limit": "Mixed bands / events did not eliminate racism.",
+    "source": "Rebuilt Britain ch.16, §§5–6; PHM; Herbert Museum",
+    "priority": "support"
+  },
+  {
+    "topic": "4.4",
+    "term": "Alternative 1980s images",
+    "date": "1982–85",
+    "evidence": "Boys from the Blackstuff 1982 showed unemployment; EastEnders and My Beautiful Laundrette 1985 widened representation.",
+    "use": "Counter uniformly affluent / Thatcherite culture.",
+    "limit": "Visibility not universal acceptance or measured audience response.",
+    "source": "Rebuilt Britain ch.16, §§3, 6; BBC; BBFC",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Band Aid; Live Aid",
+    "date": "1984–85",
+    "evidence": "Charity record 1984; concerts 13 July 1985 linked fame, broadcasting and Ethiopian famine relief.",
+    "use": "Counter entirely selfish-decade claims.",
+    "limit": "Fundraising did not solve all causes of famine.",
+    "source": "Rebuilt Britain ch.16, §6; BBC; Concern",
+    "priority": "support"
+  },
+  {
+    "topic": "4.4",
+    "term": "Channel 4",
+    "date": "1982",
+    "evidence": "Commissioned independent producers under innovation / underserved-audience remit.",
+    "use": "Public purpose with commercial production and wider voices.",
+    "limit": "Original IBA arrangements not privatisation or later 1993 funding.",
+    "source": "Rebuilt Britain ch.16, §7; RP 96/48",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Broadcasting freedom and limits",
+    "date": "1988–90",
+    "evidence": "1988 Northern Ireland voice restrictions coexisted with 1990 competition / independent-production reform.",
+    "use": "Market opening not identical to expression freedom.",
+    "limit": "Substitute voices possible; 1991 awards/1993 operation beyond endpoint.",
+    "source": "Rebuilt Britain ch.16, §7; Act; Hansard",
+    "priority": "support"
+  },
+  {
+    "topic": "4.4",
+    "term": "Sport and national identity",
+    "date": "1964–66",
+    "evidence": "Match of the Day August 1964; England's 1966 World Cup 4–2 extra-time victory.",
+    "use": "TV enlarged shared sporting culture / pride.",
+    "limit": "England not all Britain; local loyalties endured.",
+    "source": "Rebuilt Britain ch.16, §8; FA; BBC",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Anderson; Torvill and Dean",
+    "date": "1978; 1984",
+    "evidence": "Anderson's England debut November 1978; Bolero Olympic gold February 1984.",
+    "use": "Representation and spectacle beyond white men's football.",
+    "limit": "Breakthroughs did not eliminate racism / inequality.",
+    "source": "Rebuilt Britain ch.16, §8; FA; athlete history",
+    "priority": "support"
+  },
+  {
+    "topic": "4.4",
+    "term": "Hillsborough; Taylor",
+    "date": "1989–90",
+    "evidence": "April 1989 fatal crush; January 1990 report recommended safety changes.",
+    "use": "Popularity did not guarantee respectful / safe spectator treatment.",
+    "limit": "Not hooliganism disaster; later stadium rebuilding / Premier League not completed by 1990.",
+    "source": "Rebuilt Britain ch.16, §8; Hansard",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Whitehouse and moral opposition",
+    "date": "1964–77",
+    "evidence": "Clean Up TV 1964; NVALA 1965; Festival of Light 1971; successful Gay News prosecution 1977.",
+    "use": "Organised resistance and surviving legal limits.",
+    "limit": "Visibility not everyone agreeing; not sole cause of all restrictions.",
+    "source": "Rebuilt Britain ch.16, §9; Essex; SN 04597",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "Video regulation; Section 28",
+    "date": "1984–88",
+    "evidence": "1984 Video Recordings Act classification; 1988 Section 28 restricted specified council promotion of homosexuality.",
+    "use": "New limits amid wider visibility.",
+    "limit": "Not general criminal ban on being gay / all discussion; disease prevention protected.",
+    "source": "Rebuilt Britain ch.16, §9; BBFC; original Act",
+    "priority": "core"
+  },
+  {
+    "topic": "4.4",
+    "term": "AIDS campaign",
+    "date": "1986–87",
+    "evidence": "National advertising / leaflet included 1987 Monolith warning 'Don't Die of Ignorance'.",
+    "use": "Mass media and public health amid stigma.",
+    "limit": "Campaign did not prove prejudice ended; HIV and AIDS distinct.",
+    "source": "Rebuilt Britain ch.16, §9; BFI; Science Museum",
+    "priority": "support"
+  }
+]

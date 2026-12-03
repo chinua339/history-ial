@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-07",
+  "status": "PASS",
+  "files_updated": [
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\AGENTS.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\CLAUDE.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Shared Handover\\HANDOVER.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Shared Handover\\CURRENT-STATUS.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Shared Handover\\HISTORY-REBUILD-COORDINATION.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\CODEX-TO-CLAUDE.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\FOLDER GUIDE.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Shared Handover\\skills\\teach-history-from-first-principles\\SKILL.md",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\skill-installation.json",
+    "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\teach-history-from-first-principles.zip"
+  ],
+  "current_status_links_checked": 12,
+  "moved_links_repaired": [
+    {
+      "file": "HANDOVER.md",
+      "old": "../05%20Recall%20and%20Workbooks/My%20Britain%20Revision%20Bank/My%20Britain%20Revision%20Bank.pdf",
+      "new": "../../05%20Recall%20and%20Workbooks/My%20Britain%20Revision%20Bank/My%20Britain%20Revision%20Bank.pdf"
+    },
+    {
+      "file": "HANDOVER.md",
+      "old": "../06%20My%20Answers%20and%20Feedback/Study%20Session%20Log/History%20Study%20Session%20Log.pdf",
+      "new": "../../06%20My%20Answers%20and%20Feedback/Study%20Session%20Log/History%20Study%20Session%20Log.pdf"
+    },
+    {
+      "file": "HANDOVER.md",
+      "old": "../work/history-course-redesign/section02-bullets-20261106/REVIEW.md",
+      "new": "../../work/history-course-redesign/section02-bullets-20261106/REVIEW.md"
+    }
+  ],
+  "method_version": "1.4.0",
+  "mirrored_files": 26,
+  "compatibility_links_verified": true,
+  "before_versions": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\handover-check-20261107\\before"
+}

@@ -1,0 +1,21 @@
+INDEPENDENT CONTENT AND SCOPE REVIEW — 6 November 2026
+
+Scope: early.json and late.json inspected in full, all 16 subtopics compared with the official specification and 72 local question-route audit. Targeted checks against existing teaching extracts and original January 2017 / June 2024 mark schemes, PDF p.8. This is a selection, consistency and scope review, not a fresh line-by-line audit of both original textbooks or a PDF visual review.
+
+Mandatory repairs communicated to parent:
+1. Sunningdale (2.3): distinguish the power-sharing Executive that began in January 1974 from the proposed Council of Ireland, which never became operational. Original entry's 'created ... a Council of Ireland' risks a false implementation claim.
+2. Crime (4.3): add a technology/new-criminal-opportunities packet. January 2017 Q4 and June 2024 Q4 explicitly test this factor. The existing affluence/property-crime packet alone does not provide computer/credit-card fraud, hacking, surveillance or travel/smuggling examples. Both matching schemes p.8 support these points. Distinguish new opportunities from proof that they explain most recorded growth, and avoid reproducing the scheme's loose suggestion that every sex-discrimination issue is criminal.
+
+Minor clarity repair recommended without an extra packet: first 3.1 heading names Joseph/Hayek but evidence never identifies them. Briefly identify Keith Joseph as a market-reform advocate and F. A. Hayek as the economist whose critique of extensive planning influenced Thatcher.
+
+No other mandatory factual or named-specification omissions found in the reviewed selection. Dates, geographical boundaries, enactment/implementation distinctions and evidence limitations are generally careful. Late author may add Wapping; this is a useful non-coal comparison, not a new required unit. No recommendation to expand indefinitely. No guarantee of every future question or every historical fact.
+
+All 16 named subtopics have entries. Broad achievement, decline, social-change and two-factor questions require combining packets and weighing the actual claim. The linked past-question map is an important route guide, not evidence that factual recall alone supplies an essay.
+
+User scope changed during review: BANK ONLY, no study estimate/plan. Previously reviewed workload model is out of scope for the deliverable and should be removed rather than retained as a sidebar/appendix. Parent confirmed removal.
+
+Status: content review complete subject to the two mandatory repairs and final parent readback. Render/layout and final numbering/count checks remain separate, owned by parent. Do not describe this review as full visual approval or a new textbook audit.
+
+VISUAL/REPAIR FOLLOW-UP
+Individually inspected full-page images page-23.png through page-43.png in the initial 43-page final-candidate render. No clipping, missing lower lines or empty pages found. Two heading hierarchy issues: specification 3.4 kicker alone at foot of p29 while title begins p30; same for 4.4 at p39/p40. Parent notified to keep each topic kicker with next heading, then rerender. Minor optional typography: divorce trend p33 spaced thousands/tight clause commas. Rest of this page range passed visual review. Parent independently inspecting pp.1–22 and removing an earlier nonessential spill page, so final pagination will change; this record does not claim the as-yet-unseen rerender was inspected.
+Repaired combined-bank.json fields verified: Sunningdale Council never operational, technology/new criminal opportunities added (4.3-17), Joseph/Hayek roles explained (3.1-01), Wapping added (3.3-15). Technology, Joseph/Hayek and Wapping also seen clearly in rendered pages. Mandatory content findings resolved.

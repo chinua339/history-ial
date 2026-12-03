@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#e8d9bf; --navy:#111111; --page:#fbf3e4;
+  --sec:#d62828; --sec-soft:#f6e1d3;
+  --def:#111111; --def-bg:#efe3cc;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#d62828; --lim-bg:#f9dccf;
+  --jud:#111111; --jud-bg:#ead9bb;
+  --trap:#b8860b; --trap-bg:#f6e6b4;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#f7ecda;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.must{background:#f6e6b4;border:1px solid #e3c77a;border-left:6px solid #b8860b;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#8a6408} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#f7ecda}
+.srcbox{break-inside:avoid}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm} .lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-radius:0 2mm 2mm 0;border-left:4px solid var(--jud);padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .fill{color:#9a8466;font-style:italic}
+.tl{margin:2mm 0 4mm;break-inside:auto} .tl div{display:flex;gap:4mm;padding:1.4mm 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec)} .tl.big b{font-size:12pt} .tl.big span{font-size:11pt}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>1.2 | Stalin in power, 1928–53</h1><div class="meta">Textbook: <i>Communist States in the 20th Century</i> (Pearson, 2015), printed pp. 20–31 (PDF pp. 22–33) | Specification: Theme 1 “Communist government in the USSR, 1917–91”, bullet 2 (printed p. 28)</div>
+<div class="target"><span class="lab">Your target · how to use this booklet</span><b>Read one subsection → do its “Close the book” box from memory → check. Learn the gold “Must know” boxes cold; they match the Evidence Bank.</b><br>Explain how Stalin used the Party machine to defeat his rivals, why and how the purges of the 1930s happened, how far his power over Party and state was total, and how it changed between 1928 and 1953. Be ready to compare Stalin directly with Lenin and Khrushchev.</div>
+<div class="plainbox"><span class="lab">The idea in plain English</span>Stalin did not win power by popularity. As General Secretary he controlled jobs, files and meeting agendas, so by 1929 he had beaten both the Left and the Right of the Party. In the 1930s he used terror against the Party itself: show trials, purges of the army and quotas of arrests at local level. By 1939 he was a personal dictator, and Party institutions had become rubber stamps. War and old age changed the picture after 1941: he ruled through intrigue and fear while rivals jostled to succeed him.</div>
+<div class="cards"><div><b>01 · Winning power, 1924–29</b>The General Secretary’s machine; the Left then the Right defeated.</div><div><b>02 · The Terror, 1934–38</b>Kirov, show trials, army and NKVD purges, local quotas.</div><div><b>03 · Power and its limits, 1930s–53</b>Rubber-stamp institutions, the 1936 Constitution, war, High Stalinism.</div></div><div class="legend"><span><i style="background:var(--def)"></i>Black bar: key term</span><span><i style="background:var(--ben)"></i>Grey bar: cause → consequence</span><span><i style="background:var(--lim)"></i>Red bar: limits and counter-evidence</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Tan box: what the judgement depends on</span><span><i style="background:var(--trap)"></i>Gold: common confusion</span><span><i style="background:var(--src)"></i>Dark red: ★ Section A source area</span></div>
+<h3>Key dates</h3><div class="tl"><div><b>Apr 1922</b><span>Stalin General Secretary</span></div><div><b>Jan 1924</b><span>Lenin dies; collective leadership</span></div><div><b>1923–25</b><span>Lenin Enrolment doubles the Party</span></div><div><b>1926–27</b><span>Left Opposition expelled</span></div><div><b>1929</b><span>Trotsky expelled from USSR; Right defeated (April)</span></div><div><b>1932</b><span>Ryutin platform; Chistka removes 22% by 1935</span></div><div><b>1934</b><span>17th “Congress of Victors”; Kirov murdered (1 Dec)</span></div><div><b>1936–38</b><span>Show trials; Yezhovshchina; army purge</span></div><div><b>1936</b><span>“Stalin Constitution”</span></div><div><b>1941–45</b><span>War: GKO; terror eased</span></div><div><b>1951–53</b><span>Mingrelian Affair; Presidium enlarged; Doctors’ Plot; Stalin dies March 1953</span></div></div>
+<h2><span class="n">1.2.1</span> Eliminating opponents in government and Party, 1924–29</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that Stalin’s control of the Party machine was the main reason he became leader by 1929?”</p><span class="small">Practice question in the IAL style (authored)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>General Secretary from 1922: agendas, appointments, about 26,000 personal files [C3]</li><li>Lenin Enrolment 1924 (about 250,000 by June) within wider recruitment 1923–25 (textbook: over 500,000): new, naive members owed him loyalty [C3]</li><li>Left (Trotsky, Zinoviev, Kamenev) beaten 1926–27; Right (Bukharin, Rykov, Tomsky) beaten April 1929 [1.2a]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Stalin took the “boring” job no one wanted and turned it into the most powerful post in the country, then played his rivals off against each other.</p>
+<p>Lenin’s death in January 1924 left a collective leadership in the Politburo. Stalin had already been General Secretary since 1922, a post others thought too dull to want. Because the Party now ran the state, the head of the Party’s administration had enormous reach.</p>
+<h3>The powers of the General Secretary</h3>
+<ul><li>He set the <b>agenda</b> of Party meetings, so he could decide what was debated</li><li>He made <b>appointments</b>, so Party congresses filled with people who owed him their jobs</li><li>He held about <b>26,000 personal files</b> on members, and the head of the secret police reported to him</li><li>He ran the <b>Lenin Enrolment</b> (1923–25): over 500,000 workers joined, doubling membership; most were politically naive and saw the Party as a route to jobs</li></ul>
+<p>Nicknames such as “Comrade Card-Index” and the “grey blur” show that rivals underestimated him. That helped him build power unnoticed.</p>
+<h3>Weak rivals</h3>
+<ul><li><b>Trotsky</b>: brilliant but arrogant, and made little effort to organise supporters</li><li><b>Zinoviev</b> (Leningrad) and <b>Kamenev</b> (Moscow): strong bases, but seen as vain and unprincipled</li><li><b>Bukharin</b>: intelligent “golden boy” but politically inexperienced</li><li><b>Tomsky</b> and <b>Rykov</b>: weakened by the decline of the unions and by personal failings</li></ul>
+<h3>Left, then Right</h3>
+<p>The Left wanted “Permanent Revolution” and a quick end to the NEP. Stalin backed “Socialism in One Country” and sided first with the Right. The Left was condemned at the 15th Party Conference in 1926, accused of factionalism, expelled from the Politburo and then the Party. Trotsky was exiled to Alma-Ata in 1928 and expelled from the USSR in 1929.</p>
+<p>When Stalin turned against the NEP in 1927–28, the Right (Bukharin, Rykov, Tomsky) defended it. Stalin used every tool he had: a simple pamphlet for new members (<i>Foundations of Leninism</i>), reminders of Bukharin’s old quarrels with Lenin, the charge of “Trotskyism”, and Bukharin’s secret meeting with Kamenev in 1928, which could be called factionalism. In April 1929 the Central Committee, packed with his appointees, condemned the Right.</p>
+<div class="chain"><span>General Secretary powers</span><i>→</i><span>appointees vote with Stalin</span><i>→</i><span>rivals branded factionalists (C1)</span><i>→</i><span>collective leadership ends by 1929</span></div>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>Stalin did not win by machine alone. <b>Ideas mattered</b>: “Socialism in One Country” appealed to patriotic new members. <b>Rivals’ mistakes</b> mattered too: Trotsky failed to organise, and the Left and Right attacked each other. Lenin’s <b>Testament</b>, which criticised Stalin, was not acted on.</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>The machine explains <i>how</i> Stalin won votes; rivals’ weaknesses and the NEP debate explain <i>why</i> the votes went his way. A strong answer weighs them and links them: the machine let him exploit every split.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three powers of the General Secretary, with one figure.</p><div class="lines"></div><p>2. Explain how Stalin defeated the Left, then the Right, with dates.</p><div class="lines"></div></div>
+<h2><span class="n">1.2.2</span> The purges of the 1930s</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that, in the years 1928–53, the use of terror was the most significant factor in the control of the population of the Soviet Union?”</p><span class="small">June 2017 Q2: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Chistka 1932–35 removed 22% of members (non-violent) [1.2b context]</li><li>Kirov murdered 1 Dec 1934 → pretext for terror [1.2c]</li><li>Show trials 1936 (Zinoviev, Kamenev), 1937 (Radek, Pyatakov), 1938 (Bukharin, Rykov); army: 3 of 5 marshals; about 35,000 officers dismissed [C5]</li><li>Yagoda → Yezhov (1936) → Beria (1938) [3.2a]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Stalin turned the Party’s own secret police against the Party, killing old Bolsheviks, generals and ordinary members on invented charges.</p>
+<p>Lenin-era purges were non-violent: members lost their cards. The <b>Chistka of 1932–35</b> was still mostly of this kind, but on a larger scale: by 1935, 22% of members had been removed, many of them local officials who dragged their feet over collectivisation and the Five-Year Plans.</p>
+<h3>Growing criticism, 1932–34</h3>
+<ul><li><b>Ryutin</b> (1932) circulated a document calling for Stalin’s removal</li><li>The brutality of collectivisation and famine caused unrest; even Stalin’s wife raised concerns before her suicide in 1932</li><li>Officials complained that plan targets were impossible</li><li>At the 17th Congress (1934), the “Congress of Victors”, Kirov received ovations to rival Stalin’s</li></ul>
+<h3>Kirov and the show trials</h3>
+<p>Kirov was shot in Leningrad on <b>1 December 1934</b>. The assassin had a personal grudge, but the missing bodyguard and NKVD links make many suspect Stalin. The official story blamed Zinoviev and Kamenev, and one arrest led to the next. Three great <b>show trials</b> followed: the Sixteen (August 1936: Zinoviev, Kamenev), the Seventeen (1937: Radek, Pyatakov) and the Twenty-one (1938: Bukharin, Rykov). Confessions were extracted under torture, the proceedings publicised, and most defendants shot (in 1937 Radek and Sokolnikov were given ten-year sentences).</p>
+<h3>The purges widen</h3>
+<ul><li><b>Army</b> (1937–38): 3 of 5 marshals, 14 of 16 army commanders and about 35,000 officers dismissed (an estimate: many were arrested or shot, some later reinstated); every admiral lost</li><li><b>Secret police</b>: Yagoda replaced by Yezhov (1936), who purged over 3,000 of his own staff; Yezhov himself fell in 1938 and was arrested in 1939 as a scapegoat</li><li><b>Local level</b>: arrest quotas for Party branches; Stalin signed lists and sometimes asked for more</li><li><b>Trotsky</b> murdered in Mexico, 1940</li></ul>
+<div class="def"><span class="lab">Key term</span><p><b>Show trial</b>: a public trial of leading figures, staged and broadcast to intimidate others and justify the purges; confessions were extracted by torture.</p></div>
+<div class="bar ben"><span class="lab">Why the purges happened</span><p><b>Stalin’s aims</b>: remove anyone who could challenge him, at a time when the Party itself was secure.</p><p><b>Pressures from below</b>: denunciations driven by careerism, grudges and fear pushed numbers far beyond what Stalin could direct.</p><p><b>Inheritance from Lenin</b>: the apparatus and the belief that terror was legitimate came from the civil war.</p></div>
+<div class="interp"><span class="lab">Interpretation (attributed, not settled fact)</span>Some historians stress Stalin’s <b>personality and paranoia</b> (he told Khrushchev he “trusted nobody”). Others stress <b>local dynamics</b> and pressure from below. The textbook argues both: Stalin directed the purges at the top, but their scale at local level was driven by local pressures.</div>
+<div class="trap"><span class="lab">Common confusion</span>The <b>Chistka of 1932–35</b> was mainly non-violent expulsion; the <b>Great Terror of 1936–38</b> meant execution and the Gulag. Do not merge them.</div>
+<div class="scaffold"><span class="lab">Write it in your tutor’s structure: finish the grey parts (8 minutes, closed book)</span><p><b>Question:</b> “How accurate is it to say that Stalin’s use of terror in the 1930s was very different from Lenin’s?”</p><p><b>One reason why</b> Stalin’s terror targeted the Party’s own leaders and members on a scale Lenin never used.</p><p>– <b>For example,</b> <span class="fill">[your evidence…]</span></p><p><b>This was important as</b> <span class="fill">[link back to the question…]</span></p><p><b>Another reason why</b> its purpose was personal power at a time when the regime was secure, not survival in a civil war.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[…]</span></p><p><b>However, its importance was limited as</b> Stalin inherited the apparatus, methods and attitudes of terror from Lenin.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[… → your judgement]</span></p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Name the three show trials, with a defendant from each.</p><div class="lines"></div><p>2. Give two reasons for the purges and one limit to Stalin’s direct control of them.</p><div class="lines"></div></div>
+<h2><span class="n">1.2.3</span> Stalin’s power over Party and state, 1930s–1953</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“To what extent did the nature of the government of the USSR change in the years 1917–53?”</p><span class="small">January 2019 Q2: official (pairs with 1.1)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Politburo met weekly in the 1920s → about 9 times a year by the mid-1930s [1.2d]</li><li>1936 Constitution: “thoroughly democratic” on paper, Party-only candidates [1.2e]</li><li>War 1941–45: GKO and Stavka; terror eased</li><li>High Stalinism: Mingrelian Affair 1951, Presidium 10 → 36 (1952), Doctors’ Plot Jan 1953 [1.2f]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> By the late 1930s every institution existed to approve what Stalin wanted; after the war his power rested on fear and intrigue as much as on control.</p>
+<p>By the end of the 1930s Stalin was the only member of the 1924 Politburo still in the leadership (Trotsky, in exile, was murdered in 1940); the others had been replaced by loyalists such as Molotov, Voroshilov, Kalinin and Kaganovich. Institutions met less often (the Politburo about nine times a year by the mid-1930s), and real decisions moved to small groups he controlled. At meetings he walked behind speakers; criticising him could be fatal, as the air-force commander Rychagov found.</p>
+<h3>The 1936 Constitution</h3>
+<p>Stalin called it “the only thoroughly democratic constitution in the world”: everyone could vote, and civil rights were guaranteed. In practice there was one approved candidate per seat (Communist or approved non-Party), so no real choice, and the Terror made the rights meaningless. It was aimed partly at Britain and France, as potential allies against Hitler.</p>
+<h3>Limits on his power</h3>
+<ul><li>In 1932 the Politburo refused to execute Ryutin</li><li>Second Plan targets had to be lowered after objections</li><li>Kirov and Ordzhonikidze represented moderate pressure until their deaths</li><li>No one could run a country this size alone: subordinates such as Yezhov developed their own agendas</li><li>Over-enthusiastic officials pushed further than Stalin wanted, hence his “Dizzy with success” article (1930)</li></ul>
+<h3>War and High Stalinism, 1941–53</h3>
+<p>The war was run through the <b>State Defence Committee (GKO)</b> and the military high command (<b>Stavka</b>). Terror eased; some purged officers, such as Rokossovsky, were released from the camps to serve, and propaganda appealed to Russian patriotism. Stalin emerged as the victorious war leader, and his cult peaked around his 70th birthday in 1949.</p>
+<p>After 1945 controls were re-tightened, but Stalin’s grip within the leadership weakened. He balanced rivals (Zhdanov, Malenkov, Beria) by intrigue: the <b>Mingrelian Affair</b> (1951) struck at Beria’s allies; in 1952 the Politburo, renamed the Presidium, was enlarged from 10 to 36 to dilute old rivals; the <b>Doctors’ Plot</b> (January 1953) looked like the start of a new purge, possibly aimed at Beria. Stalin died in March 1953 before it unfolded.</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Was Stalin’s power total? It depends on the criterion. Over <b>institutions</b> it was near-total by 1939. Over <b>outcomes across the whole country</b> it was not: local pressures shaped the purges, and after 1945 he could not even remove Beria’s and Malenkov’s supporters. Over <b>his inner circle</b> it was greatest in 1937–39.</p></div>
+<div class="trap"><span class="lab">Common confusion</span>Stalinism was built on Lenin’s structures (Party over state, terror, nomenklatura) but was not inevitable: the key difference is the move from Party dictatorship to <b>personal</b> dictatorship.</div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give two pieces of evidence that institutions became rubber stamps.</p><div class="lines"></div><p>2. Give two signs of Stalin’s weakness after 1945.</p><div class="lines"></div></div>
+<h3>Compare across leaders</h3><table><thead><tr><th>Feature</th><th>Lenin (1917–24)</th><th>Stalin (1928–53)</th></tr></thead><tbody><tr><td>Leadership</td><td>Collective; Lenin persuaded or threatened to resign</td><td>Personal dictatorship from the mid-1930s</td></tr><tr><td>Terror</td><td>Aimed at class enemies and other parties; chistki non-violent</td><td>Aimed at the Party itself; executions and Gulag</td></tr><tr><td>Institutions</td><td>Party over state, but congresses still debated</td><td>All institutions rubber stamps; Politburo rarely met</td></tr><tr><td>Debate</td><td>Factions banned 1921, but argument continued</td><td>No open dissent after 1934</td></tr></tbody></table>
+<div class="keyev"><span class="lab">Key evidence from 1.2: reuse these across topics (all in the Evidence Bank)</span><table class="plainfirst"><thead><tr><th style="width:9%">Ref</th><th style="width:46%">Evidence</th><th>Also proves…</th></tr></thead><tbody><tr><td>C3</td><td>General Secretary powers; Lenin Enrolment and recruitment 1923–25</td><td>Lenin–Stalin continuity · Stalin’s rise · nomenklatura (C2)</td></tr><tr><td>C5</td><td>Show trials 1936–38; 3 of 5 marshals; about 35,000 officers dismissed</td><td>3.2 secret police · Stalin vs Khrushchev (C6)</td></tr><tr><td>1.2a</td><td>Left 1926–27, Right April 1929</td><td>2.1 NEP debate · 2.2 Five-Year Plans</td></tr><tr><td>1.2b</td><td>Ryutin 1932: Politburo refused execution</td><td>Limits on Stalin · balanced essays</td></tr><tr><td>1.2c</td><td>Kirov murdered 1 Dec 1934</td><td>Origins of the Terror</td></tr><tr><td>1.2d</td><td>Politburo weekly → about 9 times a year</td><td>Jan 2019 Q2 (change 1917–53)</td></tr><tr><td>1.2e</td><td>1936 Constitution</td><td>3.1 propaganda</td></tr><tr><td>1.2f</td><td>Mingrelian Affair, Presidium 10 → 36, Doctors’ Plot</td><td>1.3 succession 1953</td></tr></tbody></table></div>
+<h2>Section 1.2 summary</h2><div class="sum"><div class="cols"><p><b>Rise:</b> General Secretary’s powers (agendas, appointments, files, Lenin Enrolment) plus rivals’ weaknesses; Left beaten 1926–27, Right April 1929.</p><p><b>Purges:</b> Chistka 1932–35 (22%); Kirov murdered Dec 1934; show trials 1936–38; army and NKVD purged; local quotas.</p><p><b>Why:</b> Stalin’s aims; pressures from below; Lenin’s legacy of terror.</p><p><b>Power:</b> Institutions rubber stamps; 1936 Constitution a façade; limits from size and subordinates.</p><p><b>1941–53:</b> GKO; terror eased; cult; then intrigue: Mingrelian Affair, Presidium enlarged, Doctors’ Plot.</p><p><b>Verdict:</b> Party dictatorship became personal dictatorship, at its peak 1937–39.</p></div></div>
+<h2>Recall: answer from memory, then check</h2><ol><li>Give three powers Stalin gained as General Secretary.</li><li>Who were the Left and Right, and when was each defeated?</li><li>What evidence suggests the Politburo could restrain Stalin in 1932?</li><li>Name the three show trials and one defendant in each.</li><li>Give the army purge figures.</li><li>Why was the 1936 Constitution a façade?</li><li>Give three signs of High Stalinism.</li><li>State one key difference between Lenin’s and Stalin’s rule.</li></ol>
+<h3>Real past questions on this section (in <i>03 Past Papers/Unit 2 Russia</i>)</h3><table class="plainfirst"><thead><tr><th style="width:24%">Paper</th><th>Question focus</th></tr></thead><tbody><tr><td>January 2019 Q2</td><td>Nature of government change 1917–53</td></tr><tr><td>June 2017 Q2</td><td>Terror the most significant factor in control 1928–53</td></tr><tr><td>June 2018 Q2</td><td>Success of Stalin’s economic policy 1928–53 (context)</td></tr><tr><td>October 2018 Q3</td><td>Stalin and Khrushchev: completely different methods of control?</td></tr><tr><td>June 2025 Q3</td><td>Stalin and Khrushchev: very different approaches to control?</td></tr></tbody></table>
+<div class="eg"><span class="lab">Try it: January 2019 Q2, 25 marks (official question)</span><p class="q">To what extent did the nature of the government of the USSR change in the years 1917–53?</p><p>Plan for 5 minutes using 1.1 and 1.2: criteria (who held power; role of institutions; use of terror), then write one paragraph per criterion in 35 minutes, closed book.</p></div>
+<p class="small"><b>Model paragraph:</b> authored teaching example, not an official mark scheme. Highlights: <span class="a">point / inference</span> · <span class="k">evidence and context</span> · <span class="an">analysis or provenance</span> · <span class="ev">judgement</span>.</p>
+<div class="ans"><p><span class="a">The clearest change was in who held power: Lenin’s Party dictatorship became Stalin’s personal dictatorship.</span> <span class="k">Under Lenin the Politburo debated and Lenin often won by persuasion or by threatening to resign; by the mid-1930s the Politburo met only about nine times a year and Stalin was the only member of the 1924 Politburo still in the leadership.</span> <span class="an">Yet the machinery Stalin used was Lenin’s: the 1921 ban on factions, the nomenklatura and the secret police were all in place by 1924, which is why historians see strong continuity in methods.</span> <span class="ev">So the nature of government changed substantially in its distribution of power, but much less in its methods: Stalin intensified Lenin’s system rather than replacing it.</span></p></div>
+<h3>Recall answers</h3><ol class="small"><li>Agendas; appointments (patronage); about 26,000 personal files (also the Lenin Enrolment).</li><li>Left: Trotsky, Zinoviev, Kamenev, 1926–27. Right: Bukharin, Rykov, Tomsky, April 1929.</li><li>It refused to execute Ryutin; he received ten years instead.</li><li>1936 Zinoviev/Kamenev; 1937 Radek/Pyatakov; 1938 Bukharin/Rykov.</li><li>3 of 5 marshals; 14 of 16 army commanders; about 35,000 officers dismissed (estimate).</li><li>Universal vote and rights on paper, but one approved candidate per seat and the Terror in practice.</li><li>Mingrelian Affair 1951; Presidium enlarged 10 → 36 in 1952; Doctors’ Plot January 1953.</li><li>Stalin turned Party dictatorship into personal dictatorship and used terror against the Party itself.</li></ol>
+<p class="small"><b>Coverage:</b> textbook printed pp. 20–31 (PDF 22–33). Every point in Theme 1 bullet 2 is taught. Not reproduced: textbook activities and the causation exercise; personal anecdotes beyond the essentials (Svetlana and Khrushchev memoir extracts are referred to, not quoted). Background on the 1924 Lenin Testament is standard knowledge, not from these pages. [TB fix] the textbook names Zhukov among generals released from labour camps; Zhukov was never imprisoned, so Rokossovsky (who was) is used instead. <b>Checks:</b> self-checked against the textbook and specification; awaiting ChatGPT review.</p></body></html>

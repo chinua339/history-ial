@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History IAL Recall</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: an exam-room recall drill. Cool paper, ink text, cobalt for actions; Britain and Russia carry their own marker colours.
+   Layout: one narrow column (phone first), setup → question → feedback → round summary. */
+:root{
+  --paper:#f3f4f1; --card:#ffffff; --ink:#1a1e1c; --muted:#5d6560; --line:#d9ddd6;
+  --accent:#2a55c9; --accent-ink:#ffffff; --accent-soft:#e6ecfb;
+  --good:#1d7447; --good-soft:#e3f2e9; --bad:#b0281f; --bad-soft:#f9e5e3; --part:#9a6a00; --part-soft:#fbf1d9;
+  --uk:#1f4e8c; --ru:#a4262c;
+  --display:"IBM Plex Serif", Georgia, serif; --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#141716; --card:#1d2120; --ink:#e9ece8; --muted:#a1aaa4; --line:#333a37;
+    --accent:#7d9cf2; --accent-ink:#0f1420; --accent-soft:#243052;
+    --good:#5fcf92; --good-soft:#173527; --bad:#f08a80; --bad-soft:#3d1d1a; --part:#e6b84f; --part-soft:#3a2f12;
+    --uk:#7ea6e6; --ru:#ee8a8e; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#141716; --card:#1d2120; --ink:#e9ece8; --muted:#a1aaa4; --line:#333a37;
+  --accent:#7d9cf2; --accent-ink:#0f1420; --accent-soft:#243052;
+  --good:#5fcf92; --good-soft:#173527; --bad:#f08a80; --bad-soft:#3d1d1a; --part:#e6b84f; --part-soft:#3a2f12;
+  --uk:#7ea6e6; --ru:#ee8a8e; color-scheme: dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 var(--body);-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:16px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{font:600 1.45rem/1.2 var(--display);margin:0;text-wrap:balance}
+.meta{color:var(--muted);font-size:.85rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.label{font-size:.78rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.chip{font:500 .92rem var(--body);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px}
+.seg button[aria-pressed="true"],.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.84rem;padding:6px 11px;min-height:34px}
+.chip .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.uk{background:var(--uk)} .ru{background:var(--ru)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{font:600 1rem var(--body);border:0;border-radius:10px;padding:13px 18px;cursor:pointer;min-height:48px;background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.full{width:100%}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.check{display:flex;gap:10px;align-items:center;font-size:.95rem}
+.check input{width:20px;height:20px;accent-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font:600 1.3rem var(--mono);font-variant-numeric:tabular-nums}
+.stat span{font-size:.78rem;color:var(--muted)}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.82rem;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.78rem}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}
+.kind{font:600 .75rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.prompt{font:600 1.5rem/1.3 var(--display);margin:0;text-wrap:balance}
+.unitlbl{color:var(--muted);font-size:.9rem}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{font:500 1rem var(--body);text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:13px 14px;min-height:50px;cursor:pointer;display:flex;gap:10px;align-items:center}
+.opt .k{font:600 .8rem var(--mono);color:var(--muted);width:1.2em}
+.opt.year{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.opt.ok{border-color:var(--good);background:var(--good-soft)}
+.opt.no{border-color:var(--bad);background:var(--bad-soft)}
+.opt:disabled{cursor:default}
+.typed{display:flex;gap:8px}
+.typed input{flex:1;font:500 1.1rem var(--body);padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);min-width:0}
+.fb{border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line)}
+.fb.ok{background:var(--good-soft);border-color:var(--good)}
+.fb.no{background:var(--bad-soft);border-color:var(--bad)}
+.fb.part{background:var(--part-soft);border-color:var(--part)}
+.fb.neutral{background:var(--accent-soft);border-color:var(--accent)}
+.verdict{font-weight:600}
+.ans{font:600 1.15rem var(--display)}
+.fb p{margin:0}
+.fb .sub{font-size:.92rem}
+.fb .sub b{font-weight:600}
+.fb .src{font-size:.8rem;color:var(--muted)}
+.self{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.self .btn{padding:12px 6px;font-size:.92rem}
+.b-ok{background:var(--good);color:#fff} .b-part{background:var(--part);color:#fff} .b-no{background:var(--bad);color:#fff}
+.missed{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
+.missed li{border-left:3px solid var(--bad);padding:6px 10px;background:var(--paper);border-radius:0 8px 8px 0}
+.missed li small{display:block;color:var(--muted)}
+.score{font:600 2.4rem var(--mono);font-variant-numeric:tabular-nums}
+.note{font-size:.82rem;color:var(--muted);margin:0}
+.link{background:none;border:0;color:var(--accent);font:500 .9rem var(--body);cursor:pointer;padding:4px 0;text-decoration:underline}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>History IAL Recall</h1>
+    <span class="meta" id="meta">Loading questions…</span>
+  </header>
+
+  <!-- SETUP -->
+  <section class="panel" id="setup">
+    <div class="stats">
+      <div class="stat"><b id="sAvail">–</b><span>in this selection</span></div>
+      <div class="stat"><b id="sSeen">–</b><span>attempted</span></div>
+      <div class="stat"><b id="sWeak">–</b><span>currently missed</span></div>
+    </div>
+    <div>
+      <p class="label">Unit</p>
+      <div class="seg" id="unitSeg" role="group" aria-label="Unit">
+        <button type="button" data-v="Both" aria-pressed="true">Both mixed</button>
+        <button type="button" data-v="Britain" aria-pressed="false">Britain</button>
+        <button type="button" data-v="Russia" aria-pressed="false">Russia</button>
+      </div>
+    </div>
+    <div>
+      <div class="row" style="justify-content:space-between"><p class="label">Topics</p><button class="link" type="button" id="allTopics">Select all</button></div>
+      <div class="chips" id="topicChips"></div>
+    </div>
+    <div>
+      <p class="label">Mode</p>
+      <div class="seg" id="modeSeg" role="group" aria-label="Mode">
+        <button type="button" data-v="mixed" aria-pressed="true">Mixed</button>
+        <button type="button" data-v="mcq" aria-pressed="false">Multiple choice</button>
+        <button type="button" data-v="type" aria-pressed="false">Type answer</button>
+        <button type="button" data-v="flash" aria-pressed="false">Flashcards</button>
+      </div>
+    </div>
+    <div>
+      <p class="label">Questions per round</p>
+      <div class="seg" id="lenSeg" role="group" aria-label="Round length">
+        <button type="button" data-v="10" aria-pressed="false">10</button>
+        <button type="button" data-v="20" aria-pressed="true">20</button>
+        <button type="button" data-v="40" aria-pressed="false">40</button>
+        <button type="button" data-v="all" aria-pressed="false">All</button>
+      </div>
+    </div>
+    <label class="check"><input type="checkbox" id="weakOnly"> Only questions I’m currently missing</label>
+    <button class="btn full" type="button" id="startBtn" disabled>Start round</button>
+    <p class="note" id="syncNote">Progress is saved on this device.</p>
+  </section>
+
+  <!-- QUESTION -->
+  <section class="panel" id="quiz" hidden>
+    <div class="qtop">
+      <span class="tag" id="qTag"><span class="dot"></span><span></span></span>
+      <span id="qCount"></span>
+    </div>
+    <div class="bar"><i id="qBar"></i></div>
+    <span class="kind" id="qKind"></span>
+    <h2 class="prompt" id="qPrompt"></h2>
+    <span class="unitlbl" id="qUnit" hidden></span>
+
+    <div class="opts" id="qOpts" hidden></div>
+
+    <form class="typed" id="qTyped" hidden autocomplete="off">
+      <input id="qInput" type="text" inputmode="text" autocapitalize="off" spellcheck="false" aria-label="Your answer">
+      <button class="btn" type="submit">Check</button>
+    </form>
+    <button class="link" type="button" id="dontKnow" hidden>I don’t know</button>
+
+    <button class="btn full" type="button" id="reveal" hidden>Show answer</button>
+
+    <div class="fb" id="fb" hidden></div>
+    <div class="self" id="selfMark" hidden>
+      <button class="btn b-ok" type="button" data-v="ok">Got it</button>
+      <button class="btn b-part" type="button" data-v="part">Partly</button>
+      <button class="btn b-no" type="button" data-v="no">Missed</button>
+    </div>
+    <div class="row">
+      <button class="btn" type="button" id="nextBtn" hidden style="flex:1">Next</button>
+      <button class="btn ghost" type="button" id="endBtn">End round</button>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="panel" id="done" hidden>
+    <p class="label">Round finished</p>
+    <div class="score" id="dScore"></div>
+    <p id="dLine"></p>
+    <div id="dMissedWrap">
+      <p class="label">To revisit</p>
+      <ul class="missed" id="dMissed"></ul>
+    </div>
+    <div class="row">
+      <button class="btn" type="button" id="retryBtn" style="flex:1">Retry these</button>
+      <button class="btn ghost" type="button" id="newBtn" style="flex:1">New round</button>
+    </div>
+  </section>
+  <p class="note">Practice scores show recent recall on these questions only. They are not a mastery score or an exam prediction.</p>
+</div>
+
+<script>
+(function(){
+"use strict";
+const $ = id => document.getElementById(id);
+let DATA = null, Q = [], CARDS = {};
+const state = { unit:"Both", topics:new Set(), mode:"mixed", len:"20", weak:false };
+let round = null;
+
+/* ---------- progress storage ---------- */
+// progress[key] = [attempts, correct, streak, lastTime]; key = question id, plus "~r" for year→event reversals
+const LS = "history-ial-recall-v1";
+let progress = {};
+try { progress = JSON.parse(localStorage.getItem(LS) || "{}") || {}; } catch(e) { progress = {}; }
+let dbRef = null, writing = false, pending = false, writeTimer = null;
+
+function saveLocal(){ try { localStorage.setItem(LS, JSON.stringify(progress)); } catch(e){} }
+function merge(remote){
+  if (!remote || typeof remote !== "object") return;
+  for (const k in remote){
+    const r = remote[k], l = progress[k];
+    if (Array.isArray(r) && (!l || (r[3]||0) > (l[3]||0))) progress[k] = r;
+  }
+}
+function scheduleSync(){
+  saveLocal();
+  if (!dbRef) return;
+  clearTimeout(writeTimer);
+  writeTimer = setTimeout(pushRemote, 1500);
+}
+async function pushRemote(){
+  if (!dbRef) return;
+  if (writing){ pending = true; return; }
+  writing = true;
+  try { await dbRef.set({ p: JSON.stringify(progress), t: Date.now() }); }
+  catch(e){ $("syncNote").textContent = "Progress is saved on this device. Syncing between devices failed just now; it will try again."; }
+  writing = false;
+  if (pending){ pending = false; pushRemote(); }
+}
+async function connectSync(){
+  try{
+    if (!window.claude || !window.claude.use) return;
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    if (!db || !user) return;
+    const id = await user.id();
+    if (!id) return;
+    const ref = db.collection("data/users/" + id).doc("progress");
+    const snap = await ref.get();
+    let d = snap && typeof snap.data === "function" ? snap.data() : (snap && snap.data !== undefined ? snap.data : snap);
+    if (d && typeof d.p === "string"){ try { merge(JSON.parse(d.p)); } catch(e){} }
+    dbRef = ref;
+    saveLocal();
+    $("syncNote").textContent = "Progress syncs between your phone and laptop when you are signed in.";
+    renderStats();
+    pushRemote();
+  } catch(e){ /* stay local */ }
+}
+
+function rec(key){ return progress[key] || [0,0,0,0]; }
+function isWeak(key){ const r = progress[key]; return !!r && r[0] > 0 && r[2] === 0; }
+function record(key, ok){
+  const r = rec(key).slice();
+  r[0]++; if (ok){ r[1]++; r[2]++; } else { r[2] = 0; }
+  r[3] = Date.now();
+  progress[key] = r; scheduleSync();
+}
+
+/* ---------- helpers ---------- */
+const shuffle = a => { for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const pick = (a,n) => shuffle(a.slice()).slice(0,n);
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")
+  .replace(/[’'`]/g,"").replace(/&/g," and ").replace(/[^a-z0-9.]+/g," ").replace(/\s+/g," ").trim().replace(/^the /,"");
+function fmtNum(q, v){
+  let s = (Number.isInteger(v) ? String(v) : (q.q.includes("$…") ? Number(v).toFixed(2) : String(v)));
+  const u = q.unitLabel || "";
+  if (u === "%") return s + "%";
+  if (u === "£") return "£" + s;
+  if (u.startsWith("£ ")) return "£" + s + " " + u.slice(2);
+  if (u.startsWith("$ ")) return "$" + s + " " + u.slice(2);
+  if (u === "% a year") return s + "% a year";
+  if (u) return s + " " + (v === 1 && u.endsWith("s") ? u.slice(0,-1) : u);
+  if (q.q.includes("$…")) return "$" + s;
+  return s;
+}
+function display(q, v){ return q.kind === "number" ? fmtNum(q, v) : String(v); }
+
+/* ---------- selection ---------- */
+function pool(){
+  return Q.filter(q => (state.unit === "Both" || q.unit === state.unit) && state.topics.has(q.unit + "|" + q.topic));
+}
+function weight(key){
+  const r = progress[key];
+  if (!r || r[0] === 0) return 3;          // unseen
+  if (r[2] === 0) return 6;                 // currently missed
+  if (r[2] === 1) return 2;
+  return Math.max(0.4, 1.5 / r[2]);         // answered right repeatedly
+}
+function weightedSample(items, n){
+  const arr = items.map(it => ({it, k: Math.pow(Math.random(), 1 / weight(it.key))}));
+  arr.sort((a,b) => b.k - a.k);
+  return arr.slice(0, n).map(a => a.it);
+}
+
+function chooseFormat(q){
+  const m = state.mode;
+  if (m === "flash") return "flash";
+  if (m === "mcq") return (q.kind === "year" && Math.random() < 0.3) ? "reverse" : "mcq";
+  if (m === "type") return q.kind === "meaning" ? "flash" : "type";
+  // mixed
+  if (q.kind === "meaning") return Math.random() < 0.6 ? "mcq" : "flash";
+  if (q.kind === "year"){ const r = Math.random(); return r < 0.45 ? "type" : r < 0.7 ? "mcq" : r < 0.85 ? "reverse" : "flash"; }
+  const r = Math.random(); return r < 0.45 ? "type" : r < 0.85 ? "mcq" : "flash";
+}
+
+function buildItems(questions){
+  return questions.map(q => {
+    const f = chooseFormat(q);
+    return { q, fmt: f, key: f === "reverse" ? q.id + "~r" : q.id };
+  });
+}
+
+function startRound(list){
+  let items;
+  if (list){ items = buildItems(list); shuffle(items); }
+  else {
+    let qs = pool();
+    if (state.weak) qs = qs.filter(q => isWeak(q.id) || isWeak(q.id + "~r"));
+    const cand = buildItems(qs);
+    const n = state.len === "all" ? cand.length : Math.min(cand.length, parseInt(state.len, 10));
+    items = weightedSample(cand, n);
+  }
+  if (!items.length) return;
+  round = { items, i: 0, right: 0, answered: 0, missed: [], requeued: new Set() };
+  $("setup").hidden = true; $("done").hidden = true; $("quiz").hidden = false;
+  show();
+}
+
+/* ---------- options ---------- */
+function yearOptions(q){
+  const y = q.a, unitYears = [...new Set(Q.filter(o => o.unit === q.unit && o.kind === "year").map(o => o.a))];
+  const near = unitYears.filter(v => v !== y && Math.abs(v - y) <= 4);
+  const out = new Set();
+  pick(near, 2).forEach(v => out.add(v));
+  const offs = shuffle([-3,-2,-1,1,2,3]);
+  for (const o of offs){ if (out.size >= 3) break; const v = y + o; if (v !== y && v <= 1991) out.add(v); }
+  return shuffle([y, ...[...out].slice(0,3)]);
+}
+function reverseOptions(q){
+  const others = Q.filter(o => o.kind === "year" && o.unit === q.unit && o.a !== q.a && o.card !== q.card);
+  others.sort((a,b) => Math.abs(a.a - q.a) - Math.abs(b.a - q.a));
+  const near = others.slice(0, 18);
+  const seenCue = new Set([norm(q.q)]); const chosen = [];
+  for (const o of shuffle(near)){ const c = norm(o.q); if (!seenCue.has(c)){ seenCue.add(c); chosen.push(o); } if (chosen.length === 3) break; }
+  return shuffle([{label:q.q, right:true}, ...chosen.map(o => ({label:o.q, right:false, year:o.a}))]);
+}
+
+/* ---------- checking typed answers ---------- */
+function checkTyped(q, input){
+  const raw = input.trim(); if (!raw) return false;
+  if (q.kind === "year"){ const m = raw.match(/\d{4}/); return !!m && parseInt(m[0],10) === q.a; }
+  if (q.kind === "number"){
+    const m = raw.replace(/,/g,"").match(/-?\d+(\.\d+)?/); if (!m) return false;
+    const v = parseFloat(m[0]);
+    return Math.abs(v - Number(q.a)) < 1e-9;
+  }
+  if (q.kind === "month"){
+    const n = norm(raw), [mon, yr] = q.a.split(" ");
+    return n.includes(yr) && n.includes(mon.slice(0,3).toLowerCase());
+  }
+  const n = norm(raw);
+  const accepts = [q.a, ...(q.accept || [])].map(norm);
+  return accepts.some(a => n === a || (a.length >= 3 && (" " + n + " ").includes(" " + a + " ")));
+}
+
+/* ---------- rendering ---------- */
+const KIND = { year:"Year", month:"Month and year", name:"Name", number:"Number", meaning:"Meaning" };
+function show(){
+  const it = round.items[round.i], q = it.q;
+  $("qCount").textContent = (round.i + 1) + " / " + round.items.length;
+  $("qBar").style.width = (round.i / round.items.length * 100) + "%";
+  const tag = $("qTag"); tag.firstElementChild.className = "dot " + (q.unit === "Britain" ? "uk" : "ru");
+  tag.lastElementChild.textContent = q.unit + " · " + q.topic;
+  ["qOpts","qTyped","dontKnow","reveal","fb","selfMark","nextBtn","qUnit"].forEach(id => $(id).hidden = true);
+  $("fb").className = "fb";
+  if (it.fmt === "reverse"){
+    $("qKind").textContent = "Event";
+    $("qPrompt").textContent = "Which happened in " + q.a + "?";
+  } else {
+    $("qKind").textContent = KIND[q.kind] + (it.fmt === "flash" ? " · flashcard" : "");
+    $("qPrompt").textContent = q.q;
+  }
+  if (q.kind === "number" && q.unitLabel && it.fmt !== "reverse"){ $("qUnit").textContent = "Answer in " + q.unitLabel; $("qUnit").hidden = false; }
+
+  if (it.fmt === "mcq" || it.fmt === "reverse"){
+    let opts;
+    if (it.fmt === "reverse") opts = reverseOptions(q);
+    else if (q.kind === "year") opts = yearOptions(q).map(v => ({label:String(v), right: v === q.a}));
+    else opts = shuffle([q.a, ...q.wrong]).map(v => ({label: display(q, v), right: String(v) === String(q.a)}));
+    const box = $("qOpts"); box.innerHTML = "";
+    opts.forEach((o, i) => {
+      const b = document.createElement("button"); b.type = "button";
+      b.className = "opt" + (q.kind === "year" && it.fmt !== "reverse" ? " year" : "");
+      const k = document.createElement("span"); k.className = "k"; k.textContent = "ABCD"[i];
+      const t = document.createElement("span"); t.textContent = o.label;
+      b.append(k, t);
+      b.addEventListener("click", () => {
+        [...box.children].forEach((c, j) => { c.disabled = true; if (opts[j].right) c.classList.add("ok"); });
+        if (!o.right) b.classList.add("no");
+        finish(o.right, o.right ? null : (it.fmt === "reverse" ? o.label + (o.year ? " was " + o.year + "." : "") : o.label));
+      });
+      box.appendChild(b);
+    });
+    box.hidden = false;
+  } else if (it.fmt === "type"){
+    const inp = $("qInput"); inp.value = ""; inp.disabled = false;
+    inp.setAttribute("inputmode", q.kind === "year" || q.kind === "number" ? "decimal" : "text");
+    inp.placeholder = q.kind === "year" ? "e.g. 1965" : q.kind === "month" ? "e.g. March 1974" : q.kind === "number" ? "number" : "your answer";
+    $("qTyped").hidden = false; $("dontKnow").hidden = false;
+    setTimeout(() => { try { inp.focus({preventScroll:true}); } catch(e){} }, 30);
+  } else {
+    $("reveal").hidden = false;
+  }
+}
+
+function feedback(kindClass, verdict, wrongNote){
+  const it = round.items[round.i], q = it.q, c = CARDS[q.card] || {};
+  const fb = $("fb"); fb.className = "fb " + kindClass; fb.innerHTML = "";
+  const add = (tag, cls, text, label) => {
+    const el = document.createElement(tag); if (cls) el.className = cls;
+    if (label){ const b = document.createElement("b"); b.textContent = label + " "; el.appendChild(b); el.appendChild(document.createTextNode(text)); }
+    else el.textContent = text;
+    fb.appendChild(el); return el;
+  };
+  if (verdict) add("p", "verdict", verdict);
+  if (it.fmt === "reverse") add("p", "ans", q.q + " — " + q.a);
+  else add("p", "ans", display(q, q.a));
+  if (wrongNote) add("p", "sub", wrongNote, "You chose:");
+  if (c.title) add("p", "sub", c.title + " (" + c.date + ")", "Card:");
+  if (c.evidence) add("p", "sub", c.evidence);
+  if (c.use) add("p", "sub", c.use, "Why it matters:");
+  if (c.limit) add("p", "sub", c.limit, "Careful:");
+  add("p", "src", q.card + (q.src ? " · extra fact from " + q.src : "") + " · your evidence bank");
+  fb.hidden = false;
+}
+
+function finish(ok, wrongNote){
+  const it = round.items[round.i];
+  record(it.key, ok);
+  round.answered++; if (ok) round.right++; else { round.missed.push(it.q); requeue(it); }
+  feedback(ok ? "ok" : "no", ok ? "Right." : "Not this time.", wrongNote);
+  $("dontKnow").hidden = true;
+  $("nextBtn").hidden = false; $("nextBtn").focus({preventScroll:true});
+}
+function requeue(it){
+  if (round.requeued.has(it.key)) return;
+  round.requeued.add(it.key);
+  const pos = Math.min(round.items.length, round.i + 3 + Math.floor(Math.random() * 3));
+  round.items.splice(pos, 0, { q: it.q, fmt: it.fmt === "reverse" ? "mcq" : it.fmt, key: it.fmt === "reverse" ? it.q.id : it.key, again: true });
+}
+
+$("qTyped").addEventListener("submit", e => {
+  e.preventDefault();
+  const it = round.items[round.i], inp = $("qInput");
+  if (inp.disabled) return;
+  const val = inp.value; if (!val.trim()) return;
+  inp.disabled = true;
+  const ok = checkTyped(it.q, val);
+  finish(ok, ok ? null : val.trim());
+  if (!ok){
+    const b = document.createElement("button"); b.type = "button"; b.className = "link"; b.textContent = "My answer was right (typo or other wording)";
+    b.addEventListener("click", () => {
+      const r = rec(it.key).slice(); r[1]++; r[2] = 1; r[3] = Date.now(); progress[it.key] = r; scheduleSync();
+      round.right++; round.missed.pop();
+      const idx = round.items.findIndex((x, j) => j > round.i && x.again && x.q.id === it.q.id);
+      if (idx > -1) round.items.splice(idx, 1);
+      $("fb").className = "fb ok"; $("fb").querySelector(".verdict").textContent = "Counted as right."; b.remove();
+    });
+    $("fb").appendChild(b);
+  }
+});
+$("dontKnow").addEventListener("click", () => {
+  const inp = $("qInput"); inp.disabled = true; finish(false, null);
+});
+$("reveal").addEventListener("click", () => {
+  $("reveal").hidden = true;
+  feedback("neutral", "Mark yourself honestly.", null);
+  $("selfMark").hidden = false;
+});
+$("selfMark").addEventListener("click", e => {
+  const v = e.target.closest("button")?.dataset.v; if (!v) return;
+  const it = round.items[round.i];
+  const ok = v === "ok";
+  record(it.key, ok);
+  round.answered++;
+  if (ok) round.right++; else if (v === "part"){ round.right += 0.5; round.missed.push(it.q); requeue(it); }
+  else { round.missed.push(it.q); requeue(it); }
+  $("fb").className = "fb " + (v === "ok" ? "ok" : v === "part" ? "part" : "no");
+  $("selfMark").hidden = true; $("nextBtn").hidden = false; $("nextBtn").focus({preventScroll:true});
+});
+$("nextBtn").addEventListener("click", () => {
+  round.i++;
+  if (round.i >= round.items.length) return endRound();
+  show(); window.scrollTo({top:0});
+});
+$("endBtn").addEventListener("click", endRound);
+document.addEventListener("keydown", e => {
+  if ($("quiz").hidden) return;
+  if (e.key === "Enter" && !$("nextBtn").hidden && document.activeElement !== $("qInput")){ e.preventDefault(); $("nextBtn").click(); }
+  if (/^[1-4]$/.test(e.key) && !$("qOpts").hidden){ const b = $("qOpts").children[+e.key - 1]; if (b && !b.disabled) b.click(); }
+});
+
+function endRound(){
+  $("quiz").hidden = true; $("done").hidden = false;
+  const n = round.answered;
+  $("dScore").textContent = n ? (Math.round(round.right * 10) / 10) + " / " + n : "0 answered";
+  const uniq = [...new Map(round.missed.map(q => [q.id, q])).values()];
+  $("dLine").textContent = n ? (uniq.length ? uniq.length + " question" + (uniq.length === 1 ? "" : "s") + " to revisit. These come back sooner in future rounds." : "Nothing missed this round.") : "No questions answered.";
+  const ul = $("dMissed"); ul.innerHTML = "";
+  uniq.forEach(q => {
+    const li = document.createElement("li");
+    li.textContent = q.q + " → " + display(q, q.a);
+    const s = document.createElement("small"); s.textContent = q.unit + " · " + q.topic; li.appendChild(s);
+    ul.appendChild(li);
+  });
+  $("dMissedWrap").hidden = !uniq.length; $("retryBtn").hidden = !uniq.length;
+  round.retry = uniq;
+  renderStats();
+}
+$("retryBtn").addEventListener("click", () => startRound(round.retry));
+$("newBtn").addEventListener("click", () => { $("done").hidden = true; $("setup").hidden = false; renderStats(); window.scrollTo({top:0}); });
+
+/* ---------- setup controls ---------- */
+function segment(id, key, after){
+  $(id).addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    state[key] = b.dataset.v;
+    [...$(id).children].forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+    if (after) after();
+    renderStats();
+  });
+}
+segment("unitSeg", "unit", renderChips);
+segment("modeSeg", "mode");
+segment("lenSeg", "len");
+$("weakOnly").addEventListener("change", e => { state.weak = e.target.checked; renderStats(); });
+$("allTopics").addEventListener("click", () => { DATA.topics.forEach(t => state.topics.add(t.unit + "|" + t.topic)); renderChips(); renderStats(); });
+$("startBtn").addEventListener("click", () => startRound(null));
+
+function renderChips(){
+  const box = $("topicChips"); box.innerHTML = "";
+  DATA.topics.filter(t => state.unit === "Both" || t.unit === state.unit).forEach(t => {
+    const key = t.unit + "|" + t.topic;
+    const count = Q.filter(q => q.unit === t.unit && q.topic === t.topic).length;
+    if (!count) return;
+    const b = document.createElement("button"); b.type = "button"; b.className = "chip";
+    b.setAttribute("aria-pressed", String(state.topics.has(key)));
+    const d = document.createElement("span"); d.className = "dot " + (t.unit === "Britain" ? "uk" : "ru");
+    b.append(d, document.createTextNode(t.topic + " (" + count + ")"));
+    b.addEventListener("click", () => { state.topics.has(key) ? state.topics.delete(key) : state.topics.add(key); b.setAttribute("aria-pressed", String(state.topics.has(key))); renderStats(); });
+    box.appendChild(b);
+  });
+}
+function renderStats(){
+  if (!DATA) return;
+  let p = pool();
+  const seen = p.filter(q => rec(q.id)[0] || rec(q.id + "~r")[0]).length;
+  const weak = p.filter(q => isWeak(q.id) || isWeak(q.id + "~r")).length;
+  if (state.weak) p = p.filter(q => isWeak(q.id) || isWeak(q.id + "~r"));
+  $("sAvail").textContent = p.length; $("sSeen").textContent = seen; $("sWeak").textContent = weak;
+  $("startBtn").disabled = !p.length;
+  $("startBtn").textContent = p.length ? "Start round" : (state.weak ? "Nothing currently missed here" : "Choose at least one topic");
+}
+
+/* ---------- load ---------- */
+fetch("questions.json", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  DATA = d; Q = d.questions; CARDS = d.cards;
+  d.topics.forEach(t => state.topics.add(t.unit + "|" + t.topic));
+  const b = Q.filter(q => q.unit === "Britain").length, ru = Q.length - b;
+  $("meta").textContent = Q.length + " questions · Britain " + b + " · Russia " + ru + " · updated " + d.updated.split("-").reverse().join("/");
+  renderChips(); renderStats();
+  connectSync();
+}).catch(err => {
+  $("meta").textContent = "Couldn’t load the questions. Reload the page to try again.";
+});
+})();
+</script>
+</body>
+</html>

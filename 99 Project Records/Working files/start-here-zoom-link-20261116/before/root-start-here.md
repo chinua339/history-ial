@@ -1,0 +1,12 @@
+# History IAL
+
+[Open START HERE in this app's browser](http://127.0.0.1:8765/study-898bbf4f848558ac20601641dac13fa2/)
+
+Choose a unit, then open a lesson, practice file or revision bank. START HERE links open in a new browser tab here, keeping the start page open. PDFs open in the study reader, with page controls, zoom, search and a Save PDF button.
+
+Codex is instructed to open this page and start the local reader when responding at the beginning of a new or resumed chat in this project. Opening a chat without sending a message does not trigger that action. The reader runs on this laptop.
+
+## Shared tutor documents
+
+- [Britain — shared tutor document](https://docs.google.com/document/d/1aHCMaYna10q6Vj4VS2s4FfdwMaDMp3-_WTolH05q5Yw/edit?tab=t.0)
+- [Russia — shared tutor document](https://docs.google.com/document/d/1FdENCnbWqNudOt7P71UnxGa4jp3EoXPEbHOu9TpANek/edit?tab=t.0)

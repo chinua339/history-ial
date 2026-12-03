@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#e8d9bf; --navy:#111111; --page:#fbf3e4;
+  --sec:#d62828; --sec-soft:#f6e1d3;
+  --def:#111111; --def-bg:#efe3cc;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#d62828; --lim-bg:#f9dccf;
+  --jud:#111111; --jud-bg:#ead9bb;
+  --trap:#b8860b; --trap-bg:#f6e6b4;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#f7ecda;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.must{background:#f6e6b4;border:1px solid #e3c77a;border-left:6px solid #b8860b;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#8a6408} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#f7ecda}
+.srcbox{break-inside:avoid}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm} .lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-radius:0 2mm 2mm 0;border-left:4px solid var(--jud);padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .fill{color:#9a8466;font-style:italic}
+.tl{margin:2mm 0 4mm;break-inside:auto} .tl div{display:flex;gap:4mm;padding:1.4mm 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec)} .tl.big b{font-size:12pt} .tl.big span{font-size:11pt}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>4.1 | Social security</h1><div class="meta">Textbook: <i>Communist States in the 20th Century</i> (Pearson, 2015), printed pp. 88–95 (PDF pp. 90–97) and social strand of pp. 117–121 | Specification: Theme 4 “Social developments, 1917–91”, bullet 1 (printed p. 29)</div>
+<div class="target"><span class="lab">Your target · how to use this booklet</span><b>Read one subsection → do its “Close the book” box from memory → check. Learn the gold “Must know” boxes cold; they match the Evidence Bank.</b><br>Explain how far the state provided full employment, housing and social benefits in 1917–53, how Khrushchev and Brezhnev promoted a stable society in 1953–85, and the impact of social reform in 1985–91.</div>
+<div class="plainbox"><span class="lab">The idea in plain English</span>The Soviet promise was security: a job, a home, healthcare and a pension for everyone. Under Lenin and Stalin unemployment gave way to labour shortages and harsh discipline, and housing was cramped and poor. Khrushchev and Brezhnev delivered real gains (new flats, pensions, a minimum wage, rising wages), buying stability in return. Under Gorbachev reform made shortages worse and the social contract broke down.</div>
+<div class="cards"><div><b>01 · Security under Lenin and Stalin</b>Jobs for all, harsh discipline, poor housing.</div><div><b>02 · Stable society, 1953–85</b>Flats, pensions, wages: the social contract.</div><div><b>03 · Impact of reform, 1985–91</b>Anti-alcohol drive, shortages, rationing.</div></div><div class="legend"><span><i style="background:var(--def)"></i>Black bar: key term</span><span><i style="background:var(--ben)"></i>Grey bar: cause → consequence</span><span><i style="background:var(--lim)"></i>Red bar: limits and counter-evidence</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Tan box: what the judgement depends on</span><span><i style="background:var(--trap)"></i>Gold: common confusion</span><span><i style="background:var(--src)"></i>Dark red: ★ Section A source area</span></div>
+<h3>Key dates</h3><div class="tl"><div><b>1918</b><span>Labour exchanges; labour conscription</span></div><div><b>1926</b><span>Unemployment over 1 million</span></div><div><b>1930</b><span>Full employment declared; benefit ended</span></div><div><b>1932</b><span>Internal passports</span></div><div><b>1940</b><span>Absenteeism made a crime</span></div><div><b>1956</b><span>Minimum wage; pensions expanded</span></div><div><b>1956–65</b><span>Mass housing programme</span></div><div><b>1961</b><span>Party Programme promises communism by 1980</span></div><div><b>1977</b><span>Constitution guarantees work and welfare</span></div><div><b>1985</b><span>Anti-alcohol campaign</span></div><div><b>1988</b><span>Meat rationing in 26 of 55 regions</span></div></div>
+<h2><span class="n">4.1.1</span> Full employment, housing and social benefits, 1917–53</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“To what extent did the Soviet people benefit from the employment policies introduced by Lenin and Stalin in the years 1917–53?”</p><span class="small">October 2018 Q2: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Over 1m unemployed (1926); full employment declared 1930; hired workers 11.6m (1928) → 27m (1937) [4.1a]</li><li>Internal passports 1932; absenteeism a crime 1940 [4.1a]</li><li>Moscow 2.2m → 4.1m people (1929–36); only 6% of rented units had more than one room (1936) [4.1b]</li><li>Doctors 70,000 → 155,000; hospital beds 247,000 → 791,000 (1928–39/40) [4.1c]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Industrialisation gave everyone a job, but workers were tied to their jobs by harsh rules and crammed into tiny flats.</p>
+<p>In the 1920s unemployment rose as soldiers returned and peasants moved to towns: it passed a million by 1926. The Five-Year Plans transformed this. In 1930 the government declared full employment and cancelled unemployment benefit; hired workers rose from 11.6 million (1928) to 27 million (1937), and by 1932 there were labour shortages.</p>
+<ul><li><b>Discipline</b>: internal passports (1932) and labour books; rations through the workplace; absenteeism made a criminal offence (1940); yet in 1937 about 30% of urban workers changed jobs every quarter</li><li><b>Incentives</b>: larger pay gaps for skilled workers (1931); piece rates from 1934</li><li><b>Housing</b>: Moscow grew from 2.2 to 4.1 million (1929–36); in 1936 only 6% of rented homes had more than one room, a quarter of renters lived in dormitories; rents were low</li><li><b>Health</b>: doctors rose from 70,000 to 155,000 and hospital beds from 247,000 to 791,000; workplace canteens provided cheap food</li></ul>
+<p>War destroyed much of this: Stalingrad lost 90% of its housing. Post-war reconstruction was hard, and the Gulag grew. By 1953, however, most workers were employed, housed after a fashion and had basic services.</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Did people benefit? <b>Security</b> (jobs, cheap rent, basic healthcare) was real and contrasted with the Depression in the West. <b>Freedom and comfort</b> were sacrificed: tied to jobs, cramped housing, low consumption.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three figures on employment 1926–37.</p><div class="lines"></div><p>2. Give two benefits and two costs for workers by 1940.</p><div class="lines"></div></div>
+<h2><span class="n">4.1.2</span> Khrushchev, Brezhnev and the promotion of a stable society, 1953–85</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that Khrushchev and Brezhnev failed to achieve a stable society in the Soviet Union in the years 1953–82?”</p><span class="small">June 2021 Q3: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Minimum wage and expanded pensions 1956; housing built more than doubled: 178m m² (1951–55) → 394m m² (1961–65), official five-year totals [4.1d]</li><li>1961 Programme: communism by 1980 [4.1d]</li><li>Real wages +50% (1967–77, Schroeder); 1977 Constitution: right to work and welfare [4.1e]</li><li>Alcohol consumption +600% (1940–80); divorce 340 per 1,000 marriages (1979)</li></ul></div>
+<p class="plainline"><b>In plain English:</b> After Stalin, leaders bought public loyalty with flats, pensions and rising wages; society was stable, but hidden problems grew.</p>
+<p>Khrushchev promised that the USSR would build the material basis of communism by 1980 (1961 Party Programme). He introduced a <b>minimum wage</b> and expanded <b>pensions</b> (1956), shortened the working week and launched a mass <b>housing</b> programme of prefabricated flats: housing space built each year rose from 178 million to 394 million square metres between 1951 and 1961.</p>
+<p>Brezhnev called the system “developed socialism”. The 1977 Constitution guaranteed the right to work, rest, healthcare, housing and care in old age. Real wages rose about 50% between 1967 and 1977 (historian Gertrude Schroeder); rural wages closed to within 10% of urban wages by the mid-1970s; there were over 2,000 sanatoria by 1978. Wage differences were small, and full employment continued.</p>
+<div class="bar ben"><span class="lab">Why this mattered</span><p>Material security replaced terror as the main way of keeping consent: an unwritten “social contract” of security and modest comfort in return for political conformity.</p></div>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>Hidden problems: alcohol consumption rose 600% (1940–80) while the population grew 25%; the divorce rate reached 340 per 1,000 marriages (1979); labour turnover stayed around 30% a year; shortages and queues persisted, and the system depended on oil money.</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Did they fail to achieve stability? By <b>political</b> criteria, largely no: unrest was rare and local (Novocherkassk, 1962, is the main exception), and living standards rose. By <b>social health</b> criteria, problems were building. The stability was real but bought with resources the economy could not sustain.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three welfare gains under Khrushchev and two under Brezhnev, with figures.</p><div class="lines"></div><p>2. Give two signs of hidden social problems.</p><div class="lines"></div></div>
+<h2><span class="n">4.1.3</span> The impact of social reform, 1985–91</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that Gorbachev’s reforms made life worse for ordinary Soviet people in the years 1985–91?”</p><span class="small">Practice question in the IAL style (authored)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Anti-alcohol campaign 1985 (alcohol about 15% of household spending) [2.3g]</li><li>Urban wages +9% (1988) and +13% (1989), but meat rationed in 26 of 55 regions (1988) [4.1f]</li><li>Queues, strikes, inflation, crime by 1988–89; output down a fifth 1990–91 [C14]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Gorbachev’s reforms raised wages but emptied the shops; by 1989 queues, rationing and strikes had replaced the old security.</p>
+<p>Gorbachev’s <b>anti-alcohol campaign</b> (1985) cut vodka production and sales; it was unpopular, encouraged illegal distilling and cut state revenue. Economic reform let enterprises raise wages (urban wages rose 9% in 1988 and 13% in 1989) without producing more goods.</p>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>The result was worsening shortages: meat was rationed in 26 of 55 Russian regions in 1988; food queues, strikes over shortages, conditions and pay (notably the miners in July 1989†), inflation and rising crime marked daily life; output fell by a fifth in 1990–91. The 1989 miners’ strikes showed that workers, the regime’s supposed base, had turned against it.</p></div>
+<div class="bar ben"><span class="lab">Balance the anti-alcohol campaign</span><p>Short-term health gains: alcohol deaths and drink-related crime fell and life expectancy rose in 1985–87†.</p><p>But the state lost a large share of its tax revenue, illegal home-brewing caused sugar shortages, and the campaign was quietly abandoned by 1988†.</p></div>
+<p>A distinct social change: the 1988 <b>Law on Cooperatives</b>† allowed small private businesses (cafés, repairs, services). They met real demand but charged high prices, which many people resented as profiteering.</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>The social contract (security in return for conformity) broke down just as glasnost let people complain. That combination helps explain why so many people wanted the whole system dismantled by 1989.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give two social reforms and two social consequences, 1985–91.</p><div class="lines"></div></div>
+<h3>Compare across leaders</h3><table><thead><tr><th>Feature</th><th>Lenin and Stalin</th><th>Khrushchev</th><th>Brezhnev</th><th>Gorbachev</th></tr></thead><tbody><tr><td>Jobs</td><td>Full employment from 1930, harsh discipline</td><td>Full employment, discipline eased</td><td>Full employment, guaranteed 1977</td><td>Wage rises; miners’ strikes 1989</td></tr><tr><td>Housing</td><td>Cramped, communal</td><td>Mass flat building</td><td>Continued building</td><td>Shortages</td></tr><tr><td>Welfare</td><td>Basic health, canteens</td><td>Minimum wage, pensions 1956</td><td>Rising real wages, sanatoria</td><td>Rationing 1988</td></tr></tbody></table>
+<div class="keyev"><span class="lab">Key evidence from 4.1: reuse these across topics (all in the Evidence Bank)</span><table class="plainfirst"><thead><tr><th style="width:9%">Ref</th><th style="width:46%">Evidence</th><th>Also proves…</th></tr></thead><tbody><tr><td>4.1a</td><td>Full employment 1930; passports 1932; absenteeism 1940</td><td>Oct 2018 Q2 · 3.2 control</td></tr><tr><td>4.1b</td><td>Moscow 2.2m → 4.1m; 6% more than one room</td><td>4.2★ women and family</td></tr><tr><td>4.1c</td><td>Doctors and hospital beds</td><td>Success criteria</td></tr><tr><td>4.1d</td><td>Minimum wage and pensions 1956; housing 178m → 394m m² (five-year totals)</td><td>June 2021 Q3 · Khrushchev reform</td></tr><tr><td>4.1e</td><td>Real wages +50%; alcohol +600%</td><td>1.3 stagnation</td></tr><tr><td>4.1f</td><td>Rationing 1988; output −20%</td><td>2.3★ Gorbachev reform · collapse</td></tr></tbody></table></div>
+<h2>Section 4.1 summary</h2><div class="sum"><div class="cols"><p><b>1917–53:</b> Unemployment to full employment; discipline; poor housing; health gains.</p><p><b>1953–64:</b> Minimum wage, pensions, housing boom, 1961 Programme.</p><p><b>1964–85:</b> Developed socialism; real wages up; social contract; hidden problems.</p><p><b>1985–91:</b> Anti-alcohol campaign; wages up, goods down; rationing, strikes, collapse.</p></div></div>
+<h2>Recall: answer from memory, then check</h2><ol><li>When was full employment declared?</li><li>Give two discipline measures.</li><li>Give one housing figure for the 1930s.</li><li>What did Khrushchev introduce in 1956?</li><li>Give Schroeder’s real-wage figure.</li><li>Give two social problems under Brezhnev.</li><li>Give two social effects of Gorbachev’s reforms.</li></ol>
+<h3>Real past questions on this section (in <i>03 Past Papers/Unit 2 Russia</i>)</h3><table class="plainfirst"><thead><tr><th style="width:24%">Paper</th><th>Question focus</th></tr></thead><tbody><tr><td>October 2018 Q2</td><td>Did the people benefit from Lenin’s and Stalin’s employment policies 1917–53?</td></tr><tr><td>June 2021 Q3</td><td>Khrushchev and Brezhnev failed to achieve a stable society 1953–82?</td></tr><tr><td>January 2019 Q3</td><td>Brezhnev achieved a stable society 1964–82?</td></tr><tr><td>October 2016 Q4</td><td>Khrushchev’s and Brezhnev’s policies achieved stability 1953–82?</td></tr></tbody></table>
+<div class="eg"><span class="lab">Try it: January 2019 Q3, 25 marks (official question)</span><p class="q">To what extent did Brezhnev achieve a stable society in the years 1964–82?</p><p>Criteria: living standards, political calm, social health. 40 minutes.</p></div>
+<h3>Recall answers</h3><ol class="small"><li>1930.</li><li>Internal passports 1932; absenteeism a crime 1940.</li><li>In 1936 only 6% of rented units had more than one room.</li><li>A minimum wage and expanded pensions.</li><li>About +50% in 1967–77.</li><li>Alcohol consumption up 600%; high divorce rate.</li><li>Rationing (26 of 55 regions, 1988); strikes and queues.</li></ol>
+<p class="small"><b>Coverage:</b> textbook printed pp. 88–95 and the social strand of pp. 117–121. Every point in Theme 4 bullet 1 is taught, including the impact of social reform 1985–91, which the textbook covers only briefly. [TB fix] absenteeism became a criminal offence in 1940 (the textbook says 1939). Beyond the textbook (†): the 1989 miners’ strikes. <b>Checks:</b> self-checked against the textbook and specification; awaiting ChatGPT review.</p></body></html>

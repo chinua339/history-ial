@@ -1,0 +1,771 @@
+
+######### Russia 0 - The whole story 1917-91.txt
+--- 
+
++++ 
+
+@@ -11 +11 @@
+
+-1926–29 Left then Right defeated 1.2 1928 First Five-Year Plan; grain crisis 2.2 1929–30 Collectivisation; “liquidate the kulaks”; “Dizzy with success” 2.2★ 1932–33 Famine 2.2★ 1934 Writers’ Union: Socialist Realism; Kirov murdered 3.3 · 1.2 1936 “Great Retreat” (family, schools); Stalin Constitution 4.2★ · 4.3★ · 1.2 1936–38 Great Terror and show trials 1.2 · 3.2 1941–45 Great Patriotic War 2.2 · 4.2★ · 3.1 1946–53 Recovery; Zhdanovshchina; Doctors’ Plot; Stalin dies March 1953 2.2 · 3.3 · 1.2 Khrushchev, 1953–64 In one line: Mass terror ends; reform from above, with mixed results.
++1926–29 Left then Right defeated 1.2 1928 First Five-Year Plan; grain crisis 2.2 1929–30 Collectivisation; “liquidate the kulaks”; “Dizzy with success” 2.2★ 1932–33 Famine 2.2★ 1934 Writers’ Union: Socialist Realism; Kirov murdered 3.3 · 1.2 1930s / 1936 “Great Retreat” in schools (from the early 1930s) and family (1936 decree); Stalin Constitution 4.2★ · 4.3★ · 1.2 1936–38 Great Terror and show trials 1.2 · 3.2 1941–45 Great Patriotic War 2.2 · 4.2★ · 3.1 1946–53 Recovery; Zhdanovshchina; Doctors’ Plot; Stalin dies March 1953 2.2 · 3.3 · 1.2 Khrushchev, 1953–64 In one line: Mass terror ends; reform from above, with mixed results.
+@@ -14 +14 @@
+
+-Mar 1985 Gorbachev General Secretary; anti-alcohol campaign 1.3 · 4.1 Apr 1986 Chernobyl; glasnost deepens 3.3★ 1987–88 Law on State Enterprises; co-operatives 2.3★ Jun 1988 19th Party Conference 1.3 Mar 1989 Congress of People’s Deputies elected 1.3 Mar 1990 Article 6 repealed 1.3 · 3.3★ 12 Jun 1991Yeltsin elected President of Russia 1.3★ 19–21 Aug 1991 Coup fails 1.3★ Dec 1991 USSR dissolved 1.3 
++Mar / May 1985 Gorbachev General Secretary (March); anti-alcohol campaign (May) 1.3 · 4.1 Apr 1986 Chernobyl; glasnost deepens 3.3★ 1987–88 Law on State Enterprises; co-operatives 2.3★ Jun 1988 19th Party Conference 1.3 Mar 1989 Congress of People’s Deputies elected 1.3 Mar 1990 Article 6 repealed 1.3 · 3.3★ 12 Jun 1991 Yeltsin elected President of Russia 1.3★ 19–21 Aug 1991 Coup fails 1.3★ Dec 1991 USSR dissolved 1.3 
+
+######### Russia 1.1 Establishing Communist Party control.txt
+--- 
+
++++ 
+
+@@ -87 +87 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) 10th Congress, March 1921: “On Party Unity” bans factions, on pain of expulsion [C1] Context: Kronstadt (“Soviets without Bolsheviks”) and Tambov (50,000 troops) [1.1c] Party 300,000 (1917) → 730,000 (1921) [1.1b]; NEP adopted at the same Congress In plain English: once the outside enemy was beaten, Lenin turned discipline inwards and banned organised disagreement inside the Party itself.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) 10th Congress, March 1921: “On Party Unity” bans factions, on pain of expulsion [C1] Context: Kronstadt (“Soviets without Bolsheviks”) and Tambov (50,000 troops) [1.1d] Party 300,000 (1917) → 730,000 (1921) [1.1e]; NEP adopted at the same Congress In plain English: once the outside enemy was beaten, Lenin turned discipline inwards and banned organised disagreement inside the Party itself.
+@@ -97 +97 @@
+
+-Less so if you judge by practice: debate went on (Workers’ Truth emerged after the Workers’ Opposition was crushed), and the Congress still met every year until 1926.
++Less so if you judge by practice: debate went on (Workers’ Truth emerged after the Workers’ Opposition was crushed), and Party congresses still met every year until 1925 (the next was in December 1927).
+@@ -106 +106 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) State on paper: Congress of Soviets → CEC → Sovnarkom (about 20) Party in reality: Politburo (7–9, daily) over the Central Committee (30–40) [1.1d] Evidence of Party over state: deputies sent to Sovnarkom; secret police answerable to the Politburo from 1919 In plain English: on paper Russia was run by elected councils (soviets); in reality the Communist Party made the decisions and the councils approved them.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) State on paper: Congress of Soviets → CEC → Sovnarkom (about 20) Party in reality: Politburo (7–9, daily) over the Central Committee (30–40) [1.1c] Evidence of Party over state: deputies sent to Sovnarkom; secret police answerable to the Politburo from 1919 In plain English: on paper Russia was run by elected councils (soviets); in reality the Communist Party made the decisions and the councils approved them.
+@@ -111 +111 @@
+
+-The All-Russian Congress of Soviets was the supreme law- making body, elected through local soviets by citizens doing “useful work”.
++The All-Russian Congress of Soviets was the supreme lawmaking body, elected through local soviets by citizens doing “useful work”.
+@@ -138 +138 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Nomenklatura and General Secretary (Stalin, 1922) [C2, C3] 1924 Constitution: federal in name; Russia 90% of land, 72% of population [1.1e] Cheka 40,000 → 250,000; Cheka → GPU 1922 → OGPU 1923 [C4, 1.1f] Limits: remote provinces, continued debate, Lenin’s strokes 1922–23 [1.1g]; Service (1997) “pulled from below” [1.1h] In plain English: the Party took over the state, and then a few people at the top took over the Party.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Nomenklatura and General Secretary (Stalin, 1922) [C2, C3] 1924 Constitution: federal in name; Russia 90% of land, 72% of population [1.1g] Cheka 40,000 → 250,000; Cheka → GPU 1922 → OGPU 1923 [C4, 1.1f] Limits: remote provinces, continued debate, Lenin’s strokes 1922–23; Service (1997): centralisation partly pulled from below (paraphrase) [1.1h] In plain English: the Party took over the state, and then a few people at the top took over the Party.
+@@ -192 +192 @@
+
+-Only criticise an omission if the author knew about it or chose to leave it out.
++Criticise an omission only when it matters to the enquiry and the author could have known or included it (whether they left it out by choice or through ignorance); never criticise a source for not mentioning events that had not yet happened.
+@@ -200 +200 @@
+
+-C1 Ban on factions, 10th Congress, March 1921 Stalin’s defeat of the Left and Right (1.2) · Lenin/Stalin continuity · Gorbachev ending one-party rule C2 Nomenklatura: loyalty = promotion Stalin’s patronage (1.2) · Brezhnev stagnation (1.3, 2.3★) · resistance to Gorbachev C3 Stalin General Secretary 1922; 26,000 files; Lenin Enrolment over 500,000 Rise of Stalin (1.2) C4 Cheka (1917) → GPU → OGPU → NKVD → KGBSecret police essays (3.2) · “how far did control change” 1.1a Constituent Assembly: SRs 410, Bolsheviks 175; dissolved January 1918 “Dictatorship from the start” arguments · June 2017 Q1(a) 1.1d Politburo over Sovnarkom; police answerable to the Politburo, 1919 Any Q1 on government under Lenin★ · Jan 2019 essay (change 1917–53) 1.1e 1924 Constitution: Russia 90% of land, 72% of population Centralisation★ · later nationalities and collapse (1985–91) 1.1g– h Limits: Lenin’s strokes, local defiance; Service (1997) Q1(b) weight judgements · Lenin against Stalin comparisons Section 1.1 summary Starting point: a minority party that seized power by force in October 1917.
++C1 Ban on factions, 10th Congress, March 1921 Stalin’s defeat of the Left and Right (1.2) · Lenin/Stalin continuity · Gorbachev ending one-party rule C2 Nomenklatura: loyalty = promotion Stalin’s patronage (1.2) · Brezhnev stagnation (1.3, 2.3★) · resistance to Gorbachev C3 Stalin General Secretary 1922; 26,000 files; Lenin Enrolment 1924 and recruitment 1923–25 Rise of Stalin (1.2) C4 Cheka (1917) → GPU → OGPU → NKVD → KGB Secret police essays (3.2) · “how far did control change” 1.1a Constituent Assembly: SRs 410, Bolsheviks 175; dissolved January 1918 “Dictatorship from the start” arguments · June 2017 Q1(a) 1.1c Politburo over Sovnarkom; police answerable to the Politburo, 1919 Any Q1 on government under Lenin★ · Jan 2019 essay (change 1917–53) 1.1g 1924 Constitution: Russia 90% of land, 72% of population Centralisation★ · later nationalities and collapse (1985–91) 1.1h Limits: Lenin’s strokes, local defiance; Service (1997) Q1(b) weight judgements · Lenin against Stalin comparisons Section 1.1 summary Starting point: a minority party that seized power by force in October 1917.
+
+######### Russia 1.2 Stalin in power 1928-53.txt
+--- 
+
++++ 
+
+@@ -18 +18 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) General Secretary from 1922: agendas, appointments, about 26,000 personal files [C3] Lenin Enrolment 1923–25: over 500,000 new, naive members owed him loyalty [C3] Left (Trotsky, Zinoviev, Kamenev) beaten 1926–27; Right (Bukharin, Rykov, Tomsky) beaten April 1929 [1.2a] In plain English: Stalin took the “boring” job no one wanted and turned it into the most powerful post in the country, then played his rivals off against each other.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) General Secretary from 1922: agendas, appointments, about 26,000 personal files [C3] Lenin Enrolment 1924 (about 250,000 by June) within wider recruitment 1923–25 (textbook: over 500,000): new, naive members owed him loyalty [C3] Left (Trotsky, Zinoviev, Kamenev) beaten 1926–27; Right (Bukharin, Rykov, Tomsky) beaten April 1929 [1.2a] In plain English: Stalin took the “boring” job no one wanted and turned it into the most powerful post in the country, then played his rivals off against each other.
+@@ -45 +45 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Chistka 1932–35 removed 22% of members (non-violent) [1.2b context] Kirov murdered 1 Dec 1934 → pretext for terror [1.2c] Show trials 1936 (Zinoviev, Kamenev), 1937 (Radek, Pyatakov), 1938 (Bukharin, Rykov); army: 3 of 5 marshals, 35,000 officers [C5] Yagoda → Yezhov (1936) → Beria (1938) [3.2a] In plain English: Stalin turned the Party’s own secret police against the Party, killing old Bolsheviks, generals and ordinary members on invented charges.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Chistka 1932–35 removed 22% of members (non-violent) [1.2b context] Kirov murdered 1 Dec 1934 → pretext for terror [1.2c] Show trials 1936 (Zinoviev, Kamenev), 1937 (Radek, Pyatakov), 1938 (Bukharin, Rykov); army: 3 of 5 marshals; about 35,000 officers dismissed [C5] Yagoda → Yezhov (1936) → Beria (1938) [3.2a] In plain English: Stalin turned the Party’s own secret police against the Party, killing old Bolsheviks, generals and ordinary members on invented charges.
+@@ -52,2 +52,2 @@
+
+-Confessions were extracted under torture, the proceedings broadcast, and the defendants shot.
+-The purges widen Army (1937–38): 3 of 5 marshals, 14 of 16 army commanders and about 35,000 officers shot or imprisoned; every admiral lost Secret police: Yagoda replaced by Yezhov (1936), who purged over 3,000 of his own staff; Yezhov himself fell in 1938 and was arrested in 1939 as a scapegoat Local level: arrest quotas for Party branches; Stalin signed lists and sometimes asked for more Trotsky murdered in Mexico, 1940 KEY TERM Show trial: a public trial of leading figures, staged and broadcast to intimidate others and justify the purges; confessions were extracted by torture.
++Confessions were extracted under torture, the proceedings publicised, and most defendants shot (in 1937 Radek and Sokolnikov were given ten-year sentences).
++The purges widen Army (1937–38): 3 of 5 marshals, 14 of 16 army commanders and about 35,000 officers dismissed (an estimate: many were arrested or shot, some later reinstated); every admiral lost Secret police: Yagoda replaced by Yezhov (1936), who purged over 3,000 of his own staff; Yezhov himself fell in 1938 and was arrested in 1939 as a scapegoat Local level: arrest quotas for Party branches; Stalin signed lists and sometimes asked for more Trotsky murdered in Mexico, 1940 KEY TERM Show trial: a public trial of leading figures, staged and broadcast to intimidate others and justify the purges; confessions were extracted by torture.
+@@ -75 +75 @@
+
+-By the end of 1930 Stalin was the only survivor of the 1924 Politburo; the others had been replaced by loyalists such as Molotov, Voroshilov, Kalinin and Kaganovich.
++By the end of the 1930s Stalin was the only member of the 1924 Politburo still in the leadership (Trotsky, in exile, was murdered in 1940); the others had been replaced by loyalists such as Molotov, Voroshilov, Kalinin and Kaganovich.
+@@ -79 +79 @@
+
+-In practice only Communist candidates could stand, and the Terror made the rights meaningless.
++In practice there was one approved candidate per seat (Communist or approved non-Party), so no real choice, and the Terror made the rights meaningless.
+@@ -90,4 +90,2 @@
+
+-Over institutions it was near- total by 1939.
+-Over outcomes across the whole country it was not: local pressures shaped the purges, and after 1945 he could not even remove Beria’s and Malenkov’s supporters.
+-Over his inner circle it was greatest in 1937–39.
+-
++Over institutions it was neartotal by 1939.
++Over outcomes across the whole country it was not: local pressures shaped the purges, and after 1945 he could not even remove Beria’s and 
+@@ -100,2 +98,2 @@
+
+-Compare across leaders Feature Lenin (1917–24) Stalin (1928–53) Leadership Collective; Lenin persuaded or threatened to resign Personal dictatorship from the mid- 1930s Terror Aimed at class enemies and other parties; chistki non-violent Aimed at the Party itself; executions and Gulag Feature Lenin (1917–24) Stalin (1928–53) Institutions Party over state, but congresses still debated All institutions rubber stamps; Politburo rarely met Debate Factions banned 1921, but argument continued No open dissent after 1934 KEY EVIDENCE FROM 1.2: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
+-C3 General Secretary powers; Lenin Enrolment over 500,000 Lenin–Stalin continuity · Stalin’s rise · nomenklatura (C2) C5 Show trials 1936–38; 3 of 5 marshals; 35,000 officers 3.2 secret police · Stalin vs Khrushchev (C6) 1.2a Left 1926–27, Right April 1929 2.1 NEP debate · 2.2 Five-Year Plans 1.2b Ryutin 1932: Politburo refused execution Limits on Stalin · balanced essays 1.2c Kirov murdered 1 Dec 1934 Origins of the Terror 1.2d Politburo weekly → about 9 times a yearJan 2019 Q2 (change 1917–53) 1.2e 1936 Constitution 3.1 propaganda 1.2f Mingrelian Affair, Presidium 10 → 36, Doctors’ Plot 1.3 succession 1953 Section 1.2 summary Rise: General Secretary’s powers (agendas, appointments, files, Lenin Enrolment) plus rivals’ weaknesses; Left beaten 1926–27, Right April 1929.
++Compare across leaders Feature Lenin (1917–24) Stalin (1928–53) Leadership Collective; Lenin persuaded or threatened to resign Personal dictatorship from the mid1930s Terror Aimed at class enemies and other parties; chistki non-violent Aimed at the Party itself; executions and Gulag Institutions Party over state, but congresses still debated All institutions rubber stamps; Politburo rarely met Debate Factions banned 1921, but argument continued No open dissent after 1934 KEY EVIDENCE FROM 1.2: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
++C3 General Secretary powers; Lenin Enrolment and recruitment 1923–25 Lenin–Stalin continuity · Stalin’s rise · nomenklatura (C2) C5 Show trials 1936–38; 3 of 5 marshals; about 35,000 officers dismissed 3.2 secret police · Stalin vs Khrushchev (C6) 1.2a Left 1926–27, Right April 1929 2.1 NEP debate · 2.2 Five-Year Plans 1.2b Ryutin 1932: Politburo refused execution Limits on Stalin · balanced essays 1.2c Kirov murdered 1 Dec 1934 Origins of the Terror 1.2d Politburo weekly → about 9 times a year Jan 2019 Q2 (change 1917–53) 1.2e 1936 Constitution 3.1 propaganda 1.2f Mingrelian Affair, Presidium 10 → 36, Doctors’ Plot 1.3 succession 1953 Section 1.2 summary Rise: General Secretary’s powers (agendas, appointments, files, Lenin Enrolment) plus rivals’ weaknesses; Left beaten 1926–27, Right April 1929.
+@@ -130 +128 @@
+
+-Under Lenin the Politburo debated and Lenin often won by persuasion or by threatening to resign; by the mid-1930s the Politburo met only about nine times a year and Stalin was its sole survivor from 1924.
++Under Lenin the Politburo debated and Lenin often won by persuasion or by threatening to resign; by the mid-1930s the Politburo met only about nine times a year and Stalin was the only member of the 1924 Politburo still in the leadership.
+@@ -144 +142 @@
+
+-3 of 5 marshals; 14 of 16 army commanders; about 35,000 officers.
++3 of 5 marshals; 14 of 16 army commanders; about 35,000 officers dismissed (estimate).
+@@ -146 +144 @@
+
+-Universal vote and rights on paper, but only Party candidates and the Terror in practice.
++Universal vote and rights on paper, but one approved candidate per seat and the Terror in practice.
+
+######### Russia 1.3 Reform, stability, stagnation and collapse 1953-91.txt
+--- 
+
++++ 
+
+@@ -26 +26 @@
+
+-De-Stalinisation brought regular meetings of the Presidium and Central Committee; officials no longer faced prison for missing targets; the secret police lost control of the labour camps; about two million political prisoners were released from 1953 to 1960.
++De-Stalinisation brought regular meetings of the Presidium and Central Committee; officials no longer faced prison for missing targets; the secret police lost control of the labour camps; the camp population fell by more than half within three years, and after 1956 most political prisoners were released and many rehabilitated†.
+@@ -36 +36,3 @@
+
+-WHAT THE JUDGEMENT DEPENDS ON “Most significant feature” questions: de-Stalinisation was the headline, but by reach his Party reforms affected more officials, and by durability the ending of mass terror lasted longest.
++WHAT THE JUDGEMENT DEPENDS ON “Most significant feature” questions: de-Stalinisation means the Secret Speech and the end of mass terror, the releases and socialist legality.
++Weigh it against his Party and administrative reforms (Sovnarkhozy, the 1962 Party split).
++By durability deStalinisation wins; by reach among officials the Party reforms affected more people and caused his fall.
+@@ -81 +83 @@
+
+-Monopoly lost: Article 6 was repealed in March 1990; by the end of 1990 the Party was close to powerless, and opposition won 60% of seats in Leningrad.
++Monopoly lost: Article 6 was repealed in March 1990; the Party lost its legal monopoly, though its apparatus and the KGB kept real power until the coup; opposition won 60% of seats in Leningrad.
+@@ -91 +93 @@
+
+-The coup collapsed in four days.
++The coup collapsed after three days (19–21 August; Gorbachev had been detained on 18 August).
+@@ -111 +113 @@
+
+-Context to have ready: Yeltsin’s sacking 1987 and comeback; 1989 elections; Article 6 repealed March 1990; Yeltsin leaves the Party 1990; election 12 June 1991 (about 57%); the Union Treaty; coup leaders and the four days; dissolution December 1991.
++Context to have ready: Yeltsin’s sacking 1987 and comeback; 1989 elections; Article 6 repealed March 1990; Yeltsin leaves the Party 1990; election 12 June 1991 (about 57%); the Union Treaty; coup leaders and the dates (19–21 August); dissolution December 1991.
+@@ -114 +116 @@
+
+-For a June source, only criticise omissions the author could have known about (examiner warning).
++Never criticise a June source for missing the August coup; other omissions count only if they matter to the enquiry (examiner warning).
+@@ -116 +118 @@
+
+-C6 Secret Speech 1956; 2m prisoners freed 3.2 liberalisation★ · 3.3 thaw · 3.1 religion C11 Trust in cadres: 56% → 79% retained 2.3 Brezhnev economy★ · 4.1 stable society C12 Article 6 (1977) repealed March 1990 Breakdown of controls★ C13 Glasnost; Chernobyl April 1986 3.3★ · 3.1 media C15 19th Conference 1988; elections March 1989 Yeltsin★ C16 Yeltsin elected 12 June 1991, about 57%Collapse essays C17 Coup 19–21 August 1991 3.2 KGB · collapse 1.3b Anti-Party Group 1957: demoted not shotKhrushchev vs Stalin Section 1.3 summary Khrushchev: Beria removed; Secret Speech 1956; survived 1957 through the Central Committee; Party reforms; removed 1964.
++C6 Secret Speech 1956; 2m prisoners freed 3.2 liberalisation★ · 3.3 thaw · 3.1 religion C11 Trust in cadres: 56% → 79% retained 2.3 Brezhnev economy★ · 4.1 stable society C12 Article 6 (1977) repealed March 1990 Breakdown of controls★ C13 Glasnost; Chernobyl April 1986 3.3★ · 3.1 media C15 19th Conference 1988; elections March 1989 Yeltsin★ C16 Yeltsin elected 12 June 1991, about 57% Collapse essays C17 Coup 19–21 August 1991 3.2 KGB · collapse 1.3b Anti-Party Group 1957: demoted not shot Khrushchev vs Stalin Section 1.3 summary Khrushchev: Beria removed; Secret Speech 1956; survived 1957 through the Central Committee; Party reforms; removed 1964.
+@@ -156 +158 @@
+
+-The statement is therefore only partly accurate: control was reasonably firm until 1987 and collapsed only once democratisation and Yeltsin’s June 1991 mandate gave others the authority leaders had lost.
++The statement is therefore only partly accurate: there were early limits (Andropov’s drive met resistance; Chernenko was frail), and Gorbachev gained new powers as President in March 1990, but democratisation and Yeltsin’s June 1991 mandate gave others authority the centre could not match.
+@@ -169 +171 @@
+
+-Yanaev, Kryuchkov (KGB), Yazov (Defence); four days, 19–21 August 1991.
++Yanaev, Kryuchkov (KGB), Yazov (Defence); 19–21 August 1991 (Gorbachev detained from 18 August).
+
+######### Russia 2.1 Towards a command economy 1917-28.txt
+--- 
+
++++ 
+
+@@ -56,2 +56 @@
+
+-Unemployment in towns passed a million by 192 .
+-3 Many communists saw Nepmen and richer peasants (“kulaks”) as a return to capitalism.
++Unemployment in towns passed a million by 192.3 Many communists saw Nepmen and richer peasants (“kulaks”) as a return to capitalism.
+@@ -74 +73 @@
+
+-C9 War Communism → NEP; 20% of 1913 output; recovery by 1926 1.1 (10th Congress) · 1.2 Left vs Right 2.1a Land Decree; banks nationalised Dec 19174.1 social policy · 2.2 collectivisation background 2.1b War Communism collapse; 1921–22 famine about 5m† Jan 2025 Q2 2.1c Scissors crisis 1923 1.2 industrialisation debate 2.1d Grain crisis 1927–28; emergency requisitioning 2.2 collectivisation★ Section 2.1 summary 1917–18: Land Decree; workers’ control; banks nationalised; chaos.
++C9 War Communism → NEP; 20% of 1913 output; recovery by 1926 1.1 (10th Congress) · 1.2 Left vs Right 2.1a Land Decree; banks nationalised Dec 1917 4.1 social policy · 2.2 collectivisation background 2.1b War Communism collapse; 1921–22 famine about 5m† Jan 2025 Q2 2.1c Scissors crisis 1923 1.2 industrialisation debate 2.1d Grain crisis 1927–28; emergency requisitioning 2.2 collectivisation★ Section 2.1 summary 1917–18: Land Decree; workers’ control; banks nationalised; chaos.
+
+######### Russia 2.2 Industry and agriculture in the Stalin era.txt
+--- 
+
++++ 
+
+@@ -7 +7 @@
+
+-THE IDEA IN PLAIN ENGLISH Stalin ended the NEP and set out to industrialise at breakneck speed through Five- Year Plans, paid for by squeezing the countryside.
++THE IDEA IN PLAIN ENGLISH Stalin ended the NEP and set out to industrialise at breakneck speed through FiveYear Plans, paid for by squeezing the countryside.
+@@ -15 +15 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Magnitogorsk: 25 people (1929) → 250,000 (1932) [C7] Official output: coal 35.4m t (1928) → 128m t (1937); steel 4.0m → 17.7m t [C7] Second Plan 1933–37 consumer goods then defence; Third Plan 1938–41 arms [2.2d] White Sea Canal: 180,000 prisoners [2.2c]; Stakhanov 1935 [2.2e] In plain English: Gosplan set huge targets for coal, steel and power; new industrial cities rose from nothing, built partly by prisoners, while consumer goods were sacrificed.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Magnitogorsk: a new steel city built from 1929 on almost empty steppe [C7] Official output: coal 35.4m t (1928) → 128m t (1937); steel 4.0m → 17.7m t [C7] Second Plan 1933–37 consumer goods then defence; Third Plan 1938–41 arms [2.2d] White Sea Canal: 180,000 prisoners [2.2c]; Stakhanov 1935 [2.2e] In plain English: Gosplan set huge targets for coal, steel and power; new industrial cities rose from nothing, built partly by prisoners, while consumer goods were sacrificed.
+@@ -20 +20 @@
+
+-First Plan (1928–32): heavy industry (coal, steel, iron, electricity); targets constantly raised; declared complete in four years Second Plan (1933–37): better planned; at first more consumer goods, then defence as Hitler rose Third Plan (1938–41): arms production first; cut short by invasion How it was achieved New cities: Magnitogorsk grew from 25 inhabitants (1929) to 250,000 (1932) Forced labour: the White Sea Canal used 180,000 prisoners by 1932 Incentives: shock brigades, higher pay for skilled workers, and the cult of Stakhanov (1935), who mined about fourteen times the normal quota Discipline: harsh penalties for absenteeism; internal passports; show trials of “wreckers” (Shakhty, 1928) RESULTS Big rises in heavy industry: official figures show coal from 35.4m tonnes (1928) to 128m (1937) and steel from 4.0m to 17.7m tonnes.
++First Plan (1928–32): heavy industry (coal, steel, iron, electricity); targets constantly raised; declared complete in four years Second Plan (1933–37): better planned; at first more consumer goods, then defence as Hitler rose Third Plan (1938–41): arms production first; cut short by invasion How it was achieved New cities: Magnitogorsk, a steel city built from 1929 on almost empty steppe, had a population in the hundreds of thousands within a few years (estimates vary) Forced labour: the White Sea Canal used 180,000 prisoners by 1932 Incentives: shock brigades, higher pay for skilled workers, and the cult of Stakhanov (1935), who mined about 15 times the norm (102 tonnes in one shift against about 7), with organised help Discipline: harsh penalties for absenteeism; internal passports; show trials of “wreckers” (Shakhty, 1928) RESULTS Big rises in heavy industry: official figures show coal from 35.4m tonnes (1928) to 128m (1937) and steel from 4.0m to 17.7m tonnes.
+@@ -54 +54 @@
+
+-– For example, [...] This was important as [...] However, its importance was limited as the famine of 1932–33 and the long- term damage to farming were far larger consequences.
++– For example, [...] This was important as [...] However, its importance was limited as the famine of 1932–33 and the longterm damage to farming were far larger consequences.
+@@ -72,0 +73,2 @@
+
++The Fifth Five-Year Plan (1951–55), Stalin’s last, kept the same priorities: heavy industry and arms for the Cold War and the Korean War, plus showpiece “great construction projects” (canals and hydro-electric dams).
++Farming stayed weak: in 1953 Khrushchev reported that cattle numbers were below their 1928 level†.
+@@ -86 +88 @@
+
+-C7 Magnitogorsk; coal 35.4m → 128m t; steel 4.0m → 17.7m t 4.1 employment · 4.2★ women in work · 4.3★ technical education C8 62% → 93%; cattle halved; famine 5–7m†1.2 opposition (Ryutin) · 3.2 terror C10 War: grain 95m → 30m t; 25m homeless4.2★ women · 3.1 religion 2.2a Kulaks “liquidated as a class” Dec 19292.2★ · June 2023 Q1(b) 2.2c White Sea Canal, 180,000 prisoners 3.2 Gulag 2.2d Plans shift: consumer goods → defence → arms Jan 2024 Q2 2.2f Recovery 1946–52; farming lags 2.3 Khrushchev’s inheritance Section 2.2 summary Aims: Catch up the West; build industry, the working class and defence; prove socialism.
++C7 Magnitogorsk built from 1929; coal 35.4m → 128m t; steel 4.0m → 17.7m t 4.1 employment · 4.2★ women in work · 4.3★ technical education C8 62% → 93%; cattle halved; famine 5–7m† 1.2 opposition (Ryutin) · 3.2 terror C10 War: grain 95m → 30m t; 25m homeless 4.2★ women · 3.1 religion 2.2a Kulaks “liquidated as a class” Dec 1929 2.2★ · June 2023 Q1(b) 2.2c White Sea Canal, 180,000 prisoners 3.2 Gulag 2.2d Plans shift: consumer goods → defence → arms Jan 2024 Q2 2.2f Recovery 1946–52; farming lags 2.3 Khrushchev’s inheritance Section 2.2 summary Aims: Catch up the West; build industry, the working class and defence; prove socialism.
+
+######### Russia 2.3 Changing priorities 1953-91.txt
+--- 
+
++++ 
+
+@@ -17 +17 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Virgin Lands from 1954: food output +51% (1953–58), then disaster in 1963 [2.3a] 105 Sovnarkhozy, 1957 [2.3b] Seven-Year Plan 1959–65: chemicals, light industry, consumer goods; growth 7.1% a year in the 1950s vs 2.9% in the USA [2.3c] In plain English: Khrushchev wanted Soviet people to eat better and own more, so he shifted some investment to farming, chemicals and consumer goods, but his schemes were rushed.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Virgin Lands from 1954: food output +51% (1953–58), then disaster in 1963 [2.3a] 105 Sovnarkhozy, 1957 [2.3b] Seven-Year Plan 1959–65: chemicals, light industry, consumer goods; the whole economy grew about 7.1% a year in the 1950s (textbook) vs 2.9% in the USA [2.3c] In plain English: Khrushchev wanted Soviet people to eat better and own more, so he shifted some investment to farming, chemicals and consumer goods, but his schemes were rushed.
+@@ -23 +23 @@
+
+-Industry Sovnarkhozy (1957): 105 regional councils took over from central ministries, to bring decisions closer to local conditions; they made national planning harder and angered central officials Seven-Year Plan (1959–65): more chemicals, synthetic fibres, light industry, housing and consumer goods; investment east of the Urals Space and technology successes (Sputnik, 1957) Growth averaged 7.1% a year in the 1950s, against 2.9% in the USA, though from a smaller base 
++Industry Sovnarkhozy (1957): 105 regional councils took over from central ministries, to bring decisions closer to local conditions; they made national planning harder and angered central officials Seven-Year Plan (1959–65): more chemicals, synthetic fibres, light industry, housing and consumer goods; investment east of the Urals Space and technology successes (Sputnik, 1957) The whole economy grew about 7.1% a year in the 1950s (textbook figure), against 2.9% in the USA, though from a smaller base 
+@@ -36 +36 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Kosygin reforms 1965: sales and profit targets; dropped; Kosygin sidelined 1968 [2.3d] Growth 7% (1950s) → 5% (1960s) → 3% (1970s) [C11] Agriculture: over 25% of workers, 26% of investment, one-sixth of US output; defence over 15% of GNP; oil and gas 54% of exports (1984) [2.3f] Ninth Plan 1971–75: consumer goods first; 85% of families had a TV by 1980 [2.3e] In plain English: Brezhnev tried a modest reform, gave it up, and let the economy drift; living standards rose for a while, but growth slowed and waste grew.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Kosygin reforms 1965: sales and profit targets; dropped; Kosygin sidelined 1968 [2.3d] Growth 7% (1950s) → 5% (1960s) → 3% (1970s) [C11] Agriculture: over 25% of workers, 26% of investment, very low output per worker; grain imports; defence over 15% of GNP; oil and gas 54% of exports (1984) [2.3f] Ninth Plan 1971–75: consumer goods first; 85% of families had a TV by 1980 [2.3e] In plain English: Brezhnev tried a modest reform, gave it up, and let the economy drift; living standards rose for a while, but growth slowed and waste grew.
+@@ -38,2 +38 @@
+
+-Opposition from planners and Party officials, and fear after the 1968 Prague Spring, meant the reforms were quietly dropped; Kosygin was sidelined in 1968.
+-Signs of stagnation Growth fell from about 7% a year in the 1950s to 5% in the 1960s and 3% in the 1970s Agriculture: over a quarter of the workforce and 26% of investment, yet only about a sixth of US output; grain imports became routine Defence: over 15% of GNP went on the arms race Oil dependency: oil and gas made up 54% of exports by 1984, so the economy relied on world prices Workplace problems: absenteeism, alcoholism, poor quality, hoarding of materials, and planners rewarding quantity over quality WHY LIVING STANDARDS STILL ROSE The Ninth Plan (1971–75) set higher growth for consumer goods than heavy industry for the first time.
++Opposition from planners and Party officials, and fear after the 1968 Prague Spring, meant the reforms were quietly dropped; Kosygin was sidelined in 196.2 Signs of stagnation Growth fell from about 7% a year in the 1950s to 5% in the 1960s and 3% in the 1970s Agriculture: over a quarter of the workforce and 26% of investment, yet output per farm worker was a small fraction of the US level; grain imports became routine Defence: over 15% of GNP went on the arms race Oil dependency: oil and gas made up 54% of exports by 1984, so the economy relied on world prices Workplace problems: absenteeism, alcoholism, poor quality, hoarding of materials, and planners rewarding quantity over quality WHY LIVING STANDARDS STILL ROSE The Ninth Plan (1971–75) set higher growth for consumer goods than heavy industry for the first time.
+@@ -41 +40 @@
+
+-
++Later attempts at reform (the Kosygin reforms were the most ambitious, not the last) 1973: enterprises merged into large production associations to cut layers of bureaucracy 1979: a planning decree tried to judge firms by finished output rather than gross volume† Andropov (1982–84): a discipline campaign against absenteeism, drunkenness and corruption, and a 1983 experiment giving some ministries’ enterprises more freedom over plans and bonuses† None changed the system, which is why Gorbachev began again in 1985 
+@@ -63,2 +62 @@
+
+-Output fell by about a fifth between 1990 and 1991.
+-
++Output fell by about a fifth between 1990 and 199.3 
+@@ -83 +81 @@
+
+-Compare across leaders Feature Stalin Khrushchev Brezhnev Gorbachev Priority Heavy industry, arms Consumer goods, chemicals, farming Stability; some consumer goods Acceleration, then market reforms Agriculture Collectivisation Virgin Lands Investment, imports Leasing, co- operatives Method Terror and targets Decentralisation (Sovnarkhozy) Little reform after 1965 Half-plan, half- market Outcome Industrial base; famine Growth, then 1963 failure Slowing growth Collapse KEY EVIDENCE FROM 2.3: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
++Compare across leaders Feature Stalin Khrushchev Brezhnev Gorbachev Priority Heavy industry, arms Consumer goods, chemicals, farming Stability; some consumer goods Acceleration, then market reforms Agriculture Collectivisation Virgin Lands Investment, imports Leasing, cooperatives Method Terror and targets Decentralisation (Sovnarkhozy) Little reform after 1965 Half-plan, halfmarket Outcome Industrial base; famine Growth, then 1963 failure Slowing growth Collapse KEY EVIDENCE FROM 2.3: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
+
+######### Russia 3.1 Media, propaganda and religion.txt
+--- 
+
++++ 
+
+@@ -13 +13 @@
+
+-Black bar: key term Grey bar: cause → consequence Red bar: limits and counter-evidence Tan box: what the judgement depends on Gold: common confusion Dark red: ★ Section A source area Key dates Nov 1917 Non-socialist newspapers banned 1918 Church separated from state; church property seized† 1921–22 Priests among the victims of the Red Terror 1929 League of the Militant Godless; new restrictions on religious groups† 1930s Stalin cult develops 1943 Concordat with the Orthodox Church: Patriarch restored† 1949 Stalin’s 70th birthday: cult at its peak 1956 Secret Speech attacks the cult 1958 Mass production of televisions 1959–64 Khrushchev’s anti-religious campaign 1964–82 Brezhnev tightens controls but avoids open persecution State control of mass media and propaganda 
++Black bar: key term Grey bar: cause → consequence Red bar: limits and counter-evidence Tan box: what the judgement depends on Gold: common confusion Dark red: ★ Section A source area Key dates Nov 1917 Non-socialist newspapers banned 1918 Church separated from state; church property seized† 1921–22 Priests among the victims of the Red Terror 1925 / 1929 League of the Godless (1925), renamed Militant Godless 1929; new restrictions† 1930s Stalin cult develops 1943 Concordat with the Orthodox Church: Patriarch restored† 1949 Stalin’s 70th birthday: cult at its peak 1956 Secret Speech attacks the cult 1958 Mass production of televisions 1959–64 Khrushchev’s anti-religious campaign 1964–82 Brezhnev tightens controls but avoids open persecution State control of mass media and propaganda 
+@@ -53 +53 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Priests lost the vote and rations; League of the Militant Godless 1929 [3.1b] Wartime concessions to the Orthodox Church (Patriarch restored 1943†), withdrawn after 1945 [3.1d] Khrushchev’s campaign 1959–64: about half of churches closed†; priests restricted 1961 [3.1e] Brezhnev: tightened controls but avoided open persecution that harmed the USSR’s image [3.1f] In plain English: Communism treated religion as a rival loyalty; the attack on it was fiercest under Stalin in the 1930s and Khrushchev in 1959–64, with a wartime truce in between.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Priests lost the vote and rations; League of the Godless 1925, “Militant” from 1929 [3.1b] Wartime concessions to the Orthodox Church (Patriarch restored 1943†); renewed pressure after 1945, though the Patriarchate survived [3.1d] Khrushchev’s campaign 1959–64: about half of churches closed†; priests restricted 1961 [3.1e] Brezhnev: tightened controls but avoided open persecution that harmed the USSR’s image [3.1f] In plain English: Communism treated religion as a rival loyalty; the attack on it was fiercest under Stalin in the 1930s and Khrushchev in 1959–64, with a wartime truce in between.
+@@ -56 +56 @@
+
+-Stalin In 1929 the League of the Militant Godless was set up for anti-religious propaganda, and new laws restricted religious activity to worship.
++Stalin The League of the Godless (1925) ran anti-religious propaganda; in 1929 it became the League of the Militant Godless as the drive intensified, and new laws restricted religious activity to worship.
+@@ -78 +78 @@
+
+-3.1a Opposition press banned Nov 1917; radio for the 65% illiterate 1.1 control · 4.3★ literacy 3.1b Militant Godless 1929 June 2016 Q4 3.1c Stalin cult; peak 1949 1.2 · 1.3 Secret Speech 3.1d Wartime truce 1943† June 2018 Q3 3.1e Khrushchev’s campaign 1959–64 Jan 2025 Q4 · limits of liberalisation 3.1f Brezhnev’s managed pressure Jan 2025 Q4 · June 2021 Q2 C6 Secret Speech attacks the cult 1.3 · 3.2★ Section 3.1 summary Media: Party-run from 1917; posters, radio, film, then TV.
++3.1a Opposition press banned Nov 1917; radio for the 65% illiterate 1.1 control · 4.3★ literacy 3.1b League of the Godless 1925 / 1929 June 2016 Q4 3.1c Stalin cult; peak 1949 1.2 · 1.3 Secret Speech 3.1d Wartime truce 1943† June 2018 Q3 3.1e Khrushchev’s campaign 1959–64 Jan 2025 Q4 · limits of liberalisation 3.1f Brezhnev’s managed pressure Jan 2025 Q4 · June 2021 Q2 C6 Secret Speech attacks the cult 1.3 · 3.2★ Section 3.1 summary Media: Party-run from 1917; posters, radio, film, then TV.
+@@ -112 +112 @@
+
+-An anti-religious propaganda organisation set up in 1929.
++An anti-religious propaganda organisation founded in 1925 and renamed “Militant” in 1929.
+
+######### Russia 3.2 Secret police and opponents.txt
+--- 
+
++++ 
+
+@@ -33 +33 @@
+
+-WHAT LIBERALISATION MEANT Releases: the March 1953 amnesty, then about two million political prisoners freed between 1953 and 1960; many were rehabilitated.
++WHAT LIBERALISATION MEANT Releases: the March 1953 amnesty (about 1m, mainly non-political prisoners), then, after 1956, the release of most political prisoners, many rehabilitated; the camp population fell by more than half by 1956†.
+@@ -37,2 +37,2 @@
+
+-LIMITS AND COUNTER-EVIDENCE The process was slow: only 4% of those who appealed on political grounds had been released by 195 .
+-2 Heavy punishments continued for corruption; critics faced internal exile or psychiatric hospitals.
++LIMITS AND COUNTER-EVIDENCE The process was slow: only 4% of those who appealed on political grounds had been released by 1955.
++Heavy punishments continued for corruption; critics faced internal exile or psychiatric hospitals.
+@@ -47 +47 @@
+
+-WRITE IT IN YOUR TUTOR’S STRUCTURE: FINISH THE GREY PARTS (8 MINUTES, CLOSED BOOK) Question: “How accurate is it to say that Khrushchev liberalised the control of the people in the Soviet Union?” One reason why mass terror ended and about two million political prisoners were released.
++WRITE IT IN YOUR TUTOR’S STRUCTURE: FINISH THE GREY PARTS (8 MINUTES, CLOSED BOOK) Question: “How accurate is it to say that Khrushchev liberalised the control of the people in the Soviet Union?” One reason why mass terror ended; the 1953 amnesty and post-1956 releases more than halved the camps.
+@@ -70 +70 @@
+
+-
++Continuity and change in monitoring, 1982–91 Continuity: the KGB kept its informers, files and powers; dissidents were still being sentenced under Article 70 in 1985–86† Change: Sakharov was allowed home from Gorky in December 1986†, and many political prisoners were released in 1987† Limit: the KGB kept its capacity to the end, and its chief Kryuchkov used it in the August 1991 coup 
+@@ -81,2 +81,2 @@
+
+-Provenance angles: Khrushchev’s own memoirs (written after his fall, self- justifying); victims’ memoirs (direct experience, but personal).
+-Compare across leaders Feature Stalin Khrushchev Brezhnev / Andropov Scale Mass terror; Gulag at 2.5m Mass releases Targeted repression of a few Methods Arrest, torture, execution, camps Exile, psychiatric hospitals, Article 70 Same plus surveillance, job bans, expulsion Police Above the law; chiefs purged Under Party and law Powerful, controlled by Party KEY EVIDENCE FROM 3.2: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
++Provenance angles: Khrushchev’s own memoirs (written after his fall, selfjustifying); victims’ memoirs (direct experience, but personal).
++Compare across leaders Feature Stalin Khrushchev Brezhnev / Andropov Scale Mass terror; Gulag at 2.5m Mass releases Targeted repression of a few Feature Stalin Khrushchev Brezhnev / Andropov Methods Arrest, torture, execution, camps Exile, psychiatric hospitals, Article 70 Same plus surveillance, job bans, expulsion Police Above the law; chiefs purged Under Party and law Powerful, controlled by Party KEY EVIDENCE FROM 3.2: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
+@@ -106 +106 @@
+
+-Paper Question focus October 2018 Q3 Stalin and Khrushchev completely different methods 1928–64?
++October 2018 Q3 Stalin and Khrushchev completely different methods 1928–64?
+
+######### Russia 3.3 The state and cultural change.txt
+--- 
+
++++ 
+
+@@ -17 +17 @@
+
+-Proletkult (proletarian culture) aimed to create a new workers’ culture, and avant- garde artists (constructivist designers, poets such as Mayakovsky, film-makers such as Eisenstein) put their talents at the service of the revolution.
++Proletkult (proletarian culture) aimed to create a new workers’ culture, and avantgarde artists (constructivist designers, poets such as Mayakovsky, film-makers such as Eisenstein) put their talents at the service of the revolution.
+@@ -19 +19 @@
+
+-The Cultural Revolution launched in 1928 turned culture into a weapon of the Five- Year Plans: militant groups such as the proletarian writers’ association attacked “bourgeois” artists.
++The Cultural Revolution launched in 1928 turned culture into a weapon of the FiveYear Plans: militant groups such as the proletarian writers’ association attacked “bourgeois” artists.
+@@ -79 +79 @@
+
+-3.3a 1920s avant-garde and Proletkult Jan 2017 Q3 baseline 3.3b Union of Writers 1934: Socialist Realism 3.1 propaganda · 4.3★ ideology in education 3.3c Zhdanovshchina 1946–48 1.2 High Stalinism 3.3d Thaw: Ivan Denisovich 1962† Jan 2018 Q3 · 3.2★ liberalisation 3.3e Clashes 1964–85; samizdat Oct 2019 Q4 · Jan 2023 Q4 3.3f Breakdown of controls 1986–91 Jan 2025 Q1(a) · collapse C13 Glasnost and Chernobyl 1.3 · 3.1 Section 3.3 summary 1920s: Experiment tolerated: Proletkult, avant- garde.
++3.3a 1920s avant-garde and Proletkult Jan 2017 Q3 baseline 3.3b Union of Writers 1934: Socialist Realism 3.1 propaganda · 4.3★ ideology in education 3.3c Zhdanovshchina 1946–48 1.2 High Stalinism 3.3d Thaw: Ivan Denisovich 1962† Jan 2018 Q3 · 3.2★ liberalisation 3.3e Clashes 1964–85; samizdat Oct 2019 Q4 · Jan 2023 Q4 3.3f Breakdown of controls 1986–91 Jan 2025 Q1(a) · collapse C13 Glasnost and Chernobyl 1.3 · 3.1 Section 3.3 summary 1920s: Experiment tolerated: Proletkult, avantgarde.
+
+######### Russia 4.1 Social security.txt
+--- 
+
++++ 
+
+@@ -35 +35 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Minimum wage and expanded pensions 1956; housing space 178m m2 (1951) → 394m m2 (1961) [4.1d] 1961 Programme: communism by 1980 [4.1d] Real wages +50% (1967–77, Schroeder); 1977 Constitution: right to work and welfare [4.1e] Alcohol consumption +600% (1940–80); divorce 340 per 1,000 marriages (1979) In plain English: After Stalin, leaders bought public loyalty with flats, pensions and rising wages; society was stable, but hidden problems grew.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Minimum wage and expanded pensions 1956; housing built more than doubled: 178m m2 (1951–55) → 394m m2 (1961–65), official five-year totals [4.1d] 1961 Programme: communism by 1980 [4.1d] Real wages +50% (1967–77, Schroeder); 1977 Constitution: right to work and welfare [4.1e] Alcohol consumption +600% (1940–80); divorce 340 per 1,000 marriages (1979) In plain English: After Stalin, leaders bought public loyalty with flats, pensions and rising wages; society was stable, but hidden problems grew.
+@@ -46 +46 @@
+
+-By political criteria, no: no mass unrest, and real gains in living standards.
++By political criteria, largely no: unrest was rare and local (Novocherkassk, 1962, is the main exception), and living standards rose.
+@@ -59 +59 @@
+
+-LIMITS AND COUNTER-EVIDENCE The result was worsening shortages: meat was rationed in 26 of 55 Russian regions in 1988; food queues, strikes by unpaid workers (notably miners in 1989†), inflation and rising crime marked daily life; output fell by a fifth in 1990–91.
++LIMITS AND COUNTER-EVIDENCE The result was worsening shortages: meat was rationed in 26 of 55 Russian regions in 1988; food queues, strikes over shortages, conditions and pay (notably the miners in July 1989†), inflation and rising crime marked daily life; output fell by a fifth in 1990– 91.
+@@ -60,0 +61,4 @@
+
++BALANCE THE ANTI-ALCOHOL CAMPAIGN Short-term health gains: alcohol deaths and drink-related crime fell and life expectancy rose in 1985–87†.
++But the state lost a large share of its tax revenue, illegal home-brewing caused sugar shortages, and the campaign was quietly abandoned by 1988†.
++A distinct social change: the 1988 Law on Cooperatives† allowed small private businesses (cafés, repairs, services).
++They met real demand but charged high prices, which many people resented as profiteering.
+@@ -67,2 +71,2 @@
+
+-Compare across leaders Feature Lenin and Stalin Khrushchev Brezhnev Gorbachev Jobs Full employment from 1930, harsh discipline Full employment, discipline eased Full employment, guaranteed 1977 Wage rises, unpaid strikes Housing Cramped, communal Mass flat building Continued building Shortages Welfare Basic health, canteens Minimum wage, pensions 1956 Rising real wages, sanatoria Rationing 1988 KEY EVIDENCE FROM 4.1: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
+-4.1a Full employment 1930; passports 1932; absenteeism 1940 Oct 2018 Q2 · 3.2 control 4.1b Moscow 2.2m → 4.1m; 6% more than one room 4.2★ women and family 4.1c Doctors and hospital beds Success criteria 4.1d Minimum wage and pensions 1956; housing 178m → 394m m2 June 2021 Q3 · Khrushchev reform 4.1e Real wages +50%; alcohol +600% 1.3 stagnation 4.1f Rationing 1988; output −20% 2.3★ Gorbachev reform · collapse Section 4.1 summary 1917–53: Unemployment to full employment; discipline; poor housing; health gains.
++Compare across leaders Feature Lenin and Stalin Khrushchev Brezhnev Gorbachev Jobs Full employment from 1930, harsh discipline Full employment, discipline eased Full employment, guaranteed 1977 Wage rises; miners’ strikes 1989 Housing Cramped, communal Mass flat building Continued building Shortages Welfare Basic health, canteens Minimum wage, pensions 1956 Rising real wages, sanatoria Rationing 1988 KEY EVIDENCE FROM 4.1: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
++4.1a Full employment 1930; passports 1932; absenteeism 1940 Oct 2018 Q2 · 3.2 control 4.1b Moscow 2.2m → 4.1m; 6% more than one room 4.2★ women and family 4.1c Doctors and hospital beds Success criteria 4.1d Minimum wage and pensions 1956; housing 178m → 394m m2 (five-year totals) June 2021 Q3 · Khrushchev reform 4.1e Real wages +50%; alcohol +600% 1.3 stagnation 4.1f Rationing 1988; output −20% 2.3★ Gorbachev reform · collapse Section 4.1 summary 1917–53: Unemployment to full employment; discipline; poor housing; health gains.
+
+######### Russia 4.2 Women and the family.txt
+--- 
+
++++ 
+
+@@ -13,2 +13,2 @@
+
+-03 · After 1953 Abortion re-legalised; 1968 Family Code.
+-Black bar: key term Grey bar: cause → consequence Red bar: limits and counter-evidence Tan box: what the judgement depends on Gold: common confusion Dark red: ★ Section A source area Key dates 1917–18 Civil marriage; easy divorce; equal pay; Family Code 1918† 1919 Zhenotdel set up 1920 Abortion legalised† 1926 “Postcard” divorce 1929 20% of higher-education places reserved for women 1930 Zhenotdel closed† 1936 Great Retreat: abortion banned, divorce harder 1941–45 800,000 women in the forces 1944 Family law favours large families; medals for mothers† 1955 Abortion re-legalised 1957 Furtseva first woman in the Presidium 1968 Family Code restricts divorce The changing status of women under Lenin, 1917– 28 ★ 
++03 · After 1953 Abortion re-legalised; easier divorce; birth-rate worries.
++Black bar: key term Grey bar: cause → consequence Red bar: limits and counter-evidence Tan box: what the judgement depends on Gold: common confusion Dark red: ★ Section A source area Key dates 1917–18 Civil marriage; easy divorce; equal pay; Family Code 1918† 1919 Zhenotdel set up 1920 Abortion legalised† 1926 “Postcard” divorce 1929 20% of higher-education places reserved for women 1930 Zhenotdel closed† 1936 Great Retreat: abortion banned, divorce harder 1941–45 800,000 women in the forces 1944 Family law favours large families; medals for mothers† 1955 Abortion re-legalised 1957 Furtseva first woman in the Presidium 1965–68 Divorce simplified; 1968 family-law Fundamentals The changing status of women under Lenin, 1917– 28 ★ 
+@@ -22 +22 @@
+
+-Divorce became extremely easy (the 1926 “postcard divorce”); by 1926 half of Moscow marriages ended in divorce, and 70% of divorces were initiated by men, often leaving pregnant women or mothers without support.
++Divorce became extremely easy (the 1926 “postcard divorce”); in Moscow in 1926 about one divorce was registered for every two marriages (a ratio for that year, not a lifetime rate), and 70% of divorces were initiated by men, often leaving pregnant women or mothers without support.
+@@ -64 +64 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Abortion re-legalised 1955 [4.2e] Furtseva first woman in the Presidium 1957; women 49% of the workforce by 1960 [4.2e] 1968 Family Code restricts divorce; divorce rate 340 per 1,000 marriages (1979) [4.2f] In plain English: After Stalin the state relaxed some controls on family life but still wanted stable families and more children; women worked more but stayed out of power.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Abortion re-legalised 1955 [4.2e] Furtseva first woman in the Presidium 1957; women 49% of the workforce by 1960 [4.2e] Divorce simplified 1965–68 (1968 Union Fundamentals; Russian code 1969) while the state praised stable families; divorce 340 per 1,000 marriages (1979) [4.2f] In plain English: After Stalin the state relaxed some controls on family life but still wanted stable families and more children; women worked more but stayed out of power.
+@@ -69 +69 @@
+
+-Under Brezhnev the 1968 Family Code made divorce harder again and stressed the family as the basic unit of society; worries about the falling birth rate (especially among Russians) and family breakdown grew.
++Under Brezhnev divorce was made simpler (a 1965 decree, then the 1968 Fundamentals of family law, applied in Russia by the 1969 code), while official policy praised the stable family as the basic unit of society; worries about the falling birth rate (especially among Russians) and family breakdown grew.
+@@ -71,0 +72,4 @@
+
++Women and the family under Gorbachev, 1985–91 Gorbachev wrote (1987) that women should be freed from some heavy work to give more time to their “purely womanly mission” of home and children†, so official attitudes stressed motherhood.
++Women’s councils (zhensovety) were revived from 1986–87†, and in 1990 paid childcare leave was extended to 18 months, with unpaid leave to three years†.
++Glasnost exposed the double burden, poor contraception (abortion remained the main method, in the millions each year†) and low female representation; when contested elections came in 1989 the share of women deputies fell sharply, because the old quotas went†.
++Early job losses from economic reform fell heavily on women†.
+@@ -74 +78,2 @@
+
+-Both wanted stable families and working women; the difference is emphasis: Khrushchev relaxed (abortion, housing), Brezhnev tightened (1968 Code) and worried more openly about the birth rate.
++Both wanted stable families and working women; the difference is emphasis, not a simple relaxed/tightened contrast.
++Both eased the law (abortion 1955; simpler divorce 1965–68), while worry about the birth rate and family breakdown grew, more openly under Brezhnev.
+@@ -79,2 +84,2 @@
+
+-Give two figures on women or families after 195 .
+-3 ★ SECTION A SOURCE AREA: HOW TO USE THIS BOOKLET IN Q1(A) AND Q1(B) How often it comes up: women under Lenin or Stalin was the source topic in October 2016, October 2017, June 2018, January 2020, October 2020, January 2022 and January 2025.
++Give two figures on women or families after 1953.
++★ SECTION A SOURCE AREA: HOW TO USE THIS BOOKLET IN Q1(A) AND Q1(B) How often it comes up: women under Lenin or Stalin was the source topic in October 2016, October 2017, June 2018, January 2020, October 2020, January 2022 and January 2025.
+@@ -84,2 +89,2 @@
+
+-Compare across leaders Period Law and policy Reality Lenin Equality, easy divorce, abortion legal Abandonment, job losses under NEP, little rural change Stalin 1936 Great Retreat; work drive Double burden; low political power; war service Khrushchev Abortion re-legalised 1955; housing More independence, still double burden Brezhnev 1968 Family Code High divorce, falling birth rate KEY EVIDENCE FROM 4.2: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
+-4.2a Early laws; Zhenotdel 1919 June 2025 Q2 4.2b Divorce figures 1926 Lenin-era reality 4.2c 3m → 13m women workers; 40% engineering students Oct 2016 / Oct 2017 Q1 · C7 4.2d Great Retreat 1936 Jan 2021 Q3 4.2e War: 800,000 women; Furtseva 1957 Jan 2021 Q3 4.2f 1968 Family Code Jan 2024 Q3 Section 4.2 summary Lenin: Legal equality, divorce, abortion, Zhenotdel; reality lagged, especially in villages.
++Compare across leaders Period Law and policy Reality Lenin Equality, easy divorce, abortion legal Abandonment, job losses under NEP, little rural change Stalin 1936 Great Retreat; work drive Double burden; low political power; war service Khrushchev Abortion re-legalised 1955; housing More independence, still double burden Brezhnev Simpler divorce 1965–68; stablefamily rhetoric High divorce, falling birth rate KEY EVIDENCE FROM 4.2: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
++4.2a Early laws; Zhenotdel 1919 June 2025 Q2 4.2b Divorce figures 1926 Lenin-era reality 4.2c 3m → 13m women workers; 40% engineering students Oct 2016 / Oct 2017 Q1 · C7 4.2d Great Retreat 1936 Jan 2021 Q3 4.2e War: 800,000 women; Furtseva 1957 Jan 2021 Q3 4.2f Family law 1965–68 Jan 2024 Q3 Section 4.2 summary Lenin: Legal equality, divorce, abortion, Zhenotdel; reality lagged, especially in villages.
+@@ -88 +93 @@
+
+-After 1953: Abortion re-legalised 1955; 1968 Code; 49% of workforce; still little power.
++After 1953: Abortion re-legalised 1955; simpler divorce 1965–68; 49% of workforce; still little power.
+@@ -117 +122 @@
+
+-50% of Moscow marriages ended in divorce; 70% started by men.
++Moscow: about one divorce per two marriages registered (1926); 70% started by men.
+@@ -125 +130 @@
+
+-Abortion re-legalised 1955; 1968 Family Code restricted divorce.
++Abortion re-legalised 1955; divorce simplified 1965–68.
+
+######### Russia 4.3 Education and young people.txt
+--- 
+
++++ 
+
+@@ -14 +14 @@
+
+-Black bar: key term Grey bar: cause → consequence Red bar: limits and counter-evidence Tan box: what the judgement depends on Gold: common confusion Dark red: ★ Section A source area Key dates 1917 Narkompros (Commissariat of Education) 1918 Church schools taken over 1919 Campaign to “liquidate illiteracy” 1920s Progressive methods; rabfaki 1929 70% quota for working-class students 1930s Great Retreat in schools: exams, uniforms, discipline 1939 Census: literacy 94% urban, 86% rural 1958 Khrushchev’s reform: 8 years compulsory, work training 1959 Literacy 99% urban, 98% rural 1964 Khrushchev’s reforms dropped 1980s About 5m higher-education students; a third of citizens in education Changing approaches to education in the 1920s and 1930s ★ 
++Black bar: key term Grey bar: cause → consequence Red bar: limits and counter-evidence Tan box: what the judgement depends on Gold: common confusion Dark red: ★ Section A source area Key dates 1917 Narkompros (Commissariat of Education) 1918 Church schools taken over 1919 Campaign to “liquidate illiteracy” 1920s Progressive methods; rabfaki 1929 70% quota for working-class students 1930s Great Retreat in schools: exams, uniforms, discipline 1939 Census: literacy 94% urban, 84% rural (ages 9–49) 1958 Khrushchev’s reform: 8 years compulsory, work training 1959 Literacy 99% urban, 98% rural 1964–66 Work-training part of the 1958 reform cut back 1980s About 5m higher-education students; a third of citizens in education Changing approaches to education in the 1920s and 1930s ★ 
+@@ -17 +17 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) 1920s: progressive, experimental, polytechnical ideas; rabfaki for adults [4.3b] Shortages of teachers and money, especially in villages [4.3b] 1929 quota: 70% of higher-education places for working-class students; 70% dropout [4.3c] 1930s Great Retreat: traditional subjects, exams, discipline, uniforms; enrolment 14m (1929) → over 20m (1931) [4.3d] In plain English: In the 1920s schools experimented with freedom and practical learning; in the 1930s Stalin brought back strict, traditional schooling to produce disciplined, skilled workers.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) 1920s: progressive, experimental, polytechnical ideas; rabfaki for adults [4.3b] Shortages of teachers and money, especially in villages [4.3b] 1929 quota: 70% of higher-education places for working-class students; 70% dropout [4.3c] 1930s Great Retreat: traditional subjects, exams, discipline, uniforms; enrolment 14m (1929) → over 20m (1931) [4.3c, 4.3d] In plain English: In the 1920s schools experimented with freedom and practical learning; in the 1930s Stalin brought back strict, traditional schooling to produce disciplined, skilled workers.
+@@ -33 +33 @@
+
+-COMMON CONFUSION The 88% figure for rural children failing to complete primary school describes pre- 1917 Russia, not the 1920s.
++COMMON CONFUSION The 88% figure for rural children failing to complete primary school describes pre1917 Russia, not the 1920s.
+@@ -42 +42 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) About 65% illiterate before 1917; 14m of the 17m illiterate were women; 88% of rural children did not finish primary [4.3a] Campaign to “liquidate illiteracy” from 1919; 5m completed courses 1920–26 [4.3a] 1939 census: 94% urban, 86% rural; 1959: 99% and 98% [4.3e] In plain English: Through mass campaigns and schooling, the regime turned a mostly illiterate population into a mostly literate one in two decades.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) About 65% illiterate before 1917, women far more than men; 88% of rural children did not finish primary [4.3a] Campaign to “liquidate illiteracy” from 1919; 5m completed courses 1920–26 [4.3a] 1939 census: 94% urban, 84% rural (ages 9–49, official series); 1959: 99% and 98% [4.3e] In plain English: Through mass campaigns and schooling, the regime turned a mostly illiterate population into a mostly literate one in two decades.
+@@ -47 +47 @@
+
+-SUCCESS The 1939 census recorded literacy of 94% in towns and 86% in the countryside; by 1959 it was 99% and 98%.
++SUCCESS The 1939 census recorded literacy (ages 9–49, official series) of 94% in towns and 84% in the countryside (the textbook rounds rural to 86%); by 1959 it was 99% and 98%.
+@@ -63 +63 @@
+
+-MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Marxism-Leninism compulsory; Lysenko’s pseudo-science distorted biology [4.3h] Khrushchev’s 1958 reform: 8 years compulsory, polytechnical and work training; dropped 1964 [4.3f] About 5m higher-education students by 1980; a third of citizens in some education by the early 1980s; 0.5m part-time students (1964) [4.3h, 4.3f] Komsomol 2.3m (1929) → 10.2m (1940) → over 40m (1982) [4.3g] In plain English: After 1945 schools and universities taught the Party line and trained the specialists the economy needed; higher education grew hugely, but always under ideological control.
++MUST KNOW: LEARN THESE COLD (EVIDENCE BANK REFS) Marxism-Leninism compulsory; Lysenko’s pseudo-science distorted biology [4.3h] Khrushchev’s 1958 reform: 8 years compulsory, polytechnical and work training; work training cut back 1964–66, 8-year school kept [4.3f] About 5m higher-education students by 1980; a third of citizens in some education by the early 1980s; 0.5m part-time students (1964) [4.3h, 4.3f] Komsomol 2.3m (1929) → 10.2m (1940) → over 40m (1982) [4.3g] In plain English: After 1945 schools and universities taught the Party line and trained the specialists the economy needed; higher education grew hugely, but always under ideological control.
+@@ -68 +68 @@
+
+-Parents and educators disliked it, and it was dropped in 1964.
++Parents and educators disliked the work training, which was cut back from 1964; the eight-year compulsory school survived.
+@@ -69,0 +70,3 @@
+
++Later school reform: the 1984 reform moved the school starting age to six (11 years of schooling) and added more vocational training†.
++Under glasnost, history teaching collapsed into doubt: in 1988 the final-year history exams were cancelled because the textbooks were discredited†.
++A single State Committee for Public Education took over schools and higher education in 1988†, compulsory Marxism-Leninism courses were cut back in 1990†, and Komsomol membership fell fast after 1987†.
+@@ -87 +90 @@
+
+-Give the main features of Khrushchev’s 1958 reform and why it was dropped.
++Give the main features of Khrushchev’s 1958 reform and which part was reversed.
+@@ -94,2 +97,2 @@
+
+-Compare across leaders Period Approach Key figures 1920s Experiment, polytechnical, rabfaki 5m completed literacy courses 1920–26 1930s Discipline, exams, uniforms 14m → 20m pupils; 1939 literacy 94/86% 1958–64 Work-linked schooling 8 years compulsory 1964–91 Expansion under ideology About 5m students by 1980 KEY EVIDENCE FROM 4.3: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
+-4.3a Pre-1917 illiteracy 65%; 14m of 17m womenOct 2017 Q2 4.3b 1920s experiment; shortages June 2024 Q1(b) · Jan 2020 Q1(a) 4.3c 1929 quota: 70% places, 70% dropout June 2017 Q4 4.3d 1930s Great Retreat in schools June 2023 Q2 4.3e Literacy 1939 and 1959 Strongest success evidence 4.3f Khrushchev 1958 reform Oct 2018 Q4 · Oct 2019 Q3 4.3g Komsomol growth 3.1 propaganda 4.3h Ideology; about 5m students by 1980June 2017 Q4 · Oct 2018 Q4 Section 4.3 summary 1920s: Narkompros; progressive, polytechnical; rabfaki; patchy in villages.
++Compare across leaders Period Approach Key figures 1920s Experiment, polytechnical, rabfaki 5m completed literacy courses 1920–26 1930s Discipline, exams, uniforms 14m → 20m pupils; 1939 literacy 94/84% (ages 9– 49) 1958– 64 Work-linked schooling 8 years compulsory 1964– 91 Expansion under ideology About 5m students by 1980 KEY EVIDENCE FROM 4.3: REUSE THESE ACROSS TOPICS (ALL IN THE EVIDENCE BANK) Ref Evidence Also proves...
++4.3a Pre-1917 illiteracy about 65%, higher for women Oct 2017 Q2 4.3b 1920s experiment; shortages June 2024 Q1(b) · Jan 2020 Q1(a) 4.3c 1929 quota: 70% places, 70% dropout Jan 2017 Q4 (education 1918–41) 4.3d 1930s Great Retreat in schools June 2023 Q2 4.3e Literacy 1939 and 1959 Strongest success evidence 4.3f Khrushchev 1958 reform Oct 2018 Q4 · Oct 2019 Q3 4.3g Komsomol growth 3.1 propaganda 4.3h Ideology; about 5m students by 1980 June 2017 Q4 · Oct 2018 Q4 Section 4.3 summary 1920s: Narkompros; progressive, polytechnical; rabfaki; patchy in villages.
+@@ -97,2 +100,2 @@
+
+-Literacy: About 65% illiterate before 1917; 94%/86% literate in 1939; 99%/98% in 1959.
+-After 1945: Marxism-Leninism; Lysenko; Komsomol; 1958 reform (dropped 1964).
++Literacy: About 65% illiterate before 1917; 94%/84% literate in 1939 (ages 9–49); 99%/98% in 1959.
++After 1945: Marxism-Leninism; Lysenko; Komsomol; 1958 reform (work training cut back 1964–66).
+@@ -118 +121 @@
+
+-Paper Question focus October 2018 Q4 Marxist ideology the most significant factor 1945–91?
++October 2018 Q4 Marxist ideology the most significant factor 1945–91?
+@@ -132 +135 @@
+
+-94% urban, 86% rural.
++94% urban, 84% rural (ages 9–49).
+
+######### Russia answer guide.txt
+--- 
+
++++ 
+
+@@ -6 +6 @@
+
+-Top answers do all three in every paragraph.
++A useful scaffold (not an official rule): bring all three into the answer as a whole.
+@@ -13 +13 @@
+
+-Only criticise an omission if the author knew about it or chose to leave it out.
++Criticise an omission only when it matters to the enquiry and the author could have known or included it (whether they left it out by choice or through ignorance); never criticise a source for not mentioning events that had not yet happened.
+@@ -22 +22 @@
+
+-ANSWER GUIDE / PLAN · WRITE · JUDGE 1 Judgement plans for 20 real essay questions Paper Question Criteria A defensible judgement Jan 2025 Q2 War Communism a failure but the NEP a success, 1917–28?
++Judgement plans for 20 real essay questions Paper Question Criteria A defensible judgement Jan 2025 Q2 War Communism a failure but the NEP a success, 1917–28?
+@@ -29 +29 @@
+
+-Kulaks vs state control vs famine vs long- term damage Kulaks’ destruction was the most immediate; state control of grain was the intended main result; the famine was the largest human consequence.
++Kulaks vs state control vs famine vs longterm damage Kulaks’ destruction was the most immediate; state control of grain was the intended main result; the famine was the largest human consequence.
+@@ -32 +32 @@
+
+-Growth, durability, aims Industry grew (7.1% a year) but Sovnarkhozy disrupted planning; agriculture rose 51% (1953–58) then failed in 1963.
++Growth, durability, aims The economy grew fast in the 1950s and consumer output rose, but Sovnarkhozy disrupted planning; agriculture rose 51% (1953–58) then failed in 1963.
+@@ -39 +39 @@
+
+-Jan 2019 Q2 How far did the nature of government change 1917–53?
++Paper Question Criteria A defensible judgement Jan 2019 Q2 How far did the nature of government change 1917–53?
+@@ -43,3 +43,3 @@
+
+-Reach, durability, impact on officials Headline yes; ending mass terror lasted longest; Party reforms affected officials most and caused his fall.
+-Significant, but the end of terror is the deeper change.
+-ANSWER GUIDE / PLAN · WRITE · JUDGE 2 Paper Question Criteria A defensible judgement June 2023 Q4 Brezhnev’s stabilisation the main reason for political stagnation 1964– 82?
++Reach, durability, impact on officials De-Stalinisation (Secret Speech, end of mass terror, socialist legality) was the deepest and most lasting change; Party and administrative reforms reached more officials and caused his fall.
++Most significant by durability.
++June 2023 Q4 Brezhnev’s stabilisation the main reason for political stagnation 1964– 82?
+@@ -49,2 +49,2 @@
+
+-Phases: 1982– 87 vs 1988–91 Firm until about 1987; collapsed after democratisation (1989), Article 6 repeal (1990) and Yeltsin’s mandate (June 1991).
+-Accurate only for 1988– 91.
++Control of Party, institutions, events Early limits (Andropov’s reforms resisted; Chernenko frail); Gorbachev gained presidential powers (1990) yet lost control of events after democratisation, Article 6 repeal and Yeltsin’s mandate.
++Weakness grew; most accurate for 1989–91.
+@@ -66 +66 @@
+
+-June 2016 Q3 Status of women improved 1917–53?
++Paper Question Criteria A defensible judgement June 2016 Q3 Status of women improved 1917–53?
+@@ -72 +72 @@
+
+-ANSWER GUIDE / PLAN · WRITE · JUDGE 3 Paper Question Criteria A defensible judgement June 2023 Q2 Education in the 1930s completely different from the 1920s?
++June 2023 Q2 Education in the 1930s completely different from the 1920s?
+@@ -76 +76 @@
+
+-Goal, scale, gaps About 65% illiterate before 1917 → 94%/86% literate in 1939; gaps for older people, women in Central Asia.
++Goal, scale, gaps About 65% illiterate before 1917 → 94%/84% literate in 1939 (ages 9–49); gaps for older people, women in Central Asia.
+@@ -83 +82,0 @@
+
+-ANSWER GUIDE / PLAN · WRITE · JUDGE 4
+
+######### Russia Evidence Bank.txt
+--- 
+
++++ 
+
+@@ -22 +22 @@
+
+-Mar 1921★ C1 ☐☐☐ Ban on factions (“On Party Unity”, 10th Party Congress).
++Mar 1921 ★ C1 ☐☐☐ Ban on factions (“On Party Unity”, 10th Party Congress).
+@@ -26 +26 @@
+
+-→ 1.1★ centralisation · 1.2 Stalin’s rise · 3.2 control 1920s– 1991★ C2 ☐☐☐ Nomenklatura Party lists of key jobs and approved loyalists, controlled by the General Secretary.
++→ 1.1★ centralisation · 1.2 Stalin’s rise · 3.2 control 1920s– 1991 ★ C2 ☐☐☐ Nomenklatura Party lists of key jobs and approved loyalists, controlled by the General Secretary.
+@@ -30 +30 @@
+
+-The Lenin Enrolment (1923– 25) brought in over 500,000 workers and doubled the Party.
++The Lenin Enrolment after Lenin’s death (about 250,000 by June 1924) was part of wider recruitment in 1923–25 (textbook: over 500,000) that roughly doubled the Party.
+@@ -33 +33 @@
+
+-→ 1.2 Stalin’s rise · 1.1 · Lenin/Stalin comparison 1917– 1954 C4 ☐☐☐ Secret police chain Cheka (Dec 1917, Dzerzhinsky) → GPU (1922) → OGPU (1923) → NKVD (1934) → KGB (1954†).
++→ 1.2 Stalin’s rise · 1.1 · Lenin/Stalin comparison Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 2 1917– 1954 C4 ☐☐☐ Secret police chain Cheka (Dec 1917, Dzerzhinsky) → GPU (1922) → OGPU (1923) → NKVD (1934) → KGB (1954†).
+@@ -36,2 +36,2 @@
+
+-→ 3.2 · all “how far did control change” essays Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 2 1936–38 C5 ☐☐☐ Great Terror Show trials: 1936 Zinoviev and Kamenev; 1937 Radek and Pyatakov; 1938 Bukharin and Rykov.
+-Army: 3 of 5 marshals, 14 of 16 army commanders, 35,000 officers purged.
++→ 3.2 · all “how far did control change” essays 1936–38 C5 ☐☐☐ Great Terror Show trials: 1936 Zinoviev and Kamenev; 1937 Radek and Pyatakov; 1938 Bukharin and Rykov.
++Army: 3 of 5 marshals, 14 of 16 army commanders, about 35,000 officers dismissed (estimate; many arrested or shot, some reinstated).
+@@ -41 +41 @@
+
+-→ 1.2 · 3.2 · Stalin vs Lenin / Khrushchev Feb 1956★ C6 ☐☐☐ Secret Speech (20th Party Congress).
++→ 1.2 · 3.2 · Stalin vs Lenin / Khrushchev Feb 1956 ★ C6 ☐☐☐ Secret Speech (20th Party Congress).
+@@ -45,2 +45,2 @@
+
+-→ 1.3 · 3.2★ liberalisation · 3.3 thaw · 3.1 1928–41★ C7 ☐☐☐ Five-Year Plans (heavy industry).
+-Magnitogorsk: 25 people (1929) → 250,000 (1932).
++→ 1.3 · 3.2★ liberalisation · 3.3 thaw · 3.1 1928–41 ★ C7 ☐☐☐ Five-Year Plans (heavy industry).
++Magnitogorsk: a new steel city built from 1929.
+@@ -49 +49 @@
+
+-→ 2.2 · 4.1 jobs · 4.2★ women in work · 4.3★ technical education 1929–37★ C8 ☐☐☐ Collectivisation 62% of households collectivised by 1932, 93% by 1937.
++→ 2.2 · 4.1 jobs · 4.2★ women in work · 4.3★ technical education Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 3 1929–37 ★ C8 ☐☐☐ Collectivisation 62% of households collectivised by 1932, 93% by 1937.
+@@ -55 +55 @@
+
+-→ 2.2★ collectivisation/kulaks · 1.2 opposition · 3.2 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 3 1918–28 C9 ☐☐☐ War Communism → NEP War Communism (1918–21): nationalisation and grain requisitioning; heavy industry fell to 20% of its 1913 level.
++→ 2.2★ collectivisation/kulaks · 1.2 opposition · 3.2 1918–28 C9 ☐☐☐ War Communism → NEP War Communism (1918–21): nationalisation and grain requisitioning; heavy industry fell to 20% of its 1913 level.
+@@ -59 +59 @@
+
+-→ 2.1 · 1.1 (10th Congress) · 1.2 Left vs Right 1941–45★ C10 ☐☐☐ Great Patriotic War 25m made homeless; about 1,700 towns destroyed.
++→ 2.1 · 1.1 (10th Congress) · 1.2 Left vs Right 1941–45 ★ C10 ☐☐☐ Great Patriotic War 25m made homeless; about 1,700 towns destroyed.
+@@ -65 +65 @@
+
+-→ 2.2 · 4.2★ women · 3.1 religion · 1.2 1964–82★ C11 ☐☐☐ Brezhnev’s “trust in cadres” Central Committee members kept in post: 56% (1952) → 79% (1976).
++→ 2.2 · 4.2★ women · 3.1 religion · 1.2 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 4 1964–82 ★ C11 ☐☐☐ Brezhnev’s “trust in cadres” Central Committee members kept in post: 56% (1952) → 79% (1976).
+@@ -71 +71 @@
+
+-→ 1.3 · 2.3★ Brezhnev economy · 4.1 · collapse 1977 / Mar 1990★ C12 ☐☐☐ Article 6 Of the 1977 Constitution: the Party was “the leading and guiding force” of society.
++→ 1.3 · 2.3★ Brezhnev economy · 4.1 · collapse 1977 / Mar 1990 ★ C12 ☐☐☐ Article 6 Of the 1977 Constitution: the Party was “the leading and guiding force” of society.
+@@ -73,2 +73,2 @@
+
+-Why it matters: Its repeal ended the one-party monopoly; by the end of 1990 the Party was close to powerless.
+-→ 1.3 · Yeltsin★ · 3.3 breakdown of controls★ Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 4 Apr 1986 →★ C13 ☐☐☐ Glasnost (openness).
++Why it matters: Its repeal ended the legal one-party monopoly, though the Party apparatus and KGB kept real power until August 1991.
++→ 1.3 · Yeltsin★ · 3.3 breakdown of controls★ Apr 1986 → ★ C13 ☐☐☐ Glasnost (openness).
+@@ -76 +76 @@
+
+-By 1989 society was far more politicised, and the truth about Katyn was admitted.
++By 1989 society was far more politicised; in April 1990 the USSR admitted responsibility for Katyn.
+@@ -78 +78 @@
+
+-→ 3.3★ breakdown of controls · 1.3 · 3.1 1987–91★ C14 ☐☐☐ Perestroika (economy) Joint ventures (Jan 1987), Law on State Enterprises (Jun 1987), co-operatives legalised (1988).
++→ 3.3★ breakdown of controls · 1.3 · 3.1 1987–91 ★ C14 ☐☐☐ Perestroika (economy) Joint ventures (Jan 1987), Law on State Enterprises (Jun 1987), co-operatives legalised (1988).
+@@ -82 +82 @@
+
+-→ 2.3★ Gorbachev economic reform · 4.1 · collapse Jun 1988 – Mar 1989★ C15 ☐☐☐ Democratisation The 19th Party Conference (Jun 1988) extended multi- candidate elections; Congress of People’s Deputies elected (Mar 1989).
++→ 2.3★ Gorbachev economic reform · 4.1 · collapse Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 5 Jun 1988 – Mar 1989 ★ C15 ☐☐☐ Democratisation The 19th Party Conference (Jun 1988) extended multicandidate elections; Congress of People’s Deputies elected (Mar 1989).
+@@ -84 +84 @@
+
+-→ 1.3 · Yeltsin★ · 3.3★ 1987 – 12 Jun 1991★ C16 ☐☐☐ Yeltsin’s rise Attacked Gorbachev’s slow reforms (Oct 1987) and was sacked as Moscow Party boss (Nov 1987).
++→ 1.3 · Yeltsin★ · 3.3★ 1987 – 12 Jun 1991 ★ C16 ☐☐☐ Yeltsin’s rise Attacked Gorbachev’s slow reforms (Oct 1987) and was sacked as Moscow Party boss (Nov 1987).
+@@ -89 +89 @@
+
+-→ 1.3★ Yeltsin’s election · collapse Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 5 19–21 Aug 1991★ C17 ☐☐☐ August coup State Emergency Committee (Yanaev; Kryuchkov of the KGB; Yazov of Defence).
++→ 1.3★ Yeltsin’s election · collapse 19–21 Aug 1991 ★ C17 ☐☐☐ August coup State Emergency Committee (Yanaev; Kryuchkov of the KGB; Yazov of Defence).
+@@ -91 +91 @@
+
+-It lasted four days.
++It ran 19–21 August (Gorbachev detained from the 18th).
+@@ -94 +94 @@
+
+-→ 1.3★ coup · collapse · 3.2 KGB Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 6 SECTION 1.1 · CORE: C1–C4, C9 Establishing Communist Party control, 1917–24 Jan 1918★ 1.1a ☐☐☐ Constituent Assembly dissolved After one meeting.
++→ 1.3★ coup · collapse · 3.2 KGB Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 6 SECTION 1.1 · CORE: C1–C4, C9 Establishing Communist Party control, 1917–24 Jan 1918 ★ 1.1a ☐☐☐ Constituent Assembly dissolved After one meeting.
+@@ -97 +97 @@
+
+-→ 1.1★ · June 2017 Q1(a) Mar 1918★ 1.1b ☐☐☐ Left SRs leave The government over Brest-Litovsk.
++→ 1.1★ · June 2017 Q1(a) Mar 1918 ★ 1.1b ☐☐☐ Left SRs leave The government over Brest-Litovsk.
+@@ -100 +100 @@
+
+-→ 1.1★ 1919★ 1.1c ☐☐☐ Politburo over Sovnarkom The Politburo (7–9 leaders) met daily, and the secret police was made answerable to it; leaders sent deputies to Sovnarkom.
++→ 1.1★ 1919 ★ 1.1c ☐☐☐ Politburo over Sovnarkom The Politburo (7–9 leaders) met daily, and the secret police was made answerable to it; leaders sent deputies to Sovnarkom.
+@@ -102 +102 @@
+
+-→ 1.1★ nature of government · June 2025 Q1(b) 1920–21★ 1.1d ☐☐☐ Kronstadt mutiny (“Soviets without Bolsheviks”) and the Tambov rising (over 50,000 troops sent).
++→ 1.1★ nature of government · June 2025 Q1(b) 1920–21 ★ 1.1d ☐☐☐ Kronstadt mutiny (“Soviets without Bolsheviks”) and the Tambov rising (over 50,000 troops sent).
+@@ -104 +104 @@
+
+-→ 1.1★ · 2.1 NEP Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 7 1917–24★ 1.1e ☐☐☐ Party growth About 300,000 (1917) → over 730,000 (1921) → about 1m (1924).
++→ 1.1★ · 2.1 NEP Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 7 1917–24 ★ 1.1e ☐☐☐ Party growth About 300,000 (1917) → over 730,000 (1921) → about 1m (1924).
+@@ -110 +110 @@
+
+-→ 1.1 · 3.2 · Lenin vs Stalin Dec 1922 / 1924★ 1.1g ☐☐☐ USSR formed; 1924 Constitution Federal in name, but Russia had 90% of the land, 72% of the population and about three-quarters of Party members.
++→ 1.1 · 3.2 · Lenin vs Stalin Dec 1922 / 1924 ★ 1.1g ☐☐☐ USSR formed; 1924 Constitution Federal in name, but Russia had 90% of the land, 72% of the population and about three-quarters of Party members.
+@@ -112 +112 @@
+
+-→ 1.1★ centralisation 1922–24★ 1.1h ☐☐☐ Limits on Lenin He preferred collective leadership and threatened to resign to win votes.
++→ 1.1★ centralisation 1922–24 ★ 1.1h ☐☐☐ Limits on Lenin He preferred collective leadership and threatened to resign to win votes.
+@@ -114 +114 @@
+
+-Service (1997): centralisation was “pulled from below”.
++Service (1997) argues that centralisation was partly pulled from below (paraphrase).
+@@ -125 +125 @@
+
+-→ 1.2 · Jan 2019 Q2 (change 1917–53) Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 9 1936 1.2e ☐☐☐ “Stalin Constitution” “the only thoroughly democratic constitution in the world”, with a universal vote and civil rights, but only Party candidates.
++→ 1.2 · Jan 2019 Q2 (change 1917–53) Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 9 1936 1.2e ☐☐☐ “Stalin Constitution” “the only thoroughly democratic constitution in the world”, with a universal vote and civil rights, but one approved candidate (Communist or non-Party) per seat.
+@@ -129,2 +129,2 @@
+
+-→ 1.2 · 3.1 cult Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 10 SECTION 1.3 · CORE: C6, C11, C12, C15, C16, C17 Reform, stability, stagnation and collapse, 1953–91 Mar–Jun 1953★ 1.3a ☐☐☐ Amnesty (27 Mar) frees 1m prisoners.
+-Beria arrested (June) and shot.
++→ 1.2 · 3.1 cult Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 10 SECTION 1.3 · CORE: C6, C11, C12, C15, C16, C17 Reform, stability, stagnation and collapse, 1953–91 Mar–Dec 1953 ★ 1.3a ☐☐☐ Amnesty (27 Mar) frees about 1m, mainly non-political prisoners.
++Beria arrested (June), shot (December).
+@@ -139 +139 @@
+
+-His comment: “Stalin would have had them shot.” Why it matters: A peaceful removal is itself evidence that de- Stalinisation worked.
++His comment: “Stalin would have had them shot.” Why it matters: A peaceful removal is itself evidence that deStalinisation worked.
+@@ -144 +144 @@
+
+-The Party was powerless by the end of 1990.
++By 1990 the Party was split and losing authority, though its apparatus survived until August 1991.
+@@ -146 +146 @@
+
+-→ 1.3 · collapse Mar–Dec 1991★ 1.3g ☐☐☐ Referendum (Mar 1991): most republics vote to keep the union; Union Treaty planned.
++→ 1.3 · collapse Mar–Dec 1991 ★ 1.3g ☐☐☐ Referendum (Mar 1991): most republics vote to keep the union; Union Treaty planned.
+@@ -157 +157 @@
+
+-→ 2.1 · 1.2 1927–28 2.1d ☐☐☐ Grain crisis Stalin approves emergency requisitioning (the “Urals- Siberian method”).
++→ 2.1 · 1.2 1927–28 2.1d ☐☐☐ Grain crisis Stalin approves emergency requisitioning (the “UralsSiberian method”).
+@@ -159 +159 @@
+
+-→ 2.1 · 2.2 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 13 SECTION 2.2 · CORE: C7, C8, C10 Industry and agriculture in the Stalin era Dec 1929 – 1930s★ 2.2a ☐☐☐ Kulaks “liquidated as a class”; dekulakisation squads (“25,000- ers”) force collectivisation.
++→ 2.1 · 2.2 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 13 SECTION 2.2 · CORE: C7, C8, C10 Industry and agriculture in the Stalin era Dec 1929 – 1930s ★ 2.2a ☐☐☐ Kulaks “liquidated as a class”; dekulakisation squads (“25,000- ers”) force collectivisation.
+@@ -161 +161 @@
+
+-→ 2.2★ kulaks 1932–33★ 2.2b ☐☐☐ Famine Hits Ukraine, Kazakhstan and the Caucasus hardest; the Kazakh population falls by 40%.
++→ 2.2★ kulaks 1932–33 ★ 2.2b ☐☐☐ Famine Hits Ukraine, Kazakhstan and the Caucasus hardest; the Kazakh population falls by 40%.
+@@ -169 +169 @@
+
+-→ 2.2 · Jan 2024 Q2 1935 2.2e ☐☐☐ Stakhanov † mines about 15 times the normal amount of coal and becomes the model worker.
++→ 2.2 · Jan 2024 Q2 1935 2.2e ☐☐☐ Stakhanov † mines about 15 times the norm (102 tonnes in one shift), with organised help, and becomes the model worker.
+@@ -181 +181 @@
+
+-Growth 7.1% a year in the 1950s against 2.9% in the USA.
++The whole economy grew about 7.1% a year in the 1950s (textbook) against 2.9% in the USA.
+@@ -183 +183 @@
+
+-→ 2.3 · Jan 2020 Q2 1965★ 2.3d ☐☐☐ Kosygin reforms Targets based on sales and profit (Liberman’s ideas).
++→ 2.3 · Jan 2020 Q2 1965 ★ 2.3d ☐☐☐ Kosygin reforms Targets based on sales and profit (Liberman’s ideas).
+@@ -189 +189 @@
+
+-→ 2.3 · 4.1 Late 1970s– 1984★ 2.3f ☐☐☐ Structural weakness Agriculture took over 25% of workers and 26% of investment for a sixth of US output; defence took over 15% of GNP; oil and gas were 54% of exports (1984).
++→ 2.3 · 4.1 Late 1970s– 1984 ★ 2.3f ☐☐☐ Structural weakness Agriculture took over 25% of workers and 26% of investment, with very low output per worker and routine grain imports; defence took over 15% of GNP; oil and gas were 54% of exports (1984).
+@@ -191 +191 @@
+
+-→ 2.3★ · Jan 2019 Q4 1985–86★ 2.3g ☐☐☐ Uskorenie (acceleration) under the 12th Five-Year Plan; an anti- alcohol campaign (“We can’t build Communism on vodka”).
++→ 2.3★ · Jan 2019 Q4 1985–86 ★ 2.3g ☐☐☐ Uskorenie (acceleration) under the 12th Five-Year Plan; an antialcohol campaign (“We can’t build Communism on vodka”).
+@@ -195 +195 @@
+
+-→ 3.1 · 1.1 1921–22, 1929 3.1b ☐☐☐ Attack on religion Priests lost the vote and rations and were victims of the Red Terror; the League of the Militant Godless was founded in 1929.
++→ 3.1 · 1.1 1921–29 3.1b ☐☐☐ Attack on religion Priests lost the vote and rations and were victims of the Red Terror; the League of the Godless (1925) became the League of the Militant Godless in 1929.
+@@ -199 +199 @@
+
+-→ 3.1 · 1.2 · 1.3 1943 / post-1945 3.1d ☐☐☐ Wartime concessions to the Church (Patriarch restored 1943†), withdrawn after the war.
++→ 3.1 · 1.2 · 1.3 1943 / post-1945 3.1d ☐☐☐ Wartime concessions to the Church (Patriarch restored 1943†); renewed pressure after the war, though the Patriarchate survived.
+@@ -205 +205 @@
+
+-→ 3.1 1958–80★ 3.1g ☐☐☐ Television Mass production from 1958; 85% of families had a TV by 1980.
++→ 3.1 1958–80 ★ 3.1g ☐☐☐ Television Mass production from 1958; 85% of families had a TV by 1980.
+@@ -212 +212 @@
+
+-→ 3.2 · 1.2 1953–64★ 3.2c ☐☐☐ Limits of liberalisation Only 4% of political prisoners who appealed were freed by 1955; critics faced internal exile and psychiatric hospitals.
++→ 3.2 · 1.2 1953–64 ★ 3.2c ☐☐☐ Limits of liberalisation Only 4% of political prisoners who appealed were freed by 1955; critics faced internal exile and psychiatric hospitals.
+@@ -219 +219 @@
+
+-→ 3.2 · Jan 2020 Q3 · Jan 2024 Q4 1982–91★ 3.2f ☐☐☐ Monitoring continues Andropov’s drive on absenteeism (1982–83).
++→ 3.2 · Jan 2020 Q3 · Jan 2024 Q4 1982–91 ★ 3.2f ☐☐☐ Monitoring continues Andropov’s drive on absenteeism (1982–83).
+@@ -233 +233 @@
+
+-→ 3.3 · Oct 2019 Q4 · Jan 2023 Q4 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 22 1986–91★ 3.3f ☐☐☐ Breakdown of controls Banned works published (Doctor Zhivago, 1988†); Katyn admitted; environmental and nationalist campaigns reported openly.
++→ 3.3 · Oct 2019 Q4 · Jan 2023 Q4 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 22 1986–91 ★ 3.3f ☐☐☐ Breakdown of controls Banned works published (Doctor Zhivago, 1988†); Katyn admitted; environmental and nationalist campaigns reported openly.
+@@ -235 +235 @@
+
+-→ 3.3★ · Jan 2025 Q1(a) · June 2017 Q1(b) Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 23 SECTION 4.1 · CORE: C7, C11 Social security 1926–39 4.1a ☐☐☐ From unemployment to labour shortage Over 1m unemployed (1926); full employment declared (1930); hired workers 11.6m (1928) → 27m (1937); internal passports (1932); absenteeism made a crime (1940 [TB fix]: the textbook says 1939).
++→ 3.3★ · Jan 2025 Q1(a) · June 2017 Q1(b) Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 23 SECTION 4.1 · CORE: C7, C11 Social security 1926–40 4.1a ☐☐☐ From unemployment to labour shortage Over 1m unemployed (1926); full employment declared (1930); hired workers 11.6m (1928) → 27m (1937); internal passports (1932); absenteeism made a crime (1940 [TB fix]: the textbook says 1939).
+@@ -241 +241 @@
+
+-→ 4.1 1956–61 4.1d ☐☐☐ Khrushchev Minimum wage and pensions (1956); housing space built 178m m2 (1951) → 394m m2 (1961); 1961 Party Programme promised communism by 1980.
++→ 4.1 1956–61 4.1d ☐☐☐ Khrushchev Minimum wage and pensions (1956); housing built more than doubled, from 178m m2 (1951–55) to 394m m2 (1961–65), official five-year totals; 1961 Party Programme promised communism by 1980.
+@@ -248 +248 @@
+
+-→ 4.1 · collapse Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 25 SECTION 4.2 · CORE: C7, C10 Women and the family 1917–20★ 4.2a ☐☐☐ Radical early laws Easy divorce; abortion legalised (1920†); Zhenotdel, the women’s department, set up in 1919 [TB fix: the textbook says 1917], led first by Inessa Armand, then Kollontai (1920–22)†.
++→ 4.1 · collapse Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 25 SECTION 4.2 · CORE: C7, C10 Women and the family 1917–20 ★ 4.2a ☐☐☐ Radical early laws Easy divorce; abortion legalised (1920†); Zhenotdel, the women’s department, set up in 1919 [TB fix: the textbook says 1917], led first by Inessa Armand, then Kollontai (1920–22)†.
+@@ -250 +250 @@
+
+-→ 4.2★ · June 2025 Q2 1926★ 4.2b ☐☐☐ “Postcard” divorce By 1926, 50% of Moscow marriages ended in divorce, and 70% of divorces were started by men.
++→ 4.2★ · June 2025 Q2 1926 ★ 4.2b ☐☐☐ “Postcard” divorce In Moscow in 1926 about one divorce was registered for every two marriages (a one-year ratio), and 70% of divorces were started by men.
+@@ -252 +252 @@
+
+-→ 4.2★ Lenin era 1928–40★ 4.2c ☐☐☐ Women at work 3m → over 13m female workers; 20% of higher-education places reserved for women (1929); over 40% of engineering students female by 1940; 16% of Party members (1932).
++→ 4.2★ Lenin era 1928–40 ★ 4.2c ☐☐☐ Women at work 3m → over 13m female workers; 20% of higher-education places reserved for women (1929); over 40% of engineering students female by 1940; 16% of Party members (1932).
+@@ -255 +255 @@
+
+-→ 4.2★ · Oct 2016 Q1(b) · Oct 2017 Q1(a) 1936★ 4.2d ☐☐☐ “Great Retreat” Abortion banned, divorce made harder, traditional family values restored.
++→ 4.2★ · Oct 2016 Q1(b) · Oct 2017 Q1(a) 1936 ★ 4.2d ☐☐☐ “Great Retreat” Abortion banned, divorce made harder, traditional family values restored.
+@@ -257 +257 @@
+
+-→ 4.2★ Stalin · Jan 2021 Q3 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 26 1941–60★ 4.2e ☐☐☐ War and after 800,000 women in the forces; abortion re-legalised (1955); Furtseva the first woman in the Presidium (1957); women 49% of the workforce (1960).
++→ 4.2★ Stalin · Jan 2021 Q3 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 26 1941–60 ★ 4.2e ☐☐☐ War and after 800,000 women in the forces; abortion re-legalised (1955); Furtseva the first woman in the Presidium (1957); women 49% of the workforce (1960).
+@@ -259 +259,2 @@
+
+-→ 4.2★ · 4.2 family after 1953 1968 4.2f ☐☐☐ Family Code Restricts divorce; the divorce rate is still 340 per 1,000 marriages by 1979.
++→ 4.2★ · 4.2 family after 1953 1965–69 4.2f ☐☐☐ Family law Divorce simplified (1965 decree; 1968 Union Fundamentals; Russian code 1969) while the state praised the stable family.
++Divorce reached 340 per 1,000 marriages by 1979.
+@@ -261 +262 @@
+
+-→ 4.2 family 1953–85 · Jan 2024 Q3 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 27 SECTION 4.3 · CORE: C7 Education and young people 1917–26★ 4.3a ☐☐☐ Illiteracy About 65% before 1917 (14m of the 17m illiterate were women); 88% of rural children did not finish primary school.
++→ 4.2 family 1953–85 · Jan 2024 Q3 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 27 SECTION 4.3 · CORE: C7 Education and young people 1917–26 ★ 4.3a ☐☐☐ Illiteracy About 65% before 1917 (far higher among women and in villages); 88% of rural children did not finish primary school.
+@@ -264 +265 @@
+
+-→ 4.3★ · Oct 2017 Q2 1920s★ 4.3b ☐☐☐ Progressive, experimental schooling (polytechnical ideas), but shortages of teachers and money, especially in villages.
++→ 4.3★ · Oct 2017 Q2 1920s ★ 4.3b ☐☐☐ Progressive, experimental schooling (polytechnical ideas), but shortages of teachers and money, especially in villages.
+@@ -266 +267 @@
+
+-→ 4.3★ · June 2024 Q1(b) · Jan 2020 Q1(a) 1929–31★ 4.3c ☐☐☐ Quota Reserves 70% of higher-education places for working- class students, with a 70% dropout rate.
++→ 4.3★ · June 2024 Q1(b) · Jan 2020 Q1(a) 1929–31 ★ 4.3c ☐☐☐ Quota Reserves 70% of higher-education places for workingclass students, with a 70% dropout rate.
+@@ -269 +270 @@
+
+-→ 4.3★ · June 2017 Q4 1930s★ 4.3d ☐☐☐ “Great Retreat” in schools Traditional subjects, exams, discipline and uniforms return.
++→ 4.3★ · Jan 2017 Q4 1930s ★ 4.3d ☐☐☐ “Great Retreat” in schools Traditional subjects, exams, discipline and uniforms return.
+@@ -272 +273 @@
+
+-→ 4.3★ · June 2023 Q2 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 28 1939 / 1959★ 4.3e ☐☐☐ Literacy 94% urban and 86% rural (1939 census); 99% and 98% (1959).
++→ 4.3★ · June 2023 Q2 Russia Evidence Bank WHI02/1C RUSSIA RUSSIA EVIDENCE BANK · READ AND CHECK 28 1939 / 1959 ★ 4.3e ☐☐☐ Literacy (ages 9–49, official series): 94% urban and 84% rural (1939 census); 99% and 98% (1959).
+@@ -279 +280 @@
+
+-Higher- education students rose to about 5m by 1980 (textbook chart); by the early 1980s a third of citizens were in some form of education.
++Highereducation students rose to about 5m by 1980 (textbook chart); by the early 1980s a third of citizens were in some form of education.

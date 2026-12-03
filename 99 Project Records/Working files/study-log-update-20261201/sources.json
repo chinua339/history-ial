@@ -1,0 +1,112 @@
+{
+  "dailyProgress": {
+    "url": "https://chatgpt.com/space/page_c838824bb40c8191a7b3b4fb4efed88a",
+    "updated_at": "2026-11-30T20:02:48.782292Z",
+    "blocks": [
+      {
+        "id": "f51bda3f-89b6-476e-acc2-0b6944b4f46f",
+        "kind": "markdown",
+        "markdown": "| Day | Independent History revision | Fotor | History tuition recorded |\n| --- | --- | --- | --- |\n| **Mon 2 Nov** | **0 h** | **0 h** | **1 h** |\n| **Tue 3 Nov** | **0 h** | **0 h** | **1 h 30 min** |\n| **Wed 4 Nov** | 0 h | 0 h | 0 h |\n| **Thu 5 Nov** | **0 h** | **4 h** | **1 h** |\n| **Fri 6 Nov** | **1 h** | **0 h** | **0 h** |\n| **Sat 7 Nov** | **4 h** | **0 h** | **0 h** |\n| **Sun 8 Nov** | **3.5 h** | **0 h** | **0 h** |\n| **Mon 9 Nov** | **2 h** | **0 h** | **1 h** |\n| **Tue 10 Nov** | **1 h** | **0 h** | **1.5 h** |\n| **Wed 11 Nov** | **2 h** | **2 h** | **0 h** |\n| **Thu 12 Nov** | **1 h** | **0 h** | **1.5 h** |\n| **Fri 13 Nov** | **4 h** | **0 h** | **0 h** |\n| **Sat 14 Nov** | **20 min** | **0 h** | **0 h** |\n| **Sun 15 Nov** | **2.5 h** | **0 h** | **0 h** |\n| **Mon 16 Nov** | **1.5 h** | **0 h** | **1 h** |\n| **Tue 17 Nov** | **30 min** | **2 h** | **1.5 h** |\n| **Wed 18 Nov** | **2 h** | **0 h** | **0 h** |\n| **Thu 19 Nov** | **2 h** | **0 h** | **1.5 h · duration from schedule** |\n| **Fri 20 Nov** | **1 h** | **0 h** | **0 h** |\n| **Sat 21 Nov** | **0 h** | **0 h** | **0 h** |\n| **Sun 22 Nov** | **0 h** | **0 h** | **0 h** |\n| **Mon 23 Nov** | **0 h** | **0 h** | **1 h · from schedule** |\n| **Tue 24 Nov** | 0 h | 0 h | **1 h 30 min · from schedule** |\n| **Wed 25 Nov** | 0 h | 0 h | 0 h |\n| **Thu 26 Nov** | 0 h | 0 h | **1 h 30 min · from schedule** |\n| **Fri 27 Nov** | 0 h | 0 h | 0 h |\n| **Sat 28 Nov** | 0 h | 0 h | 0 h |\n| **Sun 29 Nov** | 0 h | 0 h | 0 h |\n| **Mon 30 Nov** | Pending | Pending | **1 h · from schedule** |",
+        "hash": "0859015333e2dd7221dbe1b566dcafd913d95c588f1947305ea35b751c8fe047",
+        "metadata": {
+          "layout": "normal",
+          "tableWidths": [
+            [
+              100,
+              220,
+              140,
+              180
+            ]
+          ]
+        }
+      },
+      {
+        "id": "55a09c6d-d4c2-499a-b036-3116d0e9487c",
+        "kind": "markdown",
+        "markdown": "**Recorded work by category through 30 November:** Independent History revision **28 h 20 min**; Fotor **8 h**; History tuition **16 h 30 min**. The 15 November contribution is **2.5 h independent History and no tuition**. The 16 November contribution is **1.5 h independent History + 1 h tuition with David**, replacing the earlier 30-minute partial report rather than adding to it. The user explicitly confirmed no Fotor on 15–16 November. The 10 November entry is **1 h independent History**, following the explicit 22:40 clarification on 16 November. The earlier ≈1 h 30 min History report for 3 November is preserved without duplicate counting. No extra recall time is added. The 17 November contribution is **30 min independent History + 2 h Fotor + 1.5 h tuition with David**. The 18 November report adds **2 h independent History**. The user explicitly confirmed **0 h Fotor and 0 h tuition** for 18 November; total work for the day is **2 h**. The final 19 November contribution is **2 h independent History + 0 h Fotor + 90 min tuition = 3.5 h work**. The 2-hour total replaces the earlier 1-hour partial report, not an extra 2 hours. Tuition attendance is user-confirmed; its duration remains schedule-derived and counted once. Friday 20 November adds **1 h independent History** and no Fotor or tuition. Monday 23 November adds **1 h schedule-derived tuition**; no independent History or Fotor was reported, giving **1 h total work**. Tuesday 24 November adds **1 h 30 min schedule-derived tuition**; the user reported no independent History or Fotor. Thursday 26 November adds **1 h 30 min of tuition from the schedule**; Chinua confirmed no further work to add for the week. Monday 30 November adds **1 h tuition** from David’s scheduled 14:00–15:00 lesson. Independent History and Fotor are pending, so those category totals are partial through the 30th.",
+        "hash": "412fd6ecbd03cb26884b605438ce1a7fb0c7e56bdf0eaa2af5be78cd2e46f0b4",
+        "metadata": {}
+      },
+      {
+        "id": "b52b41bd-8796-4294-b35c-5935713320cf",
+        "kind": "markdown",
+        "markdown": "**26 November tuition:** Chinua confirmed he was in David’s lesson. The scheduled **15:30–17:00 London time** supplies the **90 min**, counted once. Actual duration was not reported. Chinua confirmed on 30 November that there was nothing else to log for 23–29 November. Existing tuition on 23, 24 and 26 November is retained.",
+        "hash": "117bbe3f65bbe4ea09fab4162bc3ff92c278d5a89f828831c89f84b64a809011",
+        "metadata": {}
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "title": "Chinua: History lesson with David (Zoom)",
+      "start": {
+        "date": null,
+        "date_time": "2026-11-19T15:30:00Z",
+        "time_zone": "Europe/London"
+      },
+      "end": {
+        "date": null,
+        "date_time": "2026-11-19T17:00:00Z",
+        "time_zone": "Europe/London"
+      },
+      "instance_id": "T:2026-11-19T15:30:00+00:00"
+    },
+    {
+      "title": "Chinua: History lesson with David (Zoom)",
+      "start": {
+        "date": null,
+        "date_time": "2026-11-23T14:00:00Z",
+        "time_zone": "Europe/London"
+      },
+      "end": {
+        "date": null,
+        "date_time": "2026-11-23T15:00:00Z",
+        "time_zone": "Europe/London"
+      },
+      "instance_id": "T:2026-11-23T14:00:00+00:00"
+    },
+    {
+      "title": "Chinua: History lesson with David (Zoom)",
+      "start": {
+        "date": null,
+        "date_time": "2026-11-24T15:30:00Z",
+        "time_zone": "Europe/London"
+      },
+      "end": {
+        "date": null,
+        "date_time": "2026-11-24T17:00:00Z",
+        "time_zone": "Europe/London"
+      },
+      "instance_id": "T:2026-11-24T15:30:00+00:00"
+    },
+    {
+      "title": "Chinua: History lesson with David (Zoom)",
+      "start": {
+        "date": null,
+        "date_time": "2026-11-26T15:30:00Z",
+        "time_zone": "Europe/London"
+      },
+      "end": {
+        "date": null,
+        "date_time": "2026-11-26T17:00:00Z",
+        "time_zone": "Europe/London"
+      },
+      "instance_id": "T:2026-11-26T15:30:00+00:00"
+    },
+    {
+      "title": "Chinua: History lesson with David (Zoom)",
+      "start": {
+        "date": null,
+        "date_time": "2026-11-30T14:00:00Z",
+        "time_zone": "Europe/London"
+      },
+      "end": {
+        "date": null,
+        "date_time": "2026-11-30T15:00:00Z",
+        "time_zone": "Europe/London"
+      },
+      "instance_id": "T:2026-11-30T14:00:00+00:00"
+    }
+  ],
+  "user_confirmation": "1 December 2026: no independent study in 23–29 November; all scheduled tutor lessons attended for their scheduled durations."
+}

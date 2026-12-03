@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#e8d9bf; --navy:#111111; --page:#fbf3e4;
+  --sec:#d62828; --sec-soft:#f6e1d3;
+  --def:#111111; --def-bg:#efe3cc;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#d62828; --lim-bg:#f9dccf;
+  --jud:#111111; --jud-bg:#ead9bb;
+  --trap:#b8860b; --trap-bg:#f6e6b4;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#f7ecda;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.must{background:#f6e6b4;border:1px solid #e3c77a;border-left:6px solid #b8860b;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#8a6408} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#f7ecda}
+.srcbox{break-inside:avoid}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm} .lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-radius:0 2mm 2mm 0;border-left:4px solid var(--jud);padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .fill{color:#9a8466;font-style:italic}
+.tl{margin:2mm 0 4mm;break-inside:auto} .tl div{display:flex;gap:4mm;padding:1.4mm 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec)} .tl.big b{font-size:12pt} .tl.big span{font-size:11pt}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>Russia answer guide</h1><div class="meta">How to answer the three Paper 2 tasks, and judgement plans for 20 real essay questions. Use with the booklets (content) and the Evidence Bank (facts). Plans are authored teaching examples, not official mark schemes.</div>
+<h2>Q1(a): value (10 marks, about 20 minutes)</h2>
+<div class="plainbox"><span class="lab">The method</span>Argue only for <b>value</b>; limitations earn nothing (examiner reports, every series). Write 2–3 paragraphs: (1) an <b>inference</b> from the source about the enquiry, quoted briefly; (2) <b>context</b> that confirms or explains it (your Evidence Bank facts); (3) why the <b>provenance</b> (author, date, purpose, audience) makes it valuable for <i>this</i> enquiry. A useful scaffold (not an official rule): bring all three into the answer as a whole.</div>
+<div class="scaffold"><span class="lab">Paragraph frame</span><p>The source is valuable because it suggests that <span class="fill">[inference linked to the enquiry]</span>, shown by “<span class="fill">[short quote]</span>”.</p><p>This is supported by <span class="fill">[precise context: date, figure, event]</span>, which shows <span class="fill">[how the context explains the inference]</span>.</p><p>Its value is increased because <span class="fill">[author / position / date / purpose]</span>, which means <span class="fill">[why that makes it useful for this enquiry]</span>.</p></div>
+<h2>Q1(b): weight (15 marks, about 25 minutes)</h2>
+<div class="plainbox"><span class="lab">The method</span>Judge how much <b>weight</b> the source can bear for the enquiry. Use content and provenance <b>for</b> and <b>against</b>, with context to confirm <i>and</i> challenge, then reach a clear judgement (e.g. “considerable weight for X, less for Y”). Criticise an omission only when it matters to the enquiry and the author could have known or included it (whether they left it out by choice or through ignorance); never criticise a source for not mentioning events that had not yet happened. A full worked example (Victor Serge, June 2025) is in booklet 1.1.</div>
+<h2>Essays (25 marks, about 40 minutes)</h2>
+<div class="plainbox"><span class="lab">The method</span>Spend 5 minutes planning. Set <b>criteria</b> for the judgement in the introduction. Write 3–4 paragraphs in your tutor’s structure (one reason why… for example… this was important as…; another reason…; however, its importance was limited as…). Cover the <b>whole date range</b> and compare leaders or periods directly. End with a judgement that answers the exact question.</div>
+<h2>Judgement plans for 20 real essay questions</h2><table class="plainfirst"><thead><tr><th style="width:14%">Paper</th><th style="width:28%">Question</th><th style="width:18%">Criteria</th><th>A defensible judgement</th></tr></thead><tbody><tr><td><b>Jan 2025 Q2</b></td><td>War Communism a failure but the NEP a success, 1917–28?</td><td>Criteria: aims, output, political survival</td><td>War Communism won the civil war but wrecked output; the NEP restored output but created new crises (scissors 1923, grain 1927–28). Partly accurate: both were successes and failures by different criteria.</td></tr><tr><td><b>Jan 2024 Q2</b></td><td>Aims of the Five-Year Plans changed considerably 1928–53?</td><td>Core aim vs emphasis</td><td>Core aim (state-led heavy industry) constant; emphasis shifted: consumer goods 1933 → defence 1936–41 → reconstruction 1946–50. Not considerably.</td></tr><tr><td><b>Oct 2020 Q3</b></td><td>Main consequence of collectivisation the destruction of the kulaks 1928–41?</td><td>Kulaks vs state control vs famine vs long-term damage</td><td>Kulaks’ destruction was the most immediate; state control of grain was the intended main result; the famine was the largest human consequence. Judge state control the main consequence.</td></tr><tr><td><b>June 2023 Q3</b></td><td>Khrushchev: industry a success, agriculture a failure?</td><td>Growth, durability, aims</td><td>The economy grew fast in the 1950s and consumer output rose, but Sovnarkhozy disrupted planning; agriculture rose 51% (1953–58) then failed in 1963. Broadly accurate by 1964, too simple for 1953–58.</td></tr><tr><td><b>Jan 2019 Q4</b></td><td>Military spending the main reason for economic weakness 1964–85?</td><td>Defence vs planning vs agriculture vs oil</td><td>Defence (over 15% of GNP) was a major drain, but the planning system made every problem worse; judge the system the main reason, defence a key symptom.</td></tr><tr><td><b>June 2021 Q4</b></td><td>Economic reform 1982–91 a complete failure?</td><td>Output, supply, legacy</td><td>Output and supply collapsed after 1987; co-operatives and joint ventures began a market sector. Largely, not completely, a failure.</td></tr><tr><td><b>Jan 2019 Q2</b></td><td>How far did the nature of government change 1917–53?</td><td>Who held power; institutions; terror</td><td>Party dictatorship became personal dictatorship; methods (ban on factions, nomenklatura, police) continued. Change in distribution of power, continuity in methods.</td></tr><tr><td><b>Jan 2025 Q3</b></td><td>De-Stalinisation the most significant feature of Khrushchev’s reform of government?</td><td>Reach, durability, impact on officials</td><td>De-Stalinisation (Secret Speech, end of mass terror, socialist legality) was the deepest and most lasting change; Party and administrative reforms reached more officials and caused his fall. Most significant by durability.</td></tr><tr><td><b>June 2023 Q4</b></td><td>Brezhnev’s stabilisation the main reason for political stagnation 1964–82?</td><td>Mechanism vs economy vs age</td><td>Stabilisation was the mechanism (79% retained 1976); economic slowdown and gerontocracy fed it. Main reason, but working through other factors.</td></tr><tr><td><b>June 2025 Q4</b></td><td>Leaders’ control over government weak 1982–91?</td><td>Control of Party, institutions, events</td><td>Early limits (Andropov’s reforms resisted; Chernenko frail); Gorbachev gained presidential powers (1990) yet lost control of events after democratisation, Article 6 repeal and Yeltsin’s mandate. Weakness grew; most accurate for 1989–91.</td></tr><tr><td><b>June 2025 Q3</b></td><td>Stalin and Khrushchev very different approaches to control?</td><td>Scale, methods, targets</td><td>Mass terror vs releases (about 2m); but both kept the Party monopoly, censorship and punishment of critics. Different in scale, similar in aims.</td></tr><tr><td><b>Jan 2021 Q4</b></td><td>Khrushchev liberalised control of the people?</td><td>Scale vs methods remaining</td><td>Yes compared with Stalin (terror ended); no if “liberal” means free (Article 70, psychiatric hospitals, Novocherkassk). Partly accurate.</td></tr><tr><td><b>Jan 2020 Q3</b></td><td>Andropov successful in suppressing dissidents 1965–82?</td><td>Size, impact, international effect</td><td>Contained a tiny movement at low cost; could not eliminate it or its international impact after Helsinki. Successful in containment, not suppression.</td></tr><tr><td><b>Jan 2025 Q4</b></td><td>Treatment of religion increasingly harsh 1953–82?</td><td>Intensity over time</td><td>Peaked under Khrushchev (1959–64), then more restrained under Brezhnev, though controls stayed. Not increasingly harsh.</td></tr><tr><td><b>Oct 2019 Q4</b></td><td>Significance of clashes between artists and government 1964–85?</td><td>Numbers, symbolism, international impact, legacy</td><td>Few people, but symbolic and internationally damaging; kept alternatives alive for glasnost. Moderately significant.</td></tr><tr><td><b>June 2016 Q3</b></td><td>Status of women improved 1917–53?</td><td>Law, work, family, power</td><td>Law and work transformed (13m workers by 1940); family rights reversed 1936; political power minimal; double burden. Improved in work and education, not in power or home life.</td></tr><tr><td><b>Jan 2021 Q3</b></td><td>The war the most significant factor for women 1917–53?</td><td>War vs industrialisation vs law</td><td>War extended women’s roles (800,000 in forces) but industrialisation and the 1936 laws had already reshaped work and family. Industrialisation the most significant.</td></tr><tr><td><b>June 2023 Q2</b></td><td>Education in the 1930s completely different from the 1920s?</td><td>Aims, methods, scale</td><td>Methods changed (experiment → discipline); aims (loyal, useful citizens) and expansion continued. Not completely different.</td></tr><tr><td><b>Oct 2017 Q2</b></td><td>Success of reducing illiteracy 1917–41?</td><td>Goal, scale, gaps</td><td>About 65% illiterate before 1917 → 94%/84% literate in 1939 (ages 9–49); gaps for older people, women in Central Asia. Highly successful.</td></tr><tr><td><b>June 2021 Q3</b></td><td>Khrushchev and Brezhnev failed to achieve a stable society 1953–82?</td><td>Political calm, living standards, social health</td><td>Political stability and rising living standards achieved; hidden problems (alcohol +600%, divorce) grew. Largely inaccurate.</td></tr></tbody></table>
+<p class="small">Each plan is one defensible line of argument, not the only correct answer. Full questions are in <i>03 Past Papers/Unit 2 Russia</i>; mark against the official mark scheme.</p></body></html>

@@ -1,0 +1,607 @@
+{
+  "url": "https://docs.google.com/document/d/1zcrr3nR9QrQWrKee7TOApD0PEbw0aDLdLX39JPvIPT0",
+  "revision": "AHj4eMR3zBEecYb9PdGZ6oInJnVPTO_mKQGbSrvQO4PB_lH-23JO9ug5MqiddLZYQZZEb3dAoLh1Q9jUMvJ4mg",
+  "tabId": "t.0",
+  "table": {
+    "startIndex": 21752,
+    "endIndex": 22516,
+    "table": {
+      "rows": 2,
+      "columns": 2,
+      "tableRows": [
+        {
+          "startIndex": 21753,
+          "endIndex": 22072,
+          "tableCells": [
+            {
+              "startIndex": 21754,
+              "endIndex": 21903,
+              "content": [
+                {
+                  "startIndex": 21755,
+                  "endIndex": 21903,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 21755,
+                        "endIndex": 21903,
+                        "textRun": {
+                          "content": "Points from Extract 1 in agreement, that the US Decision to Exploit its Economic Power Primarily Explain the post-1945 development of the Cold War:\n",
+                          "textStyle": {
+                            "bold": true
+                          }
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "alignment": "CENTER",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                }
+              ],
+              "tableCellStyle": {
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "backgroundColor": {},
+                "paddingLeft": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingRight": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingTop": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingBottom": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "contentAlignment": "TOP"
+              }
+            },
+            {
+              "startIndex": 21903,
+              "endIndex": 22072,
+              "content": [
+                {
+                  "startIndex": 21904,
+                  "endIndex": 22072,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 21904,
+                        "endIndex": 22072,
+                        "textRun": {
+                          "content": "Points from Extract 2 in disagreement with the argument that the US Decision to Exploit its Economic Power Primarily Explain the post-1945 development of the Cold War:\n",
+                          "textStyle": {
+                            "bold": true
+                          }
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "alignment": "CENTER",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                }
+              ],
+              "tableCellStyle": {
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "backgroundColor": {},
+                "paddingLeft": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingRight": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingTop": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingBottom": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "contentAlignment": "TOP"
+              }
+            }
+          ],
+          "tableRowStyle": {
+            "minRowHeight": {
+              "unit": "PT"
+            }
+          }
+        },
+        {
+          "startIndex": 22072,
+          "endIndex": 22515,
+          "tableCells": [
+            {
+              "startIndex": 22073,
+              "endIndex": 22350,
+              "content": [
+                {
+                  "startIndex": 22074,
+                  "endIndex": 22088,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22074,
+                        "endIndex": 22088,
+                        "textRun": {
+                          "content": "Three quotes:\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22088,
+                  "endIndex": 22313,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22088,
+                        "endIndex": 22313,
+                        "textRun": {
+                          "content": "\u000b“The chosen means for achieving these various goals was American economic power.” \u000b\u000bAmerica used its wealth to challenge Soviet influence. \u000b\u000b“make more use of its economic power to counter the challenge of the Soviet Union”\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22313,
+                  "endIndex": 22314,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22313,
+                        "endIndex": 22314,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22314,
+                  "endIndex": 22315,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22314,
+                        "endIndex": 22315,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22315,
+                  "endIndex": 22342,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22315,
+                        "endIndex": 22342,
+                        "textRun": {
+                          "content": "“favourable to capitalism”\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                      },
+                      "spaceBelow": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                      },
+                      "indentFirstLine": {
+                        "unit": "PT"
+                      },
+                      "indentStart": {
+                        "unit": "PT"
+                      },
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22342,
+                  "endIndex": 22346,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22342,
+                        "endIndex": 22346,
+                        "textRun": {
+                          "content": "\u000b\u000b\u000b\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22346,
+                  "endIndex": 22347,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22346,
+                        "endIndex": 22347,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22347,
+                  "endIndex": 22348,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22347,
+                        "endIndex": 22348,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "indentFirstLine": {
+                        "magnitude": 36,
+                        "unit": "PT"
+                      },
+                      "indentStart": {
+                        "magnitude": 36,
+                        "unit": "PT"
+                      },
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22348,
+                  "endIndex": 22349,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22348,
+                        "endIndex": 22349,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22349,
+                  "endIndex": 22350,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22349,
+                        "endIndex": 22350,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {
+                            "bold": true
+                          }
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                }
+              ],
+              "tableCellStyle": {
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "backgroundColor": {},
+                "paddingLeft": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingRight": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingTop": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingBottom": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "contentAlignment": "TOP"
+              }
+            },
+            {
+              "startIndex": 22350,
+              "endIndex": 22515,
+              "content": [
+                {
+                  "startIndex": 22351,
+                  "endIndex": 22365,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22351,
+                        "endIndex": 22365,
+                        "textRun": {
+                          "content": "Three quotes:\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22365,
+                  "endIndex": 22366,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22365,
+                        "endIndex": 22366,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22366,
+                  "endIndex": 22471,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22366,
+                        "endIndex": 22471,
+                        "textRun": {
+                          "content": "“a totalitarian state with an all-embracing ideology” \u000b\u000b“bound to view the United States as the enemy” \u000b\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22471,
+                  "endIndex": 22472,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22471,
+                        "endIndex": 22472,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22472,
+                  "endIndex": 22513,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22472,
+                        "endIndex": 22513,
+                        "textRun": {
+                          "content": "\u000b“a steady expansion of Communist power”\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22513,
+                  "endIndex": 22514,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22513,
+                        "endIndex": 22514,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                },
+                {
+                  "startIndex": 22514,
+                  "endIndex": 22515,
+                  "paragraph": {
+                    "elements": [
+                      {
+                        "startIndex": 22514,
+                        "endIndex": 22515,
+                        "textRun": {
+                          "content": "\n",
+                          "textStyle": {}
+                        }
+                      }
+                    ],
+                    "paragraphStyle": {
+                      "namedStyleType": "NORMAL_TEXT",
+                      "lineSpacing": 100,
+                      "direction": "LEFT_TO_RIGHT",
+                      "avoidWidowAndOrphan": false
+                    }
+                  }
+                }
+              ],
+              "tableCellStyle": {
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "backgroundColor": {},
+                "paddingLeft": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingRight": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingTop": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "paddingBottom": {
+                  "magnitude": 5,
+                  "unit": "PT"
+                },
+                "contentAlignment": "TOP"
+              }
+            }
+          ],
+          "tableRowStyle": {
+            "minRowHeight": {
+              "unit": "PT"
+            }
+          }
+        }
+      ],
+      "tableStyle": {
+        "tableColumnProperties": [
+          {
+            "widthType": "EVENLY_DISTRIBUTED"
+          },
+          {
+            "widthType": "EVENLY_DISTRIBUTED"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#f3dcb5; --navy:#111111; --page:#fff8ea;
+  --sec:#ef233c; --sec-soft:#ffe1dc;
+  --def:#111111; --def-bg:#fbead0;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#ef233c; --lim-bg:#ffe1dc;
+  --jud:#111111; --jud-bg:#ffe7b3;
+  --trap:#f2a900; --trap-bg:#fff1c2;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#fff2dc;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.must{background:#ffe9a8;border:1px solid #f5c84c;border-left:6px solid #f2a900;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#9a6700} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#fff2dc}
+.srcbox{break-inside:avoid}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm} .lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-radius:0 2mm 2mm 0;border-left:4px solid var(--jud);padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .fill{color:#9a8466;font-style:italic}
+.tl{margin:2mm 0 4mm;break-inside:auto} .tl div{display:flex;gap:4mm;padding:1.4mm 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec)} .tl.big b{font-size:12pt} .tl.big span{font-size:11pt}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>3 | ‘There is no alternative’: the Thatcher response, 1979–90</h1><div class="meta">Textbooks: Stewart, <i>British Political History 1945–90</i> (Pearson, 2010), chs 8–9, printed pp. 152–182 | Specification: Theme 3 (printed p. 22): Thatcher’s ideas, elections and fall; economic policy; the unions and the miners; Thatcher and the world</div>
+<div class="target"><span class="lab">Your target · how to use this booklet</span><b>Read one subsection → do its “Close the book” box from memory → check. Learn the yellow “Must know” boxes cold; they match the Evidence Bank.</b><br>Explain Thatcher’s political ideas and their appeal, why she won in 1979, 1983 and 1987 and fell in 1990; the economic policies of 1979–90 (spending cuts, tax changes, riots, unemployment, growth 1984–88, privatisation); the changes to union law and the miners’ strike; and her role in the world (the Falklands, Reagan and the Cold War, Europe, Zimbabwe and Hong Kong).</div>
+<div class="plainbox"><span class="lab">The idea in plain English</span>Thatcher believed Britain’s problems came from too much state, too much union power and too little enterprise. Her early monetarist policies cut inflation but sent unemployment past three million and sparked riots. Victory in the Falklands and a divided Labour Party gave her a landslide in 1983; she then defeated the miners, privatised industries and presided over a boom. Abroad she worked closely with Reagan and helped end the Cold War, but her hostility to European integration and the poll tax split her party, and her colleagues removed her in 1990.</div>
+<div class="cards"><div><b>01 · Ideas, elections, fall</b>Thatcherism; 1979, 1983, 1987; November 1990.</div><div><b>02 · Economy and unions</b>Monetarism, riots, privatisation; union laws; miners 1984–85.</div><div><b>03 · Thatcher and the world</b>Falklands, Reagan, Europe, Zimbabwe, Hong Kong.</div></div><div class="legend"><span><i style="background:var(--def)"></i>Black bar: key term</span><span><i style="background:var(--ben)"></i>Grey bar: cause → consequence</span><span><i style="background:var(--lim)"></i>Red bar: limits and counter-evidence</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Tan box: what the judgement depends on</span><span><i style="background:var(--trap)"></i>Yellow: common confusion</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Interpretation to assess</span></div>
+<h3>Key dates</h3><div class="tl"><div><b>May 1979</b><span>Thatcher wins (majority 43)</span></div><div><b>1979–80</b><span>Lancaster House: Zimbabwe independence (1980)</span></div><div><b>1980–82</b><span>Employment Acts curb unions</span></div><div><b>1981</b><span>Budget cuts amid recession; riots in Brixton and Toxteth; “the lady’s not for turning” (Oct 1980)</span></div><div><b>Apr–Jun 1982</b><span>Falklands War</span></div><div><b>Jun 1983</b><span>Landslide: majority 144</span></div><div><b>1984</b><span>Brighton bomb; BT privatised; Hong Kong agreement; Fontainebleau rebate</span></div><div><b>Mar 1984–Mar 1985</b><span>Miners’ strike</span></div><div><b>1986</b><span>Single European Act; Westland affair; “Big Bang”</span></div><div><b>Jun 1987</b><span>Third win: majority 102</span></div><div><b>Sept 1988</b><span>Bruges speech</span></div><div><b>1989–90</b><span>Poll tax; riot March 1990</span></div><div><b>Nov 1990</b><span>Howe resigns; Heseltine challenge; Thatcher resigns (22 Nov)</span></div></div>
+<h2><span class="n">3.1</span> Thatcher: ideas, elections and fall</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘The main reason for the Conservative Party electoral success in the 1980s was divided opposition.’ Assess this view.</p><span class="small">January 2024 Q3: official (also June 2017 Q3, June 2018 Q3, June 2025 Q3, June 2021 Q3, January 2021 Q3, January 2022 Q3)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Ideas: free markets, monetarism, low taxes, individual responsibility, union reform, strong defence (Thatcherism) [B3a]</li><li>1979 majority 43; 1983 majority 144 (Labour split, SDP 1981, Falklands); 1987 majority 102 [B3b]</li><li>Fall 1990: poll tax, Europe, Howe’s resignation speech, Heseltine challenge; resigned 22 Nov [B3c]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Thatcher’s conviction politics appealed to voters tired of strikes and decline; a split opposition gave her big majorities, but her style and the poll tax eventually turned her party against her.</p>
+<p><b>Thatcherism</b> combined free-market economics (influenced by Hayek and Friedman), monetarism (controlling the money supply to beat inflation), lower direct taxes, less state ownership, curbs on union power, individual self-reliance, strong defence and national pride. Its appeal lay in offering a clear answer to the failures of the 1970s.</p>
+<h3>Elections</h3>
+<ul><li><b>1979</b> (majority 43): the Winter of Discontent, the Saatchi poster “Labour isn’t working”, and promises on tax, council-house sales and unions</li><li><b>1983</b> (majority 144): the “Falklands factor”; Labour’s left-wing manifesto under Michael Foot (“the longest suicide note in history”); the opposition vote split after the SDP broke away in 1981 and formed the Alliance with the Liberals (25% of the vote, few seats)</li><li><b>1987</b> (majority 102): economic boom, popular capitalism (share and council-house ownership), and Labour still not trusted</li></ul>
+<h3>The fall, November 1990</h3>
+<p>The <b>poll tax</b> (Community Charge), a flat-rate local tax, caused mass protest and a riot in London (March 1990) and alarmed Conservative MPs. Her hostility to closer European integration led <b>Geoffrey Howe</b> to resign; his resignation speech (13 November 1990) attacked her openly. <b>Michael Heseltine</b> challenged her for the leadership; she fell four votes short of winning on the first ballot, cabinet colleagues told her she could not win, and she resigned on 22 November. John Major succeeded her.</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Why she fell: her <b>leadership style</b> (alienating colleagues), the <b>poll tax</b> (electoral fear) or <b>Europe</b> (policy split)? The trigger was colleagues’ desertion; the poll tax explains why MPs feared for their seats.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. List five Thatcherite ideas.</p><div class="lines"></div><p>2. Give the majorities and two reasons for each win in 1979, 1983 and 1987.</p><div class="lines"></div><p>3. Explain the four steps of her fall.</p><div class="lines"></div></div>
+<h2><span class="n">3.2</span> Economic and financial policies, 1979–90</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘The most important domestic achievement of the Thatcher governments, in the years 1979–90, was privatisation.’ Assess this view.</p><span class="small">June 2022 Q3: official (also June 2023 Q3, June 2024 Q3, January 2017 Q3)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Howe’s 1979 budget: income tax cut (top rate 83% → 60%, basic 33% → 30%); VAT up to 15% [B3d]</li><li>1981 budget cuts in recession; unemployment over 3m (1982–86) [B3d]</li><li>Riots 1981 (Brixton, Toxteth) and 1985 [B3e]</li><li>Growth 1984–88 (Lawson boom); 1988 top rate 40% [B3f]</li><li>Privatisation: BT 1984, British Gas 1986, others; council-house sales [B3g]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Thatcher cut taxes on income, squeezed spending and inflation, and sold state industries; the cost was mass unemployment and riots, followed by a boom.</p>
+<p>Geoffrey Howe’s first budget (1979) cut income tax (top rate from 83% to 60%, basic rate from 33% to 30%) and nearly doubled VAT to 15%. Monetarist policy and high interest rates squeezed inflation (down from about 22% in 1980 to under 5% by 1983†) but deepened recession; manufacturing was badly hit. In 1981, despite a letter from 364 economists opposing it, the budget cut spending in a recession.</p>
+<p>Unemployment rose above <b>three million</b> (1982–86). Riots broke out in <b>Brixton</b>, <b>Toxteth</b> and elsewhere in 1981, and again in 1985, linked to unemployment, poor housing and tense relations between police and black communities; the Scarman Report (1981) criticised policing.</p>
+<h3>Recovery and privatisation</h3>
+<p>From 1984 to 1988 the economy grew strongly under Chancellor Nigel Lawson; the 1988 budget cut the top rate to 40%. The City’s “Big Bang” (1986) deregulated finance. <b>Privatisation</b> sold British Telecom (1984), British Gas (1986, “Tell Sid”), British Airways, British Steel and the water and electricity industries; council tenants could buy their homes under the Right to Buy (1980). Supporters saw a “share-owning democracy”; critics a sell-off of public assets.</p>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>The boom overheated, and inflation and interest rates rose again by 1989–90. The north and Scotland suffered while the south boomed, so critics saw a divided society (January 2017 Q3).</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Privatisation the most important domestic achievement? It was <b>durable</b> and changed the economy’s structure; but beating inflation and curbing the unions (3.3) were arguably more important to her aims.</p></div>
+<div class="scaffold"><span class="lab">Write it in your tutor’s structure: finish the grey parts (8 minutes, closed book)</span><p><b>Question:</b> ‘The main consequence of Conservative government, in the years 1979–90, was protest and riot.’ Assess this view.</p><p><b>One reason why</b> cuts and unemployment led to riots in 1981 and 1985.</p><p>– <b>For example,</b> <span class="fill">[your evidence…]</span></p><p><b>This was important as</b> <span class="fill">[link back to the question…]</span></p><p><b>Another reason why</b> the miners’ strike and the poll tax riot showed deep opposition.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[…]</span></p><p><b>However, its importance was limited as</b> lower inflation, growth from 1984 and wider home and share ownership were larger, longer-lasting consequences.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[… → your judgement]</span></p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three tax changes with figures.</p><div class="lines"></div><p>2. Give two consequences of early economic policy.</p><div class="lines"></div><p>3. Name four privatisations with dates.</p><div class="lines"></div></div>
+<h2><span class="n">3.3</span> The unions and the miners, 1984–85</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘The main consequence of Conservative government, in the years 1979–90, was protest and riot.’ Assess this view.</p><span class="small">June 2023 Q3: official (the miners’ strike is central evidence)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Employment Acts 1980 and 1982; Trade Union Act 1984 (secret ballots) [B3h]</li><li>Miners’ strike March 1984 – March 1985: Scargill, no national ballot, coal stocks, police, defeat [B3i]</li><li>Union membership fell from about 13m (1979) to about 10m (1990)† [B3h]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Thatcher curbed union power step by step through new laws, then defeated the miners in a year-long strike that broke the unions’ political strength.</p>
+<p>Thatcher avoided a head-on fight at first. <b>Employment Acts</b> (1980, 1982) restricted secondary picketing and the closed shop and made unions liable for damages; the <b>Trade Union Act</b> (1984) required secret ballots before strikes.</p>
+<h3>The miners’ strike, 1984–85</h3>
+<p>When the National Coal Board announced pit closures in March 1984, <b>Arthur Scargill</b> led the National Union of Mineworkers into strike without a national ballot, so some areas (notably Nottinghamshire) kept working. The government had prepared: coal stocks were high, power stations could switch fuels, and police were organised nationally; violent clashes such as <b>Orgreave</b> (June 1984) followed. After a year of hardship the miners returned to work in March 1985 without an agreement.</p>
+<div class="bar ben"><span class="lab">Consequences</span><p>Union power was broken: strikes fell sharply and membership declined.</p><p>Pit closures devastated mining communities.</p><p>The strike polarised opinion and deepened the north–south divide.</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Why did the government win? Its <b>preparation</b>, Scargill’s <b>tactics</b> (no ballot, splitting the union) and the <b>legal</b> framework. Compare with 1972 and 1974, when the miners won.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Name three union laws and what they did.</p><div class="lines"></div><p>2. Give four reasons why the miners lost.</p><div class="lines"></div></div>
+<h2><span class="n">3.4</span> Thatcher and the wider world</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>‘In the years 1979–90, Margaret Thatcher had more success in dealing with international issues than with domestic issues.’ Assess this view.</p><span class="small">January 2019 Q3: official (also January 2018 Q3, January 2020 Q3, January 2023 Q2, January 2025 Q3)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Falklands: Argentina invades April 1982; task force; Argentine surrender 14 June 1982; 255 British dead [B3j]</li><li>Reagan: close partnership; cruise missiles 1983; “we can do business together” (Gorbachev, 1984) [B3k]</li><li>Europe: budget rebate 1984; Single European Act 1986; Bruges speech 1988 [B3l]</li><li>Zimbabwe: Lancaster House 1979, independence 1980; Hong Kong: Joint Declaration 1984 (handover 1997) [B3m]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Thatcher won a war, became Reagan’s closest ally and helped end the Cold War; she won a rebate from Europe but grew hostile to deeper integration.</p>
+<h3>The Falklands, 1982</h3>
+<p>Argentina’s junta invaded the Falkland Islands on 2 April 1982. Thatcher sent a naval task force; after the sinking of the <i>General Belgrano</i> and fierce fighting, Argentina surrendered on 14 June. 255 British servicemen died†. The victory transformed Thatcher’s popularity and image.</p>
+<h3>Reagan and the Cold War</h3>
+<p>Thatcher and Ronald Reagan shared free-market and anti-communist views. She allowed US cruise missiles in Britain (1983) and US bombers to use British bases against Libya (1986), though she objected to the US invasion of Grenada (1983). She identified Gorbachev as a man “we can do business with” (1984) and acted as a bridge between him and Reagan as the Cold War ended.</p>
+<h3>Europe</h3>
+<p>She won a large <b>budget rebate</b> at Fontainebleau (1984) and backed the <b>Single European Act</b> (1986), which created the single market. But her <b>Bruges speech</b> (1988) attacked a European “super-state”, and disputes over joining the European exchange-rate system divided her from Lawson and Howe.</p>
+<h3>Zimbabwe and Hong Kong</h3>
+<p>The <b>Lancaster House</b> conference (1979) ended the Rhodesian conflict, leading to majority rule and Zimbabwe’s independence in 1980. The <b>Sino-British Joint Declaration</b> (1984) agreed Hong Kong’s return to China in 1997 under “one country, two systems”.</p>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>More success abroad than at home? Abroad she won the Falklands and influence over the end of the Cold War; Europe was mixed and split her party. At home inflation and union power were tamed, but unemployment, riots and the poll tax counted against her.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three facts about the Falklands War.</p><div class="lines"></div><p>2. Give one success and one problem in her European policy.</p><div class="lines"></div><p>3. What were Lancaster House and the 1984 Joint Declaration?</p><div class="lines"></div></div>
+<div class="keyev"><span class="lab">Key evidence from 3: reuse these across topics (all in the Evidence Bank)</span><table class="plainfirst"><thead><tr><th style="width:9%">Ref</th><th style="width:46%">Evidence</th><th>Also proves…</th></tr></thead><tbody><tr><td>B3b</td><td>1979 (43), 1983 (144), 1987 (102)</td><td>Contrast with Wilson’s 4 and 96</td></tr><tr><td>B3c</td><td>Fall 1990: poll tax, Howe, Heseltine</td><td>Leadership style questions</td></tr><tr><td>B3d</td><td>Tax: top 83% → 60% → 40%; VAT 15%</td><td>Social division (Theme 4)</td></tr><tr><td>B3g</td><td>Privatisation BT 1984, Gas 1986</td><td>Individual opportunity</td></tr><tr><td>B3i</td><td>Miners 1984–85</td><td>Contrast with 1972/74 (Theme 2)</td></tr><tr><td>B3j</td><td>Falklands 1982</td><td>1983 election</td></tr><tr><td>B3l</td><td>Rebate 1984; SEA 1986; Bruges 1988</td><td>Fall 1990</td></tr></tbody></table></div>
+<h2>Section 3 summary</h2><div class="sum"><div class="cols"><p><b>Ideas:</b> Free market, monetarism, low tax, union reform, strong defence.</p><p><b>Elections:</b> 1979 Winter of Discontent; 1983 Falklands and split opposition; 1987 boom.</p><p><b>Economy:</b> Tax shift to VAT; cuts; 3m unemployed; riots; boom 1984–88; privatisation.</p><p><b>Unions:</b> Laws 1980–84; miners defeated 1985.</p><p><b>World:</b> Falklands; Reagan and Gorbachev; Europe; Zimbabwe; Hong Kong.</p><p><b>Fall:</b> Poll tax; Europe; Howe; Heseltine; resigned Nov 1990.</p></div></div>
+<h2>Recall: answer from memory, then check</h2><ol><li>Give four elements of Thatcherism.</li><li>Give the three election majorities.</li><li>Give Howe’s 1979 tax changes.</li><li>Name three privatisations.</li><li>Why did the miners lose?</li><li>When did Argentina surrender?</li><li>What was the Bruges speech?</li></ol>
+<h3>Real past questions on this section (in <i>03 Past Papers/Unit 1 Britain</i>)</h3><table class="plainfirst"><thead><tr><th style="width:24%">Paper</th><th>Question focus</th></tr></thead><tbody><tr><td>June 2017 / June 2021 / January 2024 Q3</td><td>Why did the Conservatives win in the 1980s?</td></tr><tr><td>June 2018 / June 2025 Q3</td><td>The Falklands the main reason for the 1983 win?</td></tr><tr><td>January 2021 / January 2022 Q3</td><td>Why did Thatcher fall in 1990?</td></tr><tr><td>June 2022 Q3</td><td>Privatisation the most important domestic achievement?</td></tr><tr><td>June 2023 Q3</td><td>Protest and riot the main consequence of Conservative government?</td></tr><tr><td>June 2024 Q3</td><td>Improved opportunities for individuals the main impact?</td></tr><tr><td>January 2017 Q3</td><td>Economic policies created major social division?</td></tr><tr><td>January 2018 Q3</td><td>Reagan the main reason for her world influence?</td></tr><tr><td>January 2020 Q3</td><td>The Falklands the most significant achievement?</td></tr><tr><td>January 2019 Q3 / January 2023 Q2</td><td>More success abroad or at home?</td></tr><tr><td>January 2025 Q3</td><td>Europe the most significant international achievement?</td></tr></tbody></table>
+<div class="eg"><span class="lab">Try it: January 2022 Q3, 25 marks (official question)</span><p class="q">‘The main reason why Margaret Thatcher fell from power in 1990 was because of the Poll Tax rather than being undermined by her ministers.’ Assess this view.</p><p>Two-factor question: compare the two named factors directly, then add Europe and style as linking factors. 40 minutes.</p></div>
+<h3>Recall answers</h3><ol class="small"><li>Free markets; monetarism; lower taxes; curbing unions (also strong defence).</li><li>43, 144, 102.</li><li>Top rate 83% → 60%; basic 33% → 30%; VAT to 15%.</li><li>BT 1984; British Gas 1986; water/electricity (also BA, Steel).</li><li>No national ballot; coal stocks; police organisation; new laws.</li><li>14 June 1982.</li><li>1988 attack on a European super-state.</li></ol>
+<p class="small"><b>Coverage:</b> Stewart chs 8–9 (pp. 152–182). Every point in Theme 3 is taught. Beyond the textbook (†): inflation figures, union membership, Falklands casualties. Not reproduced: source exercises. Self-checked; awaiting ChatGPT review.</p></body></html>

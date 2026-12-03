@@ -1,0 +1,48 @@
+## Russia reading-format update — 7 November 2026
+
+Existing Russia chapters 01–09, all nine recall/reasoning companions and the source-method guide now use developed points chosen for Russia's content, with context, chronology, transitions and synthesis in prose. Full model introductions, paragraphs, conclusions and source answers remain prose. Original wording, evidence, qualifications, figures and references are retained. Value and weight retain their different Paper 2 methods. This is a presentation revision, not a new historical fact audit or evidence of learner progress.
+
+The released set is **136 reading + 121 companion + 15 source-guide pages = 272 pages** in 19 PDFs. All pages were visually reviewed; repaired pages were checked again. Main course files and daily READ/TEST copies match. Use `02 Unit 2 - Russia 1917-91/00 START HERE.html`. Chapters **10–13 remain unfinished**; the old 4 November summary saying only 01–02 existed is superseded for availability.
+
+Previous files: `99 Project Records/Working files/history-course-redesign/previous-releases/russia-before-developed-points-20261107/`. Review and checks: `99 Project Records/Working files/history-course-redesign/russia-developed-points-20261107/REVIEW.md` and `FINAL-VERIFICATION.json`. Shared method **1.4.0** is synchronised to both installed mirrors and ZIP. Britain, original textbooks, official papers and the live tutor Google Doc are unchanged by this task.
+
+# Claude entry point
+
+## Folder organisation — 7 November 2026
+
+The user requested a full folder tidy-up. The current learner entry point is **`00 START HERE.html` at the project root**, with separate `00 START HERE.html` pages inside each unit:
+
+- `01 Unit 1 - Britain 1964-90`
+- `02 Unit 2 - Russia 1917-91`
+- `03 Unit 3 - USA Civil Rights 1865-2009`
+- `04 Unit 4 - Superpower Relations 1943-90`
+- `05 Shared Guides and Study Log`
+- `90 Previous Versions`
+- `99 Project Records`
+
+Each unit uses `01 Lessons and Practice`, `02 Revision Banks`, `03 My Answers and Feedback`, `04 Past Papers and Mark Schemes`, `05 Textbooks and Reading` and `06 Specification and Exemplars`. Britain/Russia retain their editable course files in `99 Reading Views and Course Sources`. Earlier Russia booklets remain under the Russia unit's `90 Earlier Study Materials`.
+
+The canonical shared handover and skill now physically reside in `99 Project Records/Shared Handover/`; working files are in `99 Project Records/Working files/`. Old root paths, including `07 Shared Handover/` and `work/`, remain as hidden compatibility links. Old single-file paths are retained as hard links. Do not delete these thinking they are duplicate copies. Use the visible unit folders for new work and new links. Read `FOLDER GUIDE.md`; the exact relocation map, preservation inventory and verification are in `99 Project Records/Working files/folder-organisation-2026-11-07/`.
+
+**Russia availability found during organisation:** rebuilt reading and companion files for chapters 01–09 are present, with per-chapter manifest entries and Claude review records dated 5 November for the additional chapters. Chapters 10–13 are pending in the manifest. The older summary field and 4 November handover still say only 01–02; this is a stale summary, not evidence that the newer files are absent. The new navigation says **available**, not newly independently audited. This folder task did not re-review the historical content or certify the later chapters. Consult the current files and their specific reviews before further production; do not recreate chapters 03–09 solely from the old summary.
+
+Original textbooks, official PDFs, answers and teaching PDFs were moved without content changes. Existing HTML navigation links were updated, with pre-edit copies preserved. The live tutor Google Doc was not changed.
+
+Read `AGENTS.md`, the current checkpoint at the top of `99 Project Records/Shared Handover/HANDOVER.md`, and `99 Project Records/Shared Handover/CURRENT-STATUS.md` before work. Older handover entries are historical.
+
+Britain's 16-chapter rebuild is finished and released. Russia chapters 01–09 and the source-method guide are available; chapters 10–13 remain unfinished. Britain has 531 pages; Russia has 272 pages. Start from the new course homes, not the old booklets. No learner mastery is implied.
+
+Use the canonical shared History skill, version 1.4.1:
+`99 Project Records/Shared Handover/skills/teach-history-from-first-principles/SKILL.md`.
+The local Codex/Claude skill folders and ZIP are verified mirrors. Do not use the Business booklet skill or the rejected old History layout. Content learning and connected understanding come first; the separate companions contain the user's full worked essay-plan standard.
+
+Chinua's 15 November feedback clarification supersedes earlier three-repair limits: give the actual number of worthwhile corrections and important omissions, specific to his whole attempt and grounded in the relevant exam criteria. Do not pad, artificially group or withhold feedback to fit a number. Explain exact repairs and their significance; distinguish official requirements from optional advice and do not invent fixed mark penalties or examiner preferences. Follow the full clarification in AGENTS.md and the shared skill.
+
+Read `work/history-course-redesign/CODEX-TO-CLAUDE.md` and the current coordination checkpoint before editing. Consult each dated review for its author and scope. Claude's 5 November Russia work and Codex's 7 November format review are separate records; do not attribute Codex reviews to Claude. Recheck availability and record the next chapter/file owner before starting. Preserve sources and older versions. Routine approval is not required for the already authorised course; do not imply unattended work is still running after the saved checkpoint.
+
+## Britain reading-format update — 6 November 2026
+
+All 16 Britain teaching chapters and all 16 recall/reasoning companions now use introductory explanation with developed bullet points and connecting prose. Full model introductions, paragraphs and conclusions remain prose. All original historical wording, evidence, qualifications, figures and source references are retained; this is a format revision, not a new historical fact audit. The current set is 323 reading + 208 companion pages = 531 pages.
+
+The existing course filenames and the START HERE reading/test copies have been replaced. Previous files are preserved in `work/history-course-redesign/previous-releases/britain-before-developed-points-20261106/`. Review and final-file checks: `work/history-course-redesign/britain-developed-points-20261106/REVIEW.md`. Shared History method is now **1.3.0**. The map, story overview, original textbooks, official papers, Russia and live tutor Google Doc are unchanged. No learner progress is inferred. This supersedes the earlier Britain format/page-count snapshots only.
+

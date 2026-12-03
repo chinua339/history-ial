@@ -1,0 +1,27 @@
+const { chromium } = require('C:/Users/chinu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const { pathToFileURL, fileURLToPath } = require('node:url');
+const fs=require('node:fs');
+(async()=>{
+ const browser=await chromium.launch({channel:'msedge',headless:true});
+ const page=await browser.newPage({viewport:{width:1360,height:1050},deviceScaleFactor:1});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const file='C:/Users/chinu/Documents/Codex/History IAL/03 Past Papers/Archive index.html';
+ await page.goto(pathToFileURL(file).href);
+ let count=await page.locator('.paper-row:visible').count();if(count!==86)throw Error('Expected 86 rows, got '+count);
+ await page.locator('#unit').selectOption('2C');await page.locator('#search').fill('2025');
+ count=await page.locator('.paper-row:visible').count();if(count!==2)throw Error('Filter failed '+count);
+ await page.locator('#reset').click();await page.locator('#search').fill('restricted');
+ count=await page.locator('.paper-row:visible').count();if(count!==8)throw Error('Restricted filter failed '+count);
+ await page.locator('#reset').click();
+ const links=await page.locator('a[href^="file:"]').evaluateAll(a=>a.map(x=>x.href));
+ const broken=links.filter(x=>!fs.existsSync(fileURLToPath(x.split('#')[0])));if(broken.length)throw Error('Broken local links '+broken.join('\n'));
+ await page.locator('details').evaluate(e=>e.open=false);
+ await page.screenshot({path:'C:/Users/chinu/Documents/Codex/History IAL/work/rendered/archive-top.png'});
+ await page.locator('#unit').selectOption('4C');await page.locator('#search').fill('2019');
+ await page.locator('#papers').scrollIntoViewIfNeeded();
+ await page.screenshot({path:'C:/Users/chinu/Documents/Codex/History IAL/work/rendered/archive-filter.png'});
+ await page.goto(pathToFileURL('C:/Users/chinu/Documents/Codex/History IAL/00 Start Here/History IAL - Start here.html').href);
+ await page.screenshot({path:'C:/Users/chinu/Documents/Codex/History IAL/work/rendered/start-here.png'});
+ if(errors.length)throw Error(errors.join('\n'));
+ await browser.close();console.log(JSON.stringify({rows:86,filters:'passed',localLinksChecked:links.length,brokenLinks:broken.length,browserErrors:errors.length}));
+})().catch(e=>{console.error(e);process.exit(1)});

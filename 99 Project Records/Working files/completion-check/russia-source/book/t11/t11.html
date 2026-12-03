@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#e8d9bf; --navy:#111111; --page:#fbf3e4;
+  --sec:#d62828; --sec-soft:#f6e1d3;
+  --def:#111111; --def-bg:#efe3cc;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#d62828; --lim-bg:#f9dccf;
+  --jud:#111111; --jud-bg:#ead9bb;
+  --trap:#b8860b; --trap-bg:#f6e6b4;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#f7ecda;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.examq .small{font-weight:normal}
+.must{background:#f6e6b4;border:1px solid #e3c77a;border-left:6px solid #b8860b;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#8a6408} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#f7ecda}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm}
+.lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-left:4px solid var(--jud);border-radius:0 2mm 2mm 0;padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .scaffold .fill{color:#9a8466;font-style:italic}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>1.1 | Establishing Communist Party control, 1917–24</h1>
+<div class="meta">Textbook: <i>Communist States in the 20th Century</i> (Pearson, 2015), printed pp. 12–20 (PDF pp. 14–22) | Specification: Theme 1 “Communist government in the USSR, 1917–91”, bullet 1 (printed p. 28)<br><span class="star">★ Section A source area:</span> “the nature of government under Lenin; the growing centralisation of power”</div>
+
+<div class="target"><span class="lab">Your target · how to use this booklet</span><b>Read one subsection → do its “Close the book” box from memory → check. Learn the gold “Must know” boxes cold; they match the Evidence Bank.</b><br>Explain how a minority party became the <b>only</b> party; trace how real power moved <b>from the soviets to the state, from the state to the Party, and from the Party to the Politburo</b>; and judge how far this came from Bolshevik ideology and how far from the pressures of civil war. You should be able to use all of this as context for a Section A source on government under Lenin.</div>
+
+<div class="plainbox"><span class="lab">The idea in plain English</span>The Bolsheviks took power by force in 1917, but few Russians had voted for them. Over the next seven years they removed every rival party and turned the elected soviets into rubber stamps. Real decisions moved from the government into the Communist Party, and then to a handful of leaders at the top of the Party. Promotion depended on loyalty, and the secret police enforced obedience. By Lenin’s death in January 1924, Russia was a centralised one-party state. That is the system every later leader inherited.</div>
+
+<div class="cards"><div><b>01 · Remove the rivals</b>Constituent Assembly closed (1918); SRs and Mensheviks squeezed out, then banned in practice by 1921.</div><div><b>02 · The Party over the state</b>The Politburo decides; Sovnarkom and the soviets carry out and approve.</div><div><b>03 · Centralise the Party</b>Ban on factions (1921), the nomenklatura system, the General Secretary, terror and the 1924 Constitution.</div></div>
+
+<div class="legend"><span><i style="background:var(--def)"></i>Black bar: key term</span><span><i style="background:var(--ben)"></i>Grey bar: cause → consequence</span><span><i style="background:var(--lim)"></i>Red bar: limits and counter-evidence</span><span><i style="background:var(--jud)"></i>Tan box: what the judgement depends on</span><span><i style="background:var(--trap)"></i>Gold: common confusion</span><span><i style="background:var(--src)"></i>Dark red: ★ Section A source area</span></div>
+
+<div class="fig"><div class="ttl">Establishing control: the key dates, 1917–24</div><div style="text-align:center"><svg viewBox="0 0 660 330" width="100%" style="max-width:660px" role="img" aria-label="Timeline 1917 to 1924"><g font-family="DejaVu Sans" font-size="9.4" fill="#111111"><line x1="40" y1="150" x2="630" y2="150" stroke="#111111" stroke-width="1.6"/><line x1="40.0" y1="146" x2="40.0" y2="154" stroke="#111111"/><text x="40.0" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1917</text><line x1="120.8" y1="146" x2="120.8" y2="154" stroke="#111111"/><text x="120.8" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1918</text><line x1="201.6" y1="146" x2="201.6" y2="154" stroke="#111111"/><text x="201.6" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1919</text><line x1="282.5" y1="146" x2="282.5" y2="154" stroke="#111111"/><text x="282.5" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1920</text><line x1="363.3" y1="146" x2="363.3" y2="154" stroke="#111111"/><text x="363.3" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1921</text><line x1="444.1" y1="146" x2="444.1" y2="154" stroke="#111111"/><text x="444.1" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1922</text><line x1="524.9" y1="146" x2="524.9" y2="154" stroke="#111111"/><text x="524.9" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1923</text><line x1="605.8" y1="146" x2="605.8" y2="154" stroke="#111111"/><text x="605.8" y="167" text-anchor="middle" font-weight="bold" font-size="9.5">1924</text><rect x="153.2" y="176" width="226.3" height="15" fill="#f6e6b4" stroke="#b8860b" stroke-width=".8" rx="3"/><text x="266.3" y="187" text-anchor="middle" fill="#b8860b" font-weight="bold" font-size="8.8">Civil war 1918–21 · War Communism</text><line x1="107.1" y1="150" x2="107.1" y2="133" stroke="#111111" stroke-width=".8" stroke-dasharray="2 2"/><text x="107.1" y="117.0" text-anchor="middle" fill="#111111" font-weight="bold">Oct 1917 (Nov, new style)</text><text x="107.1" y="128.0" text-anchor="middle" fill="#111111">Bolsheviks seize power</text><line x1="124.9" y1="150" x2="124.9" y2="99" stroke="#111111" stroke-width=".8" stroke-dasharray="2 2"/><text x="124.9" y="83.0" text-anchor="middle" fill="#111111" font-weight="bold">Jan 1918 Constituent</text><text x="124.9" y="94.0" text-anchor="middle" fill="#111111">Assembly dissolved</text><line x1="116.8" y1="150" x2="116.8" y2="65" stroke="#d62828" stroke-width=".8" stroke-dasharray="2 2"/><text x="116.8" y="49.0" text-anchor="middle" fill="#d62828" font-weight="bold">Dec 1917</text><text x="116.8" y="60.0" text-anchor="middle" fill="#d62828">Cheka set up</text><line x1="217.8" y1="150" x2="217.8" y2="133" stroke="#d62828" stroke-width=".8" stroke-dasharray="2 2"/><text x="220.8" y="117.0" text-anchor="start" fill="#d62828" font-weight="bold">1919 Cheka made</text><text x="220.8" y="128.0" text-anchor="start" fill="#d62828">answerable to Politburo</text><line x1="379.5" y1="150" x2="379.5" y2="99" stroke="#111111" stroke-width=".8" stroke-dasharray="2 2"/><text x="379.5" y="83.0" text-anchor="middle" fill="#111111" font-weight="bold">Mar 1921 Kronstadt; 10th</text><text x="379.5" y="94.0" text-anchor="middle" fill="#111111">Congress bans factions</text><line x1="464.3" y1="150" x2="464.3" y2="65" stroke="#5a5248" stroke-width=".8" stroke-dasharray="2 2"/><text x="464.3" y="49.0" text-anchor="middle" fill="#5a5248" font-weight="bold">Apr 1922 Stalin</text><text x="464.3" y="60.0" text-anchor="middle" fill="#5a5248">General Secretary</text><line x1="137.0" y1="150" x2="137.0" y2="202" stroke="#111111" stroke-width=".8" stroke-dasharray="2 2"/><text x="137.0" y="212.0" text-anchor="middle" fill="#111111" font-weight="bold">Mar 1918 Brest-Litovsk;</text><text x="137.0" y="223.0" text-anchor="middle" fill="#111111">renamed Communist Party</text><line x1="331.0" y1="150" x2="331.0" y2="202" stroke="#b8860b" stroke-width=".8" stroke-dasharray="2 2"/><text x="331.0" y="212.0" text-anchor="middle" fill="#b8860b" font-weight="bold">1920–21</text><text x="331.0" y="223.0" text-anchor="middle" fill="#b8860b">Tambov rising</text><line x1="456.2" y1="150" x2="456.2" y2="232" stroke="#d62828" stroke-width=".8" stroke-dasharray="2 2"/><text x="459.2" y="242.0" text-anchor="end" fill="#d62828" font-weight="bold">1922 Cheka → GPU</text><text x="459.2" y="253.0" text-anchor="end" fill="#d62828">(OGPU from 1923)</text><line x1="520.9" y1="150" x2="520.9" y2="202" stroke="#111111" stroke-width=".8" stroke-dasharray="2 2"/><text x="520.9" y="212.0" text-anchor="middle" fill="#111111" font-weight="bold">Dec 1922</text><text x="520.9" y="223.0" text-anchor="middle" fill="#111111">USSR formed</text><line x1="541.1" y1="150" x2="541.1" y2="262" stroke="#5a5248" stroke-width=".8" stroke-dasharray="2 2"/><text x="544.1" y="272.0" text-anchor="end" fill="#5a5248" font-weight="bold">Mar 1923 Lenin’s</text><text x="544.1" y="283.0" text-anchor="end" fill="#5a5248">third stroke</text><line x1="609.8" y1="150" x2="609.8" y2="232" stroke="#111111" stroke-width=".8" stroke-dasharray="2 2"/><text x="612.8" y="242.0" text-anchor="end" fill="#111111" font-weight="bold">Jan 1924 Lenin dies;</text><text x="612.8" y="253.0" text-anchor="end" fill="#111111">1924 Constitution</text><circle cx="107.1" cy="150" r="3.2" fill="#111111"/><circle cx="124.9" cy="150" r="3.2" fill="#111111"/><circle cx="116.8" cy="150" r="3.2" fill="#d62828"/><circle cx="217.8" cy="150" r="3.2" fill="#d62828"/><circle cx="379.5" cy="150" r="3.2" fill="#111111"/><circle cx="464.3" cy="150" r="3.2" fill="#5a5248"/><circle cx="137.0" cy="150" r="3.2" fill="#111111"/><circle cx="331.0" cy="150" r="3.2" fill="#b8860b"/><circle cx="456.2" cy="150" r="3.2" fill="#d62828"/><circle cx="520.9" cy="150" r="3.2" fill="#111111"/><circle cx="541.1" cy="150" r="3.2" fill="#5a5248"/><circle cx="609.8" cy="150" r="3.2" fill="#111111"/></g></svg></div><div class="cap">Dates before February 1918 are old-style (Julian); the textbook follows this convention. Red = terror; grey = Lenin and the leadership.</div></div>
+
+<h2><span class="n">1.1.1</span> Why control had to be built</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that the Bolsheviks faced little opposition to their rule in 1917–18?”</p><span class="small">Practice question in the IAL style (authored)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Bolsheviks = minority; power seized by force, Oct 1917</li><li>3 opponent groups: other socialists (SRs, Mensheviks) · right and liberals · nationalists</li></ul></div>
+<p class="plainline"><b>In plain English:</b> the Bolsheviks seized power easily, but holding it was the hard part, because most of Russia had not chosen them.</p>
+<p>The Bolsheviks took power in a well-organised armed seizure in October 1917 (November by the Western calendar). They claimed to speak for workers and peasants, but they had not won power through a popular vote and remained a relatively small party. Three kinds of opponent stood in the way of a one-party state:</p>
+<ul>
+<li><b>Other socialists</b>, the Socialist Revolutionaries (SRs) and the Mensheviks, who expected a share of power;</li>
+<li><b>The right and the liberals</b>: Tsarist supporters and middle-class liberals, who feared losing their property and political freedoms;</li>
+<li><b>Nationalists</b> such as Ukrainians, Poles and Finns, who saw the Tsar’s fall as their chance of independence.</li>
+</ul>
+<div class="def"><span class="lab">Key terms</span><p><b>One-party state</b>: a system in which a single party monopolises political power and other parties are banned or made powerless.</p><p><b>Dictatorship of the proletariat</b>: Marx’s idea, which Lenin developed, of a temporary stage in which a revolutionary government rules in the workers’ name to crush the old ruling classes. The Bolsheviks used it to justify suppressing opponents.</p></div>
+
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Name the three opponent groups and give one example of each.</p><div class="lines"></div><p>2. Why did a minority party need a dictatorship of the proletariat?</p><div class="lines"></div></div>
+<h2><span class="n">1.1.2</span> Destroying the alternatives, 1917–21</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>Why is Source 1 valuable to the historian for an enquiry into the reasons for Lenin’s dismissal of the Constituent Assembly in January 1918?</p><span class="small">June 2017 Q1(a): official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Constituent Assembly: SRs 410 seats against 175 Bolsheviks → dissolved after one meeting, Jan 1918 [1.1a]</li><li>Left SRs leave government, March 1918; Party renamed Communist, March 1918</li><li>All other parties effectively banned by 1921; 5,000 Mensheviks arrested Jan–Mar 1921</li></ul></div>
+<h3>The Constituent Assembly, January 1918</h3>
+<p class="plainline"><b>In plain English:</b> Russia held its first free national election, the Bolsheviks lost, and Lenin closed the parliament after a single day.</p>
+<p>Lenin rejected the calls from SRs, Mensheviks and even some Bolsheviks such as Kamenev for a socialist coalition. Trotsky told the moderates they belonged in “the dustbin of history”. Elections to the Constituent Assembly went ahead in November 1917. The textbook gives the SRs 410 seats and about 21 million votes, against 175 seats and over 9 million votes for the Bolsheviks. Lenin dissolved the Assembly after its only meeting in January 1918 and called it an instrument of the bourgeoisie. In its place he used the All-Russian Congress of Soviets, where the Bolsheviks had more influence.</p>
+<div class="bar ben"><span class="lab">Cause → consequence</span>
+<div class="chain"><span>Bolsheviks lose the election</span><i>→</i><span>Assembly would threaten their rule</span><i>→</i><span>dissolved after one meeting</span><i>→</i><span>no national forum for opposition left</span></div>
+<p>This is the first clear sign that the Bolsheviks would not give up power through elections, and the starting point for any argument that government under Lenin was dictatorial from the outset.</p></div>
+
+<h3>Squeezing out the other parties</h3>
+<ul>
+<li>Removing the vote from “bourgeois” groups such as employers and priests cut off a source of support for opposition parties.</li>
+<li>Restrictions made it hard for Menshevik and SR newspapers to publish.</li>
+<li><b>Left SRs</b> sat in the government in 1917–18, then walked out in <b>March 1918</b> over the Treaty of Brest-Litovsk and lost all influence.</li>
+<li>In <b>March 1918</b> the Bolsheviks renamed themselves the <b>Communist Party</b>. After Fanya Kaplan’s attempt to assassinate Lenin (August 1918), in which SRs were implicated, there were waves of arrests.</li>
+<li>By <b>1921</b> all other parties were effectively banned. About 5,000 Mensheviks were arrested in the first three months of 1921. In April Lenin declared that “the place for the Mensheviks and the SRs is in prison”, and by 1922 they had ceased to exist as organised parties.</li>
+</ul>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p><span class="lead">It happened in stages, not overnight.</span> Left SRs shared government until March 1918, and the Mensheviks survived as an organised force until 1921–22. The pace of repression rose with the threats of civil war and the 1921 revolts. That supports an argument that circumstances, not just intentions, shaped the outcome.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give the seat figures and explain why the result threatened Lenin.</p><div class="lines"></div><p>2. Give two methods used to squeeze out the other parties, with dates.</p><div class="lines"></div></div>
+<h2><span class="n">1.1.3</span> The civil war as an accelerator, 1918–21</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that the civil war was the main reason for the centralisation of power in Soviet Russia by 1924?”</p><span class="small">Practice question in the IAL style (authored)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Brest-Litovsk, March 1918: lost Baltic states, Finland, Ukraine → gave the Whites a cause</li><li>Reds won through organisation: Trotsky’s Red Army (over 5m), War Communism, peasant support for the Land Decree</li><li>Results: centralisation · terror normalised · militarised Party culture</li></ul></div>
+<p class="plainline"><b>In plain English:</b> fighting for survival taught the Bolsheviks to rule by command and by force, and they kept the habit after they had won.</p>
+<p><b>The Treaty of Brest-Litovsk (March 1918)</b> took Russia out of the First World War at a heavy price: the Baltic states, Finland, Ukraine and parts of the Caucasus. Lenin forced it through, threatening to resign, because he judged that the war had brought down both the Tsar and the Provisional Government. To conservatives and former officers it was a national humiliation, and it gave the <b>Whites</b> a cause and the hope of Allied help.</p>
+<p>The Whites were a loose coalition: monarchists, liberals, officers, national minorities, excluded SRs and Mensheviks, and the Czech Legion, with aid from Britain, France, the USA and Japan. The Reds won by the end of 1920 because they were <b>better organised</b>. Trotsky, Commissar for War from early 1918, built the Red Army through conscription to over five million men. <b>War Communism</b> nationalised industry and requisitioned grain to supply it. The Reds also had real support from workers and from peasants who wanted to keep the land given to them by the 1917 Land Decree. The Whites were divided, spread along long fronts and wasteful with foreign aid.</p>
+<div class="bar ben"><span class="lab">Cause → consequence: what the war did to government</span>
+<p><span class="lead">Centralisation:</span> war demanded fast decisions, so power concentrated in Sovnarkom and the Politburo in Moscow.</p>
+<p><span class="lead">Terror:</span> extensive use of terror against opponents “set the tone” for the Party after the war.</p>
+<p><span class="lead">A militarised political culture:</span> a generation of Party members came to see force as normal.</p></div>
+<div class="trap"><span class="lab">Common confusion</span>War Communism (1918–21) is an <b>economic</b> policy and belongs to Theme 2. Here, use it only to explain why government became centralised. The textbook dates the civil war 1918–21 in one place and the Whites 1918–20 in another: the main White armies were beaten by the end of 1920, while revolts such as Tambov ran on into 1921.</div>
+
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three results of the civil war for how Russia was governed.</p><div class="lines"></div><p>2. Why did Lenin accept Brest-Litovsk despite the cost?</p><div class="lines"></div></div>
+<h2><span class="n">1.1.4</span> The Tenth Party Congress, March 1921</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>Why is Source 1 valuable to the historian for an enquiry into the reasons why Lenin demanded Party unity in Soviet Russia in the early 1920s?</p><span class="small">June 2021 Q1(a): Pearson assessment material</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>10th Congress, March 1921: “On Party Unity” bans factions, on pain of expulsion [C1]</li><li>Context: Kronstadt (“Soviets without Bolsheviks”) and Tambov (50,000 troops) [1.1d]</li><li>Party 300,000 (1917) → 730,000 (1921) [1.1e]; NEP adopted at the same Congress</li></ul></div>
+<p class="plainline"><b>In plain English:</b> once the outside enemy was beaten, Lenin turned discipline inwards and banned organised disagreement inside the Party itself.</p>
+<p>The Party had grown from about 300,000 members at the end of 1917 to over 730,000 by 1921, and the leadership feared it would split. Two revolts sharpened that fear: the <b>Kronstadt mutiny</b> by once-loyal sailors under the slogan “Soviets without Bolsheviks”, and the <b>Tambov rising</b> of 1920–21, which took over 50,000 troops to put down. At the Congress Lenin carried <b>“On Party Unity”</b>, which banned factions on pain of expulsion. The same Congress adopted the New Economic Policy (NEP, Theme 2), and the ban made sure the controversial retreat could not split the Party. Groups such as the <b>Workers’ Opposition</b> (Shliapnikov and Kollontai), which wanted more power for trade unions, were crushed.</p>
+<div class="def"><span class="lab">Key term</span><p><b>Ban on factions (“On Party Unity”, 1921)</b>: a resolution forbidding organised groups within the Party that opposed the leadership’s line; members who broke it could be expelled.</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span>Was 1921 the decisive turning point? Yes, if you judge by <b>method</b>: after 1921 the leadership could label any organised critic a factionalist, the tool Stalin later used against his rivals. Less so if you judge by <b>practice</b>: debate went on (Workers’ Truth emerged after the Workers’ Opposition was crushed), and Party congresses still met every year until 1925 (the next was in December 1927).</div>
+
+
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give two reasons Lenin wanted the ban in 1921.</p><div class="lines"></div><p>2. Why did the ban matter later, under Stalin?</p><div class="lines"></div></div>
+<h2><span class="n">1.1.5</span> The nature of government under Lenin <span class="star">★</span></h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>How much weight do you give to the evidence of Source 2 for an enquiry into the way that Russia was ruled under Lenin?</p><span class="small">June 2025 Q1(b): official · also Oct 2018, June 2022 and Jan 2024 Q1(a)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>State on paper: Congress of Soviets → CEC → Sovnarkom (about 20)</li><li>Party in reality: Politburo (7–9, daily) over the Central Committee (30–40) [1.1c]</li><li>Evidence of Party over state: deputies sent to Sovnarkom; secret police answerable to the Politburo from 1919</li></ul></div>
+<p class="plainline"><b>In plain English:</b> on paper Russia was run by elected councils (soviets); in reality the Communist Party made the decisions and the councils approved them.</p>
+<div class="fig"><div class="ttl">How Russia was governed under Lenin</div><div style="text-align:center"><svg viewBox="0 0 640 300" width="100%" style="max-width:640px" role="img" aria-label="Party and state structures under Lenin"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111111"/></marker><marker id="ahr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b0263f"/></marker></defs><g font-family="DejaVu Sans"><text x="117" y="16" text-anchor="middle" font-weight="bold" font-size="11" fill="#d62828">THE STATE (on paper)</text><text x="522" y="16" text-anchor="middle" font-weight="bold" font-size="11" fill="#111111">THE PARTY (real power)</text><rect x="20" y="30" width="195" height="40" rx="5" fill="#f6e1d3" stroke="#d62828" stroke-width="1.3"/><text x="117.5" y="46" text-anchor="middle" font-weight="bold" fill="#d62828" font-size="10.5">Sovnarkom</text><text x="117.5" y="60" text-anchor="middle" font-size="8.6" fill="#111111">c.20 commissars; met daily in civil war</text><rect x="20" y="98" width="195" height="40" rx="5" fill="#f6e1d3" stroke="#d62828" stroke-width="1.3"/><text x="117.5" y="114" text-anchor="middle" font-weight="bold" fill="#d62828" font-size="10.5">Central Executive Committee</text><text x="117.5" y="128" text-anchor="middle" font-size="8.6" fill="#111111">oversaw government</text><rect x="20" y="166" width="195" height="40" rx="5" fill="#f6e1d3" stroke="#d62828" stroke-width="1.3"/><text x="117.5" y="182" text-anchor="middle" font-weight="bold" fill="#d62828" font-size="10.5">All-Russian Congress of Soviets</text><text x="117.5" y="196" text-anchor="middle" font-size="8.6" fill="#111111">supreme law-making body</text><rect x="20" y="234" width="195" height="40" rx="5" fill="#f6e1d3" stroke="#d62828" stroke-width="1.3"/><text x="117.5" y="250" text-anchor="middle" font-weight="bold" fill="#d62828" font-size="10.5">Local and city soviets</text><text x="117.5" y="264" text-anchor="middle" font-size="8.6" fill="#111111">elected by ‘useful’ workers</text><rect x="425" y="30" width="195" height="40" rx="5" fill="#efe3cc" stroke="#111111" stroke-width="1.3"/><text x="522.5" y="46" text-anchor="middle" font-weight="bold" fill="#111111" font-size="10.5">Politburo</text><text x="522.5" y="60" text-anchor="middle" font-size="8.6" fill="#111111">7–9 leaders; met daily under Lenin</text><rect x="425" y="98" width="195" height="40" rx="5" fill="#efe3cc" stroke="#111111" stroke-width="1.3"/><text x="522.5" y="114" text-anchor="middle" font-weight="bold" fill="#111111" font-size="10.5">Central Committee</text><text x="522.5" y="128" text-anchor="middle" font-size="8.6" fill="#111111">30–40 members; too big by 1919</text><rect x="425" y="166" width="195" height="40" rx="5" fill="#efe3cc" stroke="#111111" stroke-width="1.3"/><text x="522.5" y="182" text-anchor="middle" font-weight="bold" fill="#111111" font-size="10.5">Party Congress</text><text x="522.5" y="196" text-anchor="middle" font-size="8.6" fill="#111111">yearly; debate curbed after 1921</text><rect x="425" y="234" width="195" height="40" rx="5" fill="#efe3cc" stroke="#111111" stroke-width="1.3"/><text x="522.5" y="250" text-anchor="middle" font-weight="bold" fill="#111111" font-size="10.5">Local Party branches</text><text x="522.5" y="264" text-anchor="middle" font-size="8.6" fill="#111111">run by Party secretaries</text><line x1="117.5" y1="96" x2="117.5" y2="74" stroke="#111111" stroke-width="1.1" marker-end="url(#ah)"/><text x="123.5" y="88" font-size="7.8" fill="#5a5248">elects</text><line x1="522.5" y1="96" x2="522.5" y2="74" stroke="#111111" stroke-width="1.1" marker-end="url(#ah)"/><text x="528.5" y="88" font-size="7.8" fill="#5a5248">elects</text><line x1="117.5" y1="164" x2="117.5" y2="142" stroke="#111111" stroke-width="1.1" marker-end="url(#ah)"/><text x="123.5" y="156" font-size="7.8" fill="#5a5248">elects</text><line x1="522.5" y1="164" x2="522.5" y2="142" stroke="#111111" stroke-width="1.1" marker-end="url(#ah)"/><text x="528.5" y="156" font-size="7.8" fill="#5a5248">elects</text><line x1="117.5" y1="232" x2="117.5" y2="210" stroke="#111111" stroke-width="1.1" marker-end="url(#ah)"/><text x="123.5" y="224" font-size="7.8" fill="#5a5248">elects</text><line x1="522.5" y1="232" x2="522.5" y2="210" stroke="#111111" stroke-width="1.1" marker-end="url(#ah)"/><text x="528.5" y="224" font-size="7.8" fill="#5a5248">elects</text><line x1="421" y1="50.0" x2="221" y2="50.0" stroke="#d62828" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#ahr)"/><text x="320.0" y="45.0" text-anchor="middle" font-size="8.2" fill="#d62828" font-weight="bold">Politburo decides</text><line x1="421" y1="186.0" x2="221" y2="186.0" stroke="#d62828" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#ahr)"/><text x="320.0" y="181.0" text-anchor="middle" font-size="8.2" fill="#d62828" font-weight="bold">Party members fill it</text><line x1="421" y1="254.0" x2="221" y2="254.0" stroke="#d62828" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#ahr)"/><text x="320.0" y="249.0" text-anchor="middle" font-size="8.2" fill="#d62828" font-weight="bold">local bosses rule</text></g></svg></div><div class="cap">Redrawn from the textbook’s Figure 1.1. Black arrows: who formally elects whom. Red arrows: where control really ran by the early 1920s.</div></div>
+<p><b>The state on paper.</b> The <b>All-Russian Congress of Soviets</b> was the supreme law-making body, elected through local soviets by citizens doing “useful work”. It elected a <b>Central Executive Committee</b> to oversee government, which in turn chose <b>Sovnarkom</b>, the Council of People’s Commissars. Sovnarkom had about 20 members, acted as the cabinet and met daily in the civil war. In practice Sovnarkom issued decrees and the Congress of Soviets “rubber-stamped” them.</p>
+<p><b>The Party in reality.</b> By the early 1920s real power had moved to the Party structures that mirrored the state. The <b>Politburo</b> (7–9 leaders, including Lenin, Trotsky, Zinoviev, Kamenev and Stalin) met daily under Lenin and became more important than Sovnarkom. The <b>Central Committee</b> (30–40 members) proved too large, and after 1919 it handed power to the Politburo. Local Party secretaries could be powerful, especially in the big cities. <b>Zinoviev</b> led the Party in Petrograd and <b>Kamenev</b> in Moscow.</p>
+<div class="bar ben"><span class="lab">Evidence that the Party had overtaken the state</span>
+<p>The Congress of Soviets, the Central Executive Committee and Sovnarkom met less and less often. Leading Bolsheviks who sat on both the Politburo and Sovnarkom sent deputies to Sovnarkom. In 1919 the secret police was made answerable to the Politburo rather than Sovnarkom.</p></div>
+<div class="def"><span class="lab">Key term</span><p><b>Democratic centralism</b>: the Bolshevik claim that the workers’ wishes rose through elected soviets to the centre, which then made binding decisions for everyone to carry out. In practice decisions flowed down from the Party, and the soviets lost any real role.</p></div>
+<div class="trap"><span class="lab">Common confusion</span><b>Sovnarkom</b> is the <b>government</b> (state); the <b>Politburo</b> is the <b>Party</b>. The exam rewards seeing that the second came to control the first. Do not call them the same body.</div>
+
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Draw the two columns (state and Party) from memory.</p><div class="lines"></div><p>2. Give two pieces of evidence that the Party controlled the state.</p><div class="lines"></div></div>
+<h2><span class="n">1.1.6</span> The growing centralisation of power <span class="star">★</span></h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>Why is Source 1 valuable to the historian for an enquiry into the growing centralisation of power under Lenin?</p><span class="small">October 2019 Q1(a): official · also June 2016 Q1(a)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Nomenklatura and General Secretary (Stalin, 1922) [C2, C3]</li><li>1924 Constitution: federal in name; Russia 90% of land, 72% of population [1.1g]</li><li>Cheka 40,000 → 250,000; Cheka → GPU 1922 → OGPU 1923 [C4, 1.1f]</li><li>Limits: remote provinces, continued debate, Lenin’s strokes 1922–23; Service (1997): centralisation partly pulled from below (paraphrase) [1.1h]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> the Party took over the state, and then a few people at the top took over the Party.</p>
+<h3>Bureaucracy and the nomenklatura system</h3>
+<p>Many people joined the Party for their careers rather than out of belief, and membership reached about one million by 1924. To secure loyal officials, the Party drew up lists of approved members for important jobs: the <b>nomenklatura</b>. Anyone disloyal lost their place on the list and their chance of promotion. The <b>General Secretary</b> ran this system, and <b>Stalin</b> was appointed to the post in <b>1922</b>, partly to watch for opposition. The result was a growing class of administrators with self-serving values.</p>
+<div class="def"><span class="lab">Key term</span><p><b>Nomenklatura</b>: the list of posts filled only by Party appointment, and of approved people eligible for them. Loyalty to the leadership was the qualification, which made the system a tool of central control and a source of corruption.</p></div>
+<h3>The 1924 Constitution</h3>
+<p>From 1922 the Red Army and local Bolsheviks brought the outlying regions of the old empire under control. The USSR was formed in December 1922, and the Constitution was ratified in 1924. On paper the USSR was a <b>federal union</b> of republics, and the name did not even mention Russia. In practice Party bodies in republics such as Ukraine answered to Moscow, and Russia dominated the union, with 90% of the land, 72% of the population and nearly three-quarters of Party members.</p>
+<h3>Terror</h3>
+<p>The <b>Cheka</b> was set up in December 1917 under <b>Felix Dzerzhinsky</b> and soon operated outside the law, from the Lubyanka in Moscow. The textbook puts its executions at up to 200,000 between 1917 and 1923, and its staff grew from 40,000 to 250,000 between 1918 and 1921. In 1922 it was replaced by the GPU, renamed the <b>OGPU</b> in 1923. Terror then became more bureaucratic and was aimed more at the Party itself. Non-violent <b>chistki</b> (“cleansings”) removed about one-third of members under Lenin.</p>
+<div class="trap"><span class="lab">Common confusion</span>A Leninist <b>chistka</b> withdrew Party membership; it was not a killing. Do not merge it with Stalin’s violent purges of the 1930s, which belong in 1.2. The contrast is exactly what a “how far did government change 1917–53?” essay needs.</div>
+<div class="bar lim"><span class="lab">Limits to centralisation and to Lenin’s personal power</span>
+<p><span class="lead">Geography:</span> central control did not always reach remote provinces, and local “mafias” of Party officials and black marketeers defied Moscow.</p>
+<p><span class="lead">Debate survived:</span> there were real arguments over Brest-Litovsk (1918), the NEP (1921) and the role of trade unions (1920–21).</p>
+<p><span class="lead">Lenin was not an all-powerful individual:</span> he preferred collective leadership, called talk of his dictatorship “utter nonsense” (1919) and won key votes by threatening to resign. Strokes from 1922 left him largely unable to speak after March 1923, so power sat in the Party structure, not with one man.</p></div>
+<div class="interp"><span class="lab">Interpretation (attributed, not settled fact)</span>Many historians present Lenin as building a personal dictatorship. The textbook cites <b>Robert Service (1997)</b> for a more nuanced view: in the chaos of the civil war, local Party members actively <i>welcomed</i> direction from above. Use this to show that centralisation was partly pulled from below, not only pushed from the top.</div>
+<div class="bar jud"><span class="lab">What the judgement depends on: ideology or circumstance?</span>
+<p><span class="lead">Ideology:</span> the vanguard party and the dictatorship of the proletariat justified rule by a minority, and the Assembly was closed before the civil war had properly begun.</p>
+<p><span class="lead">Circumstance:</span> civil war, revolts in 1921 and the sheer size of Russia made strict control seem necessary for survival, and those who held power after 1921 were reluctant to give it up.</p>
+<p><span class="lead">A defensible verdict:</span> ideology set the direction (no sharing of power), while the civil war set the speed and the methods (centralisation and terror). By 1924 the result was a dictatorship of the Party, not of the proletariat.</p></div>
+<div class="scaffold"><span class="lab">Write it in your tutor’s structure: finish the grey parts (8 minutes, closed book)</span>
+<p><b>Question:</b> “How accurate is it to say that the civil war was the main reason for the centralisation of power in Soviet Russia by 1924?”</p>
+<p><b>One reason why</b> the civil war was the main reason was that the emergency concentrated decision-making in Moscow.</p>
+<p>– <b>For example,</b> <span class="fill">[Sovnarkom met daily; after 1919 the Politburo took over the Central Committee’s role…]</span></p>
+<p><b>This was important as</b> <span class="fill">[…those who held power after 1921 would not give it up → link back to “main reason”]</span></p>
+<p><b>Another reason why</b> it was important was that the war made terror normal.</p>
+<p>– <b>For example,</b> <span class="fill">[Cheka 40,000 → 250,000 staff, 1918–21…]</span></p>
+<p><b>This was important as</b> <span class="fill">[…]</span></p>
+<p><b>However, its importance was limited as</b> Bolshevik ideology pointed towards a one-party dictatorship before the war began.</p>
+<p>– <b>For example,</b> <span class="fill">[Constituent Assembly dissolved, January 1918…]</span></p>
+<p><b>This was important as</b> <span class="fill">[…so the war set the speed and methods, ideology the direction → your judgement]</span></p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give four methods of centralisation, each with a fact.</p><div class="lines"></div><p>2. Give two limits to centralisation.</p><div class="lines"></div></div>
+<div class="srcbox"><span class="lab">★ Section A source area: how to use this section in Q1(a) and Q1(b)</span>
+<p><b>How often it comes up.</b> Government under Lenin is the most frequently examined Section A area in the archive. It was set in June 2016, June 2017, October 2018, October 2019, June 2021, June 2022, January 2024 and June 2025, which is eight of the 23 papers in the folder.</p>
+<p><b>Sources you are likely to meet:</b> Lenin’s own speeches and decrees; Party Congress resolutions (e.g. “On Party Unity”); the Soviet Constitution (set in June 2016); memoirs of disillusioned revolutionaries (Victor Serge, June 2025); and statements by opponents such as the Kronstadt sailors.</p>
+<p><b>Context to have ready:</b> the Assembly closed after one meeting; the 1921 ban on factions; the Politburo over Sovnarkom; the nomenklatura and the General Secretary; the Cheka, from 40,000 to 250,000 staff; the 1924 Constitution; and the limits (remote provinces, surviving debate, Lenin’s illness).</p>
+<p><b>Provenance questions to ask:</b> Was the author inside the leadership, inside the Party or outside it? Was it written at the time or looking back, and what happened to the writer in between (expulsion, exile)? Was it public (propaganda, a resolution) or private?</p>
+<p><b>Remember the rules.</b> In <b>Q1(a)</b> argue only for <b>value</b>: examiners award nothing for limitations. In <b>Q1(b)</b> weigh strengths <b>and</b> limitations to reach a judgement on <b>weight</b>. Criticise an omission only when it matters to the enquiry and the author could have known or included it (whether they left it out by choice or through ignorance); never criticise a source for not mentioning events that had not yet happened.</p></div>
+
+<h3>Carry this forward: what Lenin left behind</h3>
+<table><thead><tr><th style="width:24%">Feature by 1924</th><th>Compare later (taught in 1.2 and 1.3)</th></tr></thead><tbody>
+<tr><td>Party above the state</td><td>Stalin: the Party itself is subordinated to Stalin and the NKVD. Khrushchev: restores the Party’s role. Gorbachev: moves power to elected bodies (1988–90).</td></tr>
+<tr><td>Ban on factions</td><td>Stalin uses it to brand the Left and Right Oppositions as factionalists in the 1920s.</td></tr>
+<tr><td>Nomenklatura</td><td>Stalin’s main power base; under Brezhnev it brings “stability of cadres”, which hardens into stagnation.</td></tr>
+<tr><td>Terror</td><td>Non-violent chistki under Lenin become the lethal purges of the 1930s, then are reduced under Khrushchev.</td></tr>
+</tbody></table>
+
+<div class="keyev"><span class="lab">Key evidence from 1.1: reuse these across topics (all in the Evidence Bank)</span>
+<table class="plainfirst"><thead><tr><th style="width:9%">Ref</th><th style="width:46%">Evidence</th><th>Also proves…</th></tr></thead><tbody>
+<tr><td>C1</td><td>Ban on factions, 10th Congress, March 1921</td><td>Stalin’s defeat of the Left and Right (1.2) · Lenin/Stalin continuity · Gorbachev ending one-party rule</td></tr>
+<tr><td>C2</td><td>Nomenklatura: loyalty = promotion</td><td>Stalin’s patronage (1.2) · Brezhnev stagnation (1.3, 2.3★) · resistance to Gorbachev</td></tr>
+<tr><td>C3</td><td>Stalin General Secretary 1922; 26,000 files; Lenin Enrolment 1924 and recruitment 1923–25</td><td>Rise of Stalin (1.2)</td></tr>
+<tr><td>C4</td><td>Cheka (1917) → GPU → OGPU → NKVD → KGB</td><td>Secret police essays (3.2) · “how far did control change”</td></tr>
+<tr><td>1.1a</td><td>Constituent Assembly: SRs 410, Bolsheviks 175; dissolved January 1918</td><td>“Dictatorship from the start” arguments · June 2017 Q1(a)</td></tr>
+<tr><td>1.1c</td><td>Politburo over Sovnarkom; police answerable to the Politburo, 1919</td><td>Any Q1 on government under Lenin★ · Jan 2019 essay (change 1917–53)</td></tr>
+<tr><td>1.1g</td><td>1924 Constitution: Russia 90% of land, 72% of population</td><td>Centralisation★ · later nationalities and collapse (1985–91)</td></tr>
+<tr><td>1.1h</td><td>Limits: Lenin’s strokes, local defiance; Service (1997)</td><td>Q1(b) weight judgements · Lenin against Stalin comparisons</td></tr>
+</tbody></table></div>
+<h2>Section 1.1 summary</h2>
+<div class="sum"><div class="cols">
+<p><b>Starting point:</b> a minority party that seized power by force in October 1917.</p>
+<p><b>Rivals removed:</b> Assembly dissolved in January 1918; Left SRs leave in March 1918; other parties effectively banned by 1921.</p>
+<p><b>Civil war 1918–21:</b> centralisation, terror and a militarised culture; the Reds won through organisation (Trotsky, War Communism) and support for the Land Decree.</p>
+<p><b>10th Congress, March 1921:</b> ban on factions, against the background of Kronstadt and Tambov; NEP adopted at the same Congress.</p>
+<p><b>Nature of government:</b> state on paper (Congress of Soviets → CEC → Sovnarkom); real power with the Party (Politburo above the Central Committee); “democratic centralism” in name only.</p>
+<p><b>Centralisation:</b> nomenklatura; Stalin General Secretary (1922); USSR (December 1922) and the 1924 Constitution, federal in form and Moscow-run in practice; Cheka → GPU/OGPU; chistki.</p>
+<p><b>Limits:</b> remote regions, continued debate, Lenin’s collective style and his illness from 1922.</p>
+<p><b>Verdict:</b> ideology set the direction and the civil war set the speed. The result was a dictatorship of the Party.</p>
+</div></div>
+
+<h2>Recall: answer from memory, then check</h2>
+<ol>
+<li>Name the three groups of opponents the Bolsheviks faced in 1917–18.</li>
+<li>Why did Lenin dissolve the Constituent Assembly, and what did he use in its place?</li>
+<li>Give two ways the civil war made Bolshevik government more centralised.</li>
+<li>What did “On Party Unity” ban, and why was 1921 a moment of crisis for the leadership?</li>
+<li>Explain the difference between Sovnarkom and the Politburo. Which held real power by the early 1920s, and what evidence shows it?</li>
+<li>How did the nomenklatura system strengthen central control?</li>
+<li>In what way was the 1924 Constitution federal on paper but centralising in practice?</li>
+<li>Give three limits to centralisation or to Lenin’s personal power.</li>
+</ol>
+
+<h3>Real past questions on this section (in <i>03 Past Papers/Unit 2 Russia</i>)</h3>
+<table class="plainfirst"><thead><tr><th style="width:22%">Paper</th><th>Question focus</th></tr></thead><tbody>
+<tr><td>June 2016 Q1(a)</td><td>Reasons for the increased centralisation of power by 1924</td></tr>
+<tr><td>June 2017 Q1(a)</td><td>Reasons for Lenin’s dismissal of the Constituent Assembly, January 1918</td></tr>
+<tr><td>October 2018 Q1(a)</td><td>The nature of government under Lenin in 1918</td></tr>
+<tr><td>October 2019 Q1(a)</td><td>The growing centralisation of power under Lenin</td></tr>
+<tr><td>June 2021 Q1(a)*</td><td>Reasons why Lenin demanded Party unity in the early 1920s (*Pearson assessment material, not a normal exam sitting)</td></tr>
+<tr><td>June 2022 Q1(a)</td><td>The establishment of government under Lenin in 1917</td></tr>
+<tr><td>January 2024 Q1(a)</td><td>The nature of the government established by Lenin</td></tr>
+<tr><td>June 2025 Q1(b)</td><td>The way Russia was ruled under Lenin (Victor Serge memoir)</td></tr>
+<tr><td>January 2019 Q2 (essay)</td><td>To what extent did the nature of the government of the USSR change in 1917–53? (needs 1.2 as well)</td></tr>
+</tbody></table>
+
+<div class="eg"><span class="lab">Try it: June 2025 Q1(b), 15 marks (official question)</span><p class="q">How much weight do you give to the evidence of Source 2 for an enquiry into the way that Russia was ruled under Lenin?</p><p>Source 2 is from Victor Serge, <i>Memoirs of a Revolutionary</i> (1951), looking back on late 1920. Open the question paper and write your own answer in 20 minutes <b>before</b> reading the model below.</p></div>
+
+<p class="small"><b>Model paragraph:</b> authored teaching example, not an official mark scheme. Highlights: <span class="a">inference from the source</span> · <span class="k">contextual knowledge</span> · <span class="an">provenance</span> · <span class="ev">weight judgement</span>.</p>
+<div class="ans"><p><span class="a">Source 2 carries considerable weight for this enquiry because it shows that by the end of 1920 power had passed from the soviets to the Party. Serge describes the soviets as “merely local Party Committees” and says the Party was “run from the top by Party Secretaries”.</span> <span class="k">This matches what is known of the system. Sovnarkom’s decrees were rubber-stamped by the Congress of Soviets, and real decisions were taken by the Politburo, which had absorbed the Central Committee’s role after 1919. Serge’s complaint about “career-men” fits the growth of the Party from about 300,000 members (1917) to over 730,000 (1921), which led to the nomenklatura system.</span> <span class="an">Serge was well placed to observe this: he belonged to the governing groups in Petrograd and had contacts with the opposition, so he saw both the leadership and its critics. However, the memoir was published in 1951, after Stalin had expelled and exiled him, so with hindsight he may read the later dictatorship back into 1920, and his tone (“this evil development”) is openly hostile.</span> <span class="ev">On balance, the source deserves high weight for the <i>structure</i> of rule, because its claims are corroborated by events soon after: Kronstadt’s demand for “Soviets without Bolsheviks” and the ban on factions in March 1921. It deserves less weight for its claims about how workers felt, which rest on Serge’s own impressions.</span></p></div>
+
+<h3>Recall answers</h3>
+<ol class="small">
+<li>Other socialists (SRs, Mensheviks); the right and liberals; nationalist minorities (Ukrainians, Poles, Finns).</li>
+<li>The SRs won far more seats (textbook: 410 against 175), so the Assembly threatened Bolshevik rule. He used the Congress of Soviets, where the Bolsheviks had more influence.</li>
+<li>Any two of: quick wartime decisions concentrated power in Sovnarkom and the Politburo; terror became routine; War Communism put the economy under central direction; Party culture was militarised.</li>
+<li>It banned organised factions inside the Party, on pain of expulsion. It came during Kronstadt and Tambov and as the Party was growing fast and arguing over NEP and the trade unions.</li>
+<li>Sovnarkom was the government (state) cabinet; the Politburo was the Party’s inner leadership. The Politburo held real power: it met daily, members sent deputies to Sovnarkom, and from 1919 the secret police answered to it.</li>
+<li>Jobs went only to approved loyalists, so promotion depended on loyalty to the leadership, run by the General Secretary.</li>
+<li>It created a union of republics with no mention of Russia, but republican Party bodies answered to Moscow, and Russia had 90% of the land and 72% of the population.</li>
+<li>Any three of: weak control of remote provinces; local defiance; continued debate (Brest-Litovsk, NEP, trade unions); Lenin’s collective style; his illness from 1922.</li>
+</ol>
+
+<p class="small"><b>Coverage:</b> textbook printed pp. 12–20 (PDF 14–22). Every point in Theme 1 bullet 1 is taught; the 1985–91 strand of Theme 1 is taught in 1.3. <b>Not reproduced:</b> Marx’s stages of history (background only); textbook activities; the Dzerzhinsky profile beyond essentials; the circus-clown anecdote. Lenin’s interest in executing priests is moved to Theme 3 (religion). <b>Corrected or qualified:</b> the textbook says Kamenev led the Party in Petrograd and Zinoviev in Moscow; it was the other way round. The textbook names the last Tsar as “Nicholas I”; it was Nicholas II. The textbook says the Cheka was replaced by the OGPU in 1922; it became the GPU in 1922 and the OGPU in 1923. The textbook’s 410 SR seats appears to count Right and Left SRs together. Execution totals for the Cheka are estimates and vary widely between historians. <b>Checks:</b> self-checked against the textbook and specification. There has been no independent expert review yet.</p>
+</body></html>

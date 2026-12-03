@@ -1,0 +1,18 @@
+{
+  "total_minutes": 2360,
+  "independent_minutes": 1640,
+  "tutor_minutes": 720,
+  "study_dates": 17,
+  "coverage_start": "2026-11-07",
+  "coverage_end": "2026-11-29",
+  "last_week_independent_minutes": 0,
+  "last_week_tutor_minutes": 240,
+  "previous_sessions_before_19_nov_unchanged": true,
+  "duplicate_ids": false,
+  "pdf_pending": false,
+  "pdf_pages": 27,
+  "all_pages_rendered": true,
+  "historical_pages_2_to_24_text_unchanged": true,
+  "historical_page_bodies_pixel_identical": 23,
+  "visual_review": "All 27 pages rendered and visually reviewed in five contact sheets; pages 1 and 27 inspected at full size. No clipping or overlap. Historical page bodies 2–24 are pixel-identical."
+}

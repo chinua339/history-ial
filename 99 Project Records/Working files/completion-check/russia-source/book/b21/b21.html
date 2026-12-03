@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#e8d9bf; --navy:#111111; --page:#fbf3e4;
+  --sec:#d62828; --sec-soft:#f6e1d3;
+  --def:#111111; --def-bg:#efe3cc;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#d62828; --lim-bg:#f9dccf;
+  --jud:#111111; --jud-bg:#ead9bb;
+  --trap:#b8860b; --trap-bg:#f6e6b4;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#f7ecda;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.must{background:#f6e6b4;border:1px solid #e3c77a;border-left:6px solid #b8860b;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#8a6408} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#f7ecda}
+.srcbox{break-inside:avoid}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm} .lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-radius:0 2mm 2mm 0;border-left:4px solid var(--jud);padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .fill{color:#9a8466;font-style:italic}
+.tl{margin:2mm 0 4mm;break-inside:auto} .tl div{display:flex;gap:4mm;padding:1.4mm 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec)} .tl.big b{font-size:12pt} .tl.big span{font-size:11pt}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>2.1 | Towards a command economy, 1917–28</h1><div class="meta">Textbook: <i>Communist States in the 20th Century</i> (Pearson, 2015), printed pp. 36–43 (PDF pp. 38–45) | Specification: Theme 2 “Industrial and agricultural change, 1917–91”, bullet 1 (printed p. 28)</div>
+<div class="target"><span class="lab">Your target · how to use this booklet</span><b>Read one subsection → do its “Close the book” box from memory → check. Learn the gold “Must know” boxes cold; they match the Evidence Bank.</b><br>Explain how the Bolsheviks took control of industry, why War Communism was introduced and replaced, what the NEP achieved and why it became controversial, and how far a command economy existed by 1928.</div>
+<div class="plainbox"><span class="lab">The idea in plain English</span>The Bolsheviks wanted the state to run the economy, but in 1917 they had neither the plans nor the staff. Civil war forced them into War Communism: the state seized industry and took grain by force. It kept the Red Army supplied but wrecked the economy and caused revolts, so in 1921 Lenin retreated to the New Economic Policy, which allowed small private trade. The NEP brought recovery but also new problems, and by 1928 Stalin was ready to abandon it.</div>
+<div class="cards"><div><b>01 · Taking control, 1917–18</b>Land Decree, workers’ control, banks nationalised.</div><div><b>02 · War Communism, 1918–21</b>Nationalisation, requisitioning, collapse, revolt.</div><div><b>03 · The NEP, 1921–28</b>Recovery, the scissors crisis, the grain crisis of 1927–28.</div></div><div class="legend"><span><i style="background:var(--def)"></i>Black bar: key term</span><span><i style="background:var(--ben)"></i>Grey bar: cause → consequence</span><span><i style="background:var(--lim)"></i>Red bar: limits and counter-evidence</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Tan box: what the judgement depends on</span><span><i style="background:var(--trap)"></i>Gold: common confusion</span><span><i style="background:var(--src)"></i>Dark red: ★ Section A source area</span></div>
+<h3>Key dates</h3><div class="tl"><div><b>Oct–Nov 1917</b><span>Land Decree; Decree on Workers’ Control</span></div><div><b>Dec 1917</b><span>Banks nationalised; Supreme Council of the National Economy (Vesenkha) set up</span></div><div><b>1918</b><span>War Communism begins: nationalisation, requisitioning, labour discipline</span></div><div><b>1921</b><span>Kronstadt and Tambov; NEP adopted at 10th Congress (March)</span></div><div><b>1923</b><span>Scissors crisis; prices regulated (December)</span></div><div><b>1926</b><span>Pre-war output largely restored</span></div><div><b>1927–28</b><span>Grain procurement crisis; emergency requisitioning</span></div></div>
+<h2><span class="n">2.1.1</span> Taking control of the economy, 1917–18</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How far did the aims of Soviet economic policy change in the years 1917–28?”</p><span class="small">January 2018 Q2: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Land Decree 1917: land to the peasants [2.1a]</li><li>Banks nationalised December 1917 [2.1a]</li><li>Workers’ control of factories → chaos, then state control</li></ul></div>
+<p class="plainline"><b>In plain English:</b> At first the Bolsheviks gave land to peasants and factories to workers, mainly to win support; real state control came later.</p>
+<p>Marxism aimed at a <b>command economy</b>: the state owns and directs production. But in 1917 the Bolsheviks moved cautiously, because they needed support. The <b>Land Decree</b> handed landlords’ estates to the peasants, and the <b>Decree on Workers’ Control</b> let factory committees supervise managers. In December 1917 all private <b>banks were nationalised</b> into a single People’s Bank, and a Supreme Council of the National Economy was set up to plan.</p>
+<div class="def"><span class="lab">Key term</span><p><b>Command economy</b>: an economy in which the state owns the means of production and decides what is produced, in what quantities and at what prices, rather than the market.</p></div>
+<div class="bar ben"><span class="lab">Results</span><p>Workers’ control often meant chaos: committees lacked expertise, output fell, and many managers fled.</p><p>Pressure from below pushed the leadership into large-scale nationalisation sooner than it had planned.</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Were these steps ideological or tactical? Both: the aim was state control, but the early decrees were concessions to win workers and peasants while the regime was weak.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give two economic decrees of 1917 and one result.</p><div class="lines"></div><p>2. Why did the early decrees not create a command economy?</p><div class="lines"></div></div>
+<h2><span class="n">2.1.2</span> War Communism, 1918–21</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that, in the years 1917–28, War Communism was a failure but the New Economic Policy was a success?”</p><span class="small">January 2025 Q2: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Nationalisation of industry; grain requisitioning; labour discipline; money replaced by barter [C9]</li><li>Heavy industry fell to 20% of 1913 levels; food to 48% [2.1b]</li><li>Famine 1921–22 killed about 5 million† [2.1b]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> To win the civil war the state took over factories and seized grain; it kept the Red Army going but ruined the economy.</p>
+<p><b>War Communism</b> was the set of emergency policies from mid-1918 that put the economy on a war footing:</p>
+<ul><li>Nationalisation of almost all industry, under central direction</li><li>Forcible <b>requisitioning</b> of grain from peasants to feed the army and towns</li><li>Military-style discipline in factories; the unemployed drafted into “labour armies”</li><li>Private trade banned; money lost its value and was largely replaced by barter and payment in goods</li></ul>
+<div class="bar ben"><span class="lab">Successes</span><p>It kept the <b>Red Army</b> supplied and so helped win the civil war.</p><p>It extended state control over the economy, which many Bolsheviks welcomed as true socialism.</p></div>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>Heavy industry fell to about 20% of its 1913 level and food production to 48%.</p><p>Peasants hid grain and sowed less, because surpluses would be seized; the result was famine in 1921–22, which killed about five million people†.</p><p>Revolts at <b>Kronstadt</b> and in <b>Tambov</b> (1920–21) showed the regime was losing its own supporters.</p></div>
+<div class="trap"><span class="lab">Common confusion</span>Whether War Communism was ideology or emergency is debated: some Bolsheviks saw it as a short-cut to communism; Lenin later presented it as forced on them by war. Use both views.</div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three features of War Communism.</p><div class="lines"></div><p>2. Give one success and two failures, with figures.</p><div class="lines"></div></div>
+<h2><span class="n">2.1.3</span> The New Economic Policy, 1921–28</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How successful was Soviet economic policy in the years 1917–28?”</p><span class="small">January 2023 Q2: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>NEP, March 1921: tax in kind replaces requisitioning; small private trade and industry allowed; state keeps the “commanding heights” [C9]</li><li>By 1926 much of the pre-war economy was restored [C9]</li><li>Scissors crisis 1923 [2.1c]; grain crisis 1927–28 [2.1d]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Lenin let peasants sell their surplus and small traders do business again; the economy recovered, but many communists hated it.</p>
+<p>Adopted at the 10th Party Congress in March 1921, the <b>NEP</b> was a retreat. Lenin forced it through, threatening to resign.</p>
+<ul><li>Requisitioning replaced by a <b>tax in kind</b>, later in money; peasants could sell their surplus</li><li>Small businesses and private trade allowed (the “<b>Nepmen</b>”)</li><li>The state kept the “<b>commanding heights</b>”: heavy industry, banking, foreign trade</li><li>A stable currency was reintroduced</li></ul>
+<div class="bar ben"><span class="lab">Successes</span><p>By 1926 output had largely recovered to pre-war levels.</p><p>Food reached the towns again, and peasant revolts died down.</p></div>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p><b>Scissors crisis</b> (1923, Trotsky’s term): food prices fell while industrial prices rose, so peasants had little reason to sell; the state regulated prices from December 1923.</p><p>Unemployment in towns passed a million by 1926.</p><p>Many communists saw Nepmen and richer peasants (“kulaks”) as a return to capitalism.</p><p>In <b>1927–28</b> grain deliveries to the state fell sharply; Stalin approved emergency requisitioning (the “Urals-Siberian method”), signalling the end of the NEP.</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Was the NEP a success? By <b>recovery</b> criteria, yes. By <b>ideological</b> criteria, no: it revived private enterprise. By <b>long-term</b> criteria it was limited: it could not deliver the rapid industrialisation the leadership wanted, which is why Stalin abandoned it.</p></div>
+<div class="scaffold"><span class="lab">Write it in your tutor’s structure: finish the grey parts (8 minutes, closed book)</span><p><b>Question:</b> “How accurate is it to say that, in the years 1917–28, War Communism was a failure but the NEP was a success?”</p><p><b>One reason why</b> War Communism failed as an economic system because output collapsed and famine followed.</p><p>– <b>For example,</b> <span class="fill">[your evidence…]</span></p><p><b>This was important as</b> <span class="fill">[link back to the question…]</span></p><p><b>Another reason why</b> the NEP succeeded in restoring production by 1926.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[…]</span></p><p><b>However, its importance was limited as</b> War Communism succeeded in its main purpose, winning the civil war, while the NEP created new crises by 1927–28.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[… → your judgement]</span></p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three features of the NEP.</p><div class="lines"></div><p>2. Explain the scissors crisis and the grain crisis of 1927–28.</p><div class="lines"></div></div>
+<h3>Compare across leaders</h3><table><thead><tr><th>Feature</th><th>War Communism (1918–21)</th><th>NEP (1921–28)</th></tr></thead><tbody><tr><td>Grain</td><td>Requisitioned by force</td><td>Tax in kind; surplus sold</td></tr><tr><td>Industry</td><td>Almost all nationalised</td><td>State keeps “commanding heights”; small firms private</td></tr><tr><td>Trade and money</td><td>Private trade banned; barter</td><td>Private trade allowed; stable currency</td></tr><tr><td>Result</td><td>Civil war won; economic collapse</td><td>Recovery by 1926; scissors and grain crises</td></tr></tbody></table>
+<div class="keyev"><span class="lab">Key evidence from 2.1: reuse these across topics (all in the Evidence Bank)</span><table class="plainfirst"><thead><tr><th style="width:9%">Ref</th><th style="width:46%">Evidence</th><th>Also proves…</th></tr></thead><tbody><tr><td>C9</td><td>War Communism → NEP; 20% of 1913 output; recovery by 1926</td><td>1.1 (10th Congress) · 1.2 Left vs Right</td></tr><tr><td>2.1a</td><td>Land Decree; banks nationalised Dec 1917</td><td>4.1 social policy · 2.2 collectivisation background</td></tr><tr><td>2.1b</td><td>War Communism collapse; 1921–22 famine about 5m†</td><td>Jan 2025 Q2</td></tr><tr><td>2.1c</td><td>Scissors crisis 1923</td><td>1.2 industrialisation debate</td></tr><tr><td>2.1d</td><td>Grain crisis 1927–28; emergency requisitioning</td><td>2.2 collectivisation★</td></tr></tbody></table></div>
+<h2>Section 2.1 summary</h2><div class="sum"><div class="cols"><p><b>1917–18:</b> Land Decree; workers’ control; banks nationalised; chaos.</p><p><b>War Communism:</b> Nationalisation, requisitioning, barter; won the war, wrecked the economy.</p><p><b>NEP:</b> Tax in kind, Nepmen, commanding heights; recovery by 1926.</p><p><b>Problems:</b> Scissors crisis 1923; unemployment; ideological unease; grain crisis 1927–28.</p><p><b>Verdict:</b> State control grew, but a full command economy only came with Stalin’s plans.</p></div></div>
+<h2>Recall: answer from memory, then check</h2><ol><li>What did the Land Decree do?</li><li>Give three features of War Communism.</li><li>Give two failures of War Communism with figures.</li><li>What replaced requisitioning under the NEP?</li><li>What were the “commanding heights”?</li><li>What was the scissors crisis?</li><li>What happened in 1927–28?</li></ol>
+<h3>Real past questions on this section (in <i>03 Past Papers/Unit 2 Russia</i>)</h3><table class="plainfirst"><thead><tr><th style="width:24%">Paper</th><th>Question focus</th></tr></thead><tbody><tr><td>January 2025 Q2</td><td>War Communism a failure but the NEP a success, 1917–28?</td></tr><tr><td>January 2023 Q2</td><td>How successful was economic policy 1917–28?</td></tr><tr><td>January 2021 Q2</td><td>Attempt to create a command economy a complete failure, 1917–28?</td></tr><tr><td>January 2018 Q2</td><td>How far did the aims of economic policy change 1917–28?</td></tr><tr><td>October 2016 Q2</td><td>Little difference between Lenin’s and Stalin’s agricultural policies?</td></tr><tr><td>October 2019 Q2</td><td>War Communism agriculture very similar to collectivisation?</td></tr></tbody></table>
+<div class="eg"><span class="lab">Try it: January 2021 Q2, 25 marks (official question)</span><p class="q">How accurate is it to say that, in the years 1917–28, the attempt to create a command economy was a complete failure?</p><p>Criteria: state control achieved; output; political survival. Cover the whole period 1917–28. Plan 5 minutes, write 35.</p></div>
+<h3>Recall answers</h3><ol class="small"><li>Gave landlords’ land to the peasants.</li><li>Nationalisation; grain requisitioning; labour discipline/barter.</li><li>Industry about 20% of 1913; famine 1921–22 about 5m dead.</li><li>A tax in kind; peasants could sell their surplus.</li><li>Heavy industry, banking and foreign trade, kept by the state.</li><li>Food prices fell while industrial prices rose (1923).</li><li>Grain procurement crisis; Stalin approved emergency requisitioning.</li></ol>
+<p class="small"><b>Coverage:</b> textbook printed pp. 36–43 (PDF 38–45). Every point in Theme 2 bullet 1 is taught. [TB fix/qualification] the textbook’s “over 20 million died from famine and disease in the 1920s” is replaced by the standard estimate of about 5 million deaths in the 1921–22 famine. Not reproduced: activities, data tables beyond the figures used. <b>Checks:</b> self-checked against the textbook and specification; awaiting ChatGPT review.</p></body></html>

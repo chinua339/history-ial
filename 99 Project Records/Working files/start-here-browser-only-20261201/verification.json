@@ -1,0 +1,21 @@
+{
+  "old_dashboard_addresses_work": [
+    "00 START HERE.html",
+    "01 Unit 1 - Britain 1964-90/00 START HERE.html",
+    "02 Unit 2 - Russia 1917-91/00 START HERE.html",
+    "03 Unit 3 - USA Civil Rights 1865-2009/00 START HERE.html",
+    "04 Unit 4 - Superpower Relations 1943-90/00 START HERE.html",
+    "05 Shared Guides and Study Log/00 START HERE.html",
+    "00 Start Here/History IAL - Start here.html"
+  ],
+  "unique_local_links_returning_200": 117,
+  "pdf_unit_back_links_checked": [
+    "01 Unit 1 - Britain 1964-90",
+    "02 Unit 2 - Russia 1917-91"
+  ],
+  "visible_html_entries_removed": true,
+  "legacy_hard_link_preserved": true,
+  "browser_config_unchanged": true,
+  "root_redirect_unchanged": true,
+  "host_and_origin_guards_preserved": true
+}

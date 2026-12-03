@@ -1,0 +1,6 @@
+interface:
+  display_name: "History: teach from first principles"
+  short_description: "Full History teaching, reasoning and course design"
+  default_prompt: "Use $teach-history-from-first-principles to teach and rebuild Chinua's History course with complete explanation and professional reading pages."
+policy:
+  allow_implicit_invocation: true

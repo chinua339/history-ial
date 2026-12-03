@@ -1,0 +1,56 @@
+BRITAIN SCOPE AND WORKLOAD AUDIT — 6 November 2026
+
+Read-only audit of official specification Issue 6, printed pp.21–22 (local extracted text checked), the local 1D question-review text (all 18 series), and June 2019 QP PDF p.2 directly via pypdf because its cached extract was missing. Read examiner-report extracts including June 2022, January/June 2024 and June 2025. The local collection contains 18 question papers / 72 questions: 17 ordinary examination papers plus June 2021 teacher-assessed-grade materials. 2026 papers remain outside this public local collection. Do not describe this as all questions ever set.
+
+QUESTION COVERAGE — compact paraphrases, not official quotations. Each row lists Q1 | Q2 | Q3 | Q4. Original QP p.2 in 03 Past Papers/Unit 1 Britain/[series]/Question paper.pdf controls wording.
+June 2016: censorship as cause of permissiveness 1964–70 | strikes as cause of economic problems 1970–79 | Poll Tax as cause of Thatcher fall | limited swinging-sixties impact 1964–79.
+January 2017: Wilson leadership and 1964/1966 victories | terminal decline in 1970s | Conservative economic policies and social divisions 1979–90 | technology and rising 1980s crime.
+June 2017: major world power 1964–70 | Direct Rule and obstacles to NI solution 1970–79 | Thatcher ideas and 1980s victories | comprehensive system improved education 1964–80.
+January 2018: successful Labour economic management 1964–70 | Winter of Discontent and 1979 victory | Reagan relationship and Thatcher world influence | greater equality for women 1964–75.
+June 2018: similar Labour/Conservative policies 1964–74 | EEC membership as main Labour issue 1974–79 | Falklands and 1983 victory | permissive legislation changed society for better 1964–90.
+January 2019: no longer world power 1964–70 | successful economic management 1970–79 | Thatcher international versus domestic success | limited social change 1964–79.
+June 2019: permissive legislation as main Labour achievement 1964–70 | NI as main governmental problem in 1970s | Conservative policies increased social divisions 1979–90 | comprehensives did little to change education 1964–80.
+January 2020: poor economic record and Labour defeat 1970 | not terminal decline in 1970s | Falklands as most significant Thatcher achievement | feminism as most significant social feature 1964–80.
+January 2021: economy as main Labour achievement 1964–70 | strikes as main issue in 1970s | leadership style and Thatcher downfall | exaggerated swinging-sixties impact 1964–90.
+June 2021 (assessment materials): Labour more success than failure 1964–70 | unsuccessful Conservative/Labour economic management 1970–79 | domestic-policy appeal and 1980s victories | popular music more significant than education 1964–90.
+January 2022: censorship as main permissive-society feature | NI rather than EEC as more important issue 1970–79 | Poll Tax rather than ministers and Thatcher fall | laws as main feminist impact in 1970s/1980s.
+June 2022: significantly weakened world role 1964–70 | Provisional IRA and difficulty of NI solution | privatisation as most important Thatcher domestic achievement | swinging sixties significantly changed society 1964–79.
+January 2023: similar rather than different Labour/Conservative policies 1964–74 | winter 1978–79 unrest and 1979 victory | Thatcher greater domestic than world success | feminism transformed lives 1970–90.
+June 2023: EEC bid as main Labour problem 1964–70 | exaggerated terminal decline 1970–79 | protest/riot as main Conservative consequence 1979–90 | TV as most significant social feature 1964–90.
+January 2024: continuing major world role 1964–70 | Lib-Lab Pact as most significant Labour decision 1974–79 | divided opposition and 1980s victories | education reform as most significant social change 1964–90.
+June 2024: permissive legislation as most significant Labour change 1964–70 | unions as main 1970s problem | improved individual opportunity as main Conservative impact | new criminal activities and rising 1970s/1980s crime.
+January 2025: Conservative weakness and Labour victories 1964/1966 | paramilitaries and NI difficulty in 1970s | Europe as Thatcher's most significant international achievement | popular music as most significant social feature 1964–90.
+June 2025: poor economic management and 1970 defeat | EEC versus economic problems 1974–79 | Falklands and 1983 victory | limited swinging-sixties impact 1964–79.
+
+SPECIFICATION COVERAGE AND SUGGESTED BANK BUDGET
+These are editorial planning targets, not Pearson minimums or measured memory limits. One item means an evidence bundle (date/name/event + usable fact + significance/limit), not one word. Reuse across topics rather than double-counting dates or people. Count final authored entries separately.
+1.1 Wilson leadership, elections, Cabinet and media: 14–18 bundles.
+1.2 Labour economy: Brown/DEA, sterling/devaluation, Castle/In Place of Strife, Jenkins: 12–16.
+1.3 Permissive society: pressures, Jenkins, censorship, homosexuality, divorce, abortion: 10–14.
+1.4 Britain/world 1964–70: Empire, east of Suez, defence cuts, EEC bid: 10–14.
+2.1 Heath/Wilson/Callaghan leadership, 1974 elections, Lib-Lab Pact: 10–14.
+2.2 Inflation/industrial relations, 1971 Act, miners, Social Contract, Winter: 14–18.
+2.3 NI origins, failed solutions, mainland impact: 12–16.
+2.4 EEC entry/referendum, sterling/IMF, terminal-decline debate: 10–14.
+3.1 Thatcher ideas, leadership, elections 1979/1983/1987, 1990 fall: 18–22.
+3.2 Spending, tax, riots, unemployment, 1984–88 growth, privatisation: 14–18.
+3.3 Union law and miners 1984–85: 10–14.
+3.4 Falklands, Reagan/Cold War, Europe, Zimbabwe, Hong Kong: 14–18.
+4.1 Feminism, pill/sexual revolution, laws, women's education/employment: 12–16.
+4.2 Comprehensives/Crosland, higher education/OU/participation, 1970s/1980s: 12–16.
+4.3 Rising crime, punishment/Jenkins, continuing debates through 1990: 10–14.
+4.4 Music, TV, satire, sport, swinging sixties, permissiveness/Whitehouse through 1990: 16–20.
+Total allocations 198–262; circa 220–230 is a reasonable first editorial target, with overlap explicitly cross-referenced. No need for a separate 100-person or 100-quote list. Quotes are optional illustrations, not substitutes for precise evidence. The parent may choose another count justified by actual coverage.
+
+PLAUSIBLE QUESTION DEMANDS THAT A FREQUENCY-ONLY BANK CAN MISS
+Wilson's cabinet/media management; comparisons of 1964–74 policy; consequences and relative significance of individual policy choices; reasons for each 1974 election separately; Lib-Lab Pact (not 1974/75, not a coalition); causes versus effects of industrial relations; NI loyalist as well as republican actors, state policy and mainland impact; Zimbabwe/Hong Kong alongside Falklands/Cold War/Europe; union laws and strike preparation rather than only Scargill; education and punishment through 1990 rather than a 1960s-only story; 1980s culture, sport, satire and backlash. Every broad social-change question needs comparison across feminism, education, crime and culture. Two-factor questions need the two named factors weighed, not a generic tour of everything. These are syllabus-derived practice demands, not exam predictions.
+
+INDEPENDENT STUDY ESTIMATE
+Actual current course measurement: 16 reading HTML files, 75,587 word tokens after stripping style/script markup; includes titles/references/navigation, so an approximate teaching-text measure. Manifest: 278 reading pages and 197 companion pages. Do not count 475 pages as 475 pages of new content; companions repeat taught content in retrieval/planning form.
+Current project instruction is to assume no secure retained knowledge. No diagnostic has established Chinua's actual speed or mastery. 12 January 2027 is 67 days after 6 November 2026: about 9.6 weeks.
+Planning model for Britain alone: 38–48 hours first-pass taught understanding + immediate blurt/repair; 14–18 hours spaced retrieval and evidence learning; 12–16 hours timed essays/marking/repair (roughly eight full 60-minute essays, including two-paper simulations where useful); 6–10 hours focused plans/comparisons and final gap repair. Total roughly 70–92 hours, not a scientific minimum. Reading speed alone cannot estimate learning.
+Practical minimum working target: 90 focused minutes on six days per week, with one lighter/rest day, about 86 hours before the exam. If starting nearly from scratch or first-week retrieval is weak, use 105–120 minutes on the six study days. Averaged over seven days, the 90-minute/six-day plan is about 77 minutes/day, but daily consistency and timed blocks matter more than the average. Tutor time can reduce independent repair needs only when it actually replaces part of this learning; do not subtract it automatically.
+After one week check whether about two chapters have been understood with delayed recall and one short timed plan/paragraph. If not, increase time or obtain targeted help. A 45–60 minute daily plan is plausible only if a diagnostic shows substantial secure prior understanding, which is not the current assumption. This is Britain only, not the whole four-paper History allocation. Protect sleep and do not treat the bank as a replacement for learning the course.
+
+EXAM METHOD EVIDENCE
+Paper 1: two of four questions, each 25 marks, 2 hours total, AO1/AO3. June 2016 report recommends some planning time (possibly no more than 10 minutes per question), and warns that narrating knowledge without testing the stated view misses assessment requirements. January 2022 and June 2025 reports warn against drifting away from explicit two-factor comparisons. June 2022 report stresses question dates and judges 'achievements' for whom. January 2024 highlights uncertainty over the Lib-Lab Pact and weak treatment of divided opposition. June 2024 crime answers were often generalised. These support a bank with significance, limits and question links, rather than names/dates alone.

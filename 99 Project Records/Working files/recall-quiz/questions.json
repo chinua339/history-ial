@@ -1,0 +1,5703 @@
+{
+"updated": "2026-11-19",
+"topics": [
+{
+"unit": "Britain",
+"topic": "Before 1964"
+},
+{
+"unit": "Britain",
+"topic": "Wilson in power 1964–66"
+},
+{
+"unit": "Britain",
+"topic": "Economy 1964–70"
+},
+{
+"unit": "Britain",
+"topic": "Union reform 1968–69"
+},
+{
+"unit": "Britain",
+"topic": "Permissive society"
+},
+{
+"unit": "Britain",
+"topic": "World role and 1970"
+},
+{
+"unit": "Britain",
+"topic": "Heath 1970–74"
+},
+{
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78"
+},
+{
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77"
+},
+{
+"unit": "Russia",
+"topic": "1917"
+},
+{
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18"
+},
+{
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24"
+},
+{
+"unit": "Russia",
+"topic": "Stalin 1924–53"
+},
+{
+"unit": "Russia",
+"topic": "Khrushchev"
+},
+{
+"unit": "Russia",
+"topic": "Education 1917–85"
+},
+{
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)"
+}
+],
+"cards": {
+"B01": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1945-51; NHS 1948",
+"title": "Attlee and the post-war settlement",
+"evidence": "Attlee’s Labour government expanded welfare provision and public ownership; the NHS began in 1948. Subsequent Conservative governments largely retained a mixed economy, welfare provision and the aim of high employment.",
+"use": "Establish the common framework within which later governments operated.",
+"limit": "Welfare provision existed before Attlee, and consensus did not mean the parties agreed on every policy."
+},
+"B02": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1951-64; 1957",
+"title": "Affluence alongside relative decline",
+"evidence": "Conservatives governed from 1951 to 1964. Rising real wages, household consumption and television ownership support Macmillan’s 1957 “never had it so good” message.",
+"use": "Qualify an argument that economic failure alone caused the 1964 defeat: many voters were better off.",
+"limit": "Higher living standards could coexist with slower growth than Britain’s competitors."
+},
+"B03": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1953 to early 1964",
+"title": "Manufactured exports: 48% versus over 200% and 300%",
+"evidence": "The textbook comparison shows the volume of manufactured exports rising about 48% in Britain, over 200% in West Germany and about 300% in Italy.",
+"use": "Demonstrate relative decline: British exports grew, but rivals expanded much faster.",
+"limit": "These are increases in manufactured export volume over this period, not GDP growth, manufacturing output or annual rates."
+},
+"B04": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1950s-early 1960s",
+"title": "The stop-go mechanism",
+"evidence": "A “go” used measures such as tax cuts to encourage spending and growth. Rising imports could worsen the external balance and put pressure on sterling. A “stop” used higher taxes, interest rates or spending restraint to reduce demand.",
+"use": "Explain how repeated changes made business planning and investment harder, limiting sustained growth.",
+"limit": "Tax cuts belong to the “go”; tax rises belong to the “stop”. Stop-go was one explanation of relative decline, not its only cause."
+},
+"B05": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1963-64",
+"title": "Maudling’s expansion",
+"evidence": "Chancellor Reginald Maudling’s 1963 tax-cutting Budget helped produce a boom before the election. Growth and rising living standards helped Conservative support recover, but imports also rose strongly.",
+"use": "Develop both sides: short-term electoral benefits accompanied worsening external pressures.",
+"limit": "Do not describe the policy only as a failure: its immediate political and economic benefits explain why it was attractive."
+},
+"B06": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "July 1962",
+"title": "The Night of the Long Knives",
+"evidence": "Macmillan dismissed seven Cabinet ministers in a major reshuffle.",
+"use": "Support the argument that the government appeared panicky and divided rather than confidently in control.",
+"limit": "The significance lies in the impression and circumstances of the reshuffle; changing ministers is not itself proof of incompetence."
+},
+"B07": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1962",
+"title": "The Vassall scandal",
+"evidence": "John Vassall, an Admiralty civil servant, was convicted of spying for the Soviet Union.",
+"use": "Explain concerns about security and the government’s competence.",
+"limit": "Vassall was a civil servant, not the War Minister. Keep this separate from Profumo."
+},
+"B08": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "March-June 1963",
+"title": "The Profumo scandal",
+"evidence": "John Profumo, Secretary of State for War, lied to the Commons about his affair in March; he admitted the lie and resigned in June.",
+"use": "Link scandal to ministerial honesty, parliamentary accountability and declining trust in the government.",
+"limit": "The political issue was the lie to Parliament, not simply the affair. The scandal does not by itself prove why each voter changed sides."
+},
+"B09": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1963-64",
+"title": "Douglas-Home and an old-fashioned image",
+"evidence": "Douglas-Home succeeded Macmillan in 1963. His aristocratic background and Eton education allowed Wilson to contrast professional modernisation with an apparently outdated establishment.",
+"use": "Explain why a change of Conservative leader did not automatically remove the impression of a tired government.",
+"limit": "This is an argument about public image, not proof that aristocratic politicians were necessarily incompetent."
+},
+"B10": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1964",
+"title": "The Resale Prices Act",
+"evidence": "Heath’s reform largely ended manufacturers’ ability to enforce minimum retail prices, allowing shops greater freedom to discount. Some small shopkeepers feared being undercut by larger competitors.",
+"use": "Explain how a reform intended to help consumers could alienate traditionally Conservative supporters.",
+"limit": "The date is 1964, not 1963. Distinguish this competition policy from Labour’s later prices and incomes policy."
+},
+"B11": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1959-60",
+"title": "Gaitskell and Clause IV",
+"evidence": "After the 1959 defeat, Gaitskell tried to remove Labour’s constitutional commitment to common ownership. Opposition within the party forced him to retreat; Clause IV remained.",
+"use": "Show both efforts to improve Labour’s electoral appeal and the limits imposed by party divisions.",
+"limit": "Do not say Gaitskell abolished Clause IV, or confuse this dispute with the successful reversal of unilateral disarmament."
+},
+"B12": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1960-63",
+"title": "Nuclear policy and Gaitskell’s recovery",
+"evidence": "Labour’s 1960 conference backed unilateral nuclear disarmament. Gaitskell opposed it and secured reversal in 1961. Labour had recovered unity and was ahead in the polls by 1962; Gaitskell died in 1963.",
+"use": "Explain why Labour’s recovery had begun before Wilson became leader.",
+"limit": "Wilson deserves credit for building on the recovery, not for creating it entirely from nothing."
+},
+"B13": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1963-64",
+"title": "Wilson and the “white heat” message",
+"evidence": "Wilson became leader in 1963 and promoted scientific and technological modernisation. Government planning appealed to the left, while efficiency and growth could appeal across the party.",
+"use": "Connect unity and a modern image to a credible answer to Britain’s relative economic decline.",
+"limit": "Clause IV remained. Shifting the emphasis reduced the visibility of old arguments; it did not remove every policy disagreement."
+},
+"B14": {
+"unit": "Britain",
+"topic": "Before 1964",
+"date": "1959-64",
+"title": "What the 1964 result shows",
+"evidence": "Labour stayed around 44% of the vote, while Conservatives fell from about 49% to 43% and Liberals rose from about 6% to 11%. Labour won a majority of four.",
+"use": "Support the case that lost Conservative support was central, while Labour’s recovery made it a credible alternative.",
+"limit": "National totals do not prove where individual Liberal voters came from or identify the main cause of Conservative losses."
+},
+"B16": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "October 1964-January 1965",
+"title": "Patrick Gordon Walker and Leyton",
+"evidence": "Gordon Walker lost Smethwick in 1964 but Wilson appointed him Foreign Secretary, expecting a return to Parliament. He lost the Leyton by-election in January 1965 and resigned. Labour’s loss of that seat reduced its majority from four to two.",
+"use": "Illustrate the government’s vulnerability and the risk of assuming a supposedly safe seat would stay Labour.",
+"limit": "His ministerial difficulty came from remaining outside Parliament. The small majority explains why losing Leyton was especially damaging, not why he could not remain Foreign Secretary."
+},
+"B17": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1964-67",
+"title": "Delayed steel nationalisation",
+"evidence": "Labour’s promise to renationalise steel was implemented in 1967, after the 1966 election gave it a much larger majority.",
+"use": "Provide a concrete example of the connection between parliamentary strength and the ability to pass controversial legislation.",
+"limit": "The phrase Wilson’s “real Cabinet” means a stronger government he could shape more freely; his 1964 Cabinet was already legitimate."
+},
+"B18": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1964-66",
+"title": "Brown, Callaghan and competing departments",
+"evidence": "George Brown headed the Department of Economic Affairs (DEA), championing long-term growth. James Callaghan was Chancellor: the Treasury controlled taxes, spending and the defence of sterling. Their responsibilities pulled in different directions.",
+"use": "Explain both the economic aim of giving growth a stronger voice and the political interpretation that Wilson kept potential rivals competing with each other.",
+"limit": "Both wanted economic success. Dividing responsibilities was not solely a personal plot, and departmental conflict could make policy less coherent."
+},
+"B19": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1964-66",
+"title": "Consultation and the kitchen cabinet",
+"evidence": "Wilson allowed lengthy Cabinet discussion, helping colleagues feel heard, but also relied on an informal circle of advisers, especially Marcia Williams. He used committees and reshuffles to manage the government.",
+"use": "Weigh inclusive party management against the concentration of influence among trusted advisers.",
+"limit": "Long meetings could delay decisions; frequent reshuffles could prevent ministers becoming established. Political survival was not identical to administrative efficiency."
+},
+"B20": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1964-68",
+"title": "Allies and new talent",
+"evidence": "Barbara Castle was a left-wing ally: Overseas Development Minister from 1964, Transport Minister from 1965 and Employment and Productivity Secretary from 1968. Wilson promoted Anthony Crosland to Education in 1965.",
+"use": "Show how trusted allies and capable ministers supported the image of an energetic, modernising government.",
+"limit": "Appointments support an argument about the government’s image and priorities; they do not prove every appointment was based solely on merit."
+},
+"B21": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964",
+"title": "The inherited deficit and the decision not to devalue",
+"evidence": "Labour described the inherited balance-of-payments deficit as about £800 million. Wilson, Brown and Callaghan chose to defend the fixed rate of £1 = $2.80, fearing another Labour devaluation after 1949 would damage confidence in its competence.",
+"use": "Explain why immediate financial problems restricted the modernisation programme.",
+"limit": "£800 million is the inherited 1964 figure, not an unchanged deficit throughout 1964-66. The quotation is dollars per pound."
+},
+"B22": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964-66",
+"title": "Buying pounds versus restricting spending",
+"evidence": "When holders sold sterling, the Bank of England could buy pounds using dollars and other reserves. This supported demand for sterling but depleted foreign-currency reserves. Higher taxes or interest rates separately restrained domestic spending and imports.",
+"use": "Explain the two connected costs: pressure on reserves and borrowing, and weaker demand and investment at home.",
+"limit": "Do not say buying pounds and raising taxes are the same mechanism. Foreign-currency reserves are not ordinary domestic tax revenue."
+},
+"B23": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964-67",
+"title": "US support and foreign-policy constraints",
+"evidence": "Dollar credit helped Britain keep buying sterling; US authorities also purchased sterling directly under support agreements. Dependence on continued assistance encouraged Wilson to avoid a serious break with Washington, although he refused to send British troops to Vietnam.",
+"use": "Link financial weakness to limits on diplomatic freedom, while recognising some British independence.",
+"limit": "Britain also obtained wider international support. American assistance bought time; it did not solve the underlying economic problems."
+},
+"B24": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964-65",
+"title": "Import surcharge and higher income tax",
+"evidence": "The government introduced a temporary 15% surcharge on many manufactured imports, excluding food and basic raw materials, and raised income tax. The surcharge fell to 10% in April 1965.",
+"use": "Explain attempts to reduce imports and spending while defending sterling.",
+"limit": "The initial 15% was not a charge on every import, and restraint could slow the growth Labour had promised."
+},
+"B25": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964-65",
+"title": "Modernisation institutions and the National Plan",
+"evidence": "The Ministry of Technology was established in 1964. Brown’s National Plan, published in 1965, aimed at growth of around 4% a year.",
+"use": "Give concrete examples of Labour acting on the “white heat” promise and offering hope of future improvement.",
+"limit": "Creating a ministry or publishing a plan is evidence of action and intention, not proof that the growth target was achieved."
+},
+"B26": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1965",
+"title": "National Board for Prices and Incomes",
+"evidence": "The Board examined proposed wage and price increases as part of an initially voluntary policy seeking to keep incomes in line with output and restrain inflation.",
+"use": "Explain the attempt to combine growth with more stable costs and prices.",
+"limit": "Remember both prices and incomes. This was coordinated restraint, whereas the 1964 Resale Prices Act encouraged competition between retailers."
+},
+"B27": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "February 1965",
+"title": "Prescription charges abolished",
+"evidence": "Labour abolished NHS prescription charges, making prescribed medicines free at the point of dispensing.",
+"use": "Show a tangible welfare measure and an early fulfilment of Labour’s social priorities.",
+"limit": "One popular reform does not establish that the economy’s structural problems were solved or that every voter supported Labour."
+},
+"B28": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1965",
+"title": "Race Relations Act and Board",
+"evidence": "The Race Relations Act established the Race Relations Board to conciliate complaints of racial discrimination within the Act’s limited scope.",
+"use": "Provide evidence of social reform and an institutional response to discrimination.",
+"limit": "The Board’s powers and the Act’s coverage were limited; its creation did not eliminate racial discrimination."
+},
+"B30": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1965-66",
+"title": "Heath: a modern alternative with campaign difficulties",
+"evidence": "Conservative MPs elected Heath leader in 1965. His grammar-school and Oxford background, professional image and support for the EEC offered a modern alternative. He nevertheless appeared stiff beside Wilson and had little time to establish himself. The manifesto was Action Not Words.",
+"use": "Explain Conservative weakness in 1966 through leadership and persuasion rather than simply repeating the scandals of 1963.",
+"limit": "The Conservatives had a programme. The problem was making it persuasive enough, not having no policies."
+},
+"B31": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "January-March 1966",
+"title": "Choosing the election moment",
+"evidence": "Labour’s Hull by-election victory in January encouraged Wilson. He called the general election for 31 March, before the May seamen’s strike and July economic crisis. Callaghan later praised the timing and campaign as “faultless”.",
+"use": "Connect political judgement and campaigning to the opportunity for a larger majority.",
+"limit": "Favourable timing does not prove Wilson foresaw those exact crises. Callaghan was a rival but also shared in the government’s victory."
+},
+"B33": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "31 March 1966",
+"title": "A stronger majority and an actual rise in Labour support",
+"evidence": "Labour’s vote share rose from about 44% to 48%, and its majority from four to 96. Conservatives fell from about 43% to 42%; Liberals from about 11% to around 8½%.",
+"use": "Contrast a substantial increase in Labour’s own support in 1966 with its nearly unchanged share in 1964. A larger majority made legislation easier.",
+"limit": "There were about 18 months between the elections, not eight. The majority increased by 92; that is not the number of seats Labour gained. National totals do not identify individual voter transfers."
+},
+"B34": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1961 application; 1963 refusal",
+"title": "Heath and the EEC",
+"evidence": "Macmillan’s government applied to join the European Economic Community in 1961. De Gaulle blocked entry in January 1963. Heath led the negotiations and strongly supported membership.",
+"use": "Connect Heath’s European commitment to a modern outlook and hopes that a larger market would help address relative economic decline.",
+"limit": "1961 is the application date, not the refusal. Being pro-European did not automatically make a politician popular with every voter."
+},
+"B36": {
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"date": "1946; 1964-66; 1997",
+"title": "Who controlled interest rates?",
+"evidence": "The Bank of England was nationalised in 1946. During Wilson’s first government the Chancellor had the final say on interest rates, with the Bank advising and implementing policy. Operational independence arrived in 1997.",
+"use": "Explain why Callaghan’s economic influence extended beyond taxation and spending.",
+"limit": "1997 is background clarification beyond this paper’s 1990 endpoint; the point needed here is that the Bank did not independently set rates in 1964-66."
+},
+"B37": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964–65",
+"title": "Growth was meant to pay for welfare",
+"evidence": "Labour linked modernisation and greater equality to faster economic growth. Anthony Crosland argued that a prosperous mixed economy could finance better welfare without abolishing capitalism.",
+"use": "Explain why weak growth threatened Labour’s social aims as well as its economic reputation.",
+"limit": "Call this revisionist social democracy; do not confuse it with the later Blair-era “Third Way”."
+},
+"B38": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1965",
+"title": "The National Plan: about 4% annual growth",
+"evidence": "The National Plan aimed at roughly 4% growth a year through indicative planning: government would coordinate expectations and encourage investment with firms and unions.",
+"use": "Judge the outcome against Labour’s own promise of sustained growth.",
+"limit": "Indicative targets were not binding orders to private firms. Confidence and voluntary cooperation mattered."
+},
+"B40": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964 onwards",
+"title": "Science and technology as a route to competitiveness",
+"evidence": "The Ministry of Technology, initially led by Frank Cousins, was intended to encourage modern production and improve British industry’s performance.",
+"use": "Connect investment and productivity to the aim of making exports more competitive.",
+"limit": "Creating a ministry is evidence of an initiative, not proof that productivity or exports improved enough."
+},
+"B41": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964–67",
+"title": "An overvalued pound restricted competitiveness",
+"evidence": "Maintaining £1 at $2.80 made British exports relatively expensive abroad and imports relatively cheap compared with a lower exchange rate. Pressure on sterling could also come from capital movements and lost confidence.",
+"use": "Explain the underlying tension between stimulating growth and defending the fixed rate.",
+"limit": "Overvaluation increased the difficulty; it did not make every export uncompetitive or a deficit mathematically inevitable."
+},
+"B42": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "May–July 1966",
+"title": "The seamen’s strike intensified the crisis",
+"evidence": "Seamen sought better pay and working conditions, including shorter hours. The strike disrupted shipping and export earnings, worsening pressure on the external balance and sterling.",
+"use": "Show how an industrial dispute could trigger a wider economic and currency crisis.",
+"limit": "The strike aggravated existing weaknesses; it was not the sole cause of Britain’s economic difficulties."
+},
+"B43": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "July 1966",
+"title": "The emergency squeeze: 7% Bank Rate",
+"evidence": "The government raised Bank Rate to 7%, increased taxes and restricted spending. The package included a target to cut government overseas expenditure by at least £100 million annually.",
+"use": "Explain how supporting sterling reduced demand and investment, conflicting with growth plans.",
+"limit": "The £100 million was overseas expenditure savings, not the whole package. The 8% Bank Rate belongs to November 1967."
+},
+"B44": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1965–66",
+"title": "The Board and the Act were different",
+"evidence": "The National Board for Prices and Incomes was established in 1965. The Prices and Incomes Act followed in 1966, after the March election, giving statutory backing to restraints on pay and prices.",
+"use": "Distinguish a body examining increases from legislation allowing compulsory restraint.",
+"limit": "Neither was the Conservative Resale Prices Act 1964, which concerned minimum retail prices."
+},
+"B45": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "July 1966 onwards",
+"title": "Six months of standstill, then severe restraint",
+"evidence": "The July 1966 policy imposed a six-month standstill on wages and prices, followed by six months of severe restraint. It aimed to limit increases and demand.",
+"use": "Explain both the attempt to protect sterling and the resulting resentment among trade unions.",
+"limit": "Avoid describing all twelve months as an identical absolute freeze. The policy was intended to restrain rises, not increase pay."
+},
+"B46": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1966",
+"title": "Defending sterling displaced the National Plan",
+"evidence": "The squeeze undermined the National Plan’s 4% target, which was abandoned in 1966. Dearer credit and weaker demand discouraged firms from expanding and investing.",
+"use": "Develop the central judgement: immediate exchange-rate defence took priority over sustained growth.",
+"limit": "Distinguish the Plan’s effective collapse in 1966 from the DEA’s later abolition in 1969."
+},
+"B47": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "June–November 1967",
+"title": "War, the Suez Canal and dock strikes",
+"evidence": "The Arab–Israeli War closed the Suez Canal, increasing trade and transport difficulties. Dock strikes in London and Merseyside disrupted trade; the October trade figures were exceptionally bad.",
+"use": "Explain why the earlier squeeze bought time but did not remove sterling’s vulnerability to further shocks.",
+"limit": "Refer to a monthly trade deficit, not interchangeably to an annual or overall balance-of-payments deficit."
+},
+"B48": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "18 November 1967",
+"title": "Devaluation: £1 fell from $2.80 to $2.40",
+"evidence": "Sterling was devalued by about 14.3%. The package also raised Bank Rate to 8%. A lower pound made exports cheaper in foreign currency, while imports became dearer in pounds.",
+"use": "Explain how a politically damaging reversal could nevertheless improve competitiveness.",
+"limit": "Write pounds first: £1 = $2.80, then £1 = $2.40. Devaluation did not guarantee an immediate surplus."
+},
+"B49": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "November 1967",
+"title": "Political damage and a new Chancellor",
+"evidence": "Wilson’s broadcast said that devaluation did not mean the pound in people’s pockets had been devalued. Callaghan left the Treasury and became Home Secretary; Roy Jenkins became Chancellor.",
+"use": "Use the broadcast’s reception and ministerial change to explain the damage to Labour’s reputation for competence.",
+"limit": "Callaghan left the chancellorship, not the Cabinet. The pound’s domestic purchasing power could still be reduced by higher import prices."
+},
+"B51": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1968",
+"title": "Prescription charges returned; school reform was postponed",
+"evidence": "Prescription charges were reintroduced in June 1968. Raising the school-leaving age from 15 to 16 was postponed from 1970–71 to 1972–73.",
+"use": "Give concrete evidence that restoring financial stability carried costs for Labour’s welfare and education ambitions.",
+"limit": "The school reform was delayed, not abandoned. These were 1968 restraint measures, not part of the July 1966 package."
+},
+"B52": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1964–66",
+"title": "The import surcharge did not run through the whole government",
+"evidence": "Labour introduced a 15% import surcharge in October 1964, reduced it to 10% in 1965, and removed it in November 1966.",
+"use": "Separate the early emergency import measure from Jenkins’s later taxes and spending restraint.",
+"limit": "For Jenkins, explain how general tax increases reduced spending and import demand; do not simply carry the 1964 surcharge forward."
+},
+"B53": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1969–70",
+"title": "A surplus, but not the promised growth record",
+"evidence": "The balance of payments moved into surplus by autumn 1969. Labour’s 1970 manifesto claimed a £550 million surplus in 1969–70, contrasted with the approximately £800 million deficit inherited in 1964.",
+"use": "Qualify an argument of total failure: the external position recovered even though sustained growth disappointed.",
+"limit": "Identify £550 million as Labour’s campaign claim for 1969–70. A surplus alone does not prove that living standards or every part of the economy improved."
+},
+"B54": {
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"date": "1967–68 decisions; 1971 target",
+"title": "East of Suez: planned withdrawal, then acceleration",
+"evidence": "Plans announced in 1967 envisaged leaving major Asian bases in the mid-1970s. In January 1968 withdrawal was accelerated to the end of 1971, with the same target for the Persian Gulf.",
+"use": "Link financial pressure to reduced overseas commitments.",
+"limit": "The January 1968 announcement preceded implementation, largely by the end of 1971. Hong Kong and other obligations remained; the decision did not remove every British commitment east of Suez."
+},
+"B55": {
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"date": "April 1968",
+"title": "The Conservatives’ Fair Deal at Work",
+"evidence": "Heath’s opposition published Fair Deal at Work, proposing restrictions including compulsory cooling-off periods before strikes.",
+"use": "Explain the political pressure on Labour to tackle disruptive industrial disputes.",
+"limit": "It was an opposition proposal, not an Act passed by a Conservative government in 1968."
+},
+"B56": {
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"date": "January 1969",
+"title": "In Place of Strife also proposed workers’ rights",
+"evidence": "Barbara Castle’s White Paper proposed protection for union membership, appeals against unfair dismissal and procedures supporting union recognition, alongside restrictions on industrial action.",
+"use": "Explain the proposal as a package combining rights and responsibilities.",
+"limit": "The controversial compulsory powers did not become law; distinguish the White Paper from an enacted Act."
+},
+"B57": {
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"date": "January 1969 proposals",
+"title": "A 28-day pause and exceptional strike ballots",
+"evidence": "The Secretary of State could require a 28-day pause in serious unofficial disputes, with normal working resumed during conciliation. In exceptional official disputes, a ballot could test members’ support.",
+"use": "Show the proposed way to replace immediate disruption with time for negotiation and a check on support.",
+"limit": "There was no proposal that every strike required a government ballot. A ballot could endorse a strike as well as discourage it."
+},
+"B58": {
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"date": "1969",
+"title": "Penalties, union resistance and Callaghan",
+"evidence": "Financial penalties were proposed for failure to comply with statutory orders. Union leaders resisted, while Callaghan opposed the proposals within the Cabinet.",
+"use": "Explain how Labour’s ties to organised labour and internal opposition restricted Wilson’s authority.",
+"limit": "Financial penalties were distinct from imprisonment. The 1906 protection against civil claims for strike losses was not unlimited immunity from every law."
+},
+"B59": {
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"date": "June 1969",
+"title": "The TUC settlement replaced compulsory powers",
+"evidence": "Labour abandoned the controversial statutory proposals and accepted an undertaking that the Trades Union Congress would use its influence to monitor and help settle disputes.",
+"use": "Judge the retreat as a limit to Labour’s modernisation, while recognising that a voluntary mechanism still existed.",
+"limit": "It relied on union cooperation rather than the proposed legal compulsion. Strikes in 1966 and 1967 cannot prove that a settlement reached in 1969 failed."
+},
+"B61": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1965–67",
+"title": "Jenkins and the opportunity for reform",
+"evidence": "Roy Jenkins became Home Secretary in December 1965. He supported private members’ bills and helped provide parliamentary opportunities for reform; MPs often had a free vote.",
+"use": "Explain how long-running campaigns became law when sympathetic ministers and MPs created political opportunities.",
+"limit": "Jenkins did not personally introduce every reform. Individual sponsors and campaigners mattered, and the divorce legislation passed after he left the Home Office."
+},
+"B62": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1965; 1969",
+"title": "Hanging for murder: suspension then permanent abolition",
+"evidence": "Sydney Silverman’s private member’s bill suspended the death penalty for murder in Great Britain in 1965; abolition became permanent in 1969.",
+"use": "Show a major change in punishment and the willingness of Parliament to reform despite substantial public opposition.",
+"limit": "This did not abolish every capital offence or cover the whole UK. The 1965 Act preceded Jenkins becoming Home Secretary."
+},
+"B63": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1967",
+"title": "Sexual Offences Act: limited decriminalisation",
+"evidence": "Leo Abse’s legislation partly decriminalised sexual acts between consenting men aged 21 or over in private in England and Wales.",
+"use": "Show that a significant legal protection could coexist with narrow conditions and continuing social hostility.",
+"limit": "The armed forces and merchant navy were excluded. This was not equal treatment across ages, places or the whole UK."
+},
+"B64": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1967 Act; effective 1968",
+"title": "Abortion Act and medical authorisation",
+"evidence": "David Steel’s Act allowed abortion on specified grounds, generally requiring the good-faith agreement of two doctors and treatment in an NHS hospital or approved place.",
+"use": "Explain how reform expanded access to legal medical treatment and addressed harm from unsafe illegal abortions.",
+"limit": "It was not abortion on demand or an unrestricted right at any stage of pregnancy; it did not extend to Northern Ireland."
+},
+"B65": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1967",
+"title": "Family Planning Act",
+"evidence": "Local health authorities gained wider powers to provide contraceptive services without the former restrictions of medical or marital status.",
+"use": "Connect legal reform to greater control over reproduction and opportunities for women.",
+"limit": "Giving authorities powers did not guarantee uniform provision or an immediate change in public attitudes."
+},
+"B66": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1968",
+"title": "Theatres Act",
+"evidence": "The Act ended the Lord Chamberlain’s prior censorship of plays, so theatrical performances no longer required that office’s advance approval.",
+"use": "Use a specific example of reduced state control over cultural expression.",
+"limit": "Other laws still applied. Film and broadcasting had separate systems of regulation."
+},
+"B67": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1969 Act; effective 1971",
+"title": "Divorce Reform Act",
+"evidence": "Irretrievable breakdown became the single ground for divorce in England and Wales. Separation could establish it after two years with consent or five years without consent.",
+"use": "Explain how the law made it easier to end marriages that had broken down even without proving a traditional matrimonial offence.",
+"limit": "Divorce was already possible. The reform did not create immediate divorce on request or itself explain all later increases in divorce."
+},
+"B69": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "1966 decision; November 1967 withdrawal",
+"title": "Aden: resistance and retreat",
+"evidence": "Britain announced in 1966 that it would abandon its long-term military base on independence. Amid nationalist conflict and the collapse of its intended federation, British forces left in November 1967.",
+"use": "Connect local resistance with the cost of maintaining Britain’s overseas position.",
+"limit": "Distinguish the decision from departure. Withdrawal reduced an unsustainable commitment as well as ending British control."
+},
+"B70": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "1965; talks in 1966 and 1968",
+"title": "Rhodesia and the limits of sanctions",
+"evidence": "Ian Smith’s white-minority government issued UDI in November 1965. Wilson rejected it, ruled out military intervention and used sanctions; the Tiger and Fearless talks failed to secure a settlement.",
+"use": "Demonstrate limits on Britain’s ability and willingness to impose its preferred political outcome.",
+"limit": "Sanctions and negotiations were actions, but they did not end minority rule during Wilson’s 1964–70 government."
+},
+"B71": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "1965; 1968",
+"title": "Healey and defence cuts",
+"evidence": "As Defence Secretary, Denis Healey reduced expensive commitments. The TSR-2 project was cancelled in 1965, and the January 1968 cuts included cancellation of the planned American F-111 purchase.",
+"use": "Link financial weakness and competing domestic priorities to reduced military ambitions.",
+"limit": "Defence Secretary in 1964–70 is different from Healey’s later role as Chancellor. The disputed 6%-to-4% defence-spending figure is not used here."
+},
+"B72": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "1964–70",
+"title": "Reduced global reach, continuing influence",
+"evidence": "Britain retained Polaris nuclear forces, NATO membership, its permanent UN Security Council seat and Hong Kong. Wilson also avoided sending combat troops to Vietnam despite US pressure.",
+"use": "Qualify an argument that retreat east of Suez meant the complete disappearance of British power or independent choice.",
+"limit": "These assets did not restore the worldwide conventional military reach Britain was giving up; US financial support constrained freedom of action."
+},
+"B73": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "1967",
+"title": "Wilson’s EEC application and the French veto",
+"evidence": "Labour sought entry to the EEC’s large market as an economic opportunity and a new focus for influence. De Gaulle blocked the bid in November 1967; admission required agreement from all existing members.",
+"use": "Explain both the turn towards Europe and the limits on Britain’s ability to secure its preferred international position.",
+"limit": "The application failed, but Britain did not abandon the aim. Entry happened under Heath in 1973."
+},
+"B74": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "20 April 1968",
+"title": "Powell’s speech and Heath’s response",
+"evidence": "Enoch Powell’s Birmingham speech attacked immigration policy. Heath dismissed him from the Shadow Cabinet, while public demonstrations and correspondence showed substantial support for Powell.",
+"use": "Show tensions within Conservatism and between party leadership and some voters.",
+"limit": "Support for Powell does not establish how many votes his intervention changed in the 1970 election."
+},
+"B75": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "January–June 1970",
+"title": "Selsdon, Labour’s record and campaign pressure",
+"evidence": "Selsdon Park helped present Heath as offering firmer government and a smaller state role. Labour’s earlier austerity, devaluation and union-policy retreat weakened its record; late adverse trade figures damaged its recovery message.",
+"use": "Explain how accumulated disappointment could combine with an opposition alternative and short-term campaign events.",
+"limit": "Selsdon did not mean Heath rejected the welfare state. Claims that the World Cup result decided the election are speculative."
+},
+"B76": {
+"unit": "Britain",
+"topic": "World role and 1970",
+"date": "18 June 1970",
+"title": "Heath wins a majority of 30",
+"evidence": "Conservatives won about 46.4% of the vote against Labour’s 43.1%, gaining a conventional Commons majority of 30. Labour had won about 48% and a majority of 96 in 1966.",
+"use": "Support a comparison of Labour’s strengthened position in 1966 with its defeat after a full governing record.",
+"limit": "National vote changes cannot identify individual voter transfers or establish the main cause of defeat by themselves."
+},
+"B78": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "1971–72",
+"title": "Rolls-Royce and Upper Clyde",
+"evidence": "The government nationalised Rolls-Royce’s aero-engine business in 1971. After initially refusing support to Upper Clyde Shipbuilders, it reversed course by February 1972 following the work-in campaign.",
+"use": "Show intervention to protect strategic industry and jobs despite the promise not to rescue failing firms.",
+"limit": "The reversal was a failure to maintain the original policy, not proof that rescuing an important business had no benefits."
+},
+"B79": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "1971",
+"title": "Industrial Relations Act and the NIRC",
+"evidence": "The Act created the National Industrial Relations Court, a registration system linked to union legal protections, powers for ballots and cooling-off procedures in serious disputes, and individual employment rights.",
+"use": "Explain Heath’s attempt to bring industrial relations within an enforceable legal framework.",
+"limit": "Unregistered unions were not outside the law. The Act combined restrictions with rights, including protection against unfair dismissal."
+},
+"B80": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "1971–72",
+"title": "Resistance undermined the legal framework",
+"evidence": "The TUC encouraged unions not to register, and many employers avoided the court to preserve workplace relations. In the 1972 rail ballot, members voted about six to one to continue action.",
+"use": "Explain why legal powers failed to produce the cooperation or moderation the government expected.",
+"limit": "The Act existed and had legal force; political ineffectiveness did not mean it could act only against registered unions."
+},
+"B81": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "July 1972",
+"title": "The Pentonville Five",
+"evidence": "Five dock shop stewards were imprisoned for contempt of court. Their imprisonment escalated industrial resistance, and their release followed the Official Solicitor’s intervention through the courts.",
+"use": "Show how using the new legal machinery could intensify conflict and damage government authority.",
+"limit": "Distinguish the legal process of release from the political pressure surrounding it."
+},
+"B82": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "January–February 1972",
+"title": "The first miners’ strike and Saltley",
+"evidence": "Flying pickets and wider worker support helped close the Saltley coke depot near Birmingham in February. Falling fuel stocks and power cuts increased pressure, and miners secured a large pay settlement.",
+"use": "Explain why an organised union in a strategically important industry could force government concessions.",
+"limit": "Saltley alone did not cause the whole defeat. Flying pickets are a tactic; a wildcat strike means action without official union authorisation."
+},
+"B83": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "1971–72",
+"title": "The Barber boom",
+"evidence": "Tax cuts, higher allowances and easier credit encouraged demand. The March 1972 dash for growth sought to reduce unemployment, which had exceeded one million, but added pressure on prices and imports.",
+"use": "Explain how the government’s own expansionary policy contributed to the difficulties it later tried to control.",
+"limit": "Inflation also reflected wage and international price pressures. The standard income-tax cut of 2.5 percentage points was separate from changes in Bank Rate."
+},
+"B84": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "April 1971; June 1972",
+"title": "Bank Rate and a floating pound",
+"evidence": "Bank Rate fell from 7% to 6% on 1 April 1971. After disruption and a temporary realignment of international exchange rates, sterling was allowed to float on 23 June 1972.",
+"use": "Distinguish cheaper borrowing from exchange-rate policy, and explain how a falling pound could make imports dearer.",
+"limit": "Do not confuse Bank Rate with income tax, or describe sterling as continuously pegged at $2.40 throughout the whole Heath government."
+},
+"B85": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "November 1972 onwards",
+"title": "The statutory pay-and-price U-turn",
+"evidence": "After voluntary negotiations failed, Heath imposed a pay-and-price standstill in November 1972. Later stages used a Pay Board and Price Commission to limit increases.",
+"use": "Show the reversal of his original rejection of an incomes policy and the conflict between growth, unemployment and inflation.",
+"limit": "A change of policy can be judged as adaptation to pressure as well as abandonment of an original promise."
+},
+"B86": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "1971 approval; 1972 Act; 1973 entry",
+"title": "Britain joins the EEC",
+"evidence": "Heath won Pompidou’s support in 1971. Labour rebels led by Roy Jenkins helped the October 1971 vote of principle; the European Communities Act followed in 1972, and entry on 1 January 1973.",
+"use": "Use a clear lasting achievement alongside Heath’s domestic difficulties: closer European trade and participation in Community institutions.",
+"limit": "Entry was not in 1971. A larger market offered opportunities but did not automatically eliminate Britain’s trade or economic problems."
+},
+"B87": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "October 1973–February 1974",
+"title": "Oil, overtime ban, three-day week and strike",
+"evidence": "The oil shock began in October 1973; miners imposed an overtime ban in November. Electricity restrictions took effect in January 1974, before the full miners’ strike in February.",
+"use": "Explain how an external energy shock and a pay dispute combined to threaten production and government authority.",
+"limit": "The full February strike did not cause the initial introduction of the three-day week. Coal conservation was already necessary during the overtime ban."
+},
+"B88": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "February–March 1974",
+"title": "Who governs Britain? and a hung parliament",
+"evidence": "Heath sought electoral backing but won 297 seats to Labour’s 301, despite a slightly higher vote share: 37.9% against 37.2%. Talks with Liberal leader Jeremy Thorpe failed; Wilson formed a minority government in March.",
+"use": "Explain how the failure to secure a majority turned an industrial and economic crisis into a change of government.",
+"limit": "Labour did not win a majority in February. Votes and seats measure different things under first past the post."
+},
+"B89": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "1970–74",
+"title": "Continuity in education",
+"evidence": "Thatcher, as Education Secretary, approved most local comprehensive-school plans and supported the Open University inherited from Labour, although her government restored local discretion over reorganisation.",
+"use": "Qualify claims of complete policy difference between Labour and Heath: practical continuity could coexist with disagreement over principles.",
+"limit": "Comprehensive expansion did not mean every school became non-selective. The Open University’s first teaching in 1971 followed its creation under Labour."
+},
+"B90": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "March–October 1974",
+"title": "Settlement, second election and a majority of three",
+"evidence": "Wilson settled the miners’ dispute after returning in March. In October Labour won 319 seats and a majority of three; its vote share rose from 37.2% to 39.3%, while the Conservatives fell from 37.9% to 35.8%.",
+"use": "Explain why Wilson sought a second election and how his promise of cooperation secured only a narrow parliamentary advantage.",
+"limit": "A majority of three was vulnerable to losses and rebellions. It did not represent overwhelming electoral enthusiasm."
+},
+"B91": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1974–76",
+"title": "Wilson’s team and a less interfering style",
+"evidence": "Wilson called himself a centre half, coordinating rather than constantly leading. Healey was Chancellor, Callaghan Foreign Secretary, Jenkins Home Secretary and Michael Foot Employment Secretary.",
+"use": "Connect policy to the people responsible: Healey at the Treasury and Foot as the link with the unions.",
+"limit": "Less interference did not mean no authority. Wilson could still be effective in the Commons and limit ministers’ ambitions."
+},
+"B92": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "February 1975; April 1976",
+"title": "Changes of party and government leadership",
+"evidence": "Thatcher replaced Heath as Conservative leader in February 1975. Callaghan succeeded Wilson as Prime Minister in April 1976.",
+"use": "Keep the leaders and dates straight when following the later stages of the Social Contract.",
+"limit": "Thatcher becoming party leader did not make her Prime Minister in 1975. The later transfer of power in 1979 has not yet been studied in this session."
+},
+"B93": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1974 onwards",
+"title": "The Social Contract: the exchange",
+"evidence": "Labour offered union-friendly legislation, improved workers’ rights and social policies in exchange for voluntary restraint over wage demands. Foot helped negotiate cooperation with union leaders.",
+"use": "Explain why Labour hoped cooperation could restrain inflation while preserving its relationship with organised labour.",
+"limit": "It was an informal political bargain, not a single Act or a guarantee that every union member would accept restraint."
+},
+"B94": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1974",
+"title": "Repeal and restored union protections",
+"evidence": "The Trade Union and Labour Relations Act repealed Heath’s Industrial Relations Act, abolished the NIRC and restored legal immunities for defined industrial action in trade disputes.",
+"use": "Provide a concrete concession offered to rebuild trust with the unions.",
+"limit": "Immunities did not legalise every form of conduct. Defined civil protections were not blanket immunity from criminal law."
+},
+"B95": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1974–75",
+"title": "ACAS and employment protection",
+"evidence": "ACAS began operating in September 1974 to help employers and unions resolve disputes through independent advice and conciliation. The Employment Protection Act 1975 extended workers’ rights.",
+"use": "Explain Labour’s combination of stronger workplace rights with institutions encouraging negotiated settlement.",
+"limit": "ACAS assisted both sides rather than acting as a union advocate. Its statutory status began in January 1976."
+},
+"B96": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1974–75",
+"title": "Cabinet limits on union and left-wing demands",
+"evidence": "Jenkins helped block proposals allowing pickets to stop vehicles and limited closed-shop concessions. Wilson rejected Benn’s proposal to nationalise the top 25 firms and moved him from Industry to Energy in 1975.",
+"use": "Qualify claims that Labour simply granted every union or left-wing demand.",
+"limit": "Different proposals met different limits: do not replace these examples with the vague claim that closed shops were monitored."
+},
+"B97": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "March 1974 Budget",
+"title": "Healey’s 83% top income-tax rate",
+"evidence": "Healey raised the top income-tax rate from 75% to 83% for 1974–75. This was a marginal rate applying to the highest slice of very high taxable incomes.",
+"use": "Distinguish Labour’s later tax increases from the earlier Barber cuts and explain the redistributive direction of policy.",
+"limit": "It was not 83% of everyone’s total wages. The rate alone does not establish how much tax policy contributed to changes in inflation."
+},
+"B98": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1975–76",
+"title": "Jack Jones and the £6 limit",
+"evidence": "Jack Jones of the TGWU promoted a voluntary maximum rise of £6 in weekly pay, accepted by the TUC in 1975. The national policy covered public and private sectors; those earning £8,500 or more were to receive no rise.",
+"use": "Show that unions eventually delivered restraint, allowing Foot to resist the Treasury’s preference for statutory controls.",
+"limit": "It was a maximum increase, not a guaranteed award or total weekly wage. Agreement was backed by union influence and government pressure."
+},
+"B99": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1975–76",
+"title": "Inflation fell, but remained high",
+"evidence": "The twelve-month inflation rate peaked at about 27% in 1975 and was about 15% by the end of 1976, above the roughly 10% the Treasury had hoped for.",
+"use": "Support a judgement of partial improvement rather than either complete failure or full economic recovery.",
+"limit": "The 27% is a peak, not the 1975 annual average. Pay restraint contributed, but the whole fall cannot be attributed to the Social Contract alone."
+},
+"B100": {
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"date": "1977–78",
+"title": "The 10% guideline and the firefighters",
+"evidence": "The government’s 10% pay guideline applied to both public and private sectors. The national firefighters’ strike ran from November 1977 to January 1978: a 30% demand ended in a 10% settlement.",
+"use": "Use the dispute in both directions: conflict revealed dissatisfaction, while the settlement showed the government maintaining its guideline.",
+"limit": "Government control was more direct over public pay, but the guideline was not exclusively public-sector policy. The pay guideline is distinct from the earlier 10% inflation objective."
+},
+"B102": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "1974–75",
+"title": "Renegotiating EEC membership",
+"evidence": "Callaghan led negotiations from April 1974. The changes included a budget-correction mechanism, arrangements for New Zealand dairy exports and regional aid. The Commons approved the renegotiated terms in April 1975.",
+"use": "Explain how renegotiation allowed Wilson to recommend continued membership while showing that Labour had sought better terms.",
+"limit": "These were limited adjustments within membership, not a general exemption from the common external tariff. New Zealand dairy arrangements should not be described as tariff cuts on all its exports."
+},
+"B103": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "1975",
+"title": "Keeping a divided Labour Party together",
+"evidence": "Wilson temporarily suspended collective Cabinet responsibility on the referendum, allowing ministers to campaign on opposite sides. Jenkins and Conservative former Prime Minister Heath supported Yes; Foot and Tony Benn supported No. Wilson supported Yes with a relatively low profile.",
+"use": "Show Wilson prioritising party management: dissenting ministers could campaign without resigning, while the electorate decided the membership question.",
+"limit": "Short-term party unity did not remove the underlying disagreement over Europe. Cabinet support did not mean that most Labour MPs supported the renegotiated terms."
+},
+"B104": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "5 June 1975",
+"title": "A decisive referendum result",
+"evidence": "The referendum produced 67.2% for remaining in the EEC, on a 64.5% turnout. The Commons had approved the terms in April, although fewer than half of Labour MPs supported the motion.",
+"use": "Use the result as a major success for Wilson’s second government: it secured continued membership and temporarily contained Labour’s divisions.",
+"limit": "The national vote was not a vote solely for Labour, and it did not convert all Labour opponents. Distinguish the public result from the division among Labour MPs."
+},
+"B105": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "March–April 1976",
+"title": "From Wilson to Callaghan",
+"evidence": "Wilson announced his retirement in March 1976; Callaghan became Prime Minister in April. The Labour leadership contest required three ballots, with Callaghan defeating Foot by 176 votes to 137 in the final ballot.",
+"use": "Explain the transition to a calm, personable leader whose experience and manner could appeal beyond Labour’s usual supporters.",
+"limit": "The final margin was 39 votes, not three. A reassuring leadership style could not by itself resolve inflation, borrowing or Labour’s fragile parliamentary position."
+},
+"B106": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "1974–77",
+"title": "Crosland and the limits on spending",
+"evidence": "Anthony Crosland was Environment Secretary in 1974–76 and Foreign Secretary in 1976–77. His 1975 warning that “the party is over” concerned limits on local-authority spending. Denis Healey remained Chancellor.",
+"use": "Use Crosland’s warning to show that pressure to restrain public expenditure existed before the 1976 IMF settlement.",
+"limit": "Do not place the warning after the IMF loan or confuse Crosland with the Chancellor. A warning about spending limits was not the abandonment of every Labour social objective."
+},
+"B108": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "December 1976",
+"title": "The IMF agreement and borrowing targets",
+"evidence": "Britain agreed a $3.9 billion IMF facility in December 1976; formal IMF approval followed on 3 January 1977. The package aimed to reduce public-sector borrowing from about 9% of GDP in 1976–77 to 6% in 1977–78 and 5¼% in 1978–79.",
+"use": "Show how external assistance was connected to tighter control of the government’s finances and constraints on Labour’s policy choices.",
+"limit": "The borrowing requirement is the annual gap between public expenditure and revenue, not the whole accumulated national debt. Distinguish the facility agreed from the amount eventually drawn."
+},
+"B110": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "September 1976",
+"title": "Callaghan questioned spending-led recovery",
+"evidence": "At Labour’s 1976 conference, Callaghan challenged the idea that governments could reliably escape recession by increasing spending or cutting taxes, arguing that the inflation generated could worsen later unemployment.",
+"use": "Use the speech to explain a shift in economic priorities towards controlling inflation and borrowing, before the final IMF settlement.",
+"limit": "This challenged reliance on demand stimulus; it did not instantly end state intervention, the welfare state or every form of economic management."
+},
+"B111": {
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"date": "1976–77",
+"title": "Humiliation and stabilisation",
+"evidence": "The IMF settlement exposed Britain’s dependence on outside support and imposed scrutiny of its finances. It also helped restore confidence. IMF records show that about two-thirds of the agreed facility was drawn: SDR 2.25 billion out of SDR 3.36 billion.",
+"use": "Weigh the political humiliation and policy constraints against the assistance’s role in stabilising confidence, rather than treating the episode as an unqualified failure.",
+"limit": "Drawing less than the full facility does not make the original crisis imaginary. The fuller account of recovery in 1977–78 is the next taught section, not completed study here."
+},
+"B112": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1959–60",
+"title": "Books: law and the Lady Chatterley trial",
+"evidence": "The 1959 Obscene Publications Act allowed a public-good defence, including literary merit. In 1960 Penguin was acquitted over the unexpurgated Lady Chatterley’s Lover.",
+"use": "Use the Act and trial together to show that cultural liberalisation began before Wilson took office in 1964.",
+"limit": "The trial demonstrated the defence in practice; it did not abolish obscenity law or prove universal acceptance."
+},
+"B113": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1962–63",
+"title": "TW3 and declining deference",
+"evidence": "The BBC’s That Was the Week That Was (TW3), presented by David Frost, used satire to challenge politicians and established authority.",
+"use": "Give a concrete broadcasting example of greater cultural openness and a less deferential attitude towards leaders.",
+"limit": "This was a television programme, not legislation removing broadcasting regulation. Its main relevance is changing attitudes and what broadcasters showed."
+},
+"B114": {
+"unit": "Britain",
+"topic": "Permissive society",
+"date": "1964–65",
+"title": "Mary Whitehouse organised opposition",
+"evidence": "Whitehouse launched the Clean-Up TV campaign in 1964, opposing sexual material, violence and attacks on traditional values. The National Viewers’ and Listeners’ Association followed in 1965.",
+"use": "Show that permissive changes faced organised resistance: wider legal freedom did not mean unanimous public approval.",
+"limit": "Clean-Up TV was a campaign, not an Act of Parliament. Remember Whitehouse and 1964 before learning extra campaign statistics."
+},
+"B115": {
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"date": "1971",
+"title": "School milk and Thatcher’s reputation",
+"evidence": "Under Heath, Education Secretary Margaret Thatcher withdrew universal free school milk from primary pupils aged seven to eleven in 1971. Provision remained for younger pupils and qualifying medical need, with special-school exceptions.",
+"use": "Use the “milk snatcher” controversy as a specific unpopular spending reduction alongside continuity over comprehensives and the Open University.",
+"limit": "It was not a withdrawal from every child, nor a policy introduced when she became Prime Minister. Her Education Secretary role was in 1970–74."
+},
+"R01": {
+"unit": "Russia",
+"topic": "1917",
+"date": "Early 1917",
+"title": "A large empire with different interests",
+"evidence": "Russia was a predominantly rural, agrarian empire containing many nationalities. Peasants formed the majority; industrial workers were a smaller group concentrated in major cities and factories.",
+"use": "Explain why no single revolutionary programme automatically satisfied the entire population. Concentrated workplaces gave strikes political and economic influence.",
+"limit": "Workers were influential because of their location and role, not simply because they were few. Ethnicity and social class are different categories."
+},
+"R03": {
+"unit": "Russia",
+"topic": "1917",
+"date": "1914–March 1918",
+"title": "World war weakened the old order",
+"evidence": "Russia fought alongside Britain and France against Germany and Austria-Hungary. Military losses and wartime disruption intensified shortages, exhaustion and discontent. Russia was still at war when the Bolsheviks took power.",
+"use": "Connect soldiers’ demand for peace and civilian hardship to the weakening of both the monarchy and the Provisional Government.",
+"limit": "Russia left before Germany’s eventual defeat in November 1918. Do not describe October 1917 as the end of the war."
+},
+"R04": {
+"unit": "Russia",
+"topic": "1917",
+"date": "Before and during 1917",
+"title": "Marxism and Lenin’s vanguard party",
+"evidence": "Marxism emphasised conflict between classes, including owners of productive capital and wage workers. Lenin wanted an organised vanguard party to lead the proletariat towards socialist transformation and ultimately communism.",
+"use": "Explain why Bolshevik leaders claimed authority to act for workers, even when other groups disputed that claim.",
+"limit": "The proletariat means wage workers, not everyone who was poor. Dictatorship of the proletariat described class rule in theory; rule by one party was a distinct practical outcome."
+},
+"R05": {
+"unit": "Russia",
+"topic": "1917",
+"date": "1917",
+"title": "Bolsheviks, Mensheviks and SRs",
+"evidence": "Bolsheviks and Mensheviks emerged as rival wings of the same Marxist party. Mensheviks were more willing to work with non-socialist forces at this stage. The separate Socialist Revolutionary movement had strong support among peasants.",
+"use": "Explain why socialist opponents could reject Bolshevik leadership without supporting the Tsar or capitalism.",
+"limit": "SR means Socialist Revolutionary, not Soviet Republican. Lenin’s particular vanguard strategy was not a programme shared identically by every socialist party."
+},
+"R06": {
+"unit": "Russia",
+"topic": "1917",
+"date": "February 1917",
+"title": "The monarchy fell through spreading revolt",
+"evidence": "Strikes and demonstrations in Petrograd, including women workers’ protests, combined with soldiers’ mutiny to undermine the monarchy. Nicholas II abdicated and a Provisional Government took office.",
+"use": "Explain the importance of popular action and the loss of reliable military support in the collapse of tsarism.",
+"limit": "This was not an October-style Bolshevik seizure directed by Lenin. The February and October names use Russia’s old calendar."
+},
+"R07": {
+"unit": "Russia",
+"topic": "1917",
+"date": "February–October 1917",
+"title": "The Provisional Government faced dual power",
+"evidence": "The Provisional Government held formal governmental authority but had to coexist with soviets, especially the Petrograd Soviet, which had influence among workers and soldiers. Continuing the war and delaying land reform weakened the government.",
+"use": "Explain why possessing ministerial offices did not guarantee obedience or the ability to carry out policy.",
+"limit": "Dual power was contested authority, not a neat division into two equal governments. Soviets were not automatically Bolshevik bodies."
+},
+"R08": {
+"unit": "Russia",
+"topic": "1917",
+"date": "March 1917",
+"title": "Order No. 1 showed the challenge to military obedience",
+"evidence": "The Petrograd Soviet’s Order No. 1 addressed the capital’s garrison, provided for elected soldiers’ committees, and made obedience to the Duma Military Commission conditional on its orders not contradicting the Soviet’s.",
+"use": "Use as a concrete example of the Soviet’s influence over soldiers and the difficulty of restoring unquestioned command.",
+"limit": "Do not turn an order addressed to the Petrograd garrison into a claim that the Soviet formally commanded every Russian armed force."
+},
+"R09": {
+"unit": "Russia",
+"topic": "1917",
+"date": "October 1917",
+"title": "Lenin pressed for the takeover; Trotsky helped organise it",
+"evidence": "Bolshevik-led forces seized key positions in Petrograd and overthrew the Provisional Government. Trotsky, a Bolshevik and chairman of the Petrograd Soviet, helped organise the operation through its Military Revolutionary Committee.",
+"use": "Connect political leadership with the practical organisation of Red Guards, sympathetic soldiers and sailors.",
+"limit": "February removed the Tsar; October removed the Provisional Government. Trotsky’s role was more than merely being sympathetic to workers and soldiers."
+},
+"R11": {
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"date": "October 1917 onwards",
+"title": "Sovnarkom was the executive government",
+"evidence": "Sovnarkom means the Council of People’s Commissars. The Second Congress of Soviets established it after the October takeover, with Lenin as chairman. Commissars were government ministers with revolutionary titles.",
+"use": "Identify who directed government and distinguish the executive from a political party or a representative assembly.",
+"limit": "Lenin chaired the government, rather than being just one ordinary minister. The founding decree described it as governing until the Constituent Assembly met."
+},
+"R14": {
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"date": "October 1917",
+"title": "The Land Decree recognised peasants’ gains",
+"evidence": "The Land Decree abolished landlords’ ownership and private property in land, recognising the drive to redistribute land. Peasant households could continue cultivating land even though private legal ownership had been abolished.",
+"use": "Explain how accepting immediate peasant land demands helped the Bolsheviks gain support beyond their urban base.",
+"limit": "Household use of a plot and private legal ownership are different. This was not an immediate system of compulsory collective farms."
+},
+"R15": {
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"date": "November 1917",
+"title": "The election exposed the limits of Bolshevik support",
+"evidence": "The Bolsheviks inherited the commitment to elect a Constituent Assembly to decide Russia’s political system. The Socialist Revolutionaries emerged as the largest grouping; the Bolsheviks remained a minority.",
+"use": "Show why strength in important urban centres did not establish a national parliamentary majority or an uncontested right to rule.",
+"limit": "The election was not a vote restricted to communists. Exact disputed seat totals are unnecessary for this argument."
+},
+"R16": {
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"date": "January 1918",
+"title": "The Assembly was dispersed after one sitting",
+"evidence": "The Assembly would not accept Bolshevik authority on the required terms. Bolshevik power holders used armed force to prevent it continuing. Lenin justified soviet authority as superior and argued that the electoral lists did not properly reflect the SR split.",
+"use": "Explain how the government removed an elected alternative that could have challenged or restrained it. This happened before the main phase of the Civil War.",
+"limit": "Lenin’s justification is evidence of his argument, not proof that all working people preferred Bolshevik rule. Losing an election did not automatically remove leaders who retained armed and governmental power."
+},
+"R17": {
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"date": "Late 1917–March 1918",
+"title": "The Left SR coalition shows that one-party rule developed in stages",
+"evidence": "Left Socialist Revolutionaries joined Sovnarkom in a coalition with the Bolsheviks in late 1917. They left the government in March 1918 in opposition to the peace settlement with Germany.",
+"use": "Qualify the claim that every rival socialist group was excluded from government immediately after October.",
+"limit": "They joined the government, not the Bolshevik Party. Their departure did not mean all opposition or popular discontent instantly disappeared."
+},
+"R18": {
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"date": "December 1917; March 1918",
+"title": "Armistice first, then Brest-Litovsk",
+"evidence": "An armistice in December 1917 suspended fighting with the Central Powers. The Treaty of Brest-Litovsk in March 1918 ended Russia’s participation in the First World War on extremely harsh terms.",
+"use": "Keep the October takeover, the ceasefire and the final peace treaty in their correct sequence.",
+"limit": "An armistice is a suspension of fighting; it is not the same as the completed peace treaty. The wider First World War continued."
+},
+"R19": {
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"date": "March 1918",
+"title": "Lenin prioritised survival over avoiding a humiliating peace",
+"evidence": "Russia could not successfully continue the war in its exhausted condition. Lenin accepted enormous territorial and economic losses to remove German military pressure and preserve the revolutionary government.",
+"use": "Explain the trade-off: peace gave the regime breathing space but deepened hostility, including opposition from Left SRs and some Bolsheviks.",
+"limit": "The treaty did not create unity or make Bolshevik power secure. Avoid claiming that every soldier or worker approved the settlement."
+},
+"R21": {
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"date": "1918–21",
+"title": "Civil War and Red survival",
+"evidence": "Trotsky organised the Red Army, using former imperial officers alongside political commissars and strict discipline. The Reds held the central industrial region and railways; their opponents were divided over aims and territory.",
+"use": "Explain how organisation, strategic resources and divided opposition helped the Bolsheviks survive and centralise authority.",
+"limit": "Red victory was not a free vote of confidence. The main White armies were defeated by 1920; other fighting continued, including in 1921–22."
+},
+"R22": {
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"date": "1917–18",
+"title": "Cheka and Red Terror",
+"evidence": "The Cheka was established in 1917 under Felix Dzerzhinsky. The Red Terror escalated in 1918, using arrests, hostage-taking and executions against perceived enemies.",
+"use": "Connect coercion to the removal of opposition and the spread of fear during the Civil War.",
+"limit": "The Cheka existed before the main Civil War. War intensified repression but did not create every authoritarian tendency."
+},
+"R23": {
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"date": "1917–24",
+"title": "Party and state were different structures",
+"evidence": "Sovnarkom was the government executive. The Congress of Soviets and its Central Executive Committee belonged to the state. The Party Congress, Central Committee and Politburo belonged to the Communist Party; overlapping personnel helped the Party control state institutions.",
+"use": "Explain practical Party dominance rather than treating every Soviet institution as the same body.",
+"limit": "The state Central Executive Committee was not the Party Central Committee. Sovnarkom was not simply another name for the Politburo."
+},
+"R24": {
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"date": "1919",
+"title": "Politburo and centralisation",
+"evidence": "A permanent Politburo was established in 1919 as a small senior Party policy-making body. Democratic centralism combined internal discussion with unity in action: members and lower bodies were expected to follow decisions once taken.",
+"use": "Show how decision-making became concentrated in a small group while the Party retained representative institutions in theory.",
+"limit": "A temporary Politburo had existed in 1917. Centralisation did not mean Lenin personally decided everything without disagreement."
+},
+"R25": {
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"date": "1921",
+"title": "Kronstadt, the NEP and the ban on factions",
+"evidence": "The Red Army crushed the Kronstadt rebellion. The NEP replaced grain requisitioning with a tax and allowed peasants to sell surplus, while major industry and banks stayed state-controlled. The Tenth Party Congress banned organised factions within the Party.",
+"use": "Use the contrast: economic concessions could coexist with tighter political control when the regime faced unrest.",
+"limit": "A faction was an organised group pursuing a rival platform, not merely an individual having a different thought. The NEP did not introduce political pluralism."
+},
+"R26": {
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"date": "1922–24",
+"title": "USSR formation and constitutional centralisation",
+"evidence": "The USSR was formed in 1922; its first Union Constitution followed in 1924. Union institutions controlled major matters such as foreign policy and defence, although the republics formally retained a right to secede.",
+"use": "Distinguish constitutional promises of a federation from the centralising power of Union institutions and the Communist Party.",
+"limit": "The USSR did not begin with its 1924 Constitution. A constitutional right to leave did not mean republics could freely exercise it in practice."
+},
+"R27": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1922",
+"title": "General Secretary and patronage",
+"evidence": "Stalin became General Secretary in 1922. His influence over appointments and Party administration helped him build networks of supporters. The nomenklatura system identified important posts and approved candidates.",
+"use": "Explain why an apparently administrative position could become a source of political power and loyalty.",
+"limit": "Patronage worked through institutions and allies, not an instant legal right to dictate every policy."
+},
+"R28": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1924–29",
+"title": "Alliances in the succession struggle",
+"evidence": "After Lenin’s death in 1924, Stalin used shifting alliances. He first cooperated with Zinoviev and Kamenev against Trotsky, then defeated the United Opposition by 1927, before turning against Bukharin and the Right by 1929.",
+"use": "Show how Stalin isolated rivals in stages rather than defeating a single united opposition at once.",
+"limit": "He had already become General Secretary in 1922. Political defeat, expulsion and later execution were separate events."
+},
+"R29": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1928",
+"title": "Shakhty trial",
+"evidence": "Engineers and technical specialists were accused of sabotage in the Shakhty trial of 1928.",
+"use": "Use an early example of blaming alleged enemies for economic difficulties and intimidating specialists into obedience.",
+"limit": "The date is 1928, not 1938. Do not confuse this trial with the later trials of Old Bolshevik leaders."
+},
+"R30": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1928–29 onwards",
+"title": "Economic control supported political control",
+"evidence": "The First Five-Year Plan began in 1928; the drive towards mass collectivisation accelerated in 1929. State control of jobs, production and agricultural organisation increased dependence on the regime.",
+"use": "Develop an alternative to terror alone when explaining Stalin’s control: economic institutions shaped everyday opportunities and choices.",
+"limit": "Economic change also caused resistance, disruption and suffering. State dependence did not prove enthusiastic support."
+},
+"R31": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1934",
+"title": "Kirov’s murder and the widening of repression",
+"evidence": "The assassination of Sergei Kirov in 1934 provided a pretext for intensified action against alleged enemies and former opponents.",
+"use": "Identify a turning point in the escalation of repression before the major show trials.",
+"limit": "Stalin’s responsibility for ordering the murder is disputed. His exploitation of it is firmer evidence than claiming he certainly arranged it."
+},
+"R32": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1936–40",
+"title": "Named targets of Stalin’s repression",
+"evidence": "Zinoviev and Kamenev were executed after the 1936 show trial; army commander Iona Yakir was executed in 1937; Bukharin, Rykov and former police chief Yagoda were executed in 1938. Trotsky was assassinated in Mexico in 1940.",
+"use": "Use a few named examples to distinguish attacks on Party rivals, military leaders and the police leadership.",
+"limit": "Trotsky was not a defendant present at a Moscow show trial. Yagoda was executed after trial, not assassinated like Trotsky. One relevant example can be enough for a developed point."
+},
+"R33": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1937–38",
+"title": "Mass operations and troikas",
+"evidence": "The Great Terror extended far beyond famous leaders. NKVD mass operations targeted large numbers of ordinary people. Troikas were three-person bodies which could impose execution or labour-camp sentences without a normal trial.",
+"use": "Show both the scale of terror and the machinery that spread fear throughout society.",
+"limit": "Troikas were not the public show trials. The Gulag was a forced-labour camp system, not a single camp."
+},
+"R34": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1936",
+"title": "The Constitution and the reality of Party control",
+"evidence": "The 1936 Constitution promised universal, equal, direct and secret voting. Article 126 described the Communist Party as the leading core of public and state organisations. Candidate control and repression restricted political choice in practice.",
+"use": "Contrast formal rights and claims of legitimacy with the Party’s effective monopoly of power.",
+"limit": "Article 126 did not literally state “all other parties are banned”. A non-Party candidate was not automatically an independent opposition candidate."
+},
+"R35": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1941–44",
+"title": "Wartime authority and continuing repression",
+"evidence": "In 1941 Stalin chaired the State Defence Committee (GKO) and headed the supreme military command, Stavka. In 1944 Chechens and Ingush were deported collectively under accusations of collaboration.",
+"use": "Show how war concentrated authority while repression continued alongside patriotic appeals and eventual victory.",
+"limit": "Collective accusations did not establish the guilt of each deported person. Wartime concessions did not mean terror disappeared."
+},
+"R36": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1946–50",
+"title": "Control after victory",
+"evidence": "Marshal Zhukov was demoted from the centre in 1946. The Leningrad Affair began in 1949, with leading figures tried and executed in 1950.",
+"use": "Show Stalin continuing to restrict potential rivals after the Second World War rather than relying on victory alone.",
+"limit": "Zhukov was demoted, not executed. Distinguish the start of the Leningrad Affair from the later executions."
+},
+"R37": {
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"date": "1939–52",
+"title": "Party Congresses and the Presidium",
+"evidence": "No Party Congress met between 1939 and 1952. In 1952 the Politburo was renamed the Presidium.",
+"use": "Use the long gap to show the weakening of collective Party consultation under Stalin, and the name change to understand the post-Stalin leadership.",
+"limit": "Presidium was the name of the senior leadership body, not the name of the whole Communist Party. The interval is thirteen years."
+},
+"R38": {
+"unit": "Russia",
+"topic": "Khrushchev",
+"date": "1953",
+"title": "Stalin’s death, Beria and the amnesty",
+"evidence": "Stalin died in 1953. The new leadership initially shared power. Beria promoted an amnesty and the reversal of the Doctors’ Plot, but colleagues feared his power; he was arrested and executed later in 1953.",
+"use": "Explain why ending Stalin’s personal rule opened both limited relaxation and a struggle among his successors.",
+"limit": "The amnesty chiefly benefited ordinary prisoners serving shorter sentences; it was not the wholesale release of political prisoners."
+},
+"R39": {
+"unit": "Russia",
+"topic": "Khrushchev",
+"date": "1953–55",
+"title": "Khrushchev’s rise and Malenkov’s demotion",
+"evidence": "Khrushchev became First Secretary in 1953 and used Party appointments to strengthen his support. Malenkov lost the premiership in 1955 to Bulganin but remained in the Presidium.",
+"use": "Distinguish growing control of the Party from leadership of the government, and explain a gradual rather than instant succession.",
+"limit": "Malenkov’s demotion did not immediately remove him from the top Party leadership. Bulganin is useful precision; the change in Malenkov’s position is the main point."
+},
+"R40": {
+"unit": "Russia",
+"topic": "Khrushchev",
+"date": "1954",
+"title": "KGB and socialist legality",
+"evidence": "The KGB was created in 1954 with tighter Party supervision. Socialist legality meant greater emphasis on legal procedure and limits on arbitrary police action.",
+"use": "Explain why senior officials became safer while the regime retained powerful institutions for surveillance and repression.",
+"limit": "This was not liberal democracy. The MVD and KGB were distinct institutions; do not say the MVD simply disappeared in 1954."
+},
+"R41": {
+"unit": "Russia",
+"topic": "Khrushchev",
+"date": "1956",
+"title": "The Secret Speech",
+"evidence": "At the Twentieth Party Congress in 1956, Khrushchev criticised Stalin’s personality cult, abuses against Party members and wartime mistakes.",
+"use": "Explain de-Stalinisation as an attempt to distance the Party from Stalin’s abuses and strengthen a different style of Communist leadership.",
+"limit": "The speech protected Lenin’s standing and Communist Party rule; it did not reject the entire Soviet system. The wider practical thaw remains to be studied."
+},
+"R42": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1917–18",
+"title": "Narkompros and state control",
+"evidence": "Narkompros, the education commissariat, was established in 1917 under Anatoly Lunacharsky. Church schools passed under state control in 1918.",
+"use": "Connect wider educational ambitions with the weakening of Church influence and the state’s control over what children learned.",
+"limit": "Promises of universal education were constrained by war, poverty and shortages. An announced right was not evidence of full delivery."
+},
+"R43": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1919; 1920–26",
+"title": "The literacy campaign",
+"evidence": "A major literacy campaign began in 1919. The textbook records five million people completing literacy courses between 1920 and 1926.",
+"use": "Give precise evidence of improved skills and opportunities, while explaining literacy’s value for skilled work and Communist communication.",
+"limit": "Course completions are not the same as the whole population becoming literate. Avoid adding uncertain percentages or treating every participant’s later literacy as proven."
+},
+"R44": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1920s–1930s",
+"title": "Experimentation, then stronger discipline",
+"evidence": "The Dalton Plan encouraged pupils to organise assignments with teachers guiding their work. In the 1930s Stalin’s system restored stronger teacher authority, traditional subjects, examinations and prescribed textbooks.",
+"use": "Compare changing methods: early experimentation gave way to disciplined schooling intended to meet industrial and political needs.",
+"limit": "Experiments varied between schools; teachers did not simply stop teaching. Greater discipline could coexist with expanding access."
+},
+"R45": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1929–31",
+"title": "Rapid growth in schooling",
+"evidence": "The textbook records school enrolment increasing from fourteen million in 1929 to over twenty million in 1931.",
+"use": "Use a clear numerical comparison to support expanded access during industrialisation and the demand for educated workers.",
+"limit": "Enrolment measures numbers in education, not equal quality, completed qualifications or freedom of thought."
+},
+"R46": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1938",
+"title": "The Short Course and ideological control",
+"evidence": "The 1938 Short Course presented an official Party history that elevated Stalin and marginalised opponents. Education combined practical knowledge with an approved political interpretation.",
+"use": "Show why greater literacy and qualifications did not necessarily produce intellectual freedom.",
+"limit": "This was one instrument of ideological control, not proof that every subject consisted only of propaganda."
+},
+"R47": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1940–56",
+"title": "Fees and unequal access",
+"evidence": "Fees were introduced for the final years of secondary schooling and higher education in 1940. Remaining fees were abolished in 1956.",
+"use": "Compare a financial barrier under Stalin with its removal under Khrushchev when judging changes in opportunity.",
+"limit": "These were not fees for every stage of schooling. Free tuition alone did not remove unequal preparation or rural disadvantage."
+},
+"R48": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1958",
+"title": "Eight years of schooling and vocational reform",
+"evidence": "Khrushchev’s 1958 reforms extended compulsory schooling from seven to eight years and strengthened practical work and vocational training.",
+"use": "Explain the aim of linking education to production, and why families seeking academic qualifications could resent the practical-work requirements.",
+"limit": "Eight years meant duration, usually ages seven to fifteen, not a leaving age of eight. Pupils could continue beyond the compulsory minimum."
+},
+"R49": {
+"unit": "Russia",
+"topic": "Education 1917–85",
+"date": "1964–82",
+"title": "Expansion did not eliminate privilege",
+"evidence": "Under Brezhnev, education continued to expand and the most unpopular parts of Khrushchev’s vocational arrangements were reversed. Urban and educated families retained advantages in preparing children for higher education.",
+"use": "Qualify a success judgement: opportunity increased, but benefits were uneven and teaching remained politically controlled.",
+"limit": "Do not equate formal access with equal chances of success, or treat every rural child as excluded."
+},
+"R50": {
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"date": "1982–85",
+"title": "The later leadership sequence",
+"evidence": "Brezhnev died in 1982. Andropov led in 1982–84, Chernenko in 1984–85, and Gorbachev from 1985.",
+"use": "Place reform after a period of elderly leaders and short successions, while keeping education and political developments in order.",
+"limit": "This is a previously discussed overview, not completion of the later political chapters."
+},
+"R51": {
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"date": "1987–88",
+"title": "Perestroika and economic reform",
+"evidence": "Gorbachev’s perestroika meant restructuring. The 1987 Law on State Enterprises gave firms greater responsibility; the 1988 Law on Cooperatives allowed more non-state business activity.",
+"use": "Use concrete policies to explain an attempt to revive the economy through more initiative rather than relying only on a slogan.",
+"limit": "The initial aim was to reform socialism and preserve the Union, not deliberately dismantle the USSR. Changes did not instantly create a functioning market economy."
+},
+"R52": {
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"date": "1989",
+"title": "Glasnost and democratisation",
+"evidence": "Glasnost allowed greater openness and criticism. Democratisation brought more competitive elections, notably to the USSR Congress of People’s Deputies in 1989.",
+"use": "Explain how reforms could expose past abuses and create new platforms for critics, weakening the Party’s control over public debate.",
+"limit": "Openness and elections were related but different policies. The 1989 election was not Yeltsin’s election as Russian President."
+},
+"R53": {
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"date": "1990",
+"title": "Party monopoly weakened; Gorbachev became President",
+"evidence": "Article 6’s constitutional guarantee of the Party’s leading role was removed in 1990. The USSR Congress of People’s Deputies elected Gorbachev USSR President that year.",
+"use": "Show the weakening of the formal Party monopoly and Gorbachev’s attempt to base authority in the presidency.",
+"limit": "His presidential election was indirect. The 1990 post was President of the USSR, not President of the Russian Republic."
+},
+"R54": {
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"date": "1991",
+"title": "Yeltsin’s direct popular mandate",
+"evidence": "Voters directly elected Boris Yeltsin President of the Russian Republic in 1991, while Gorbachev remained USSR President.",
+"use": "Explain competing centres of authority: Yeltsin could claim a direct popular mandate in the largest Soviet republic.",
+"limit": "Russia was one republic within the USSR. Yeltsin was not elected USSR President and did not simply succeed Gorbachev in the same office."
+},
+"R55": {
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"date": "1991",
+"title": "Failed coup and the end of the USSR",
+"evidence": "Hardliners attempted a coup against Gorbachev in 1991 as a New Union Treaty was being negotiated. Yeltsin resisted; the coup failed. Republican independence accelerated, and the USSR dissolved later that year.",
+"use": "Connect the failed attempt to preserve the old system with the weakening of Gorbachev and the acceleration of the Union’s collapse.",
+"limit": "Keep the sequence: Yeltsin’s election, then the failed coup, then dissolution. The coup was a trigger within a wider crisis, not the sole cause."
+}
+},
+"questions": [
+{
+"id": "B01-1",
+"card": "B01",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "NHS begins",
+"a": 1948
+},
+{
+"id": "B01-2",
+"card": "B01",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "Prime Minister, 1945–51",
+"a": "Clement Attlee",
+"wrong": [
+"Winston Churchill",
+"Hugh Gaitskell",
+"Anthony Eden"
+],
+"accept": [
+"attlee"
+]
+},
+{
+"id": "B02-1",
+"card": "B02",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "“Never had it so good”",
+"a": 1957
+},
+{
+"id": "B02-2",
+"card": "B02",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "“Never had it so good”",
+"a": "Harold Macmillan",
+"wrong": [
+"Anthony Eden",
+"Alec Douglas-Home",
+"Rab Butler"
+],
+"accept": [
+"macmillan"
+]
+},
+{
+"id": "B03-1",
+"card": "B03",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "number",
+"q": "British manufactured export volume growth, 1953–early 1964",
+"a": 48,
+"wrong": [
+120,
+200,
+15
+],
+"unitLabel": "%"
+},
+{
+"id": "B04-1",
+"card": "B04",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "meaning",
+"q": "The “stop” in stop-go",
+"a": "Higher taxes, interest rates or spending restraint to cut demand",
+"wrong": [
+"Tax cuts to boost spending and growth",
+"Devaluing the pound to make exports cheaper",
+"A statutory freeze on wages and prices"
+]
+},
+{
+"id": "B05-1",
+"card": "B05",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "Chancellor behind the pre-election boom Budget, 1963",
+"a": "Reginald Maudling",
+"wrong": [
+"Selwyn Lloyd",
+"Rab Butler",
+"Iain Macleod"
+],
+"accept": [
+"maudling"
+]
+},
+{
+"id": "B05-2",
+"card": "B05",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Maudling’s tax-cutting Budget",
+"a": 1963
+},
+{
+"id": "B06-1",
+"card": "B06",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Night of the Long Knives",
+"a": 1962
+},
+{
+"id": "B06-2",
+"card": "B06",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "number",
+"q": "Night of the Long Knives: Cabinet ministers dismissed",
+"a": 7,
+"wrong": [
+3,
+5,
+12
+]
+},
+{
+"id": "B07-1",
+"card": "B07",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Vassall convicted",
+"a": 1962
+},
+{
+"id": "B07-2",
+"card": "B07",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "Admiralty clerk convicted of spying for the USSR",
+"a": "John Vassall",
+"wrong": [
+"John Profumo",
+"Kim Philby",
+"George Blake"
+],
+"accept": [
+"vassall"
+]
+},
+{
+"id": "B08-1",
+"card": "B08",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Profumo resigns",
+"a": 1963
+},
+{
+"id": "B08-2",
+"card": "B08",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "Profumo’s post",
+"a": "Secretary of State for War",
+"wrong": [
+"Home Secretary",
+"Foreign Secretary",
+"Minister of Defence"
+],
+"accept": [
+"war secretary",
+"secretary for war",
+"secretary of state for war"
+]
+},
+{
+"id": "B09-1",
+"card": "B09",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "Macmillan’s successor as Prime Minister",
+"a": "Alec Douglas-Home",
+"wrong": [
+"Rab Butler",
+"Edward Heath",
+"Lord Hailsham"
+],
+"accept": [
+"douglas-home",
+"douglas home",
+"home",
+"alec douglas home"
+]
+},
+{
+"id": "B09-2",
+"card": "B09",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Douglas-Home becomes Prime Minister",
+"a": 1963
+},
+{
+"id": "B10-1",
+"card": "B10",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Resale Prices Act",
+"a": 1964
+},
+{
+"id": "B10-2",
+"card": "B10",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "Minister behind the Resale Prices Act",
+"a": "Edward Heath",
+"wrong": [
+"Reginald Maudling",
+"Iain Macleod",
+"Alec Douglas-Home"
+],
+"accept": [
+"heath",
+"ted heath"
+]
+},
+{
+"id": "B11-1",
+"card": "B11",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "name",
+"q": "Tried and failed to remove Clause IV",
+"a": "Hugh Gaitskell",
+"wrong": [
+"Harold Wilson",
+"Clement Attlee",
+"George Brown"
+],
+"accept": [
+"gaitskell"
+]
+},
+{
+"id": "B11-2",
+"card": "B11",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "meaning",
+"q": "Clause IV",
+"a": "Labour’s constitutional commitment to common ownership",
+"wrong": [
+"Labour’s pledge of unilateral nuclear disarmament",
+"The TUC’s right to nominate Labour candidates",
+"Labour’s promise to abolish grammar schools"
+]
+},
+{
+"id": "B12-1",
+"card": "B12",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Labour conference backs unilateral nuclear disarmament",
+"a": 1960
+},
+{
+"id": "B12-2",
+"card": "B12",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Gaitskell dies",
+"a": 1963
+},
+{
+"id": "B13-1",
+"card": "B13",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Wilson becomes Labour leader",
+"a": 1963
+},
+{
+"id": "B13-2",
+"card": "B13",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "meaning",
+"q": "“White heat”",
+"a": "Scientific and technological modernisation",
+"wrong": [
+"Nationalising every major industry",
+"Joining the EEC",
+"Abolishing the House of Lords"
+]
+},
+{
+"id": "B14-1",
+"card": "B14",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "year",
+"q": "Wilson first becomes Prime Minister",
+"a": 1964
+},
+{
+"id": "B14-2",
+"card": "B14",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "number",
+"q": "1964 election: Labour majority",
+"a": 4,
+"wrong": [
+2,
+14,
+30
+],
+"unitLabel": "seats"
+},
+{
+"id": "B14-3",
+"card": "B14",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "number",
+"q": "1964 election: Labour seats",
+"a": 317,
+"wrong": [
+304,
+363,
+301
+]
+},
+{
+"id": "B14-4",
+"card": "B14",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "number",
+"q": "1964 election: Labour vote share",
+"a": 44,
+"wrong": [
+48,
+40,
+37
+],
+"unitLabel": "%"
+},
+{
+"id": "B14-5",
+"card": "B14",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "number",
+"q": "1964 election: Liberal vote share",
+"a": 11,
+"wrong": [
+6,
+19,
+8
+],
+"unitLabel": "%"
+},
+{
+"id": "B14-6",
+"card": "B14",
+"unit": "Britain",
+"topic": "Before 1964",
+"kind": "number",
+"q": "1959 election: Conservative majority",
+"a": 100,
+"wrong": [
+49,
+21,
+144
+],
+"unitLabel": "seats"
+},
+{
+"id": "B16-1",
+"card": "B16",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Foreign Secretary who lost the Leyton by-election",
+"a": "Patrick Gordon Walker",
+"wrong": [
+"Michael Stewart",
+"George Brown",
+"Richard Crossman"
+],
+"accept": [
+"gordon walker",
+"gordon-walker"
+]
+},
+{
+"id": "B16-2",
+"card": "B16",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Leyton by-election",
+"a": 1965
+},
+{
+"id": "B16-3",
+"card": "B16",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "number",
+"q": "Labour majority after Leyton",
+"a": 2,
+"wrong": [
+3,
+1,
+6
+],
+"unitLabel": "seats"
+},
+{
+"id": "B17-1",
+"card": "B17",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Steel renationalised",
+"a": 1967
+},
+{
+"id": "B18-1",
+"card": "B18",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Head of the Department of Economic Affairs",
+"a": "George Brown",
+"wrong": [
+"James Callaghan",
+"Anthony Crosland",
+"Roy Jenkins"
+],
+"accept": [
+"brown"
+]
+},
+{
+"id": "B18-2",
+"card": "B18",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Chancellor, 1964–67",
+"a": "James Callaghan",
+"wrong": [
+"George Brown",
+"Roy Jenkins",
+"Denis Healey"
+],
+"accept": [
+"callaghan",
+"jim callaghan"
+]
+},
+{
+"id": "B19-1",
+"card": "B19",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Central figure in Wilson’s kitchen cabinet",
+"a": "Marcia Williams",
+"wrong": [
+"Barbara Castle",
+"Jennie Lee",
+"Shirley Williams"
+],
+"accept": [
+"marcia williams",
+"marcia"
+]
+},
+{
+"id": "B20-1",
+"card": "B20",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Employment and Productivity Secretary from 1968",
+"a": "Barbara Castle",
+"wrong": [
+"Roy Jenkins",
+"Richard Crossman",
+"George Brown"
+],
+"accept": [
+"castle"
+]
+},
+{
+"id": "B20-2",
+"card": "B20",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Crosland becomes Education Secretary",
+"a": 1965
+},
+{
+"id": "B21-1",
+"card": "B21",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "Inherited balance-of-payments deficit, 1964",
+"a": 800,
+"wrong": [
+400,
+550,
+1200
+],
+"unitLabel": "£ million"
+},
+{
+"id": "B21-2",
+"card": "B21",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "Fixed rate defended 1964–67: £1 = $…",
+"a": 2.8,
+"wrong": [
+2.4,
+3.0,
+2.0
+]
+},
+{
+"id": "B21-3",
+"card": "B21",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Previous Labour devaluation",
+"a": 1949
+},
+{
+"id": "B22-1",
+"card": "B22",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "meaning",
+"q": "Bank of England buying pounds with its reserves",
+"a": "Supported sterling but drained foreign-currency reserves",
+"wrong": [
+"Cut imports by making them dearer",
+"Raised interest rates automatically",
+"Ended the fixed exchange rate"
+]
+},
+{
+"id": "B23-1",
+"card": "B23",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "meaning",
+"q": "Wilson and Vietnam",
+"a": "Refused British troops but avoided a public break with the US",
+"wrong": [
+"Sent a small British combat force",
+"Publicly condemned the US war",
+"Cut US access to British bases"
+]
+},
+{
+"id": "B24-1",
+"card": "B24",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "Import surcharge at introduction",
+"a": 15,
+"wrong": [
+10,
+5,
+25
+],
+"unitLabel": "%"
+},
+{
+"id": "B52-1",
+"card": "B52",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "Import surcharge from April 1965",
+"a": 10,
+"wrong": [
+15,
+5,
+20
+],
+"unitLabel": "%"
+},
+{
+"id": "B52-2",
+"card": "B52",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Import surcharge removed",
+"a": 1966
+},
+{
+"id": "B25-1",
+"card": "B25",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Ministry of Technology created",
+"a": 1964
+},
+{
+"id": "B40-1",
+"card": "B40",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "name",
+"q": "First Minister of Technology",
+"a": "Frank Cousins",
+"wrong": [
+"Tony Benn",
+"George Brown",
+"Richard Crossman"
+],
+"accept": [
+"cousins"
+]
+},
+{
+"id": "B25-2",
+"card": "B25",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "National Plan published",
+"a": 1965
+},
+{
+"id": "B38-1",
+"card": "B38",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "National Plan growth target",
+"a": 4,
+"wrong": [
+2,
+6,
+8
+],
+"unitLabel": "% a year"
+},
+{
+"id": "B26-1",
+"card": "B26",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "National Board for Prices and Incomes",
+"a": 1965
+},
+{
+"id": "B44-1",
+"card": "B44",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Prices and Incomes Act",
+"a": 1966
+},
+{
+"id": "B27-1",
+"card": "B27",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Prescription charges abolished",
+"a": 1965
+},
+{
+"id": "B51-1",
+"card": "B51",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Prescription charges reintroduced",
+"a": 1968
+},
+{
+"id": "B28-1",
+"card": "B28",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "First Race Relations Act",
+"a": 1965
+},
+{
+"id": "B28-2",
+"card": "B28",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Body created by the 1965 Race Relations Act",
+"a": "Race Relations Board",
+"wrong": [
+"Commission for Racial Equality",
+"Equal Opportunities Commission",
+"Community Relations Commission"
+],
+"accept": [
+"race relations board"
+]
+},
+{
+"id": "B30-1",
+"card": "B30",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Heath elected Conservative leader",
+"a": 1965
+},
+{
+"id": "B30-2",
+"card": "B30",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Conservative manifesto, 1966",
+"a": "Action Not Words",
+"wrong": [
+"A Better Tomorrow",
+"Time for Decision",
+"Let Us Work Together"
+],
+"accept": [
+"action not words"
+]
+},
+{
+"id": "B31-1",
+"card": "B31",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Hull by-election",
+"a": 1966
+},
+{
+"id": "B33-1",
+"card": "B33",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "number",
+"q": "1966 election: Labour majority",
+"a": 96,
+"wrong": [
+30,
+46,
+100
+],
+"unitLabel": "seats"
+},
+{
+"id": "B33-2",
+"card": "B33",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "number",
+"q": "1966 election: Labour seats",
+"a": 363,
+"wrong": [
+317,
+330,
+288
+]
+},
+{
+"id": "B33-3",
+"card": "B33",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "number",
+"q": "1966 election: Labour vote share",
+"a": 48,
+"wrong": [
+44,
+52,
+42
+],
+"unitLabel": "%"
+},
+{
+"id": "B42-1",
+"card": "B42",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "name",
+"q": "Strike, May–July 1966",
+"a": "Seamen",
+"wrong": [
+"Miners",
+"Dockers",
+"Car workers"
+],
+"accept": [
+"seamen",
+"seamens strike",
+"seamen strike",
+"national union of seamen",
+"nus"
+]
+},
+{
+"id": "B42-2",
+"card": "B42",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Seamen’s strike",
+"a": 1966
+},
+{
+"id": "B34-1",
+"card": "B34",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Macmillan’s first EEC application",
+"a": 1961
+},
+{
+"id": "B34-2",
+"card": "B34",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "First de Gaulle veto",
+"a": 1963
+},
+{
+"id": "B34-3",
+"card": "B34",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "name",
+"q": "Led Britain’s 1961–63 EEC negotiations",
+"a": "Edward Heath",
+"wrong": [
+"Harold Macmillan",
+"Rab Butler",
+"Reginald Maudling"
+],
+"accept": [
+"heath",
+"ted heath"
+]
+},
+{
+"id": "B36-1",
+"card": "B36",
+"unit": "Britain",
+"topic": "Wilson in power 1964–66",
+"kind": "year",
+"q": "Bank of England nationalised",
+"a": 1946
+},
+{
+"id": "B37-1",
+"card": "B37",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "name",
+"q": "Argued growth could pay for welfare without abolishing capitalism",
+"a": "Anthony Crosland",
+"wrong": [
+"Roy Jenkins",
+"Tony Benn",
+"Michael Foot"
+],
+"accept": [
+"crosland",
+"tony crosland"
+]
+},
+{
+"id": "B41-1",
+"card": "B41",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "meaning",
+"q": "Keeping £1 at $2.80",
+"a": "Made exports dearer abroad and imports relatively cheap",
+"wrong": [
+"Made exports cheaper abroad",
+"Automatically cut inflation to zero",
+"Ended pressure on the reserves"
+]
+},
+{
+"id": "B43-1",
+"card": "B43",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "Bank Rate in the July 1966 squeeze",
+"a": 7,
+"wrong": [
+5,
+8,
+10
+],
+"unitLabel": "%"
+},
+{
+"id": "B45-1",
+"card": "B45",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "July 1966 wage and price standstill",
+"a": 6,
+"wrong": [
+3,
+12,
+18
+],
+"unitLabel": "months"
+},
+{
+"id": "B46-1",
+"card": "B46",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "National Plan abandoned",
+"a": 1966
+},
+{
+"id": "B47-1",
+"card": "B47",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Suez Canal closed by Arab–Israeli war",
+"a": 1967
+},
+{
+"id": "B48-1",
+"card": "B48",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Devaluation",
+"a": 1967
+},
+{
+"id": "B48-2",
+"card": "B48",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "After devaluation: £1 = $…",
+"a": 2.4,
+"wrong": [
+2.8,
+2.0,
+2.6
+]
+},
+{
+"id": "B48-3",
+"card": "B48",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "Bank Rate with devaluation",
+"a": 8,
+"wrong": [
+7,
+6,
+10
+],
+"unitLabel": "%"
+},
+{
+"id": "B49-1",
+"card": "B49",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "meaning",
+"q": "“The pound in your pocket”",
+"a": "Wilson’s claim that devaluation had not cut the pound’s value at home",
+"wrong": [
+"Jenkins’s promise of income-tax cuts",
+"Heath’s attack on Labour’s record",
+"Callaghan’s refusal to devalue"
+]
+},
+{
+"id": "B49-2",
+"card": "B49",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "name",
+"q": "Chancellor after devaluation",
+"a": "Roy Jenkins",
+"wrong": [
+"Denis Healey",
+"Anthony Crosland",
+"George Brown"
+],
+"accept": [
+"jenkins"
+]
+},
+{
+"id": "B49-3",
+"card": "B49",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "name",
+"q": "Callaghan’s post after devaluation",
+"a": "Home Secretary",
+"wrong": [
+"Foreign Secretary",
+"Defence Secretary",
+"Secretary of State for Economic Affairs"
+],
+"accept": [
+"home secretary",
+"home office"
+]
+},
+{
+"id": "B51-2",
+"card": "B51",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Raising the leaving age to 16 actually took effect",
+"a": 1972
+},
+{
+"id": "B53-1",
+"card": "B53",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Balance of payments back in surplus",
+"a": 1969
+},
+{
+"id": "B53-2",
+"card": "B53",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "number",
+"q": "Surplus claimed for 1969–70",
+"a": 550,
+"wrong": [
+800,
+250,
+1000
+],
+"unitLabel": "£ million"
+},
+{
+"id": "B54-1",
+"card": "B54",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Accelerated East of Suez withdrawal announced",
+"a": 1968
+},
+{
+"id": "B54-2",
+"card": "B54",
+"unit": "Britain",
+"topic": "Economy 1964–70",
+"kind": "year",
+"q": "Planned completion of withdrawal from East of Suez",
+"a": 1971
+},
+{
+"id": "B55-1",
+"card": "B55",
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"kind": "year",
+"q": "Fair Deal at Work",
+"a": 1968
+},
+{
+"id": "B55-2",
+"card": "B55",
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"kind": "name",
+"q": "Conservative opposition’s union-reform document, 1968",
+"a": "Fair Deal at Work",
+"wrong": [
+"In Place of Strife",
+"A Better Tomorrow",
+"The Right Approach"
+],
+"accept": [
+"fair deal at work"
+]
+},
+{
+"id": "B56-1",
+"card": "B56",
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"kind": "year",
+"q": "In Place of Strife",
+"a": 1969
+},
+{
+"id": "B56-2",
+"card": "B56",
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"kind": "name",
+"q": "Author of In Place of Strife",
+"a": "Barbara Castle",
+"wrong": [
+"Roy Jenkins",
+"James Callaghan",
+"Richard Crossman"
+],
+"accept": [
+"castle"
+]
+},
+{
+"id": "B58-1",
+"card": "B58",
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"kind": "name",
+"q": "Led Cabinet opposition to In Place of Strife",
+"a": "James Callaghan",
+"wrong": [
+"Richard Crossman",
+"Michael Foot",
+"Roy Jenkins"
+],
+"accept": [
+"callaghan",
+"jim callaghan"
+]
+},
+{
+"id": "B57-1",
+"card": "B57",
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"kind": "number",
+"q": "In Place of Strife: pause in serious unofficial disputes",
+"a": 28,
+"wrong": [
+14,
+60,
+90
+],
+"unitLabel": "days"
+},
+{
+"id": "B59-1",
+"card": "B59",
+"unit": "Britain",
+"topic": "Union reform 1968–69",
+"kind": "meaning",
+"q": "How In Place of Strife ended",
+"a": "A TUC undertaking to help settle disputes replaced the compulsory powers",
+"wrong": [
+"Parliament passed it after a Labour rebellion",
+"Heath’s government enacted it in 1971",
+"The courts struck it down"
+]
+},
+{
+"id": "B61-1",
+"card": "B61",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Jenkins becomes Home Secretary",
+"a": 1965
+},
+{
+"id": "B62-1",
+"card": "B62",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Hanging for murder suspended",
+"a": 1965
+},
+{
+"id": "B62-2",
+"card": "B62",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Abolition of hanging made permanent",
+"a": 1969
+},
+{
+"id": "B62-3",
+"card": "B62",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "name",
+"q": "MP behind the 1965 abolition bill",
+"a": "Sydney Silverman",
+"wrong": [
+"Leo Abse",
+"David Steel",
+"Roy Jenkins"
+],
+"accept": [
+"silverman"
+]
+},
+{
+"id": "B63-1",
+"card": "B63",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Sexual Offences Act",
+"a": 1967
+},
+{
+"id": "B63-2",
+"card": "B63",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "name",
+"q": "Sponsor of the Sexual Offences Act",
+"a": "Leo Abse",
+"wrong": [
+"David Steel",
+"Sydney Silverman",
+"Roy Jenkins"
+],
+"accept": [
+"abse"
+]
+},
+{
+"id": "B63-3",
+"card": "B63",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "number",
+"q": "Sexual Offences Act: minimum age",
+"a": 21,
+"wrong": [
+16,
+18,
+25
+],
+"unitLabel": "years"
+},
+{
+"id": "B64-1",
+"card": "B64",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Abortion Act",
+"a": 1967
+},
+{
+"id": "B64-2",
+"card": "B64",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "name",
+"q": "Sponsor of the Abortion Act",
+"a": "David Steel",
+"wrong": [
+"Leo Abse",
+"Sydney Silverman",
+"Roy Jenkins"
+],
+"accept": [
+"steel"
+]
+},
+{
+"id": "B64-3",
+"card": "B64",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "number",
+"q": "Abortion Act: doctors whose agreement was required",
+"a": 2,
+"wrong": [
+1,
+3,
+4
+]
+},
+{
+"id": "B65-1",
+"card": "B65",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Family Planning Act",
+"a": 1967
+},
+{
+"id": "B66-1",
+"card": "B66",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Theatres Act",
+"a": 1968
+},
+{
+"id": "B66-2",
+"card": "B66",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "name",
+"q": "Office whose prior censorship of plays ended in 1968",
+"a": "Lord Chamberlain",
+"wrong": [
+"Home Secretary",
+"Lord Chancellor",
+"British Board of Film Censors"
+],
+"accept": [
+"lord chamberlain"
+]
+},
+{
+"id": "B67-1",
+"card": "B67",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Divorce Reform Act passed",
+"a": 1969
+},
+{
+"id": "B67-2",
+"card": "B67",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Divorce Reform Act in force",
+"a": 1971
+},
+{
+"id": "B67-3",
+"card": "B67",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "meaning",
+"q": "Single ground for divorce after the 1969 Act",
+"a": "Irretrievable breakdown of the marriage",
+"wrong": [
+"Adultery only",
+"Cruelty or desertion",
+"Mutual consent after one year"
+]
+},
+{
+"id": "B67-4",
+"card": "B67",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "number",
+"q": "Separation without consent to prove breakdown",
+"a": 5,
+"wrong": [
+2,
+3,
+7
+],
+"unitLabel": "years"
+},
+{
+"id": "B112-1",
+"card": "B112",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Obscene Publications Act",
+"a": 1959
+},
+{
+"id": "B112-2",
+"card": "B112",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Lady Chatterley trial",
+"a": 1960
+},
+{
+"id": "B112-3",
+"card": "B112",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "name",
+"q": "Publisher acquitted over Lady Chatterley’s Lover",
+"a": "Penguin",
+"wrong": [
+"Faber",
+"Jonathan Cape",
+"Hutchinson"
+],
+"accept": [
+"penguin",
+"penguin books"
+]
+},
+{
+"id": "B112-4",
+"card": "B112",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "meaning",
+"q": "Defence created by the 1959 Act",
+"a": "Public good, including literary merit",
+"wrong": [
+"Freedom of the press",
+"Private circulation only",
+"Approval by the Lord Chamberlain"
+]
+},
+{
+"id": "B113-1",
+"card": "B113",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "That Was the Week That Was begins",
+"a": 1962
+},
+{
+"id": "B113-2",
+"card": "B113",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "name",
+"q": "Presenter of TW3",
+"a": "David Frost",
+"wrong": [
+"Peter Cook",
+"Robin Day",
+"Malcolm Muggeridge"
+],
+"accept": [
+"frost"
+]
+},
+{
+"id": "B114-1",
+"card": "B114",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "Clean-Up TV campaign",
+"a": 1964
+},
+{
+"id": "B114-2",
+"card": "B114",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "year",
+"q": "National Viewers’ and Listeners’ Association",
+"a": 1965
+},
+{
+"id": "B114-3",
+"card": "B114",
+"unit": "Britain",
+"topic": "Permissive society",
+"kind": "name",
+"q": "Founder of Clean-Up TV",
+"a": "Mary Whitehouse",
+"wrong": [
+"Lord Longford",
+"Malcolm Muggeridge",
+"Barbara Castle"
+],
+"accept": [
+"whitehouse"
+]
+},
+{
+"id": "B69-1",
+"card": "B69",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "British withdrawal from Aden",
+"a": 1967
+},
+{
+"id": "B70-1",
+"card": "B70",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "Rhodesian UDI",
+"a": 1965
+},
+{
+"id": "B70-2",
+"card": "B70",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "Declared Rhodesian UDI",
+"a": "Ian Smith",
+"wrong": [
+"Robert Mugabe",
+"Joshua Nkomo",
+"Kenneth Kaunda"
+],
+"accept": [
+"smith"
+]
+},
+{
+"id": "B70-3",
+"card": "B70",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "meaning",
+"q": "Wilson’s response to UDI",
+"a": "Sanctions, with military force ruled out",
+"wrong": [
+"Military intervention",
+"Recognition of the Smith regime",
+"Immediate expulsion from the UN"
+]
+},
+{
+"id": "B70-4",
+"card": "B70",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "Subject of the Tiger and Fearless talks",
+"a": "Rhodesia",
+"wrong": [
+"Aden",
+"The EEC",
+"Vietnam"
+],
+"accept": [
+"rhodesia",
+"rhodesian udi"
+]
+},
+{
+"id": "B71-1",
+"card": "B71",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "Defence Secretary, 1964–70",
+"a": "Denis Healey",
+"wrong": [
+"Roy Jenkins",
+"George Brown",
+"Michael Stewart"
+],
+"accept": [
+"healey"
+]
+},
+{
+"id": "B71-2",
+"card": "B71",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "TSR-2 cancelled",
+"a": 1965
+},
+{
+"id": "B71-3",
+"card": "B71",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "US aircraft order cancelled in 1968",
+"a": "F-111",
+"wrong": [
+"Phantom",
+"TSR-2",
+"Concorde"
+],
+"accept": [
+"f-111",
+"f111",
+"f 111"
+]
+},
+{
+"id": "B72-1",
+"card": "B72",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "Submarine nuclear deterrent Wilson retained",
+"a": "Polaris",
+"wrong": [
+"Trident",
+"Skybolt",
+"Blue Streak"
+],
+"accept": [
+"polaris"
+]
+},
+{
+"id": "B72-2",
+"card": "B72",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "Nassau agreement on Polaris",
+"a": 1962,
+"src": "Chapter 05"
+},
+{
+"id": "B72-3",
+"card": "B72",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "First Polaris submarine commissioned",
+"a": 1967,
+"src": "Chapter 05"
+},
+{
+"id": "B72-4",
+"card": "B72",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "number",
+"q": "Polaris submarines built after Wilson’s cancellation",
+"a": 4,
+"wrong": [
+3,
+5,
+6
+],
+"src": "Chapter 05"
+},
+{
+"id": "B73-1",
+"card": "B73",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "Wilson’s EEC application",
+"a": 1967
+},
+{
+"id": "B73-2",
+"card": "B73",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "Vetoed Britain’s 1963 and 1967 EEC bids",
+"a": "Charles de Gaulle",
+"wrong": [
+"Georges Pompidou",
+"Konrad Adenauer",
+"Jean Monnet"
+],
+"accept": [
+"de gaulle",
+"degaulle",
+"gaulle"
+]
+},
+{
+"id": "B74-1",
+"card": "B74",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "Powell’s Birmingham immigration speech",
+"a": 1968
+},
+{
+"id": "B74-2",
+"card": "B74",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "Dismissed Powell from the Shadow Cabinet",
+"a": "Edward Heath",
+"wrong": [
+"Iain Macleod",
+"Alec Douglas-Home",
+"Reginald Maudling"
+],
+"accept": [
+"heath",
+"ted heath"
+]
+},
+{
+"id": "B75-1",
+"card": "B75",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "name",
+"q": "Conservative policy meeting before the 1970 election",
+"a": "Selsdon Park",
+"wrong": [
+"Chequers",
+"Blackpool",
+"Brighton"
+],
+"accept": [
+"selsdon",
+"selsdon park"
+]
+},
+{
+"id": "B75-2",
+"card": "B75",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "Selsdon Park meeting",
+"a": 1970
+},
+{
+"id": "B76-1",
+"card": "B76",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "year",
+"q": "Heath becomes Prime Minister",
+"a": 1970
+},
+{
+"id": "B76-2",
+"card": "B76",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "number",
+"q": "1970 election: Conservative majority",
+"a": 30,
+"wrong": [
+4,
+43,
+96
+],
+"unitLabel": "seats"
+},
+{
+"id": "B76-3",
+"card": "B76",
+"unit": "Britain",
+"topic": "World role and 1970",
+"kind": "number",
+"q": "1970 election: Conservative vote share",
+"a": 46,
+"wrong": [
+43,
+49,
+41
+],
+"unitLabel": "%"
+},
+{
+"id": "B78-1",
+"card": "B78",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Rolls-Royce aero-engines nationalised",
+"a": 1971
+},
+{
+"id": "B78-2",
+"card": "B78",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Shipyard workers’ work-in",
+"a": "Upper Clyde Shipbuilders",
+"wrong": [
+"Harland and Wolff",
+"Swan Hunter",
+"Cammell Laird"
+],
+"accept": [
+"upper clyde",
+"ucs",
+"upper clyde shipbuilders"
+]
+},
+{
+"id": "B78-3",
+"card": "B78",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Upper Clyde U-turn",
+"a": 1972
+},
+{
+"id": "B79-1",
+"card": "B79",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Industrial Relations Act",
+"a": 1971
+},
+{
+"id": "B79-2",
+"card": "B79",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Court created by the Industrial Relations Act",
+"a": "National Industrial Relations Court",
+"wrong": [
+"ACAS",
+"Restrictive Practices Court",
+"TUC Disputes Committee"
+],
+"accept": [
+"nirc",
+"national industrial relations court"
+]
+},
+{
+"id": "B80-1",
+"card": "B80",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "meaning",
+"q": "TUC tactic against the Industrial Relations Act",
+"a": "Told unions not to register",
+"wrong": [
+"Called a general strike",
+"Took the Act to the European Court",
+"Supported registration to win immunities"
+]
+},
+{
+"id": "B81-1",
+"card": "B81",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Pentonville Five jailed",
+"a": 1972
+},
+{
+"id": "B81-2",
+"card": "B81",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Occupation of the Pentonville Five",
+"a": "Dockers",
+"wrong": [
+"Miners",
+"Car workers",
+"Seamen"
+],
+"accept": [
+"dockers",
+"dock workers",
+"dock shop stewards",
+"dockworkers"
+]
+},
+{
+"id": "B82-1",
+"card": "B82",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "First national miners’ strike under Heath",
+"a": 1972
+},
+{
+"id": "B82-2",
+"card": "B82",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Coke depot closed by flying pickets in 1972",
+"a": "Saltley",
+"wrong": [
+"Orgreave",
+"Cortonwood",
+"Grunwick"
+],
+"accept": [
+"saltley",
+"saltley gate"
+]
+},
+{
+"id": "B83-1",
+"card": "B83",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Chancellor of the “dash for growth”",
+"a": "Anthony Barber",
+"wrong": [
+"Iain Macleod",
+"Reginald Maudling",
+"Denis Healey"
+],
+"accept": [
+"barber"
+]
+},
+{
+"id": "B83-2",
+"card": "B83",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Dash-for-growth Budget",
+"a": 1972
+},
+{
+"id": "B83-3",
+"card": "B83",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "number",
+"q": "Unemployment exceeded, 1971–72",
+"a": 1,
+"wrong": [
+0.5,
+2,
+3
+],
+"unitLabel": "million"
+},
+{
+"id": "B84-1",
+"card": "B84",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Sterling floated",
+"a": 1972
+},
+{
+"id": "B85-1",
+"card": "B85",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Heath’s statutory pay and price standstill",
+"a": 1972
+},
+{
+"id": "B85-2",
+"card": "B85",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Bodies running later stages of Heath’s incomes policy",
+"a": "Pay Board and Price Commission",
+"wrong": [
+"National Board for Prices and Incomes",
+"ACAS",
+"NEDC"
+],
+"accept": [
+"pay board and price commission",
+"pay board",
+"price commission"
+]
+},
+{
+"id": "B86-1",
+"card": "B86",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Britain joins the EEC",
+"a": 1973
+},
+{
+"id": "B86-2",
+"card": "B86",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "European Communities Act",
+"a": 1972
+},
+{
+"id": "B86-3",
+"card": "B86",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "French President who backed British entry",
+"a": "Georges Pompidou",
+"wrong": [
+"Charles de Gaulle",
+"Valéry Giscard d’Estaing",
+"François Mitterrand"
+],
+"accept": [
+"pompidou"
+]
+},
+{
+"id": "B86-4",
+"card": "B86",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Led Labour MPs voting for entry, October 1971",
+"a": "Roy Jenkins",
+"wrong": [
+"Michael Foot",
+"Tony Benn",
+"James Callaghan"
+],
+"accept": [
+"jenkins"
+]
+},
+{
+"id": "B86-5",
+"card": "B86",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "number",
+"q": "Labour MPs voting for entry, October 1971",
+"a": 69,
+"wrong": [
+29,
+112,
+140
+],
+"src": "Chapter 06"
+},
+{
+"id": "B87-1",
+"card": "B87",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Oil shock begins",
+"a": 1973
+},
+{
+"id": "B87-2",
+"card": "B87",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "meaning",
+"q": "Miners’ action, November 1973",
+"a": "Overtime ban",
+"wrong": [
+"All-out national strike",
+"Work-in at the pits",
+"Flying pickets at Saltley"
+]
+},
+{
+"id": "B87-3",
+"card": "B87",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Three-day week",
+"a": 1974
+},
+{
+"id": "B89-1",
+"card": "B89",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Education Secretary, 1970–74",
+"a": "Margaret Thatcher",
+"wrong": [
+"Keith Joseph",
+"Edward Boyle",
+"Anthony Crosland"
+],
+"accept": [
+"thatcher"
+]
+},
+{
+"id": "B115-1",
+"card": "B115",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "year",
+"q": "Free milk withdrawn for 7–11 year olds",
+"a": 1971
+},
+{
+"id": "B115-2",
+"card": "B115",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "“Milk snatcher”",
+"a": "Margaret Thatcher",
+"wrong": [
+"Keith Joseph",
+"Anthony Barber",
+"Edward Heath"
+],
+"accept": [
+"thatcher"
+]
+},
+{
+"id": "B88-1",
+"card": "B88",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "month",
+"q": "“Who governs Britain?” election",
+"a": "February 1974",
+"wrong": [
+"October 1974",
+"June 1970",
+"March 1974"
+]
+},
+{
+"id": "B90-1",
+"card": "B90",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "month",
+"q": "Election giving Labour a majority of three",
+"a": "October 1974",
+"wrong": [
+"February 1974",
+"March 1974",
+"May 1979"
+]
+},
+{
+"id": "B88-2",
+"card": "B88",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "number",
+"q": "February 1974: Labour seats",
+"a": 301,
+"wrong": [
+297,
+319,
+288
+]
+},
+{
+"id": "B88-3",
+"card": "B88",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "number",
+"q": "February 1974: Conservative seats",
+"a": 297,
+"wrong": [
+301,
+330,
+277
+]
+},
+{
+"id": "B88-4",
+"card": "B88",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "number",
+"q": "February 1974: Liberal vote share",
+"a": 19,
+"wrong": [
+11,
+8,
+25
+],
+"unitLabel": "%"
+},
+{
+"id": "B88-5",
+"card": "B88",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "number",
+"q": "February 1974: Liberal seats",
+"a": 14,
+"wrong": [
+6,
+30,
+52
+]
+},
+{
+"id": "B88-6",
+"card": "B88",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "meaning",
+"q": "February 1974: votes versus seats",
+"a": "Conservatives won slightly more votes; Labour won more seats",
+"wrong": [
+"Labour won more votes and more seats",
+"Conservatives won more votes and more seats",
+"Liberals came second in votes"
+]
+},
+{
+"id": "B88-7",
+"card": "B88",
+"unit": "Britain",
+"topic": "Heath 1970–74",
+"kind": "name",
+"q": "Liberal leader in talks with Heath, March 1974",
+"a": "Jeremy Thorpe",
+"wrong": [
+"David Steel",
+"Jo Grimond",
+"David Owen"
+],
+"accept": [
+"thorpe"
+]
+},
+{
+"id": "B90-2",
+"card": "B90",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "October 1974: Labour seats",
+"a": 319,
+"wrong": [
+301,
+330,
+363
+]
+},
+{
+"id": "B90-3",
+"card": "B90",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "October 1974: Labour majority",
+"a": 3,
+"wrong": [
+4,
+17,
+30
+],
+"unitLabel": "seats"
+},
+{
+"id": "B90-4",
+"card": "B90",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "October 1974: Labour vote share",
+"a": 39,
+"wrong": [
+37,
+43,
+35
+],
+"unitLabel": "%"
+},
+{
+"id": "B91-1",
+"card": "B91",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "Chancellor, 1974–79",
+"a": "Denis Healey",
+"wrong": [
+"Roy Jenkins",
+"Anthony Crosland",
+"Edmund Dell"
+],
+"accept": [
+"healey"
+]
+},
+{
+"id": "B91-2",
+"card": "B91",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "Employment Secretary from 1974",
+"a": "Michael Foot",
+"wrong": [
+"Barbara Castle",
+"Tony Benn",
+"Albert Booth"
+],
+"accept": [
+"foot"
+]
+},
+{
+"id": "B91-3",
+"card": "B91",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "Foreign Secretary, 1974–76",
+"a": "James Callaghan",
+"wrong": [
+"Denis Healey",
+"Anthony Crosland",
+"Roy Jenkins"
+],
+"accept": [
+"callaghan",
+"jim callaghan"
+]
+},
+{
+"id": "B91-4",
+"card": "B91",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "Home Secretary, 1974–76",
+"a": "Roy Jenkins",
+"wrong": [
+"Merlyn Rees",
+"James Callaghan",
+"Michael Foot"
+],
+"accept": [
+"jenkins"
+]
+},
+{
+"id": "B92-1",
+"card": "B92",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "year",
+"q": "Thatcher becomes Conservative leader",
+"a": 1975
+},
+{
+"id": "B92-2",
+"card": "B92",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "year",
+"q": "Callaghan becomes Prime Minister",
+"a": 1976
+},
+{
+"id": "B105-1",
+"card": "B105",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "name",
+"q": "Callaghan’s opponent in the final leadership ballot",
+"a": "Michael Foot",
+"wrong": [
+"Denis Healey",
+"Roy Jenkins",
+"Tony Benn"
+],
+"accept": [
+"foot"
+]
+},
+{
+"id": "B93-1",
+"card": "B93",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "year",
+"q": "Social Contract begins",
+"a": 1974
+},
+{
+"id": "B93-2",
+"card": "B93",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "meaning",
+"q": "The Social Contract",
+"a": "Union-friendly laws and social policy in return for voluntary wage restraint",
+"wrong": [
+"A statutory wage freeze enforced by courts",
+"Union ballots before every strike",
+"Nationalisation of the top 25 firms"
+]
+},
+{
+"id": "B94-1",
+"card": "B94",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "1974 Act repealing the Industrial Relations Act",
+"a": "Trade Union and Labour Relations Act",
+"wrong": [
+"Employment Protection Act",
+"Trade Union Act",
+"Employment Act"
+],
+"accept": [
+"trade union and labour relations act",
+"tula",
+"tulra"
+]
+},
+{
+"id": "B95-1",
+"card": "B95",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "Conciliation service operating from 1974",
+"a": "ACAS",
+"wrong": [
+"NIRC",
+"NBPI",
+"NEDC"
+],
+"accept": [
+"acas"
+]
+},
+{
+"id": "B95-2",
+"card": "B95",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "year",
+"q": "Employment Protection Act",
+"a": 1975
+},
+{
+"id": "B96-1",
+"card": "B96",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "Moved from Industry to Energy, 1975",
+"a": "Tony Benn",
+"wrong": [
+"Michael Foot",
+"Eric Heffer",
+"Barbara Castle"
+],
+"accept": [
+"benn"
+]
+},
+{
+"id": "B96-2",
+"card": "B96",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "Benn’s proposal: nationalise the top … firms",
+"a": 25,
+"wrong": [
+10,
+50,
+100
+]
+},
+{
+"id": "B97-1",
+"card": "B97",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "Healey’s top income-tax rate",
+"a": 83,
+"wrong": [
+75,
+98,
+60
+],
+"unitLabel": "%"
+},
+{
+"id": "B98-1",
+"card": "B98",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "TGWU leader behind the flat pay limit",
+"a": "Jack Jones",
+"wrong": [
+"Hugh Scanlon",
+"Joe Gormley",
+"Len Murray"
+],
+"accept": [
+"jones",
+"jack jones"
+]
+},
+{
+"id": "B98-2",
+"card": "B98",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "Flat weekly pay limit, 1975",
+"a": 6,
+"wrong": [
+4,
+8,
+10
+],
+"unitLabel": "£"
+},
+{
+"id": "B98-3",
+"card": "B98",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "year",
+"q": "TUC accepts Jack Jones’s flat pay limit",
+"a": 1975
+},
+{
+"id": "B99-1",
+"card": "B99",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "Inflation peak, 1975",
+"a": 27,
+"wrong": [
+15,
+19,
+35
+],
+"unitLabel": "%"
+},
+{
+"id": "B100-1",
+"card": "B100",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "number",
+"q": "Pay guideline, 1977–78",
+"a": 10,
+"wrong": [
+5,
+6,
+15
+],
+"unitLabel": "%"
+},
+{
+"id": "B100-2",
+"card": "B100",
+"unit": "Britain",
+"topic": "Wilson and Callaghan 1974–78",
+"kind": "name",
+"q": "National strike, November 1977–January 1978",
+"a": "Firefighters",
+"wrong": [
+"Miners",
+"Lorry drivers",
+"Ford workers"
+],
+"accept": [
+"firefighters",
+"firemen",
+"fire brigades",
+"fire brigades union",
+"fbu"
+]
+},
+{
+"id": "B102-1",
+"card": "B102",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "name",
+"q": "Led the EEC renegotiation",
+"a": "James Callaghan",
+"wrong": [
+"Harold Wilson",
+"Roy Jenkins",
+"Denis Healey"
+],
+"accept": [
+"callaghan",
+"jim callaghan"
+]
+},
+{
+"id": "B103-1",
+"card": "B103",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "meaning",
+"q": "Wilson’s device for a divided Cabinet in 1975",
+"a": "Suspended collective Cabinet responsibility",
+"wrong": [
+"Sacked the anti-Market ministers",
+"Made the vote a free vote of MPs only",
+"Postponed the referendum indefinitely"
+]
+},
+{
+"id": "B103-2",
+"card": "B103",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "name",
+"q": "Leading Labour ministers for No, 1975",
+"a": "Michael Foot and Tony Benn",
+"wrong": [
+"Roy Jenkins and Shirley Williams",
+"Denis Healey and James Callaghan",
+"Anthony Crosland and David Owen"
+],
+"accept": [
+"foot and benn",
+"benn and foot"
+]
+},
+{
+"id": "B104-1",
+"card": "B104",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "year",
+"q": "EEC referendum",
+"a": 1975
+},
+{
+"id": "B104-2",
+"card": "B104",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "number",
+"q": "EEC referendum: Yes vote",
+"a": 67,
+"wrong": [
+52,
+58,
+75
+],
+"unitLabel": "%"
+},
+{
+"id": "B105-2",
+"card": "B105",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "year",
+"q": "Wilson announces his retirement",
+"a": 1976
+},
+{
+"id": "B106-1",
+"card": "B106",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "name",
+"q": "“The party is over”",
+"a": "Anthony Crosland",
+"wrong": [
+"Denis Healey",
+"James Callaghan",
+"Roy Jenkins"
+],
+"accept": [
+"crosland",
+"tony crosland"
+]
+},
+{
+"id": "B106-2",
+"card": "B106",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "year",
+"q": "“The party is over”",
+"a": 1975
+},
+{
+"id": "B108-1",
+"card": "B108",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "year",
+"q": "IMF agreement",
+"a": 1976
+},
+{
+"id": "B108-2",
+"card": "B108",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "number",
+"q": "IMF facility agreed",
+"a": 3.9,
+"wrong": [
+2.3,
+5.0,
+1.5
+],
+"unitLabel": "$ billion"
+},
+{
+"id": "B110-1",
+"card": "B110",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "meaning",
+"q": "Callaghan’s 1976 conference speech",
+"a": "Governments could no longer spend their way out of recession",
+"wrong": [
+"Britain would leave the IMF scheme",
+"Wages would be frozen by law",
+"The pound would be devalued again"
+]
+},
+{
+"id": "B111-1",
+"card": "B111",
+"unit": "Britain",
+"topic": "Referendum and IMF 1974–77",
+"kind": "meaning",
+"q": "Share of the IMF facility actually drawn",
+"a": "About two-thirds",
+"wrong": [
+"All of it",
+"About a tenth",
+"None of it"
+]
+},
+{
+"id": "R01-1",
+"card": "R01",
+"unit": "Russia",
+"topic": "1917",
+"kind": "meaning",
+"q": "Majority of Russia’s population, 1917",
+"a": "Peasants",
+"wrong": [
+"Industrial workers",
+"Soldiers",
+"Middle-class professionals"
+]
+},
+{
+"id": "R03-1",
+"card": "R03",
+"unit": "Russia",
+"topic": "1917",
+"kind": "name",
+"q": "Russia’s main allies in 1914",
+"a": "Britain and France",
+"wrong": [
+"Germany and Austria-Hungary",
+"Japan and the USA",
+"Italy and Turkey"
+],
+"accept": [
+"britain and france",
+"france and britain"
+]
+},
+{
+"id": "R04-1",
+"card": "R04",
+"unit": "Russia",
+"topic": "1917",
+"kind": "meaning",
+"q": "Lenin’s vanguard party",
+"a": "Disciplined revolutionaries leading the proletariat",
+"wrong": [
+"A mass party open to all workers",
+"A peasant party based on land reform",
+"A parliamentary coalition of socialists"
+]
+},
+{
+"id": "R05-1",
+"card": "R05",
+"unit": "Russia",
+"topic": "1917",
+"kind": "name",
+"q": "Party with the strongest peasant support, 1917",
+"a": "Socialist Revolutionaries",
+"wrong": [
+"Bolsheviks",
+"Mensheviks",
+"Kadets"
+],
+"accept": [
+"srs",
+"sr",
+"socialist revolutionaries",
+"socialist revolutionary party"
+]
+},
+{
+"id": "R05-2",
+"card": "R05",
+"unit": "Russia",
+"topic": "1917",
+"kind": "name",
+"q": "Marxist wing more willing to work with non-socialists",
+"a": "Mensheviks",
+"wrong": [
+"Bolsheviks",
+"Left SRs",
+"Kadets"
+],
+"accept": [
+"mensheviks",
+"menshevik"
+]
+},
+{
+"id": "R06-1",
+"card": "R06",
+"unit": "Russia",
+"topic": "1917",
+"kind": "month",
+"q": "Revolution in which the Tsar abdicated",
+"a": "February 1917",
+"wrong": [
+"October 1917",
+"July 1917",
+"January 1918"
+]
+},
+{
+"id": "R09-1",
+"card": "R09",
+"unit": "Russia",
+"topic": "1917",
+"kind": "month",
+"q": "Revolution overthrowing the Provisional Government",
+"a": "October 1917",
+"wrong": [
+"February 1917",
+"July 1917",
+"January 1918"
+]
+},
+{
+"id": "R06-2",
+"card": "R06",
+"unit": "Russia",
+"topic": "1917",
+"kind": "name",
+"q": "Abdicated in 1917",
+"a": "Nicholas II",
+"wrong": [
+"Alexander III",
+"Grand Duke Michael",
+"Alexander Kerensky"
+],
+"accept": [
+"nicholas",
+"nicholas ii",
+"tsar nicholas",
+"nicholas 2"
+]
+},
+{
+"id": "R07-1",
+"card": "R07",
+"unit": "Russia",
+"topic": "1917",
+"kind": "meaning",
+"q": "Dual power",
+"a": "Provisional Government shared authority with the soviets",
+"wrong": [
+"Lenin and Trotsky jointly led the Bolsheviks",
+"Tsar and Duma ruled together",
+"Red and White armies divided the country"
+]
+},
+{
+"id": "R08-1",
+"card": "R08",
+"unit": "Russia",
+"topic": "1917",
+"kind": "name",
+"q": "Issued Order No. 1",
+"a": "Petrograd Soviet",
+"wrong": [
+"Provisional Government",
+"Bolshevik Central Committee",
+"Duma Military Commission"
+],
+"accept": [
+"petrograd soviet"
+]
+},
+{
+"id": "R08-2",
+"card": "R08",
+"unit": "Russia",
+"topic": "1917",
+"kind": "year",
+"q": "Order No. 1",
+"a": 1917
+},
+{
+"id": "R09-2",
+"card": "R09",
+"unit": "Russia",
+"topic": "1917",
+"kind": "name",
+"q": "Chaired the Petrograd Soviet in October 1917",
+"a": "Leon Trotsky",
+"wrong": [
+"Lenin",
+"Kamenev",
+"Zinoviev"
+],
+"accept": [
+"trotsky"
+]
+},
+{
+"id": "R09-3",
+"card": "R09",
+"unit": "Russia",
+"topic": "1917",
+"kind": "name",
+"q": "Body that organised the October seizure",
+"a": "Military Revolutionary Committee",
+"wrong": [
+"Cheka",
+"Sovnarkom",
+"Politburo"
+],
+"accept": [
+"military revolutionary committee",
+"mrc"
+]
+},
+{
+"id": "R11-1",
+"card": "R11",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "name",
+"q": "Council of People’s Commissars",
+"a": "Sovnarkom",
+"wrong": [
+"Politburo",
+"Orgburo",
+"Narkompros"
+],
+"accept": [
+"sovnarkom"
+]
+},
+{
+"id": "R11-2",
+"card": "R11",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "name",
+"q": "Chairman of Sovnarkom, 1917",
+"a": "Lenin",
+"wrong": [
+"Trotsky",
+"Stalin",
+"Kamenev"
+],
+"accept": [
+"lenin"
+]
+},
+{
+"id": "R14-1",
+"card": "R14",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "year",
+"q": "Land Decree",
+"a": 1917
+},
+{
+"id": "R14-2",
+"card": "R14",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "meaning",
+"q": "Land Decree",
+"a": "Abolished landlords’ ownership; peasants kept cultivating the land",
+"wrong": [
+"Created large state farms immediately",
+"Returned land to landlords for compensation",
+"Gave peasants full private ownership"
+]
+},
+{
+"id": "R15-1",
+"card": "R15",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "year",
+"q": "Constituent Assembly elections",
+"a": 1917
+},
+{
+"id": "R15-2",
+"card": "R15",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "name",
+"q": "Largest grouping in the Constituent Assembly",
+"a": "Socialist Revolutionaries",
+"wrong": [
+"Bolsheviks",
+"Mensheviks",
+"Kadets"
+],
+"accept": [
+"srs",
+"sr",
+"socialist revolutionaries"
+]
+},
+{
+"id": "R16-1",
+"card": "R16",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "year",
+"q": "Constituent Assembly dispersed",
+"a": 1918
+},
+{
+"id": "R16-2",
+"card": "R16",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "number",
+"q": "Sittings of the Constituent Assembly",
+"a": 1,
+"wrong": [
+2,
+5,
+30
+]
+},
+{
+"id": "R17-1",
+"card": "R17",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "name",
+"q": "Bolsheviks’ coalition partners in Sovnarkom",
+"a": "Left SRs",
+"wrong": [
+"Mensheviks",
+"Kadets",
+"Right SRs"
+],
+"accept": [
+"left srs",
+"left sr",
+"left socialist revolutionaries"
+]
+},
+{
+"id": "R17-2",
+"card": "R17",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "meaning",
+"q": "Why the Left SRs left the government",
+"a": "They opposed the Brest-Litovsk peace",
+"wrong": [
+"They lost the Constituent Assembly election",
+"Lenin expelled them over the Land Decree",
+"They joined the Whites"
+]
+},
+{
+"id": "R18-1",
+"card": "R18",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "year",
+"q": "Armistice with the Central Powers",
+"a": 1917
+},
+{
+"id": "R18-2",
+"card": "R18",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "year",
+"q": "Treaty of Brest-Litovsk",
+"a": 1918
+},
+{
+"id": "R19-1",
+"card": "R19",
+"unit": "Russia",
+"topic": "Bolshevik power 1917–18",
+"kind": "meaning",
+"q": "Why Lenin accepted Brest-Litovsk",
+"a": "Survival of the regime outweighed huge losses",
+"wrong": [
+"Germany offered generous terms",
+"The Allies demanded it",
+"The Constituent Assembly voted for it"
+]
+},
+{
+"id": "R21-1",
+"card": "R21",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "Civil War begins",
+"a": 1918
+},
+{
+"id": "R21-2",
+"card": "R21",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "name",
+"q": "Organised the Red Army",
+"a": "Leon Trotsky",
+"wrong": [
+"Lenin",
+"Stalin",
+"Dzerzhinsky"
+],
+"accept": [
+"trotsky"
+]
+},
+{
+"id": "R21-3",
+"card": "R21",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "meaning",
+"q": "Political commissars",
+"a": "Party officials checking the loyalty of former imperial officers",
+"wrong": [
+"Elected soldiers’ committees",
+"Foreign advisers to the Red Army",
+"Ministers in Sovnarkom"
+]
+},
+{
+"id": "R21-4",
+"card": "R21",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "Main White armies defeated",
+"a": 1920
+},
+{
+"id": "R22-1",
+"card": "R22",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "Cheka founded",
+"a": 1917
+},
+{
+"id": "R22-2",
+"card": "R22",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "name",
+"q": "First head of the Cheka",
+"a": "Felix Dzerzhinsky",
+"wrong": [
+"Genrikh Yagoda",
+"Lavrenti Beria",
+"Nikolai Yezhov"
+],
+"accept": [
+"dzerzhinsky",
+"dzerzhinskii"
+]
+},
+{
+"id": "R22-3",
+"card": "R22",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "Red Terror escalates",
+"a": 1918
+},
+{
+"id": "R23-1",
+"card": "R23",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "meaning",
+"q": "Politburo",
+"a": "A Communist Party body",
+"wrong": [
+"A state body",
+"An army command",
+"A soviet assembly"
+]
+},
+{
+"id": "R23-2",
+"card": "R23",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "meaning",
+"q": "Sovnarkom",
+"a": "The state government",
+"wrong": [
+"A Communist Party body",
+"The secret police",
+"An elected soviet assembly"
+]
+},
+{
+"id": "R24-1",
+"card": "R24",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "Permanent Politburo established",
+"a": 1919
+},
+{
+"id": "R24-2",
+"card": "R24",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "meaning",
+"q": "Democratic centralism",
+"a": "Discussion first, then binding unity once decided",
+"wrong": [
+"Free elections between parties",
+"Local soviets overruling the centre",
+"Decisions by referendum"
+]
+},
+{
+"id": "R25-1",
+"card": "R25",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "Kronstadt rising",
+"a": 1921
+},
+{
+"id": "R25-2",
+"card": "R25",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "New Economic Policy",
+"a": 1921
+},
+{
+"id": "R25-3",
+"card": "R25",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "Ban on factions",
+"a": 1921
+},
+{
+"id": "R25-4",
+"card": "R25",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "name",
+"q": "Congress that banned factions",
+"a": "Tenth",
+"wrong": [
+"Eighth",
+"Twelfth",
+"Fifteenth"
+],
+"accept": [
+"tenth",
+"10th",
+"10"
+]
+},
+{
+"id": "R25-5",
+"card": "R25",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "meaning",
+"q": "What replaced grain requisitioning under the NEP",
+"a": "A tax, with peasants free to sell surplus",
+"wrong": [
+"Collective farms",
+"Fixed state prices with no private trade",
+"Grain imports from abroad"
+]
+},
+{
+"id": "R26-1",
+"card": "R26",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "USSR formed",
+"a": 1922
+},
+{
+"id": "R26-2",
+"card": "R26",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "year",
+"q": "First Union Constitution",
+"a": 1924
+},
+{
+"id": "R26-3",
+"card": "R26",
+"unit": "Russia",
+"topic": "Lenin’s control 1918–24",
+"kind": "meaning",
+"q": "Republics’ formal right under the 1924 Constitution",
+"a": "To secede from the Union",
+"wrong": [
+"To control their own armies",
+"To run their own foreign policy",
+"To ban the Communist Party"
+]
+},
+{
+"id": "R27-1",
+"card": "R27",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Stalin becomes General Secretary",
+"a": 1922
+},
+{
+"id": "R27-2",
+"card": "R27",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "meaning",
+"q": "Nomenklatura",
+"a": "Lists of key posts and Party-approved candidates for them",
+"wrong": [
+"The Party’s official history",
+"The secret police’s list of enemies",
+"Elected soviet delegates"
+]
+},
+{
+"id": "R28-1",
+"card": "R28",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Lenin dies",
+"a": 1924
+},
+{
+"id": "R28-2",
+"card": "R28",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "name",
+"q": "Stalin’s first allies against Trotsky",
+"a": "Zinoviev and Kamenev",
+"wrong": [
+"Bukharin and Rykov",
+"Kirov and Zhdanov",
+"Molotov and Kaganovich"
+],
+"accept": [
+"zinoviev and kamenev",
+"kamenev and zinoviev"
+]
+},
+{
+"id": "R28-3",
+"card": "R28",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "United Opposition defeated",
+"a": 1927
+},
+{
+"id": "R28-4",
+"card": "R28",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "name",
+"q": "Leader of the Right defeated by 1929",
+"a": "Nikolai Bukharin",
+"wrong": [
+"Leon Trotsky",
+"Grigory Zinoviev",
+"Sergei Kirov"
+],
+"accept": [
+"bukharin"
+]
+},
+{
+"id": "R28-5",
+"card": "R28",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "The Right defeated",
+"a": 1929
+},
+{
+"id": "R29-1",
+"card": "R29",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Shakhty trial",
+"a": 1928
+},
+{
+"id": "R29-2",
+"card": "R29",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "name",
+"q": "Shakhty defendants",
+"a": "Engineers and technical specialists",
+"wrong": [
+"Old Bolsheviks",
+"Army officers",
+"Kulaks"
+],
+"accept": [
+"engineers",
+"specialists",
+"technical specialists",
+"engineers and technical specialists"
+]
+},
+{
+"id": "R30-1",
+"card": "R30",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "First Five-Year Plan begins",
+"a": 1928
+},
+{
+"id": "R30-2",
+"card": "R30",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Mass collectivisation drive accelerates",
+"a": 1929
+},
+{
+"id": "R31-1",
+"card": "R31",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Kirov assassinated",
+"a": 1934
+},
+{
+"id": "R31-2",
+"card": "R31",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "name",
+"q": "Leningrad leader murdered in 1934",
+"a": "Sergei Kirov",
+"wrong": [
+"Andrei Zhdanov",
+"Sergo Ordzhonikidze",
+"Grigory Zinoviev"
+],
+"accept": [
+"kirov"
+]
+},
+{
+"id": "R32-1",
+"card": "R32",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Zinoviev and Kamenev executed",
+"a": 1936
+},
+{
+"id": "R32-2",
+"card": "R32",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Bukharin and Rykov executed",
+"a": 1938
+},
+{
+"id": "R32-3",
+"card": "R32",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "name",
+"q": "Former police chief executed in 1938",
+"a": "Genrikh Yagoda",
+"wrong": [
+"Nikolai Yezhov",
+"Lavrenti Beria",
+"Felix Dzerzhinsky"
+],
+"accept": [
+"yagoda"
+]
+},
+{
+"id": "R32-4",
+"card": "R32",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Trotsky assassinated",
+"a": 1940
+},
+{
+"id": "R33-1",
+"card": "R33",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "NKVD mass operations",
+"a": 1937
+},
+{
+"id": "R33-2",
+"card": "R33",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "name",
+"q": "Three-person bodies sentencing without normal trial",
+"a": "Troikas",
+"wrong": [
+"Soviets",
+"Politburos",
+"Commissariats"
+],
+"accept": [
+"troikas",
+"troika"
+]
+},
+{
+"id": "R34-1",
+"card": "R34",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Stalin Constitution",
+"a": 1936
+},
+{
+"id": "R34-2",
+"card": "R34",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "number",
+"q": "Article calling the Party the “leading core”",
+"a": 126,
+"wrong": [
+6,
+1,
+58
+]
+},
+{
+"id": "R35-1",
+"card": "R35",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "meaning",
+"q": "GKO",
+"a": "State Defence Committee",
+"wrong": [
+"Supreme military command",
+"Secret police",
+"Party Secretariat"
+]
+},
+{
+"id": "R35-2",
+"card": "R35",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "GKO formed under Stalin",
+"a": 1941
+},
+{
+"id": "R35-3",
+"card": "R35",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Chechens and Ingush deported",
+"a": 1944
+},
+{
+"id": "R36-1",
+"card": "R36",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "name",
+"q": "Marshal demoted from the centre in 1946",
+"a": "Georgy Zhukov",
+"wrong": [
+"Ivan Konev",
+"Mikhail Tukhachevsky",
+"Konstantin Rokossovsky"
+],
+"accept": [
+"zhukov"
+]
+},
+{
+"id": "R36-2",
+"card": "R36",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Leningrad Affair begins",
+"a": 1949
+},
+{
+"id": "R37-1",
+"card": "R37",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "number",
+"q": "Years without a Party Congress before 1952",
+"a": 13,
+"wrong": [
+5,
+8,
+18
+],
+"unitLabel": "years"
+},
+{
+"id": "R37-2",
+"card": "R37",
+"unit": "Russia",
+"topic": "Stalin 1924–53",
+"kind": "year",
+"q": "Politburo renamed the Presidium",
+"a": 1952
+},
+{
+"id": "R38-1",
+"card": "R38",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "year",
+"q": "Stalin dies",
+"a": 1953
+},
+{
+"id": "R38-2",
+"card": "R38",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "name",
+"q": "Promoted the 1953 amnesty, then executed",
+"a": "Lavrenti Beria",
+"wrong": [
+"Georgy Malenkov",
+"Vyacheslav Molotov",
+"Nikolai Bulganin"
+],
+"accept": [
+"beria"
+]
+},
+{
+"id": "R38-3",
+"card": "R38",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "year",
+"q": "Beria executed",
+"a": 1953
+},
+{
+"id": "R39-1",
+"card": "R39",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "year",
+"q": "Khrushchev becomes First Secretary",
+"a": 1953
+},
+{
+"id": "R39-2",
+"card": "R39",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "year",
+"q": "Malenkov loses the premiership",
+"a": 1955
+},
+{
+"id": "R39-3",
+"card": "R39",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "name",
+"q": "Replaced Malenkov as premier",
+"a": "Nikolai Bulganin",
+"wrong": [
+"Vyacheslav Molotov",
+"Lazar Kaganovich",
+"Nikita Khrushchev"
+],
+"accept": [
+"bulganin"
+]
+},
+{
+"id": "R40-1",
+"card": "R40",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "year",
+"q": "KGB created",
+"a": 1954
+},
+{
+"id": "R40-2",
+"card": "R40",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "meaning",
+"q": "Socialist legality",
+"a": "Legal procedure and limits on arbitrary police action",
+"wrong": [
+"Legal opposition parties",
+"Abolition of the secret police",
+"Elections to the Politburo"
+]
+},
+{
+"id": "R41-1",
+"card": "R41",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "year",
+"q": "Secret Speech",
+"a": 1956
+},
+{
+"id": "R41-2",
+"card": "R41",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "name",
+"q": "Party Congress of the Secret Speech",
+"a": "Twentieth",
+"wrong": [
+"Nineteenth",
+"Twenty-Second",
+"Seventeenth"
+],
+"accept": [
+"twentieth",
+"20th",
+"20"
+]
+},
+{
+"id": "R41-3",
+"card": "R41",
+"unit": "Russia",
+"topic": "Khrushchev",
+"kind": "meaning",
+"q": "What the Secret Speech protected",
+"a": "Lenin’s standing and Communist Party rule",
+"wrong": [
+"Stalin’s wartime record",
+"The personality cult",
+"The 1930s show trials"
+]
+},
+{
+"id": "R42-1",
+"card": "R42",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "name",
+"q": "Education commissariat",
+"a": "Narkompros",
+"wrong": [
+"Sovnarkom",
+"Gosplan",
+"Komsomol"
+],
+"accept": [
+"narkompros"
+]
+},
+{
+"id": "R42-2",
+"card": "R42",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "name",
+"q": "Head of Narkompros",
+"a": "Anatoly Lunacharsky",
+"wrong": [
+"Nadezhda Krupskaya",
+"Nikolai Bukharin",
+"Andrei Zhdanov"
+],
+"accept": [
+"lunacharsky",
+"lunacharskii"
+]
+},
+{
+"id": "R42-3",
+"card": "R42",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "year",
+"q": "Church schools placed under state control",
+"a": 1918
+},
+{
+"id": "R43-1",
+"card": "R43",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "year",
+"q": "Literacy campaign begins",
+"a": 1919
+},
+{
+"id": "R43-2",
+"card": "R43",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "number",
+"q": "Completed literacy courses, 1920–26",
+"a": 5,
+"wrong": [
+1,
+10,
+20
+],
+"unitLabel": "million"
+},
+{
+"id": "R44-1",
+"card": "R44",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "meaning",
+"q": "Dalton Plan",
+"a": "Pupils organised their own assignments with teacher guidance",
+"wrong": [
+"Strict exams and set textbooks",
+"Compulsory factory work for pupils",
+"Teaching only in Russian"
+]
+},
+{
+"id": "R45-1",
+"card": "R45",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "number",
+"q": "School enrolment, 1929",
+"a": 14,
+"wrong": [
+8,
+20,
+30
+],
+"unitLabel": "million"
+},
+{
+"id": "R46-1",
+"card": "R46",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "year",
+"q": "Short Course history of the Party",
+"a": 1938
+},
+{
+"id": "R46-2",
+"card": "R46",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "meaning",
+"q": "The Short Course",
+"a": "Official Party history elevating Stalin",
+"wrong": [
+"A crash literacy programme",
+"A teacher-training scheme",
+"Khrushchev’s critique of Stalin"
+]
+},
+{
+"id": "R47-1",
+"card": "R47",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "year",
+"q": "Fees for upper secondary and higher education",
+"a": 1940
+},
+{
+"id": "R47-2",
+"card": "R47",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "year",
+"q": "Remaining education fees abolished",
+"a": 1956
+},
+{
+"id": "R48-1",
+"card": "R48",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "year",
+"q": "Khrushchev’s school reform",
+"a": 1958
+},
+{
+"id": "R48-2",
+"card": "R48",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "number",
+"q": "Compulsory schooling after the 1958 reform",
+"a": 8,
+"wrong": [
+7,
+10,
+11
+],
+"unitLabel": "years"
+},
+{
+"id": "R49-1",
+"card": "R49",
+"unit": "Russia",
+"topic": "Education 1917–85",
+"kind": "name",
+"q": "Reversed the most unpopular parts of the 1958 reform",
+"a": "Leonid Brezhnev",
+"wrong": [
+"Yuri Andropov",
+"Alexei Kosygin",
+"Mikhail Gorbachev"
+],
+"accept": [
+"brezhnev"
+]
+},
+{
+"id": "R50-1",
+"card": "R50",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Brezhnev dies",
+"a": 1982
+},
+{
+"id": "R50-2",
+"card": "R50",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "name",
+"q": "Leader, 1982–84",
+"a": "Yuri Andropov",
+"wrong": [
+"Konstantin Chernenko",
+"Leonid Brezhnev",
+"Mikhail Gorbachev"
+],
+"accept": [
+"andropov"
+]
+},
+{
+"id": "R50-3",
+"card": "R50",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "name",
+"q": "Leader, 1984–85",
+"a": "Konstantin Chernenko",
+"wrong": [
+"Yuri Andropov",
+"Mikhail Gorbachev",
+"Andrei Gromyko"
+],
+"accept": [
+"chernenko"
+]
+},
+{
+"id": "R50-4",
+"card": "R50",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Gorbachev becomes leader",
+"a": 1985
+},
+{
+"id": "R51-1",
+"card": "R51",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Law on State Enterprises",
+"a": 1987
+},
+{
+"id": "R51-2",
+"card": "R51",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Law on Cooperatives",
+"a": 1988
+},
+{
+"id": "R51-3",
+"card": "R51",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "meaning",
+"q": "Perestroika",
+"a": "Restructuring",
+"wrong": [
+"Openness",
+"Democratisation",
+"Acceleration"
+]
+},
+{
+"id": "R52-1",
+"card": "R52",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "meaning",
+"q": "Glasnost",
+"a": "Openness",
+"wrong": [
+"Restructuring",
+"Acceleration",
+"Democratisation"
+]
+},
+{
+"id": "R52-2",
+"card": "R52",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Congress of People’s Deputies elections",
+"a": 1989
+},
+{
+"id": "R53-1",
+"card": "R53",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Article 6 removed",
+"a": 1990
+},
+{
+"id": "R53-2",
+"card": "R53",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Gorbachev becomes USSR President",
+"a": 1990
+},
+{
+"id": "R53-3",
+"card": "R53",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "meaning",
+"q": "How Gorbachev became President",
+"a": "Elected by the Congress of People’s Deputies",
+"wrong": [
+"Direct popular vote",
+"Appointed by the Politburo",
+"Chosen by the republics’ leaders"
+]
+},
+{
+"id": "R54-1",
+"card": "R54",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Yeltsin elected Russian President",
+"a": 1991
+},
+{
+"id": "R54-2",
+"card": "R54",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "meaning",
+"q": "Yeltsin’s office in 1991",
+"a": "President of the Russian Republic",
+"wrong": [
+"President of the USSR",
+"General Secretary of the Party",
+"Chairman of Sovnarkom"
+]
+},
+{
+"id": "R55-1",
+"card": "R55",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "Hardliners’ coup against Gorbachev",
+"a": 1991
+},
+{
+"id": "R55-2",
+"card": "R55",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "year",
+"q": "USSR dissolved",
+"a": 1991
+},
+{
+"id": "R55-3",
+"card": "R55",
+"unit": "Russia",
+"topic": "Gorbachev to 1991 (overview)",
+"kind": "meaning",
+"q": "Order of events, 1991",
+"a": "Yeltsin elected, then the failed coup, then dissolution",
+"wrong": [
+"Failed coup, then Yeltsin elected, then dissolution",
+"Dissolution, then Yeltsin elected, then coup",
+"Yeltsin elected, then dissolution, then coup"
+]
+}
+]
+}

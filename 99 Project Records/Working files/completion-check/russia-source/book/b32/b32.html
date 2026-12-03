@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Russia 1917–91 revision booklet</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
+:root{
+  --ink:#111111; --muted:#5a5248; --rule:#e8d9bf; --navy:#111111; --page:#fbf3e4;
+  --sec:#d62828; --sec-soft:#f6e1d3;
+  --def:#111111; --def-bg:#efe3cc;
+  --ben:#3b3b3b; --ben-bg:#f1e8d6;
+  --lim:#d62828; --lim-bg:#f9dccf;
+  --jud:#111111; --jud-bg:#ead9bb;
+  --trap:#b8860b; --trap-bg:#f6e6b4;
+  --src:#9e1b1b; --src-bg:#f4d3c9;
+}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--page)}
+body{font-family:"DejaVu Sans",sans-serif;color:var(--ink);font-size:11.2pt;line-height:16.1pt;margin:0;background:var(--page)}
+h1,h2,h3,h4{color:var(--navy);line-height:1.25;margin:0}
+h1{font-size:24pt;margin:4mm 0 2mm;border-bottom:4px solid var(--sec);padding-bottom:1.5mm}
+h2{font-size:15.5pt;margin:8mm 0 2.5mm;color:var(--sec)}
+h2 .n{color:var(--sec);margin-right:2.5mm;opacity:.75}
+h3{font-size:12pt;margin:5mm 0 1.5mm}
+h2,h3{break-after:avoid;page-break-after:avoid}
+p{margin:0 0 2.4mm}
+ul{margin:1mm 0 2.4mm;padding-left:5mm} li{margin-bottom:1mm}
+.page-break{break-before:page}
+.small{font-size:9pt;color:var(--muted);line-height:12.5pt}
+.meta{color:var(--muted);font-size:9.2pt;margin-bottom:4mm;line-height:13pt}
+.star{color:var(--src);font-weight:bold}
+.target{background:var(--sec-soft);border-left:4px solid var(--sec);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.target .lab,.plainbox .lab{font-size:8pt;font-weight:bold;color:var(--sec);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.8mm}
+.plainbox{background:var(--sec-soft);border:1px solid var(--rule);border-left:4px solid var(--sec);border-radius:0 2mm 2mm 0;padding:2.6mm 4mm;margin:2.5mm 0 3.2mm;font-size:11.4pt;line-height:16.6pt;color:var(--navy);break-inside:avoid}
+.plainline{background:var(--sec-soft);border-radius:1.5mm;padding:1.6mm 3mm;margin:1.5mm 0 2.5mm;color:var(--navy)}
+.plainline b{color:var(--sec)}
+.def{background:var(--def-bg);border:1px solid var(--rule);border-left:4px solid var(--def);padding:2.4mm 4mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.lab{font-size:7.8pt;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.def .lab{color:var(--def)} .def p{margin:0 0 1mm} .def b{color:var(--navy)}
+.bar{border-left:4px solid;padding:.4mm 0 .4mm 3.5mm;margin:2mm 0 2.8mm;orphans:3;widows:3}
+.bar .lab{break-after:avoid} .bar p{margin:0 0 1.6mm;break-inside:avoid} .bar p:last-child{margin-bottom:0}
+.lead{font-weight:bold;color:var(--navy)}
+.ben{border-color:var(--ben)} .ben .lab{color:var(--ben)}
+.lim{border-color:var(--lim)} .lim .lab{color:var(--lim)}
+.jud{border-color:var(--jud);background:var(--jud-bg);padding:2.2mm 3.5mm;border-radius:0 2mm 2mm 0;break-inside:avoid} .jud .lab{color:var(--jud)}
+.trap{background:var(--trap-bg);border:1px solid var(--rule);border-left:4px solid var(--trap);padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.trap .lab{color:#7a5b00}
+.srcbox{background:var(--src-bg);border:1px solid #e9b8a8;border-left:4px solid var(--src);padding:2.6mm 4mm;margin:3mm 0 3.5mm;border-radius:0 2mm 2mm 0}
+.srcbox .lab{color:var(--src)} .srcbox p{margin-bottom:1.6mm}
+.interp{border:1.5px dashed var(--jud);border-radius:2mm;padding:2.2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.interp .lab{color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.2mm;margin:1.5mm 0 2mm;font-size:9.6pt}
+.chain span{background:#f7ecda;border:1px solid var(--ben);border-radius:1.5mm;padding:.8mm 2mm}
+.chain i{color:var(--ben);font-style:normal;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:2.5mm 0 4mm;font-size:9.6pt;line-height:13.4pt}
+th{background:var(--navy);border-bottom:3px solid var(--sec);color:#fff;text-align:left;padding:2mm 2.4mm;font-weight:bold;vertical-align:bottom}
+td{padding:1.8mm 2.4mm;border-bottom:1px solid var(--rule);vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#f4e8d3}
+td:first-child{font-weight:bold;color:var(--navy)}
+table.plainfirst td:first-child{font-weight:normal;color:var(--ink)}
+.fig{border:1px solid var(--rule);border-radius:2mm;padding:3mm 4mm;margin:3mm 0 4mm;background:#f7ecda;break-inside:avoid}
+.fig .ttl{text-align:center;font-weight:bold;font-size:9pt;letter-spacing:.06em;color:var(--navy);margin-bottom:2mm;text-transform:uppercase}
+.fig .cap{font-size:8.6pt;color:var(--muted);text-align:center;margin-top:2mm}
+.cards{display:flex;gap:2.5mm;margin:2mm 0 4mm}
+.cards div{flex:1;background:var(--sec-soft);border-radius:2mm;padding:2.5mm 3mm;font-size:9pt;line-height:12.6pt}
+.cards b{display:block;color:var(--navy);font-size:9.6pt;margin-bottom:.8mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4mm;font-size:8.4pt;margin:2mm 0 3mm}
+.legend span{display:flex;align-items:center;gap:1.5mm}
+.legend i{display:inline-block;width:4mm;height:4mm;border-radius:.8mm}
+.sum h3{font-size:10.5pt;margin:2.2mm 0 .8mm;color:var(--sec)}
+.sum p{font-size:9pt;line-height:12pt;margin-bottom:1mm}
+.cols{column-count:2;column-gap:6mm} .cols > *{break-inside:avoid}
+.eg{margin:2mm 0 2.8mm;padding:2.4mm 3.5mm;border:1.5px solid var(--sec);border-radius:2mm}
+.eg .lab{color:var(--muted)}
+.ans p{margin-bottom:2.2mm}
+.k{background:#efe3cc;border-bottom:2px solid var(--def)}
+.a{background:#e8e2d2;border-bottom:2px solid var(--sec)}
+.an{background:#f9dccf;border-bottom:2px solid var(--lim)}
+.ev{background:#ead9bb;border-bottom:2px solid var(--jud)}
+ol li{margin-bottom:1.2mm}
+.q{font-weight:bold;color:var(--navy)}
+</style></head><body>
+<style>
+.examq{border:1.5px solid var(--navy);border-radius:2mm;padding:2mm 3.5mm;margin:2mm 0 3mm;background:#f7ecda;break-inside:avoid}
+.examq .lab{color:var(--navy)} .examq p{margin:0;font-weight:bold;color:var(--navy);font-size:10.4pt}
+.must{background:#f6e6b4;border:1px solid #e3c77a;border-left:6px solid #b8860b;border-radius:0 2mm 2mm 0;padding:2mm 3.5mm;margin:2.5mm 0 3mm;break-inside:avoid}
+.must .lab{color:#8a6408} .must ul{margin:0;padding-left:4.5mm} .must li{margin-bottom:.6mm}
+.closebook{border:2.5px dashed var(--sec);border-radius:2mm;padding:2.2mm 3.5mm;margin:3mm 0 4mm;break-inside:avoid;background:#f7ecda}
+.srcbox{break-inside:avoid}
+.closebook .lab{color:var(--sec)} .closebook p{margin:0 0 1mm} .lines{border-bottom:1px solid #d9c49e;height:6.5mm}
+.scaffold{border:1.5px solid var(--jud);border-radius:0 2mm 2mm 0;border-left:4px solid var(--jud);padding:2.4mm 3.8mm;margin:3mm 0 4mm;break-inside:avoid}
+.scaffold .lab{color:var(--jud)} .scaffold p{margin:0 0 1.4mm} .fill{color:#9a8466;font-style:italic}
+.tl{margin:2mm 0 4mm;break-inside:auto} .tl div{display:flex;gap:4mm;padding:1.4mm 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.tl b{flex:none;width:30mm;color:var(--sec)} .tl.big b{font-size:12pt} .tl.big span{font-size:11pt}
+.keyev{border:2px solid var(--navy);border-radius:2mm;padding:2.6mm 4mm;margin:4mm 0;break-inside:avoid}
+.keyev .lab{color:var(--navy)} .keyev table{font-size:9pt;line-height:12.4pt;margin:1mm 0 0}
+</style>
+<h1>3.2 | The secret police and opponents of the government</h1><div class="meta">Textbook: <i>Communist States in the 20th Century</i> (Pearson, 2015), printed pp. 70–79 (PDF pp. 72–81) | Specification: Theme 3, bullet 2 (printed p. 29)<br><span class="star">★ Section A source area:</span> “liberalisation under Khrushchev 1953–64”</div>
+<div class="target"><span class="lab">Your target · how to use this booklet</span><b>Read one subsection → do its “Close the book” box from memory → check. Learn the gold “Must know” boxes cold; they match the Evidence Bank.</b><br>Explain how the secret police attacked opponents under Lenin and Stalin, the roles of Yagoda, Yezhov and Beria, how far Khrushchev liberalised control, how dissidents were suppressed in 1965–82 (including Andropov’s role) and how popular discontent was monitored in 1982–91.</div>
+<div class="plainbox"><span class="lab">The idea in plain English</span>The secret police was the regime’s main tool of fear. Under Stalin it ran mass arrests and the Gulag, and even its own chiefs were purged. Khrushchev ended mass terror, freed prisoners and put the police under the law, but critics could still be exiled or locked in psychiatric hospitals. Under Brezhnev, the KGB led by Andropov contained a small dissident movement with targeted repression. Under Gorbachev the KGB still watched the public, but glasnost made control far harder.</div>
+<div class="cards"><div><b>01 · Terror under Stalin</b>NKVD, Gulag, Yagoda, Yezhov, Beria.</div><div><b>02 · Liberalisation, 1953–64</b>Releases, socialist legality, limits.</div><div><b>03 · Dissidents and monitoring, 1965–91</b>Andropov’s KGB; then glasnost.</div></div><div class="legend"><span><i style="background:var(--def)"></i>Black bar: key term</span><span><i style="background:var(--ben)"></i>Grey bar: cause → consequence</span><span><i style="background:var(--lim)"></i>Red bar: limits and counter-evidence</span><span><i style="background:var(--jud-bg);border:1px solid #111"></i>Tan box: what the judgement depends on</span><span><i style="background:var(--trap)"></i>Gold: common confusion</span><span><i style="background:var(--src)"></i>Dark red: ★ Section A source area</span></div>
+<h3>Key dates</h3><div class="tl"><div><b>1917</b><span>Cheka set up</span></div><div><b>1922–23</b><span>GPU, then OGPU</span></div><div><b>1934</b><span>NKVD; Yagoda head</span></div><div><b>1936</b><span>Yezhov replaces Yagoda</span></div><div><b>1938</b><span>Beria replaces Yezhov</span></div><div><b>1953</b><span>Amnesty; Beria shot</span></div><div><b>1954</b><span>KGB created†</span></div><div><b>1956</b><span>Secret Speech; releases accelerate</span></div><div><b>1960</b><span>Criminal code: Article 70</span></div><div><b>1965–66</b><span>Sinyavsky–Daniel trial</span></div><div><b>1967</b><span>Andropov heads the KGB</span></div><div><b>1968</b><span>Red Square protest; Chronicle of Current Events</span></div><div><b>1980</b><span>Sakharov exiled to Gorky†</span></div><div><b>1986</b><span>Sakharov freed†</span></div></div>
+<h2><span class="n">3.2.1</span> The secret police and attacks on opponents under Stalin</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that Stalin and Khrushchev had very different approaches to controlling the people of Soviet Russia?”</p><span class="small">June 2025 Q3: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Cheka → GPU → OGPU → NKVD (1934) [C4]</li><li>Yagoda → Yezhov (1936) → Beria (1938); Yezhovshchina; Yezhov arrested 1939 [3.2a]</li><li>Gulag about 1.5m (1945) → nearly 2.5m (1953) [3.2b]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Stalin’s secret police arrested, tortured and shot on a vast scale and ran the labour camps, and each police chief was eventually destroyed by the system he ran.</p>
+<p>The <b>NKVD</b> (from 1934) carried out surveillance, arrests, interrogations and executions and ran the <b>Gulag</b>, the network of labour camps whose prisoners built canals, mines and railways.</p>
+<ul><li><b>Genrikh Yagoda</b> (head 1934–36): organised the first show trial; replaced and later shot</li><li><b>Nikolai Yezhov</b> (1936–38): ran the worst phase, the “Yezhovshchina”; purged over 3,000 of his own staff; dismissed in 1938 and arrested in 1939 as a scapegoat for the excesses</li><li><b>Lavrenti Beria</b> (from 1938): reduced arrests, ran the security empire through the war; after Stalin’s death briefly the most powerful man, then shot in 1953</li></ul>
+<p>In wartime a counter-intelligence department (SMERSH) hunted spies and deserters, and the NKVD carried out the Katyn massacre of over 4,000 Polish officers (1940; mass graves found in 1943). After the war terror rose again: the Gulag grew from about 1.5 million (1945) to nearly 2.5 million (1953).</p>
+<div class="trap"><span class="lab">Common confusion</span>The Katyn massacre was carried out in 1940; it was discovered in 1943. The USSR blamed Germany until 1990, when glasnost brought the admission (see 3.3).</div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Name the three NKVD chiefs with dates and one fact each.</p><div class="lines"></div><p>2. Give the Gulag figures for 1945 and 1953.</p><div class="lines"></div></div>
+<h2><span class="n">3.2.2</span> Liberalisation under Khrushchev, 1953–64 <span class="star">★</span></h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>Why is Source 1 valuable to the historian for an enquiry into the consequences of Khrushchev’s liberalisation policy?</p><span class="small">June 2023 Q1(a): official (also June 2018, January 2019, October 2020)</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Amnesty 27 Mar 1953; Beria shot; “socialist legality” [1.3a]</li><li>Secret police under Party control; lost the camps; about 2m political prisoners freed 1953–60 [C6]</li><li>Limits: only 4% of political appellants freed by 1955; internal exile; psychiatric hospitals; Article 70 (1960) [3.2c]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> Khrushchev emptied much of the Gulag and stopped mass arrests, but fear did not disappear: critics could still be exiled or declared mad.</p>
+<div class="bar ben"><span class="lab">What liberalisation meant</span><p><b>Releases</b>: the March 1953 amnesty (about 1m, mainly non-political prisoners), then, after 1956, the release of most political prisoners, many rehabilitated; the camp population fell by more than half by 1956†.</p><p><b>Police under control</b>: Beria’s fall; the KGB (1954) under Party control; the police lost the labour camps’ economic empire.</p><p><b>Socialist legality</b>: arrests and trials were meant to follow the law; officials no longer faced prison for missing targets.</p><p><b>Culture</b>: the “thaw” (see 3.3).</p></div>
+<div class="bar lim"><span class="lab">Limits and counter-evidence</span><p>The process was slow: only 4% of those who appealed on political grounds had been released by 1955.</p><p>Heavy punishments continued for corruption; critics faced <b>internal exile</b> or <b>psychiatric hospitals</b>.</p><p>The 1960 criminal code was more liberal, but <b>Article 70</b> (“anti-Soviet agitation and propaganda”) gave the authorities a catch-all weapon.</p><p>Surveillance methods became more sophisticated.</p><p>Force was still used: troops crushed Hungary (1956) and shot protesters at Novocherkassk (1962†).</p></div>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>“Khrushchev liberalised control”? Yes, compared with Stalin: mass terror ended, which is a fundamental change. No, if “liberal” means free: the Party’s monopoly and its means of punishment stayed. The best answers judge by the <b>scale</b> of repression and by the <b>methods</b> still available.</p></div>
+<div class="scaffold"><span class="lab">Write it in your tutor’s structure: finish the grey parts (8 minutes, closed book)</span><p><b>Question:</b> “How accurate is it to say that Khrushchev liberalised the control of the people in the Soviet Union?”</p><p><b>One reason why</b> mass terror ended; the 1953 amnesty and post-1956 releases more than halved the camps.</p><p>– <b>For example,</b> <span class="fill">[your evidence…]</span></p><p><b>This was important as</b> <span class="fill">[link back to the question…]</span></p><p><b>Another reason why</b> the secret police was brought under Party control and “socialist legality”.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[…]</span></p><p><b>However, its importance was limited as</b> repression continued through internal exile, psychiatric hospitals and Article 70.</p><p>– <b>For example,</b> <span class="fill">[…]</span></p><p><b>This was important as</b> <span class="fill">[… → your judgement]</span></p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three features of liberalisation.</p><div class="lines"></div><p>2. Give three limits, with one figure.</p><div class="lines"></div></div>
+<h2><span class="n">3.2.3</span> Dissidents, Andropov and monitoring discontent, 1965–91</h2>
+<div class="examq"><span class="lab">The exam question this section answers</span><p>“How accurate is it to say that Andropov was successful in suppressing dissidents in the Soviet Union in the years 1965–82?”</p><span class="small">January 2020 Q3: official</span></div>
+<div class="must"><span class="lab">Must know: learn these cold (Evidence Bank refs)</span><ul><li>Sinyavsky–Daniel arrested 1965, tried 1966: about 200 students protest; 63 intellectuals sign a letter [3.2d]</li><li>Andropov KGB chief 1967–82: Article 70, psychiatric hospitals, job and university bans; Sakharov exiled to Gorky 1980† [3.2e]</li><li>1982–91: Andropov’s labour discipline; Sakharov freed 1986†; KGB chief Kryuchkov leads the 1991 coup [3.2f]</li></ul></div>
+<p class="plainline"><b>In plain English:</b> A small number of brave dissidents challenged the regime after 1965; Andropov’s KGB isolated them without mass terror, until Gorbachev’s glasnost made silencing critics impossible.</p>
+<p><b>Dissidents</b> were people who openly criticised the regime or demanded that it obey its own laws: writers, scientists (Andrei <b>Sakharov</b>), religious believers, national minorities and Jews refused permission to emigrate. They circulated <b>samizdat</b> (self-published typescripts), notably the <i>Chronicle of Current Events</i> (from 1968). The trial of writers <b>Sinyavsky and Daniel</b> (1966) for publishing abroad provoked a student demonstration and a letter of support from 63 intellectuals; in 1968 a handful protested in Red Square against the invasion of Czechoslovakia. The 1975 Helsinki Accords led to groups monitoring Soviet human rights†.</p>
+<h3>Andropov’s methods (KGB chief 1967–82)</h3>
+<ul><li>Surveillance and informers</li><li>Trials under Article 70</li><li><b>Psychiatric hospitals</b> for “sluggish schizophrenia”</li><li>Internal exile (Sakharov to Gorky, 1980†) or forced emigration (Solzhenitsyn expelled 1974†)</li><li>Loss of jobs, university places and housing for dissidents and families</li></ul>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>How successful? Yes: the movement stayed tiny and divided, and most people never encountered it.</p><p>No: dissidents gained international attention, especially after Helsinki, embarrassing the regime; repression created martyrs.</p></div>
+<h3>Monitoring discontent, 1982–91</h3>
+<p>As leader, Andropov (1982–84) used the police against absenteeism and alcoholism. Under Gorbachev the KGB still monitored the public, but glasnost changed the rules: Sakharov was freed in 1986†, political prisoners were released, and criticism became open. The KGB’s chief, Kryuchkov, was one of the leaders of the failed August 1991 coup.</p>
+<ul><li><b>Continuity and change in monitoring, 1982–91</b></li><li>Continuity: the KGB kept its informers, files and powers; dissidents were still being sentenced under Article 70 in 1985–86†</li><li>Change: Sakharov was allowed home from Gorky in December 1986†, and many political prisoners were released in 1987†</li><li>Limit: the KGB kept its capacity to the end, and its chief Kryuchkov used it in the August 1991 coup</li></ul>
+<div class="bar jud"><span class="lab">What the judgement depends on</span><p>Andropov “successful”? Judge by aims: he <b>contained</b> dissent at low cost (success), but he could not <b>eliminate</b> it or stop its international impact (limit), and his methods depended on the Party’s monopoly, which collapsed after 1985.</p></div>
+<div class="closebook"><span class="lab">Close the book: 2 minutes, then check</span><p>1. Give three types of dissident and two methods used against them.</p><div class="lines"></div><p>2. Give one argument for and one against Andropov’s success.</p><div class="lines"></div></div>
+<div class="srcbox"><span class="lab">★ Section A source area: how to use this booklet in Q1(a) and Q1(b)</span><p><b>How often it comes up:</b> Khrushchev’s liberalisation was the source topic in June 2018, January 2019, October 2020 and June 2023.</p><p><b>Likely sources:</b> Khrushchev’s speeches and memoirs; released prisoners’ memoirs; writers of the thaw; Party resolutions; foreign observers.</p><p><b>Context to have ready:</b> March 1953 amnesty; Beria’s fall; Secret Speech 1956; about 2m released; KGB under Party control; limits (4% figure, exile, psychiatric hospitals, Article 70).</p><p><b>Provenance angles:</b> Khrushchev’s own memoirs (written after his fall, self-justifying); victims’ memoirs (direct experience, but personal).</p></div>
+<h3>Compare across leaders</h3><table><thead><tr><th>Feature</th><th>Stalin</th><th>Khrushchev</th><th>Brezhnev / Andropov</th></tr></thead><tbody><tr><td>Scale</td><td>Mass terror; Gulag at 2.5m</td><td>Mass releases</td><td>Targeted repression of a few</td></tr><tr><td>Methods</td><td>Arrest, torture, execution, camps</td><td>Exile, psychiatric hospitals, Article 70</td><td>Same plus surveillance, job bans, expulsion</td></tr><tr><td>Police</td><td>Above the law; chiefs purged</td><td>Under Party and law</td><td>Powerful, controlled by Party</td></tr></tbody></table>
+<div class="keyev"><span class="lab">Key evidence from 3.2: reuse these across topics (all in the Evidence Bank)</span><table class="plainfirst"><thead><tr><th style="width:9%">Ref</th><th style="width:46%">Evidence</th><th>Also proves…</th></tr></thead><tbody><tr><td>C4</td><td>Secret police chain 1917–1954</td><td>All control essays</td></tr><tr><td>C5</td><td>Great Terror 1936–38</td><td>1.2</td></tr><tr><td>3.2a</td><td>Yagoda → Yezhov → Beria</td><td>1.2</td></tr><tr><td>3.2b</td><td>Gulag 1.5m → 2.5m (1945–53)</td><td>1.2 High Stalinism</td></tr><tr><td>3.2c</td><td>Limits of liberalisation</td><td>Jan 2021 Q4</td></tr><tr><td>3.2d</td><td>Sinyavsky–Daniel 1966</td><td>3.3 artists</td></tr><tr><td>3.2e</td><td>Andropov’s KGB 1967–82</td><td>Jan 2020 Q3 · Jan 2024 Q4</td></tr><tr><td>3.2f</td><td>Monitoring 1982–91; Kryuchkov</td><td>1.3★ coup</td></tr></tbody></table></div>
+<h2>Section 3.2 summary</h2><div class="sum"><div class="cols"><p><b>Stalin:</b> NKVD, Gulag; Yagoda, Yezhov, Beria; terror rose again after 1945.</p><p><b>Khrushchev:</b> Releases, socialist legality, KGB under Party; limits remained.</p><p><b>Dissidents:</b> Writers, scientists, believers, nationalities; samizdat; Helsinki groups.</p><p><b>Andropov:</b> Article 70, psychiatric hospitals, exile, job bans; contained dissent.</p><p><b>1982–91:</b> Discipline drive; glasnost frees critics; KGB chief leads the coup.</p></div></div>
+<h2>Recall: answer from memory, then check</h2><ol><li>Who replaced Yagoda and when?</li><li>What happened to Yezhov?</li><li>Give the Gulag figures 1945 and 1953.</li><li>Give two features and two limits of liberalisation.</li><li>Why did the Sinyavsky–Daniel trial matter?</li><li>Give three of Andropov’s methods.</li><li>Who led the KGB in 1991, and what did he do?</li></ol>
+<h3>Real past questions on this section (in <i>03 Past Papers/Unit 2 Russia</i>)</h3><table class="plainfirst"><thead><tr><th style="width:24%">Paper</th><th>Question focus</th></tr></thead><tbody><tr><td>June 2025 Q3</td><td>Stalin and Khrushchev very different approaches to control?</td></tr><tr><td>January 2021 Q4</td><td>Khrushchev liberalised control of the people?</td></tr><tr><td>January 2020 Q3</td><td>Andropov successful in suppressing dissidents 1965–82?</td></tr><tr><td>January 2024 Q4</td><td>Government failed to suppress dissidents 1965–82?</td></tr><tr><td>October 2018 Q3</td><td>Stalin and Khrushchev completely different methods 1928–64?</td></tr><tr><td>June 2017 Q2</td><td>Terror the most significant factor in control 1928–53?</td></tr><tr><td>June 2018 / Jan 2019 / Oct 2020 / June 2023 Q1</td><td>Khrushchev’s liberalisation (source)</td></tr></tbody></table>
+<div class="eg"><span class="lab">Try it: January 2024 Q4, 25 marks (official question)</span><p class="q">How accurate is it to say that the Soviet government failed to suppress the actions of dissidents in the years 1965–82?</p><p>Criteria: size of the movement; effect on the regime; international impact. 40 minutes.</p></div>
+<h3>Recall answers</h3><ol class="small"><li>Yezhov, 1936.</li><li>Dismissed 1938, arrested 1939 as a scapegoat.</li><li>About 1.5m and nearly 2.5m.</li><li>Releases (about 2m), police under Party control; 4% figure, psychiatric hospitals/Article 70.</li><li>It provoked open protest and launched the dissident movement.</li><li>Article 70 trials; psychiatric hospitals; exile (Sakharov) or job bans.</li><li>Kryuchkov; he helped lead the August coup.</li></ol>
+<p class="small"><b>Coverage:</b> textbook printed pp. 70–79 (PDF 72–81). Every point in Theme 3 bullet 2 is taught. Beyond the textbook (†): KGB 1954; Novocherkassk 1962; Helsinki groups; Sakharov’s exile and release; Solzhenitsyn’s expulsion. Corrected framing: the textbook places Katyn in 1943, the year the graves were found; the massacre itself was in 1940. <b>Checks:</b> self-checked against the textbook and specification; awaiting ChatGPT review.</p></body></html>

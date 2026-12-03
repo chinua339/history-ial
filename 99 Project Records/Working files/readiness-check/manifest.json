@@ -1,0 +1,134 @@
+[
+  {
+    "file": "04 Revision Booklets\\Britain\\Britain 0 - The whole story 1964-90.pdf",
+    "pages": 3,
+    "changed": true,
+    "sha256": "677c4845a1e6e7b71fc06d0311fcfddeab700ed8c4c050631696e8764ec3ed30"
+  },
+  {
+    "file": "04 Revision Booklets\\Britain\\Britain 1 Labour in power 1964-70.pdf",
+    "pages": 10,
+    "changed": true,
+    "sha256": "6bb5998bb02c4f4478ab72ae8a982e0eed44b9d1c0ff1c0e51ad1d0647f0e0cc"
+  },
+  {
+    "file": "04 Revision Booklets\\Britain\\Britain 2 States of emergency 1970-79.pdf",
+    "pages": 9,
+    "changed": true,
+    "sha256": "2213689dde6837313b1285bf77b4c64678eb0428d020f12441b533f332ce1cf1"
+  },
+  {
+    "file": "04 Revision Booklets\\Britain\\Britain 3 The Thatcher response 1979-90.pdf",
+    "pages": 10,
+    "changed": true,
+    "sha256": "8658db3ce57c3370217c4fc5343151391ca5bdf54dd67f2cc399b3008df73912"
+  },
+  {
+    "file": "04 Revision Booklets\\Britain\\Britain 4 A changing society 1964-90.pdf",
+    "pages": 11,
+    "changed": true,
+    "sha256": "0bcbfc56e66773d42a90e9bf99ffb5492ec1cd034bb6496e0cd53c1ee99833a9"
+  },
+  {
+    "file": "04 Revision Booklets\\Britain\\Britain answer guide.pdf",
+    "pages": 4,
+    "changed": true,
+    "sha256": "be45e2f3ba0efaab5ff2885cc2587d6ae24efe32e470fe909da193fcdf4a2287"
+  },
+  {
+    "file": "05 Recall and Workbooks\\Britain Evidence Bank.pdf",
+    "pages": 12,
+    "changed": true,
+    "sha256": "81fa4b2be79c6b33dd3f42c3171285d335ff7daf599e0081652806e9008ef1f2"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 0 - The whole story 1917-91.pdf",
+    "pages": 3,
+    "changed": false,
+    "sha256": "b713b5d2d5d832c0103933b0b43292513addfe05f3dae57b1d949da77f68b012"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 1.1 Establishing Communist Party control.pdf",
+    "pages": 15,
+    "changed": true,
+    "sha256": "7de930082b633bbbb9be4ff8c8e50b6bb390c3ec010dd4e8f3ffa1cdcd1dbcc4"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 1.2 Stalin in power 1928-53.pdf",
+    "pages": 10,
+    "changed": true,
+    "sha256": "f3f3c3b0ed1ccfa27a4f0c34775e5782b40451950e36b0ad9b539e9f0c947713"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 1.3 Reform, stability, stagnation and collapse 1953-91.pdf",
+    "pages": 11,
+    "changed": true,
+    "sha256": "728a9c49271cf151781c89c4b43a749a859440570e8e617bd5256f7d90713193"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 2.1 Towards a command economy 1917-28.pdf",
+    "pages": 7,
+    "changed": true,
+    "sha256": "fffb23e3f3df2ac8f3cf9006aa0de7fa76cd9761f4340f94f6899354dd60d9e5"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 2.2 Industry and agriculture in the Stalin era.pdf",
+    "pages": 9,
+    "changed": true,
+    "sha256": "912c30a31b3d87ced522aabf336f08bf4c5b48e28b1c0b500b42c4126e62a6c4"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 2.3 Changing priorities 1953-91.pdf",
+    "pages": 9,
+    "changed": true,
+    "sha256": "85bdaf933cd7cd5cc4b2f5173a368f2599e8204eaa277847f5884cf8f175055f"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 3.1 Media, propaganda and religion.pdf",
+    "pages": 7,
+    "changed": true,
+    "sha256": "c1baf90b151e2bc66a3aa7aea9a278dc8876e7789360b2aa064bb6a9fb2b8266"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 3.2 Secret police and opponents.pdf",
+    "pages": 8,
+    "changed": true,
+    "sha256": "453c9cf5c41b393e11fb382e213e4251fc6e996918adbfd7b70902c6e94b5841"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 3.3 The state and cultural change.pdf",
+    "pages": 7,
+    "changed": true,
+    "sha256": "6e3a59923b8b81d7cbc5242a1d7192ce21e91c2f6e9529671375e6f60734aecb"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 4.1 Social security.pdf",
+    "pages": 7,
+    "changed": true,
+    "sha256": "f1cd26e27846a0a8e34eddf140d6955df53e8a7c6cd0c7e9ace150eb863c4cea"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 4.2 Women and the family.pdf",
+    "pages": 8,
+    "changed": true,
+    "sha256": "d44d2282eb72fbaa2995845b3da0b560bc228e15662c815c647c1caa111209c0"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia 4.3 Education and young people.pdf",
+    "pages": 8,
+    "changed": true,
+    "sha256": "a9f8009a8cb85604e24282d587aa115bab9faf324bf20e92839a8aa47509c823"
+  },
+  {
+    "file": "04 Revision Booklets\\Russia\\Russia answer guide.pdf",
+    "pages": 4,
+    "changed": true,
+    "sha256": "0e59296d8bf685d603a3597b48225945c3036b72062788730ad68bc55abfb5ac"
+  },
+  {
+    "file": "05 Recall and Workbooks\\Russia Evidence Bank.pdf",
+    "pages": 29,
+    "changed": true,
+    "sha256": "a16d5b5e62ea61d2d2f92da7ef0cc76535913c06669c3ce2c231780428b9c707"
+  }
+]

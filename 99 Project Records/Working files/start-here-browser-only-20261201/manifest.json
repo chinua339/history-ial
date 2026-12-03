@@ -1,0 +1,21 @@
+{
+  "moves": {
+    "00 START HERE.html": "home.html",
+    "01 Unit 1 - Britain 1964-90/00 START HERE.html": "britain.html",
+    "02 Unit 2 - Russia 1917-91/00 START HERE.html": "russia.html",
+    "03 Unit 3 - USA Civil Rights 1865-2009/00 START HERE.html": "usa.html",
+    "04 Unit 4 - Superpower Relations 1943-90/00 START HERE.html": "superpowers.html",
+    "05 Shared Guides and Study Log/00 START HERE.html": "shared.html",
+    "00 Start Here/History IAL - Start here.html": "legacy-home.html"
+  },
+  "edits": [
+    "00 START HERE.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "FOLDER GUIDE.md",
+    "99 Project Records\\Shared Handover\\CURRENT-STATUS.md",
+    "99 Project Records\\Shared Handover\\HANDOVER.md",
+    "99 Project Records\\Working files\\start-here-browser-20261107\\serve_study.py"
+  ],
+  "config_sha256": "32cd8c7c3ac15a75ddb54c6aa543838d3de46f2a44987d2e383bdcb75676b4f1"
+}

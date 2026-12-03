@@ -1,0 +1,157 @@
+<div id="cold-war-exam-map">
+  <style>
+    #cold-war-exam-map { color: var(--foreground); }
+    #cold-war-exam-map .cw-stack { display: grid; gap: calc(var(--font-size-base) * 1); }
+    #cold-war-exam-map .cw-exam { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: calc(var(--font-size-base) * 1.5); }
+    #cold-war-exam-map .cw-block { display: grid; gap: calc(var(--font-size-base) * .35); }
+    #cold-war-exam-map .cw-course { display: grid; gap: calc(var(--font-size-base) * 1); }
+    #cold-war-exam-map .cw-period { display: grid; grid-template-columns: 6.5em minmax(0,1fr); gap: calc(var(--font-size-base) * .75); }
+    #cold-war-exam-map .cw-date { font-weight: 500; border-inline-start: 3px solid var(--red); padding-inline-start: calc(var(--font-size-base) * .6); }
+    #cold-war-exam-map .cw-detail { display: grid; gap: calc(var(--font-size-base) * .6); }
+    #cold-war-exam-map .cw-event { display: grid; grid-template-columns: 6.5em minmax(0,1fr); gap: calc(var(--font-size-base) * .75); }
+    #cold-war-exam-map .cw-event time { color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+    #cold-war-exam-map .cw-focus { font-weight: 500; }
+    #cold-war-exam-map .cw-space { margin-top: calc(var(--font-size-base) * .6); }
+    @media (max-width: 480px) {
+      #cold-war-exam-map .cw-exam { grid-template-columns: minmax(0,1fr); }
+      #cold-war-exam-map .cw-period, #cold-war-exam-map .cw-event { grid-template-columns: 5.5em minmax(0,1fr); }
+    }
+  </style>
+  <div class="cw-stack">
+    <div class="cw-block">
+      <h2>Cold War: your exam map</h2>
+      <div>WHI04/1C · 1943–90</div>
+      <div class="viz-row"><span>2 hours</span><span>50 marks</span><span>25% of your IAL</span></div>
+    </div>
+    <div class="cw-exam" aria-label="The two equal halves of the exam">
+      <section class="cw-block">
+        <h3>A · Interpretations · 25 marks</h3>
+        <div class="cw-focus">1943–53 · Compulsory Question 1</div>
+        <div>Two historians’ extracts + your knowledge → evaluate the explanations → reach a judgement.</div>
+      </section>
+      <section class="cw-block">
+        <h3>B · Essay · 25 marks</h3>
+        <div class="cw-focus">1953–90 · Choose Question 2 or 3</div>
+        <div>Your knowledge → explain and weigh the arguments → answer the exact claim.</div>
+      </section>
+    </div>
+    <hr>
+    <section class="cw-stack" aria-labelledby="cw-course-title">
+      <h3 id="cw-course-title">The four course blocks</h3>
+      <div class="cw-course">
+        <div class="cw-period">
+          <div class="cw-date">1943–53<br><span class="text-small">Section A</span></div>
+          <div class="cw-block"><div class="cw-focus">1 · Why the Cold War began and developed</div><div>Leaders • ideology • economic interests • security and power</div><div class="text-muted">Wartime allies → hostile rival camps</div></div>
+        </div>
+        <div class="cw-period">
+          <div class="cw-date">1953–64<br><span class="text-small">Section B</span></div>
+          <div class="cw-block"><div class="cw-focus">2 · Cooperation and confrontation</div><div>Peaceful coexistence • Hungary • Berlin • Cuba • nuclear weapons • China–USSR split</div><div class="text-muted">Attempts to cooperate alongside dangerous crises</div></div>
+        </div>
+        <div class="cw-period">
+          <div class="cw-date">1964–79<br><span class="text-small">Section B</span></div>
+          <div class="cw-block"><div class="cw-focus">3 · Stalemate and détente</div><div>Nuclear balance • proxy wars • US–China relations • arms agreements</div><div class="text-muted">Détente = easing tension; competition continues</div></div>
+        </div>
+        <div class="cw-period">
+          <div class="cw-date">1979–90<br><span class="text-small">Section B</span></div>
+          <div class="cw-block"><div class="cw-focus">4 · Renewed confrontation and resolution</div><div>Afghanistan • Reagan • Soviet economic problems • Gorbachev • Eastern Europe • Germany</div><div class="text-muted">Tension rises again → negotiations → Soviet control unravels</div></div>
+        </div>
+      </div>
+    </section>
+    <hr>
+    <section class="cw-stack" aria-labelledby="cw-timeline-title">
+      <div class="cw-block"><h3 id="cw-timeline-title">Key-event timeline</h3><span class="text-small text-muted">Selected turning points · chronological sequence, not to scale</span></div>
+      <div class="viz-controls">
+        <label class="form-label" for="cw-period-select">Period
+          <select id="cw-period-select" class="form-select">
+            <option value="0">1943–53 · Origins</option>
+            <option value="1">1953–64 · Cooperation and crises</option>
+            <option value="2">1964–79 · Détente</option>
+            <option value="3">1979–90 · Renewed tension and the end</option>
+          </select>
+        </label>
+      </div>
+      <div id="cw-selected" aria-live="polite" class="cw-stack">
+        <div id="cw-question" class="cw-focus">Central issue: why did cooperation turn into confrontation?</div>
+        <div id="cw-events" class="cw-detail">
+          <div class="cw-event"><time>1943</time><div>Tehran: wartime cooperation, with tensions over strategy and the future.</div></div>
+          <div class="cw-event"><time>1945</time><div>Yalta and Potsdam; war ends; the atomic bomb changes the balance of power.</div></div>
+          <div class="cw-event"><time>1946</time><div>Kennan’s Long Telegram and Churchill’s Iron Curtain speech express growing distrust.</div></div>
+          <div class="cw-event"><time>1947</time><div>Truman Doctrine, Marshall Plan and Cominform: rival policies harden the division.</div></div>
+          <div class="cw-event"><time>1948–49</time><div>Berlin Blockade and Airlift: a major confrontation over Germany.</div></div>
+          <div class="cw-event"><time>1949</time><div>NATO formed; USSR tests an atomic bomb; Communist victory in China.</div></div>
+          <div class="cw-event"><time>1950–53</time><div>Korean War: the Cold War becomes more global and militarised.</div></div>
+        </div>
+      </div>
+    </section>
+    <hr>
+    <div class="cw-block"><div class="cw-focus">Questions running through the whole course</div><div>Who changed relations? Why did tension rise or fall? How much did nuclear weapons, economics, ideology and China matter?</div></div>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById('cold-war-exam-map');
+      const selector = root.querySelector('#cw-period-select');
+      const question = root.querySelector('#cw-question');
+      const events = root.querySelector('#cw-events');
+      const periods = [
+        { issue: 'Central issue: why did cooperation turn into confrontation?', events: [
+          ['1943', 'Tehran: wartime cooperation, with tensions over strategy and the future.'],
+          ['1945', 'Yalta and Potsdam; war ends; the atomic bomb changes the balance of power.'],
+          ['1946', 'Kennan’s Long Telegram and Churchill’s Iron Curtain speech express growing distrust.'],
+          ['1947', 'Truman Doctrine, Marshall Plan and Cominform: rival policies harden the division.'],
+          ['1948–49', 'Berlin Blockade and Airlift: a major confrontation over Germany.'],
+          ['1949', 'NATO formed; USSR tests an atomic bomb; Communist victory in China.'],
+          ['1950–53', 'Korean War: the Cold War becomes more global and militarised.']
+        ]},
+        { issue: 'Central issue: how far did relations improve after Stalin?', events: [
+          ['1953', 'Stalin dies; Korean armistice. A possible opening for improved relations.'],
+          ['1955', 'Austrian State Treaty and Geneva summit show cooperation; the Warsaw Pact strengthens the Soviet bloc.'],
+          ['1956', 'Soviet forces crush the Hungarian uprising: limits to peaceful coexistence.'],
+          ['1958–61', 'Berlin crisis; the Berlin Wall is built in 1961.'],
+          ['1962', 'Cuban Missile Crisis brings the superpowers close to nuclear war.'],
+          ['1963', 'Limited Test Ban Treaty and Washington–Moscow hotline help manage the danger.'],
+          ['1964', 'China tests an atomic bomb, amid its deepening split with the USSR.']
+        ]},
+        { issue: 'Central issue: why did détente develop, and how much did it change?', events: [
+          ['1960s–70s', 'Mutually assured destruction: each side can inflict catastrophic nuclear retaliation.'],
+          ['1960s–70s', 'Vietnam, wars in Africa and the Middle East, and US fears in Latin America sustain rivalry.'],
+          ['1968', 'Soviet-led invasion ends the Prague Spring reforms in Czechoslovakia.'],
+          ['1969', 'China–USSR border clashes expose divisions within the communist world.'],
+          ['1972', 'Nixon visits China; the USA and USSR sign SALT I to limit certain strategic weapons.'],
+          ['1975', 'Helsinki agreements address European security and human rights.'],
+          ['1979', 'SALT II is signed but never ratified by the USA; détente comes under growing strain.']
+        ]},
+        { issue: 'Central issue: why did renewed confrontation give way to an end to the Cold War?', events: [
+          ['1979', 'Soviet invasion of Afghanistan sharply worsens East–West relations.'],
+          ['1980–81', 'Solidarity challenges communist authority in Poland; martial law follows.'],
+          ['1981–83', 'Reagan takes office, expands military spending and announces SDI missile-defence research; new missiles in Europe intensify tension.'],
+          ['1985', 'Gorbachev becomes Soviet leader; economic pressure encourages reform and negotiation.'],
+          ['1987', 'INF Treaty eliminates an entire category of US and Soviet land-based missiles.'],
+          ['1989', 'Soviet withdrawal from Afghanistan; communist regimes lose power across Eastern Europe; Berlin Wall opens.'],
+          ['1990', 'German reunification; nationalism in the Baltic republics and elsewhere weakens the USSR.']
+        ]}
+      ];
+      function show(value) {
+        const index = Number(value);
+        const chosen = Number.isInteger(index) && index >= 0 && index < periods.length ? index : 0;
+        selector.value = String(chosen);
+        question.textContent = periods[chosen].issue;
+        events.replaceChildren(...periods[chosen].events.map(([year, detail]) => {
+          const row = document.createElement('div'); row.className = 'cw-event';
+          const date = document.createElement('time'); date.textContent = year;
+          const text = document.createElement('div'); text.textContent = detail;
+          row.append(date, text); return row;
+        }));
+        return chosen;
+      }
+      show(window.openai?.widgetState?.modelContent?.coldWarPeriod ?? 0);
+      selector.addEventListener('change', () => {
+        const chosen = show(selector.value);
+        window.openai?.setWidgetState?.({ modelContent: { coldWarPeriod: chosen }, privateContent: null })?.catch(() => {});
+      });
+      window.addEventListener('openai:set_globals', event => {
+        const state = event.detail?.globals?.widgetState;
+        if (state) show(state.modelContent?.coldWarPeriod ?? 0);
+      });
+    })();
+  </script>
+</div>
