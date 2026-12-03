@@ -1,0 +1,7 @@
+# History IAL
+
+Open this folder in Codex or Claude Code to use the History IAL tutor. Ask it to quiz you on a topic, analyse a source with you, or give feedback on a timed answer using your mark scheme.
+
+Try “Use the History IAL tutor to find the mark scheme for this essay and show me one change that would improve my judgement.” Supply the essay question and your answer.
+
+The tutor definitions live in [.codex/agents/history-ial-tutor.toml](.codex/agents/history-ial-tutor.toml) and [.claude/agents/history-ial-tutor.md](.claude/agents/history-ial-tutor.md). They use the course materials available in the working copy.
