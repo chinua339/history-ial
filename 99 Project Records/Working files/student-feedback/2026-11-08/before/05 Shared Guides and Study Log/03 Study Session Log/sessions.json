@@ -1,0 +1,39 @@
+{
+  "sessions": [
+    {
+      "id": "2026-11-07-01",
+      "date": "2026-11-07",
+      "subject": "Britain WHI01/1D",
+      "mode": "Independent study",
+      "estimated_hours": 4,
+      "duration_basis": "User estimate: around 4 hours",
+      "exact_start": null,
+      "exact_finish": null,
+      "breaks_minutes": null,
+      "core_scope": [
+        "Chapter 01: inherited Britain and the 1964 election",
+        "Chapter 02: Wilson in power and the 1966 election"
+      ],
+      "completed_work": [
+        "Extended oral recall and targeted repair",
+        "Independent Conservative-weakness paragraph",
+        "Independent Labour-strength paragraph",
+        "Comparison of the 1964 and 1966 elections"
+      ],
+      "brief_extensions": [
+        "EEC application and veto",
+        "Central-bank independence",
+        "In Place of Strife",
+        "Callaghan’s later premiership"
+      ],
+      "carry_forward": [
+        "Distinguish foreign-reserve spending from measures restricting domestic demand",
+        "Retain the 18-month chronology and rounded election figures",
+        "Distinguish the 1964 Resale Prices Act from the 1965 Prices and Incomes Board"
+      ],
+      "next": "Brief delayed recall of corrections, then Chapter 03 from the beginning",
+      "full_essay_completed": false,
+      "exam_mark": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-07",
+  "conservative_question": "Explain why Conservative weaknesses contributed to Labour’s victory in 1964, and assess whether those weaknesses alone explain the result.",
+  "labour_question": "Explain how Labour’s recovery and Wilson’s leadership contributed to its victory in 1964.",
+  "outputs": {
+    "2026-11-07 Britain - 1964 Labour strengths (handwritten).pdf": 3,
+    "2026-11-07 Britain - 1964 election - Written work and feedback.pdf": 8
+  },
+  "labour_sources": [
+    {
+      "name": "1-Photo-1.jpg",
+      "sha256": "43bb441158b27b15e8a30e1526c15616d6ed1611e7b16e39ffc260600648dd0b"
+    },
+    {
+      "name": "2-Photo-2.jpg",
+      "sha256": "4a701d688a2cf30c063be48355b4cde2654e40671a9fc4d45758fd439d01ac41"
+    },
+    {
+      "name": "3-Photo-3.jpg",
+      "sha256": "7996c5771baaef64bc40a76c54b538ce433ff8cf8133798a8df4d87574875113"
+    }
+  ],
+  "tutor_document": "https://docs.google.com/document/d/1aHCMaYna10q6Vj4VS2s4FfdwMaDMp3-_WTolH05q5Yw/edit?tab=t.0",
+  "note": "The former local Labour PDF contained submitted photos 2 and 3 only. The complete replacement contains photos 1, 2 and 3, in order. Preserve the former PDF before publishing."
+}

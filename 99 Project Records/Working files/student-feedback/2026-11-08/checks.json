@@ -1,0 +1,68 @@
+{
+  "data": {
+    "old_36_entries_preserved": true,
+    "total_entries": 60,
+    "sessions": 2,
+    "total_hours": 6.5
+  },
+  "bank": {
+    "pages": 18,
+    "entries_once": true,
+    "links_resolve": true,
+    "hashes_match": true,
+    "characters_per_page": [
+      1568,
+      2004,
+      1684,
+      1958,
+      2160,
+      2244,
+      2277,
+      1823,
+      2310,
+      2425,
+      1966,
+      1915,
+      1539,
+      1906,
+      2060,
+      2065,
+      2115,
+      1490
+    ],
+    "fits_600px": true,
+    "final_changed_pages": [
+      10,
+      18
+    ]
+  },
+  "log": {
+    "pages": 5,
+    "entries_once": false,
+    "links_resolve": true,
+    "hashes_match": true,
+    "characters_per_page": [
+      1138,
+      2062,
+      2175,
+      1658,
+      1929
+    ],
+    "fits_600px": true
+  },
+  "original_handwritten_photos_unchanged": true,
+  "navigation_updated": [
+    "Root Start Here",
+    "Britain Start Here",
+    "Britain course home"
+  ],
+  "visual_review": {
+    "bank_pages_inspected": 18,
+    "log_pages_inspected": 5,
+    "final_bank_pages_rechecked": [
+      10,
+      18
+    ],
+    "remaining_bank_pages_pixel_identical": true
+  }
+}

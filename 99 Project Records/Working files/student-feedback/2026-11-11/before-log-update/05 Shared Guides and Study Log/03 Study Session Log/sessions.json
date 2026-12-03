@@ -1,0 +1,249 @@
+{
+  "sessions": [
+    {
+      "id": "2026-11-07-01",
+      "date": "2026-11-07",
+      "subject": "Britain WHI01/1D",
+      "mode": "Independent study",
+      "estimated_hours": 4,
+      "duration_basis": "User estimate: around 4 hours",
+      "exact_start": null,
+      "exact_finish": null,
+      "breaks_minutes": null,
+      "core_scope": [
+        "Chapter 01: inherited Britain and the 1964 election",
+        "Chapter 02: Wilson in power and the 1966 election"
+      ],
+      "completed_work": [
+        "Extended oral recall and targeted repair",
+        "Independent Conservative-weakness paragraph",
+        "Independent Labour-strength paragraph",
+        "Comparison of the 1964 and 1966 elections"
+      ],
+      "brief_extensions": [
+        "EEC application and veto",
+        "Central-bank independence",
+        "In Place of Strife",
+        "Callaghan’s later premiership"
+      ],
+      "carry_forward": [
+        "Distinguish foreign-reserve spending from measures restricting domestic demand",
+        "Retain the 18-month chronology and rounded election figures",
+        "Distinguish the 1964 Resale Prices Act from the 1965 Prices and Incomes Board"
+      ],
+      "next": "Brief delayed recall of corrections, then Chapter 03 from the beginning",
+      "full_essay_completed": false,
+      "exam_mark": null
+    },
+    {
+      "id": "2026-11-08-01",
+      "date": "2026-11-08",
+      "subject": "Britain WHI01/1D",
+      "mode": "Independent study",
+      "estimated_hours": 3.5,
+      "duration_basis": "User reported an initial 2.5 hours, then explicitly added one hour on the same date: 3.5 hours total. No measured start, finish or per-topic allocation.",
+      "exact_start": null,
+      "exact_finish": null,
+      "breaks_minutes": null,
+      "core_scope": [
+        "Delayed recall of Chapters 01–02",
+        "Chapter 03 sections 1–7: modernisation, planning, sterling, the 1966 and 1967 crises, Jenkins’s recovery, and union reform",
+        "Further recall of Chapters 01–03, including the National Plan target and the 1964/1966 elections",
+        "Chapter 05: Britain in the world, 1964–70, and the road to the 1970 election and defeat"
+      ],
+      "completed_work": [
+        "Read, explain and blurt sequence across Chapter 03",
+        "One independent handwritten paragraph on Labour’s economic policies, 1964–70, across two photographed pages",
+        "Evidence correction recall: exchange rates and 1966–67 Bank Rates corrected independently",
+        "Discussion of growth versus exchange-rate defence, and political versus economic failure",
+        "Extended independent oral recall of Britain’s changing world role, with targeted feedback",
+        "Oral recall and assessment of the 1970 election, followed by a 1964–70 election comparison",
+        "Explanations of Selsdon Park, US sterling support, Hong Kong dependency, the UN Security Council, NATO and Polaris"
+      ],
+      "brief_extensions": [
+        "Chapter 04 identified as required social-reform content; deliberately deferred while Chapter 05 was studied",
+        "Clause IV remained in Labour’s constitution during 1964–70; Crosland’s revisionist approach distinguished from later Third Way terminology"
+      ],
+      "carry_forward": [
+        "Recall election majorities 4, 96, 30 and vote shares: Labour 44.1/48.0/43.1; Conservative 43.4/41.9/46.4; Liberal 11.2/8.5/7.5 for 1964/1966/1970",
+        "Separate announced decisions from implementation: Aden decision 1966, withdrawal November 1967; East of Suez acceleration January 1968, main withdrawal by end 1971",
+        "Use precise judgement: growth disappointed rather than stopped; an unequal US alliance retained British agency; vote-share changes do not establish voter motives",
+        "Use In Place of Strife and Selsdon alongside economic disappointment in explaining 1970; do not rely on the speculative World Cup explanation"
+      ],
+      "next": "Chapter 04, Section 1: The law before reform. Brief delayed recall of election figures can precede it. Do not restart Chapters 03 or 05; coverage is not mastery.",
+      "full_essay_completed": false,
+      "exam_mark": null,
+      "independent_paragraphs": 1,
+      "assessment": "Paragraph showed Level 3 features; no numerical whole-essay mark awarded",
+      "chapter_04_studied": false,
+      "answer_folder": "01 Unit 1 - Britain 1964-90\\03 My Answers and Feedback\\2026-11-08 - Chapter 03 - Economic policies paragraph",
+      "tutor_document": "Question, date and both original handwritten-page photographs; typed transcription removed at user request",
+      "evidence_entries_added": [
+        "B37",
+        "B38",
+        "B39",
+        "B40",
+        "B41",
+        "B42",
+        "B43",
+        "B44",
+        "B45",
+        "B46",
+        "B47",
+        "B48",
+        "B49",
+        "B50",
+        "B51",
+        "B52",
+        "B53",
+        "B54",
+        "B55",
+        "B56",
+        "B57",
+        "B58",
+        "B59",
+        "B60"
+      ],
+      "chapter_05_studied": true,
+      "continuation": {
+        "additional_hours": 1,
+        "new_written_work": false,
+        "national_plan_target": "4% annual growth recalled independently in this continuation",
+        "foreign_policy_topics": [
+          "Aden",
+          "Rhodesia and UDI",
+          "EEC application and veto",
+          "Denis Healey and defence cuts",
+          "TSR-2 and F-111 cancellations",
+          "East of Suez",
+          "US support for sterling and Vietnam",
+          "UN Security Council, NATO, Polaris and Hong Kong"
+        ],
+        "election_topics": [
+          "Recovery and Wilson’s election timing",
+          "Long-term economic disappointment",
+          "In Place of Strife and leadership",
+          "Selsdon Park",
+          "Powell and immigration, with electoral-effect qualification",
+          "Campaign and late trade figures",
+          "1970 result and comparison with 1964/1966"
+        ],
+        "assessment": "Core causal explanations and qualified judgement demonstrated in oral recall. Final vote shares, Aden chronology and some absolute claims required correction. No new independent essay or numerical mark.",
+        "pending_source_issue": "Chapter 05’s planned defence-spending fall from 6% to 4% of national income remains unverified; learner told to set it aside. Do not repeat as a share of government spending. Teaching files not silently amended."
+      }
+    },
+    {
+      "id": "2026-11-09-01",
+      "date": "2026-11-09",
+      "subject": "Britain WHI01/1D and Russia WHI02/1C",
+      "mode": "Independent study and tutor lesson",
+      "estimated_hours": 3,
+      "independent_hours": 2,
+      "tutor_hours": 1,
+      "duration_basis": "User reported 2 hours individual study and 1 hour with tutor. No subject split or exact timing inferred from chat timestamps.",
+      "exact_start": null,
+      "exact_finish": null,
+      "breaks_minutes": null,
+      "core_scope": [
+        "Britain Chapter 04: private lives and the permissive society; six reforms, limits, Jenkins, private members’ bills, opposition, and censorship",
+        "Earlier Britain election recall and ministerial/union-reform clarifications",
+        "Russia Chapter 01 sections 1–3 and the opening of section 4 through Brest-Litovsk: background, ideology, land, war, February/October, dual power, Trotsky, institutions and the Constituent Assembly"
+      ],
+      "completed_work": [
+        "Britain oral recall with targeted corrections; official question examples discussed",
+        "Assistant supplied a model censorship paragraph; not an independent student paragraph",
+        "Russia extended oral recall and targeted feedback on chronology, party/coalition distinctions and limits of popular support",
+        "User reported giving the final Britain answers, but their transcription did not arrive; session closed at user request"
+      ],
+      "tutor_scope": "User reported starting Russia with tutor today; one hour confirmed, precise lesson coverage not confirmed",
+      "carry_forward": [
+        "Russia: February ended monarchy; October brought Bolsheviks to power; November 1917 election; January 1918 Assembly dissolution; March 1918 Brest-Litovsk",
+        "Russia: SR means Socialist Revolutionary; Left SRs joined a government coalition, not the Bolshevik Party; government control differed from claimed soviet authority",
+        "Britain: precise Act names and limits, two/five-year divorce rules, legal versus social change; final check unavailable for assessment"
+      ],
+      "next": "Russia: Chapter 01 section 4 after Brest-Litovsk, beginning the Civil War. Britain: brief delayed Chapter 04 recall/application; Chapters 01–03 and 05 have already been studied, so do not restart them.",
+      "full_essay_completed": false,
+      "exam_mark": null,
+      "independent_paragraphs": 0,
+      "assessment": "Recall and discussion only. No numerical mark or mastery claim. Final Britain transcription unavailable.",
+      "evidence_entries_added": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "personal_russia_bank": "02 Unit 2 - Russia 1917-91\\02 Revision Banks\\01 My Russia Revision Bank\\My Russia Revision Bank.pdf",
+      "personal_britain_bank": "Unchanged at 60 entries; today’s Chapter 04 additions have not been appended to that bank."
+    },
+    {
+      "id": "2026-11-10-01",
+      "date": "2026-11-10",
+      "subject": "Britain WHI01/1D and Russia WHI02/1C",
+      "mode": "Independent revision and tutor lesson",
+      "status": "Completed study reported and recorded; further study not assumed",
+      "estimated_hours": 2.5,
+      "independent_hours": 1,
+      "tutor_hours": 1.5,
+      "planned_hours": 1,
+      "duration_basis": "User confirmed 1 hour independent revision of the work covered and 1.5 hours with the tutor. No per-subject split, clock times or breaks inferred.",
+      "exact_start": null,
+      "exact_finish": null,
+      "breaks_minutes": null,
+      "core_scope": [
+        "Delayed Britain Chapter 04 recall: all six social reforms, Jenkins, pressures, opposition, legal versus social change",
+        "Delayed Russia Chapter 01 sections 1-3 and Brest-Litovsk recall, with repairs",
+        "Russia Chapter 01 section 4: Civil War opponents, reasons for Red survival, and consequences for centralisation",
+        "Clarification of local soviets, Congress of Soviets, Sovnarkom, Bolshevik Party and Constituent Assembly; coalition versus one-party state",
+        "Trotsky, former imperial officers, political commissars, mixed motives and coercion",
+        "Tutor lesson: Ognev source on education in the 1920s, provenance and content weight",
+        "Paper 2 assessment scope: nominated source areas and essay coverage"
+      ],
+      "completed_work": [
+        "Independent oral Britain recall with feedback",
+        "Independent oral Russia opening recall with feedback",
+        "Independent oral Civil War recall with feedback",
+        "Specification and supporting topic guide consulted to focus Civil War learning on Communist control and centralisation",
+        "Drafted provenance and content evaluation of the Ognev source with tutor/assistant support",
+        "Received feedback and a full assistant-composed 15-mark source answer in chat",
+        "Clarified how precise contextual knowledge tests source claims and how nominated source areas differ from essay scope"
+      ],
+      "assessment": "Civil War recall connected territory/resources, War Communism, Trotsky, specialist officers, White divisions and conditional support to Red survival. February/October chronology was corrected independently compared with the previous session. Immediate recall is not a claim of secure mastery; no exam mark. Source practice connected independent learning to the Dalton Plan and changing discipline to the abolition of corporal punishment. Feedback qualified claims that an experienced contemporary author must be accurate and that one fictional classroom episode represents all schools. Assisted practice is not an independent timed answer or awarded mark.",
+      "carry_forward": [
+        "Britain: divorce two years with consent/five without; Family Planning Act through local health authorities; statutory abortion grounds and geographical limits",
+        "Russia: Socialist Revolutionary, vanguard party, dual power; Peace Decree October 1917 distinct from March 1918 treaty",
+        "Civil War: central railway connections enabled movement between fronts; Whites had resources and foreign supplies too",
+        "Cheka established December 1917 before main Civil War; intimidation can produce compliance without genuine loyalty",
+        "Allied aims changed: restoring the German front applied before November 1918; later intervention also pursued anti-Bolshevik and strategic goals",
+        "Do not describe every White officer as seeking military rule, every Menshevik/SR as a White soldier, or all opponents as one coalition",
+        "Detailed section 5 terror and section 6 party-state centralisation remain untaught; Politburo was mentioned, not fully assessed"
+      ],
+      "next": "Resume Russia Chapter 01 section 5, Terror and the price of opposition. Full terror and later party-state centralisation sections remain to be studied. The intended 10-mark value question was not attempted; tutor work instead addressed a 15-mark weight question.",
+      "full_essay_completed": false,
+      "exam_mark": null,
+      "independent_paragraphs": 0,
+      "ten_mark_question_attempted": false,
+      "tutor_scope": "Russia source evaluation: June 2024 WHI02/1C Q1(b), 15 marks, Ognev on education in the 1920s. Provenance and content evaluation, supported by the Dalton Plan and the abolition of corporal punishment. User drafted evaluation; assistant assessed it and composed a full answer in chat.",
+      "evidence_entries_added": [],
+      "publication_note": "Confirmed duration replaces the earlier interim estimate. Study-log JSON, HTML and PDF and shared handover/status updated. Personal revision banks and live tutor documents unchanged.",
+      "fifteen_mark_source_practice": true,
+      "independent_full_source_answer_completed": false,
+      "source_method_preference": "Tutor approved clear, direct prose: make a point about weight, support it from the source, use precise context to test it, and explain what a historian can conclude. Preserve this style."
+    }
+  ]
+}

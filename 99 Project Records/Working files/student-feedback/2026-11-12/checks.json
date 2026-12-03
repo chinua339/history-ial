@@ -1,0 +1,29 @@
+{
+  "prior_sessions_preserved": true,
+  "old_detail_pages_preserved": true,
+  "total_hours": 17.5,
+  "independent_hours": 13.5,
+  "tutor_hours": 4,
+  "pages": 15,
+  "hashes_match": true,
+  "heath_studied": false,
+  "visual_review_pending": false,
+  "characters_per_page": [
+    526,
+    795,
+    2066,
+    2179,
+    1721,
+    1909,
+    1952,
+    2232,
+    1607,
+    2086,
+    794,
+    2113,
+    1547,
+    2064,
+    1194
+  ],
+  "visual_review": "All 15 pages checked in rendered overview; updated chart and new pages 14-15 inspected at full size. Text is readable with no clipping or overlap. Earlier detail pages retain identical extracted text."
+}

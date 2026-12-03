@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-18",
+  "hours_today": 2,
+  "total_minutes": 1850,
+  "independent_minutes": 1460,
+  "tutor_minutes": 390,
+  "recorded_dates": 12,
+  "prior_sessions_unchanged": true,
+  "bank_entries": 111,
+  "prior_101_bank_entries_unchanged": true,
+  "new_bank_ids": [
+    "B102",
+    "B103",
+    "B104",
+    "B105",
+    "B106",
+    "B107",
+    "B108",
+    "B109",
+    "B110",
+    "B111"
+  ],
+  "next": "Britain Chapter 07 section 7",
+  "study_status": "closed",
+  "pdf_pending": false,
+  "study_log_pdf_pages": 24,
+  "bank_pdf_pages": 33
+}

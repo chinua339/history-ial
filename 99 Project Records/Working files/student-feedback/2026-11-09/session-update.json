@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-09",
+  "russia_entries": 20,
+  "hours_today": 3,
+  "hours_independent_today": 2,
+  "hours_tutor_today": 1,
+  "hours_total": 10.5,
+  "final_britain_recall": "User reported supplied; transcription unavailable; not assessed",
+  "status": "complete",
+  "pdf_pages": {
+    "russia_bank": 8,
+    "session_log": 9
+  },
+  "visual_review": "Every final page inspected"
+}

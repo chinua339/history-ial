@@ -1,0 +1,108 @@
+{
+  "Britain-bank": {
+    "pages": 35,
+    "unchanged_body_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "changed_pages_to_review": [
+      1,
+      2,
+      21,
+      32,
+      33,
+      34,
+      35
+    ],
+    "text_and_hash_checks": true,
+    "visual_review": "All changed pages 1,2,21,32–35 inspected; no clipping or overlap. Other body pages pixel-identical to preserved baseline."
+  },
+  "Britain-recall": {
+    "pages": 8,
+    "unchanged_body_pages": [],
+    "changed_pages_to_review": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "text_and_hash_checks": true,
+    "visual_review": "All final eight pages checked. Removed forced names-section break to repair a sparse spill; final pages7–8 inspected again. Mobile presentation checked."
+  },
+  "Russia-bank": {
+    "pages": 19,
+    "unchanged_body_pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "changed_pages_to_review": [
+      1,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "text_and_hash_checks": true,
+    "visual_review": "Reviewer checked pages1,8–19; final corrected cover date checked by producer. Other body pages pixel-identical. No clipping or overlap."
+  },
+  "Russia-recall": {
+    "pages": 8,
+    "unchanged_body_pages": [],
+    "changed_pages_to_review": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "text_and_hash_checks": true,
+    "visual_review": "Reviewer checked all eight pages and mobile screenshot; no clipping, overlap or orphaned headings."
+  },
+  "interaction": "39 prompts per subject; tap, show all, hide all checked at 320/390/1100px; no horizontal overflow.",
+  "study_record": "Unchanged:12 sessions,1850 minutes; no new hours/mastery inferred."
+}

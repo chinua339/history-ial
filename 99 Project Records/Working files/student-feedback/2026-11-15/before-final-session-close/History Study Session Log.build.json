@@ -1,0 +1,80 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Shared Guides and Study Log\\03 Study Session Log\\History Study Session Log.html",
+  "source_sha256": "4c102f5681c799d12bff0508a34acf203140aebab1eec5534b5cdda536e6af2b",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Shared Guides and Study Log\\03 Study Session Log\\History Study Session Log.pdf",
+  "output_sha256": "50cb66bc18c740780278b01451b9e45b80e5d483f52eaf2e4a0584556482daf1",
+  "pages": 19,
+  "title": "My History Study Session Log",
+  "browser": "157.0.4341.60",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    571,
+    806,
+    2077,
+    2190,
+    1732,
+    1920,
+    1963,
+    2243,
+    1618,
+    2097,
+    805,
+    2124,
+    1558,
+    2075,
+    1205,
+    2120,
+    1845,
+    2231,
+    1300
+  ],
+  "visual_review": "Earlier full 19-page layout reviewed; final page re-rendered and inspected after pending-test wording update. Still 19 pages; no layout issues."
+}

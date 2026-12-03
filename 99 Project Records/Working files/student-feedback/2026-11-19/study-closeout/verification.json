@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-19",
+  "independent_hours_added": 2,
+  "tutor_hours_added": 0,
+  "total_minutes": 1970,
+  "independent_minutes": 1580,
+  "tutor_minutes": 390,
+  "recorded_dates": 13,
+  "previous_sessions_unchanged": true,
+  "previous_html_session_content_unchanged": true,
+  "next_subject": "Britain",
+  "next_date": "2026-11-20",
+  "pdf_pending": false,
+  "pdf_pages": 26,
+  "all_pages_rendered": true,
+  "historical_pages_2_to_24_text_unchanged": true,
+  "historical_body_render_comparison": [
+    {
+      "page": 2,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 3,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 4,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 5,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 6,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 7,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 8,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 9,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 10,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 11,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 12,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 13,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 14,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 15,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 16,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 17,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 18,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 19,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 20,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 21,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 22,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 23,
+      "body_pixels_identical": true
+    },
+    {
+      "page": 24,
+      "body_pixels_identical": true
+    }
+  ],
+  "visual_review": "All 26 pages rendered and contact sheets reviewed. Pages 1, 25 and 26 inspected at full size; historical page bodies 2–24 are pixel-identical to the preserved previous release. No clipping or overlap found."
+}

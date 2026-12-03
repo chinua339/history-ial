@@ -1,0 +1,46 @@
+{
+  "id": "2026-11-10-01",
+  "date": "2026-11-10",
+  "subject": "Britain WHI01/1D and Russia WHI02/1C",
+  "mode": "Independent study before tutor lesson",
+  "status": "Paused before tutor; continuation intended afterwards",
+  "estimated_hours": null,
+  "independent_hours": null,
+  "tutor_hours": null,
+  "planned_hours": 1,
+  "duration_basis": "About an hour was the opening plan, not a confirmed completed duration. Tutor lesson and later study are not yet recorded as completed.",
+  "exact_start": null,
+  "exact_finish": null,
+  "breaks_minutes": null,
+  "core_scope": [
+    "Delayed Britain Chapter 04 recall: all six social reforms, Jenkins, pressures, opposition, legal versus social change",
+    "Delayed Russia Chapter 01 sections 1-3 and Brest-Litovsk recall, with repairs",
+    "Russia Chapter 01 section 4: Civil War opponents, reasons for Red survival, and consequences for centralisation",
+    "Clarification of local soviets, Congress of Soviets, Sovnarkom, Bolshevik Party and Constituent Assembly; coalition versus one-party state",
+    "Trotsky, former imperial officers, political commissars, mixed motives and coercion"
+  ],
+  "completed_work": [
+    "Independent oral Britain recall with feedback",
+    "Independent oral Russia opening recall with feedback",
+    "Independent oral Civil War recall with feedback",
+    "Specification and supporting topic guide consulted to focus Civil War learning on Communist control and centralisation"
+  ],
+  "assessment": "Civil War recall connected territory/resources, War Communism, Trotsky, specialist officers, White divisions and conditional support to Red survival. February/October chronology was corrected independently compared with the previous session. Immediate recall is not a claim of secure mastery; no exam mark.",
+  "carry_forward": [
+    "Britain: divorce two years with consent/five without; Family Planning Act through local health authorities; statutory abortion grounds and geographical limits",
+    "Russia: Socialist Revolutionary, vanguard party, dual power; Peace Decree October 1917 distinct from March 1918 treaty",
+    "Civil War: central railway connections enabled movement between fronts; Whites had resources and foreign supplies too",
+    "Cheka established December 1917 before main Civil War; intimidation can produce compliance without genuine loyalty",
+    "Allied aims changed: restoring the German front applied before November 1918; later intervention also pursued anti-Bolshevik and strategic goals",
+    "Do not describe every White officer as seeking military rule, every Menshevik/SR as a White soldier, or all opponents as one coalition",
+    "Detailed section 5 terror and section 6 party-state centralisation remain untaught; Politburo was mentioned, not fully assessed"
+  ],
+  "next": "After tutor lesson, establish what was actually covered; resume Chapter 01 section 5, Terror and the price of opposition. A suitable 10-mark value question remains intended but was not set or attempted.",
+  "full_essay_completed": false,
+  "exam_mark": null,
+  "independent_paragraphs": 0,
+  "ten_mark_question_attempted": false,
+  "tutor_scope": "Upcoming at the pause; no coverage or duration yet confirmed",
+  "evidence_entries_added": [],
+  "publication_note": "Interim checkpoint in sessions.json and handover/status. Study-log HTML/PDF and personal banks are unchanged pending the intended later continuation and confirmed duration."
+}

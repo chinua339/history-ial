@@ -1,0 +1,35 @@
+{
+  "questions": 30,
+  "correct_wrong_feedback": true,
+  "score_and_missed_review": true,
+  "mobile_widths": [
+    320,
+    390
+  ],
+  "answer_button_sizes": [
+    {
+      "width": 358,
+      "height": 44
+    },
+    {
+      "width": 358,
+      "height": 44
+    },
+    {
+      "width": 358,
+      "height": 44
+    },
+    {
+      "width": 358,
+      "height": 44
+    }
+  ],
+  "page_errors": [],
+  "answer_positions": {
+    "0": 7,
+    "1": 7,
+    "2": 8,
+    "3": 8
+  },
+  "user_attempt": "not yet observed; these are automated checks only"
+}

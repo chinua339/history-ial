@@ -1,0 +1,104 @@
+{
+  "sessions": [
+    {
+      "id": "2026-11-07-01",
+      "date": "2026-11-07",
+      "subject": "Britain WHI01/1D",
+      "mode": "Independent study",
+      "estimated_hours": 4,
+      "duration_basis": "User estimate: around 4 hours",
+      "exact_start": null,
+      "exact_finish": null,
+      "breaks_minutes": null,
+      "core_scope": [
+        "Chapter 01: inherited Britain and the 1964 election",
+        "Chapter 02: Wilson in power and the 1966 election"
+      ],
+      "completed_work": [
+        "Extended oral recall and targeted repair",
+        "Independent Conservative-weakness paragraph",
+        "Independent Labour-strength paragraph",
+        "Comparison of the 1964 and 1966 elections"
+      ],
+      "brief_extensions": [
+        "EEC application and veto",
+        "Central-bank independence",
+        "In Place of Strife",
+        "Callaghan’s later premiership"
+      ],
+      "carry_forward": [
+        "Distinguish foreign-reserve spending from measures restricting domestic demand",
+        "Retain the 18-month chronology and rounded election figures",
+        "Distinguish the 1964 Resale Prices Act from the 1965 Prices and Incomes Board"
+      ],
+      "next": "Brief delayed recall of corrections, then Chapter 03 from the beginning",
+      "full_essay_completed": false,
+      "exam_mark": null
+    },
+    {
+      "id": "2026-11-08-01",
+      "date": "2026-11-08",
+      "subject": "Britain WHI01/1D",
+      "mode": "Independent study",
+      "estimated_hours": 2.5,
+      "duration_basis": "User-reported duration: 2.5 hours; no measured start, finish or per-topic allocation",
+      "exact_start": null,
+      "exact_finish": null,
+      "breaks_minutes": null,
+      "core_scope": [
+        "Delayed recall of Chapters 01–02",
+        "Chapter 03 sections 1–7: modernisation, planning, sterling, the 1966 and 1967 crises, Jenkins’s recovery, and union reform"
+      ],
+      "completed_work": [
+        "Read, explain and blurt sequence across Chapter 03",
+        "One independent handwritten paragraph on Labour’s economic policies, 1964–70, across two photographed pages",
+        "Evidence correction recall: exchange rates and 1966–67 Bank Rates corrected independently",
+        "Discussion of growth versus exchange-rate defence, and political versus economic failure"
+      ],
+      "brief_extensions": [
+        "East of Suez withdrawal timetable, as a link to Chapter 05",
+        "Chapter 04 title and next reading section introduced; reading not started"
+      ],
+      "carry_forward": [
+        "Retrieve the National Plan’s 4% annual growth target; omitted in the final response and supplied in feedback",
+        "Make the causal link from rates, taxes and cuts to investment, demand and growth explicit in writing",
+        "Retain import-surcharge and East of Suez chronology; distinguish a monthly trade deficit from the wider balance of payments",
+        "Assess devaluation through economic outcomes as well as political reputation"
+      ],
+      "next": "Chapter 04, Section 1: The law before reform. A short delayed recall of the Chapter 03 target and causal chain can precede it; do not restart Chapter 03.",
+      "full_essay_completed": false,
+      "exam_mark": null,
+      "independent_paragraphs": 1,
+      "assessment": "Paragraph showed Level 3 features; no numerical whole-essay mark awarded",
+      "chapter_04_studied": false,
+      "answer_folder": "01 Unit 1 - Britain 1964-90\\03 My Answers and Feedback\\2026-11-08 - Chapter 03 - Economic policies paragraph",
+      "tutor_document": "Question, date and both original handwritten-page photographs; typed transcription removed at user request",
+      "evidence_entries_added": [
+        "B37",
+        "B38",
+        "B39",
+        "B40",
+        "B41",
+        "B42",
+        "B43",
+        "B44",
+        "B45",
+        "B46",
+        "B47",
+        "B48",
+        "B49",
+        "B50",
+        "B51",
+        "B52",
+        "B53",
+        "B54",
+        "B55",
+        "B56",
+        "B57",
+        "B58",
+        "B59",
+        "B60"
+      ]
+    }
+  ]
+}

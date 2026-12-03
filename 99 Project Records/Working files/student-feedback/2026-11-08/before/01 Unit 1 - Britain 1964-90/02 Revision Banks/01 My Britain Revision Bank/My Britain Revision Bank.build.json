@@ -1,0 +1,72 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Recall and Workbooks\\My Britain Revision Bank\\My Britain Revision Bank.html",
+  "source_sha256": "e78d2032178036fe93f29b53f66f5bef291c0e2b7431c391c04709ab14389afd",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Recall and Workbooks\\My Britain Revision Bank\\My Britain Revision Bank.pdf",
+  "output_sha256": "eabf959692924675efbad8b06a99fae62e326bdf1e50354c59615e13a5b879bb",
+  "pages": 11,
+  "title": "My Britain Revision Bank",
+  "browser": "157.0.4341.42",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1381,
+    1995,
+    1675,
+    1949,
+    2151,
+    2235,
+    2268,
+    1814,
+    2301,
+    2419,
+    2569
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

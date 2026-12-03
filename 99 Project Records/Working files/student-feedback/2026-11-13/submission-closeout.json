@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-13",
+  "google_document": {
+    "id": "1aHCMaYna10q6Vj4VS2s4FfdwMaDMp3-_WTolH05q5Yw",
+    "url": "https://docs.google.com/document/d/1aHCMaYna10q6Vj4VS2s4FfdwMaDMp3-_WTolH05q5Yw/edit",
+    "appended_handwritten_pages": 8,
+    "exact_question_and_task_verified": true,
+    "earlier_document_elements_unchanged": true,
+    "export_pages": 34,
+    "new_section_pages": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "visual_review": "All nine added pages and adjacent previous page inspected; each handwritten image occupies one page, in order, without cropping."
+  },
+  "email": {
+    "status": "submitted",
+    "draft_id": "SodWwP4oEySZMV79lEFLzDgkbG4ZFGJ8QW1W-ekLF2tbIm1lc3NhZ2UiLCJEcmFmdHMiLDE0ODI3NTQ5MTYsNDI5XQ",
+    "to": [
+      {
+        "address": "david.swift@cantab.net",
+        "name": "David Swift"
+      }
+    ],
+    "subject": "History essay – 13 November",
+    "revision_note": "User reviewed the shortened draft and explicitly instructed sending. iCloud accepted the email and filed a sent copy; delivery is not independently confirmed.",
+    "attachments": [
+      {
+        "filename": "Chinua - History IAL - Labour and Conservative policies 1964-74 - 13 November 2026.pdf",
+        "bytes": 13330330,
+        "mime_type": "application/pdf"
+      }
+    ],
+    "sending_requires_explicit_user_approval_after_review": false,
+    "sent_copy": "filed",
+    "draft_cleanup": "removed",
+    "message_id_header": "<179460279492.119.18255845845155123705@icloud.com>",
+    "user_authorised_send": true
+  },
+  "submission": {
+    "path": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\01 Unit 1 - Britain 1964-90\\03 My Answers and Feedback\\2026-11-13 - Labour and Conservative policies 1964-74\\Chinua - History IAL - Labour and Conservative policies 1964-74 - 13 November 2026.pdf",
+    "source_preserved": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\01 Unit 1 - Britain 1964-90\\03 My Answers and Feedback\\2026-11-13 - Labour and Conservative policies 1964-74\\2026-11-13 Britain - Labour and Conservative policies 1964-74 (original scan).pdf",
+    "pages": 8,
+    "bytes": 13330330,
+    "visual_review": "All eight rendered output pages inspected; complete handwriting retained."
+  }
+}

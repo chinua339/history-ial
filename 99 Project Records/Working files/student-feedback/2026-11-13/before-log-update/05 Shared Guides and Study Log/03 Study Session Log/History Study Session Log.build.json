@@ -1,0 +1,76 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Shared Guides and Study Log\\03 Study Session Log\\History Study Session Log.html",
+  "source_sha256": "d50867cc11cedddee15b43f5c55c2d2ec678c05c4c38bb8bb5e4b0d9ea0d9f36",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Shared Guides and Study Log\\03 Study Session Log\\History Study Session Log.pdf",
+  "output_sha256": "2b9495c93ce640a9e241edf4b7bacb7e6afff6b5b57d64a1b4c81a3eb870a2e5",
+  "pages": 15,
+  "title": "My History Study Session Log",
+  "browser": "157.0.4341.46",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    526,
+    795,
+    2066,
+    2179,
+    1721,
+    1909,
+    1952,
+    2232,
+    1607,
+    2086,
+    794,
+    2113,
+    1547,
+    2064,
+    1194
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

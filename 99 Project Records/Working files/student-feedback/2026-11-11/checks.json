@@ -1,0 +1,25 @@
+{
+  "prior_sessions_preserved": true,
+  "today_hours": 2,
+  "total_hours": 15,
+  "sessions": 5,
+  "pages": 13,
+  "hashes_match": true,
+  "characters_per_page": [
+    487,
+    795,
+    2066,
+    2179,
+    1700,
+    1909,
+    1926,
+    2211,
+    1607,
+    2064,
+    794,
+    2091,
+    1547
+  ],
+  "visual_review_pending": false,
+  "visual_review": "All 13 rendered pages inspected; five-session chart and new pages 12-13 readable, with no clipping or overlap."
+}

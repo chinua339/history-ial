@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-15",
+  "hours_today": 2.5,
+  "independent_today": 2.5,
+  "tutor_today": 0,
+  "hours_total": 24.0,
+  "independent_total": 20.0,
+  "tutor_total": 4.0,
+  "sessions": 8,
+  "recorded_dates": 8,
+  "estimated_mark": "6/10, upper Level 2",
+  "pdf_pending": false,
+  "prior_sessions_unchanged": true,
+  "pdf_pages": 19,
+  "verified": true,
+  "visual_review": "All pages reviewed earlier; changed pages 18-19 re-rendered and visually checked after final session closure. Still 19 pages, no layout issues.",
+  "test_status": "completed targeted immediate recall",
+  "duration_status": "approximately 2.5 hours confirmed total",
+  "status": "closed",
+  "next_date": "2026-11-16"
+}
