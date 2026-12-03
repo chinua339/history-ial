@@ -2,6 +2,7 @@
 import argparse
 import html
 import importlib.util
+import sys
 from http.server import ThreadingHTTPServer
 from pathlib import Path, PureWindowsPath
 from urllib.parse import unquote, urlsplit
@@ -32,6 +33,7 @@ def main():
         parser.exit(1, f"The original course reader is missing: {READER}\n")
     spec = importlib.util.spec_from_file_location("history_course_reader", READER)
     reader = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
     spec.loader.exec_module(reader)
 
     original_url = reader.browser_url
