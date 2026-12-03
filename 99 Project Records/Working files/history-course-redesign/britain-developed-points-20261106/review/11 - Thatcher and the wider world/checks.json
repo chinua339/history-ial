@@ -1,0 +1,52 @@
+{
+  "file": "11 - Thatcher and the wider world.html",
+  "source_text_preserved": true,
+  "pages": 23,
+  "previous_pages": 19,
+  "blocks": 141,
+  "missing_blocks": [],
+  "gloss_extraction_issues": [],
+  "teaching_bullets": 64,
+  "pdf_sha256": "1252d511e54cc55e865fccf0dde7f07da9a7b05317f2f7d218b9d91eb9fd24e0",
+  "html_sha256": "4111571d48c776bdb513785eef85d1164c8b9db9f4ee217ffd6708164ebde4f2",
+  "visual_review": "Complete: pages 1–23 individually inspected at 1400 px, plus final all-page contact sheet; every changed page re-inspected after pagination repairs. No unresolved clipping, overlap or missing text.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "visual_review_rechecked_pages": [
+    4,
+    5,
+    13,
+    14,
+    18,
+    19
+  ],
+  "visual_review_repairs": [
+    "p: The Falkland Islands lie in the South Atlantic — widows:3;orphans:3",
+    "p: Trade can be obstructed even when tariffs have been — break-inside:avoid",
+    "p: There were later changes in prison conditions without — widows:3;orphans:3"
+  ],
+  "visual_reviewer": "/root/britain_07_11"
+}

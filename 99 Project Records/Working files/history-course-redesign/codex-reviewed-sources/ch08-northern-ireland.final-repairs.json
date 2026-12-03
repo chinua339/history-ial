@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\claude\\britain\\ch08-northern-ireland.html",
+  "source_sha256": "022fb411b5b9eb50973944a5ee5e5e439ba3a907b847b3cc96d7316905df1bc0",
+  "changes": [
+    {
+      "from": "and bombs were exploding in English cities.",
+      "to": "and violence had reached mainland Britain."
+    },
+    {
+      "from": "The civil rights movement claimed that Catholics suffered discrimination. The political scientist John Whyte, in a careful review of the evidence, concluded that discrimination was real and significant, but uneven:<sup>2</sup>",
+      "to": "The civil rights movement claimed that Catholics suffered discrimination. The contemporary Cameron inquiry found substantial grounds for complaints about local housing, jobs and electoral practices. Later, the political scientist John Whyte reviewed the broader evidence and stressed that discrimination was significant but uneven:<sup>2</sup>"
+    },
+    {
+      "from": "These rules applied to local government; everyone could vote in Stormont and Westminster elections.",
+      "to": "Parliamentary elections did not have this same householder restriction. The demand for a local vote therefore did not mean that Catholics lacked every kind of vote."
+    },
+    {
+      "from": "Catholics were badly under-represented in senior public posts, though structural factors mattered more than current discrimination in private employment.",
+      "to": "Catholics were under-represented in senior public posts. In private employment, unequal educational opportunities, industrial locations and established recruitment patterns mattered alongside discrimination by some employers. An unequal outcome could have several causes; this did not make discriminatory hiring harmless."
+    },
+    {
+      "from": "Whyte found discrimination was worst in unionist-controlled councils west of the River Bann, where unionist control was most precarious, and less pervasive in central government than nationalist critics claimed. But he did not excuse Stormont: it shaped the 1936 redrawing of Derry’s boundaries, controlled the Special Powers Act and the police, and allowed discrimination by local councils to continue. That balance matters: the grievances were real enough to drive a mass movement, but the conflict cannot be explained by discrimination alone.",
+      "to": "Whyte found the worst local abuses concentrated in unionist-controlled areas west of the River Bann, where political control was precarious. This was not a claim that every council or employer acted alike. Nor did it absolve Stormont, which permitted local abuses and controlled policing. Discrimination helped turn an existing division over national identity into an immediate struggle over daily treatment. A Catholic family’s difficulty obtaining a house or a job could make the state seem partial, while reforms threatened those unionists who saw political control as protection against a united Ireland."
+    },
+    {
+      "from": "(only ratepayers could vote, and companies had extra votes)",
+      "to": "(ending the householder restrictions and extra business votes)"
+    },
+    {
+      "from": "two days of fighting between residents of the Catholic Bogside area and the RUC followed,",
+      "to": "fierce fighting between residents of the Catholic Bogside area and the RUC followed,"
+    },
+    {
+      "from": "The Hunt Report of October 1969 recommended that the RUC should be unarmed and that the B Specials should be disbanded and replaced by a new locally recruited force, the Ulster Defence Regiment. Each reform satisfied some and angered others.",
+      "to": "The Hunt Report of October 1969 sought to separate ordinary civilian policing from military security. It recommended an unarmed RUC, a police reserve, and a separate locally recruited military force under British Army control. The B Specials were to disappear; the new military force became the Ulster Defence Regiment in 1970. The purpose was to make policing appear more impartial while retaining security capacity. Some unionists instead saw the changes as the removal of their community’s protection."
+    },
+    {
+      "from": "The IRA had been almost inactive in the 1960s, and when Catholic districts of Belfast were attacked in August 1969, many nationalists felt it had failed to defend them. That anger, together with an argument over whether to abandon the movement’s traditional refusal to take seats in parliaments and concentrate on politics, led to a split at the end of 1969. The Provisionals rejected the political course, presented themselves as defenders of Catholic areas, and moved to an armed campaign against the British Army and the state.",
+      "to": "After the failure of its 1956–62 border campaign, the IRA leadership had increasingly emphasised socialist political activity. Attacks on Catholic districts in August 1969 intensified criticism that it had failed to organise adequate defence. This combined with an older dispute over <b>abstentionism</b>: the refusal to recognise the legitimacy of, or take seats in, the parliaments in Belfast, Dublin and London. The split at the end of 1969 produced the Officials and the Provisionals. The Provisionals opposed the leadership’s political direction, claimed to defend Catholic areas and developed an armed campaign against British rule. This was a struggle over ideology and methods within republicanism, not a decision made by all nationalists."
+    },
+    {
+      "from": "The first British soldier was killed by the IRA in February 1971.",
+      "to": "In February 1971 Robert Curtis became the first British soldier killed on duty in the Troubles."
+    },
+    {
+      "from": "The textbook calls Bloody Sunday a triumph for the IRA: recruits and money from Irish communities in North America followed.",
+      "to": "The textbook argues that the IRA benefited politically and materially: recruits and money from Irish communities in North America followed."
+    },
+    {
+      "from": "posed serious security and practical problems. The Executive collapsed",
+      "to": "posed serious security and practical problems. Critics argued that a firmer response could have saved power-sharing; this remains different from proving that soldiers could readily replace skilled workers or restore acceptance of the Executive. The Executive collapsed"
+    },
+    {
+      "from": "allowing the police to detain suspects without charge for 48 hours, extendable with the Home Secretary’s authority to up to seven days.<sup>17</sup>",
+      "to": "allowing the police to detain suspects without charge for 48 hours, extendable with the Home Secretary’s authority to up to seven days. It also proscribed the IRA in Great Britain and provided powers to exclude specified people from Great Britain, or in some cases the UK.<sup>17</sup>"
+    },
+    {
+      "from": "(local electoral practices including the ratepayer franchise and business votes; Derry; housing; employment; policing; Stormont’s responsibility).",
+      "to": "(uneven discrimination, employment and responsibility). Also <a href=\"https://cain.ulster.ac.uk/hmso/cameronx.htm\">Cameron Report, 1969</a>, especially paragraphs 128–147 and 229: contemporary findings on housing, council employment and local elections. The inquiry’s existence does not make all of its interpretations beyond dispute."
+    },
+    {
+      "from": "(Battle of the Bogside, 12–13 August; troops deployed 14 August at Stormont’s request; Hunt Report, 10 October); Stewart, p. 126 (Callaghan; initial welcome).",
+      "to": "(Bogside fighting began 12 August; troops deployed 14 August at Stormont’s request); Stewart, p. 126 (Callaghan; initial welcome). Policing recommendations: <a href=\"https://cain.ulster.ac.uk/hmso/hunt.htm\">Hunt Report, October 1969</a>, recommendations 1, 16, 20 and 47."
+    },
+    {
+      "from": "The failure to defend Catholic districts in August 1969 as a cause of the split: course review of this chapter, consistent with the CAIN 1969 chronology.",
+      "to": "Causes of the split: <a href=\"https://cain.ulster.ac.uk/othelem/organ/docs/ryan01.htm\">Patrick Ryan, “The Birth of the Provisionals”</a>, research based on his doctoral thesis, contributed to CAIN (2001). Its interpretation is distinguished here from a claim that the IRA did nothing at all in August 1969."
+    },
+    {
+      "from": "Dublin and Monaghan bombs, 17 May).</li>",
+      "to": "Dublin and Monaghan bombs, 17 May). Practical constraints and competing interpretations of strikebreaking: <a href=\"https://eprints.chi.ac.uk/id/eprint/3098/1/Aveyard%20IHS%20strikebreaking%20proofs%20-%20May%202014.pdf\">Stuart Aveyard, “We couldn’t do a Prague”</a>, archival research on the 1974 and 1977 loyalist strikes.</li>"
+    },
+    {
+      "from": "Detention periods: Prevention of Terrorism (Temporary Provisions) Act 1974, as checked in the course review.",
+      "to": "Detention, proscription and exclusion powers: <a href=\"https://www.legislation.gov.uk/ukpga/1974/56/pdfs/ukpga_19740056_en.pdf\">Prevention of Terrorism (Temporary Provisions) Act 1974</a>, sections 1, 3, 6, 7 and Schedule 1; section 7 permits 48 hours plus an authorised extension of at most five days."
+    }
+  ]
+}

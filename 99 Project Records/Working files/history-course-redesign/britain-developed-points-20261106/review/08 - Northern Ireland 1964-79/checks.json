@@ -1,0 +1,40 @@
+{
+  "file": "08 - Northern Ireland 1964-79.html",
+  "source_text_preserved": true,
+  "pages": 17,
+  "previous_pages": 15,
+  "blocks": 110,
+  "missing_blocks": [],
+  "gloss_extraction_issues": [],
+  "teaching_bullets": 33,
+  "pdf_sha256": "489db91f3497b10e483f5279d62d853e76b0753791088d18e7bbc06a5af41b99",
+  "html_sha256": "b5b23b60fa5e043469dbd0d24efbaf34f0968607f319c35fba27240cbd963d71",
+  "visual_review": "Complete: pages 1–17 individually inspected at 1400 px, plus final all-page contact sheet; every changed page re-inspected after pagination repairs. No unresolved clipping, overlap or missing text.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "visual_review_rechecked_pages": [
+    3,
+    4
+  ],
+  "visual_review_repairs": [
+    "p: Whyte found the worst local abuses — widows:3;orphans:3"
+  ],
+  "visual_reviewer": "/root/britain_07_11"
+}

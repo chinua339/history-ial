@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-reviewed-sources\\ch05-world-role-and-1970.html",
+  "source_sha256": "b8d13e43a58b38f37da2058907113daa754d9cb3b74b5a9746f9cb6e0cacc4d2",
+  "number": 5,
+  "reading": "05 - Britain in the world and the 1970 defeat",
+  "companion": "05 - Recall and reasoning",
+  "design_version": "1.1.1",
+  "reviewed_at": "2026-11-04T02:19:29.154144",
+  "review_note": "Complete corrected prose and both authored plans reviewed; all 15 reading and 10 companion pages individually inspected. Final companion wording changes on pages 3 and 10 rechecked. Textbook plus targeted NAM, parliamentary, UN and Commons Library checks; TNA links recorded by Claude could not be reopened by Codex in this pass.",
+  "files": {
+    "05 - Britain in the world and the 1970 defeat.pdf": "09094731e6bbbf2ffcdfedc99de96d4dc73bc2532bc52d5dbd986e97a9d7b07f",
+    "05 - Recall and reasoning.pdf": "8ceeef75ce378938b621ee692dac7c2b0129f76180905f78403d62f8dec279c7"
+  }
+}

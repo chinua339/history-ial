@@ -1,0 +1,53 @@
+{
+  "file": "10 - Government unions and the miners strike.html",
+  "source_text_preserved": true,
+  "pages": 20,
+  "previous_pages": 17,
+  "blocks": 121,
+  "missing_blocks": [],
+  "gloss_extraction_issues": [],
+  "teaching_bullets": 52,
+  "pdf_sha256": "e1bfdab6f0f880d74bc7d8406f69e2b9e965d42818cc312482870b6645ef7659",
+  "html_sha256": "739311d5d696a8cb9f3c177a16e470f4bbe0bb73566d5ee075e2280e180e2561",
+  "visual_review": "Complete: pages 1–20 individually inspected at 1400 px, plus final all-page contact sheet; every changed page re-inspected after pagination repairs. No unresolved clipping, overlap or missing text.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "visual_review_rechecked_pages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "visual_review_repairs": [
+    "p: Nor did law alone determine union power — widows:3;orphans:3",
+    "p: Arthur Scargill was elected NUM president — widows:3;orphans:3",
+    "p: This support helps explain why the strike lasted so long — widows:3;orphans:3",
+    "p: The National Coal Board, or NCB — widows:3;orphans:3"
+  ],
+  "visual_reviewer": "/root/britain_07_11"
+}

@@ -1,0 +1,2064 @@
+{
+  "html_files": 33,
+  "local_references": 152,
+  "external_references": 226,
+  "counts": {
+    "reading": 278,
+    "companion": 197
+  },
+  "issues": [],
+  "pdf_checks": [
+    {
+      "chapter": "01",
+      "kind": "reading",
+      "file": "01 - The Britain Wilson inherited.pdf",
+      "pages": 19,
+      "sha256": "32e3571dbd54602d9278e27fb66abefdcdbb31b3ddc42b702a87fb2caa0281dd",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "Built in published location; verified against recorded build SHA-256",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\01 - The Britain Wilson inherited.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "01",
+      "kind": "companion",
+      "file": "01 - Recall and reasoning.pdf",
+      "pages": 12,
+      "sha256": "68e7d02e827c8125a2e4d223448fb5239d79a1d1a6d4bd3bf155eb0983cb5d46",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\01\\01 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\01\\01 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "02",
+      "kind": "reading",
+      "file": "02 - From survival to authority 1964-66.pdf",
+      "pages": 15,
+      "sha256": "e60d7b509e97a88545f22d23c9521c8c60b7390a7ee26b6d4e2b5b23e87bfe6f",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\02\\02 - From survival to authority 1964-66.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\02\\02 - From survival to authority 1964-66.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "02",
+      "kind": "companion",
+      "file": "02 - Recall and reasoning.pdf",
+      "pages": 11,
+      "sha256": "d46a0ead795036ebef2c5e5b06290d105e6ace48df15e0ecf18e9979b53dba75",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\02\\02 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\02\\02 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "03",
+      "kind": "reading",
+      "file": "03 - Modernisation and economic crisis 1964-70.pdf",
+      "pages": 15,
+      "sha256": "ecd6d5c4349751819daed33d9f5c611a2861aeb1ac29970e47723db291cda881",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\03\\03 - Modernisation and economic crisis 1964-70.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\03\\03 - Modernisation and economic crisis 1964-70.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "03",
+      "kind": "companion",
+      "file": "03 - Recall and reasoning.pdf",
+      "pages": 9,
+      "sha256": "a31295aa11a0469b4c1a83543406a4a5b74beacdc6c1e97595f4c61f7c9ebed8",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\03\\03 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\03\\03 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "04",
+      "kind": "reading",
+      "file": "04 - Private lives and the permissive society.pdf",
+      "pages": 14,
+      "sha256": "8e4cd440fcf47b39f921d261bbf7e376f4984c24fcfe84eaab860ffd11401e31",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\04\\04 - Private lives and the permissive society.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\04\\04 - Private lives and the permissive society.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "04",
+      "kind": "companion",
+      "file": "04 - Recall and reasoning.pdf",
+      "pages": 10,
+      "sha256": "4e40cb6f8af868a9ee57463c174466173b3a094c699fe727f2948bf297c9b1ac",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\04\\04 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\04\\04 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "05",
+      "kind": "reading",
+      "file": "05 - Britain in the world and the 1970 defeat.pdf",
+      "pages": 15,
+      "sha256": "09094731e6bbbf2ffcdfedc99de96d4dc73bc2532bc52d5dbd986e97a9d7b07f",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\05\\05 - Britain in the world and the 1970 defeat.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\05\\05 - Britain in the world and the 1970 defeat.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "05",
+      "kind": "companion",
+      "file": "05 - Recall and reasoning.pdf",
+      "pages": 14,
+      "sha256": "b950a3608fc55b4c572a5ea891cac1d81af9f72ba3f960013a0cf751eccdc1a1",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\05\\05 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\05\\05 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "06",
+      "kind": "reading",
+      "file": "06 - Heath in power 1970-74.pdf",
+      "pages": 18,
+      "sha256": "d32dfc0e8c4611b421169784cb47827ca43e52e15c0831c72de36f4502a1a988",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\06\\06 - Heath in power 1970-74.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\06\\06 - Heath in power 1970-74.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "06",
+      "kind": "companion",
+      "file": "06 - Recall and reasoning.pdf",
+      "pages": 11,
+      "sha256": "cecdda01418264bb58ad54f6b52acf97d8fb3c04e3a10144f6e91dea5b09d064",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\06\\06 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\06\\06 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "07",
+      "kind": "reading",
+      "file": "07 - Wilson and Callaghan 1974-79.pdf",
+      "pages": 19,
+      "sha256": "e60af97d6f740f87acb30a7090df9e43091de5590eba9f1ff78a4c08c168d123",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\07\\07 - Wilson and Callaghan 1974-79.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\07\\07 - Wilson and Callaghan 1974-79.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "07",
+      "kind": "companion",
+      "file": "07 - Recall and reasoning.pdf",
+      "pages": 11,
+      "sha256": "f0aa0c9bb9eacdf8826664c94e801000fd75386630fd736c45b760372f444561",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\07\\07 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\07\\07 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "08",
+      "kind": "reading",
+      "file": "08 - Northern Ireland 1964-79.pdf",
+      "pages": 15,
+      "sha256": "e79f5093085a4367fe74372b5040437ec619b17d3c04442346989e694f2717f2",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\08\\08 - Northern Ireland 1964-79.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\08\\08 - Northern Ireland 1964-79.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "08",
+      "kind": "companion",
+      "file": "08 - Recall and reasoning.pdf",
+      "pages": 11,
+      "sha256": "edf5841426e7022b9892b9660c5ede63efe7c535c6ba32108d142de37cfc4623",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\08\\08 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\08\\08 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "09",
+      "kind": "reading",
+      "file": "09 - Thatcher domestic transformation 1979-90.pdf",
+      "pages": 24,
+      "sha256": "ab137e4b3856c19876c2c973e28fee08ecb2a2f1a692e5df7723d94332c550e5",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\09\\09 - Thatcher domestic transformation 1979-90.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\09\\09 - Thatcher domestic transformation 1979-90.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "09",
+      "kind": "companion",
+      "file": "09 - Recall and reasoning.pdf",
+      "pages": 14,
+      "sha256": "d7287512df63c3e8d18758fe18998609227f18bdc3a24d80f52f44f2a33bdd9f",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\companion-revisions\\09\\09 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\companion-revisions\\09\\09 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "10",
+      "kind": "reading",
+      "file": "10 - Government unions and the miners strike.pdf",
+      "pages": 17,
+      "sha256": "6b453bab596278f0e04ff19f8c859a9313271ae01c8465c58b31d0cefb280783",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\10\\10 - Government unions and the miners strike.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\10\\10 - Government unions and the miners strike.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "10",
+      "kind": "companion",
+      "file": "10 - Recall and reasoning.pdf",
+      "pages": 15,
+      "sha256": "a18b468a21e2397266080946cd00809ee3cc0b968e0cfc37d89b0cbafe2a34ec",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\10\\10 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\10\\10 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "11",
+      "kind": "reading",
+      "file": "11 - Thatcher and the wider world.pdf",
+      "pages": 19,
+      "sha256": "a291ef3c29b635964ab509d1cc5e2ead9c231a39afd82a9fb284e38100e8ec7e",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\11\\11 - Thatcher and the wider world.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\11\\11 - Thatcher and the wider world.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "11",
+      "kind": "companion",
+      "file": "11 - Recall and reasoning.pdf",
+      "pages": 15,
+      "sha256": "f5a3bca15965b1b6a866a0d253fa7eb14e114087dea6a3996f4a8b24b54f5df4",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\11\\11 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\11\\11 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "12",
+      "kind": "reading",
+      "file": "12 - Victory and vulnerability.pdf",
+      "pages": 18,
+      "sha256": "9d06c2c66a32fda78c7bc7d846e12d96e8e557a66ddcd44605fcb8af4cacdc84",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\12\\12 - Victory and vulnerability.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\12\\12 - Victory and vulnerability.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "12",
+      "kind": "companion",
+      "file": "12 - Recall and reasoning.pdf",
+      "pages": 14,
+      "sha256": "20f339aca379fdabb3c8826245abf897f7f66956d049d2fcb58b1f83f2334010",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\12\\12 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\12\\12 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "13",
+      "kind": "reading",
+      "file": "13 - Women work and family.pdf",
+      "pages": 17,
+      "sha256": "4a5e52c18e849db9df96bd920239927658a14a666b59e889294638fb14ee13f9",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\13\\13 - Women work and family.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\13\\13 - Women work and family.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "13",
+      "kind": "companion",
+      "file": "13 - Recall and reasoning.pdf",
+      "pages": 16,
+      "sha256": "231f50be03e6e855f1b46874d0c9bcb22860c6528fe71e6f8d708694e5d1f15a",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\13\\13 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\13\\13 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "14",
+      "kind": "reading",
+      "file": "14 - Education and opportunity 1964-90.pdf",
+      "pages": 16,
+      "sha256": "0d8957cd358837d6845473d5ea8ed3665aa94769161b6a4e7b1140ad75107a1d",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\14\\14 - Education and opportunity 1964-90.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\14\\14 - Education and opportunity 1964-90.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "14",
+      "kind": "companion",
+      "file": "14 - Recall and reasoning.pdf",
+      "pages": 11,
+      "sha256": "3468a2c37551cc861a87470169712ffd5700e8ee327a517bedad0abc35156721",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\14\\14 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\14\\14 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "15",
+      "kind": "reading",
+      "file": "15 - Crime punishment and the state 1964-90.pdf",
+      "pages": 15,
+      "sha256": "7cde03c507539b1e0e3d83e4558511b8b6fffb45950daca7cf41a06111990f4a",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\15\\15 - Crime punishment and the state 1964-90.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\15\\15 - Crime punishment and the state 1964-90.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "15",
+      "kind": "companion",
+      "file": "15 - Recall and reasoning.pdf",
+      "pages": 11,
+      "sha256": "88b1cd872443620140e92d45bb11f5a8ddba680dbb63188a2ffd564f14c70054",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\15\\15 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\15\\15 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "16",
+      "kind": "reading",
+      "file": "16 - Culture media and social change 1964-90.pdf",
+      "pages": 22,
+      "sha256": "444f8628d215c21dbb1a60788663155e8f4a56f392f06ae8a168d6921a4619ba",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\16\\16 - Culture media and social change 1964-90.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\16\\16 - Culture media and social change 1964-90.html",
+      "published_html_matches_build_source": true
+    },
+    {
+      "chapter": "16",
+      "kind": "companion",
+      "file": "16 - Recall and reasoning.pdf",
+      "pages": 12,
+      "sha256": "19491ba2d293beabd9eecfcb920aa04b51f4548817cc411bceed66df2a8a8d89",
+      "build_hash_match": true,
+      "staged_match": true,
+      "candidate": "work\\history-course-redesign\\release-candidates\\16\\16 - Recall and reasoning.pdf",
+      "source_html": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\16\\16 - Recall and reasoning.html",
+      "published_html_matches_build_source": true
+    }
+  ],
+  "local_checks": [
+    [
+      "Britain - Course home.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "01 - The Britain Wilson inherited.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "00 - Britain 1964-90 context map.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "00 - The Britain Story.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "01 - The Britain Wilson inherited.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "01 - The Britain Wilson inherited.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "01 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "02 - From survival to authority 1964-66.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "02 - From survival to authority 1964-66.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "02 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "03 - Modernisation and economic crisis 1964-70.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "03 - Modernisation and economic crisis 1964-70.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "03 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "04 - Private lives and the permissive society.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "04 - Private lives and the permissive society.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "04 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "05 - Britain in the world and the 1970 defeat.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "05 - Britain in the world and the 1970 defeat.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "05 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "06 - Heath in power 1970-74.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "06 - Heath in power 1970-74.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "06 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "07 - Wilson and Callaghan 1974-79.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "07 - Wilson and Callaghan 1974-79.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "07 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "08 - Northern Ireland 1964-79.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "08 - Northern Ireland 1964-79.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "08 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "09 - Thatcher domestic transformation 1979-90.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "09 - Thatcher domestic transformation 1979-90.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "09 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "10 - Government unions and the miners strike.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "10 - Government unions and the miners strike.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "10 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "11 - Thatcher and the wider world.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "11 - Thatcher and the wider world.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "11 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "12 - Victory and vulnerability.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "12 - Victory and vulnerability.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "12 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "13 - Women work and family.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "13 - Women work and family.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "13 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "14 - Education and opportunity 1964-90.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "14 - Education and opportunity 1964-90.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "14 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "15 - Crime punishment and the state 1964-90.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "15 - Crime punishment and the state 1964-90.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "15 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "16 - Culture media and social change 1964-90.html",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "16 - Culture media and social change 1964-90.pdf",
+      true
+    ],
+    [
+      "Britain - Course home.html",
+      "16 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "01 - The Britain Wilson inherited.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "01 - The Britain Wilson inherited.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "01 - The Britain Wilson inherited.html",
+      "01 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "01 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "01 - Recall and reasoning.html",
+      "01 - The Britain Wilson inherited.html",
+      true
+    ],
+    [
+      "01 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "02 - From survival to authority 1964-66.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "02 - From survival to authority 1964-66.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "02 - From survival to authority 1964-66.html",
+      "02 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "02 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "02 - Recall and reasoning.html",
+      "02 - From survival to authority 1964-66.html",
+      true
+    ],
+    [
+      "02 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "03 - Modernisation and economic crisis 1964-70.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "03 - Modernisation and economic crisis 1964-70.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "03 - Modernisation and economic crisis 1964-70.html",
+      "03 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "03 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "03 - Recall and reasoning.html",
+      "03 - Modernisation and economic crisis 1964-70.html",
+      true
+    ],
+    [
+      "03 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "04 - Private lives and the permissive society.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "04 - Private lives and the permissive society.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "04 - Private lives and the permissive society.html",
+      "04 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "04 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "04 - Recall and reasoning.html",
+      "04 - Private lives and the permissive society.html",
+      true
+    ],
+    [
+      "04 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "05 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "05 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "05 - Recall and reasoning.html",
+      "05 - Britain in the world and the 1970 defeat.html",
+      true
+    ],
+    [
+      "05 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "06 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "06 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "06 - Recall and reasoning.html",
+      "06 - Heath in power 1970-74.html",
+      true
+    ],
+    [
+      "06 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "07 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "07 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "07 - Recall and reasoning.html",
+      "07 - Wilson and Callaghan 1974-79.html",
+      true
+    ],
+    [
+      "07 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "08 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "08 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "08 - Recall and reasoning.html",
+      "08 - Northern Ireland 1964-79.html",
+      true
+    ],
+    [
+      "08 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "09 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "09 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "09 - Recall and reasoning.html",
+      "09 - Thatcher domestic transformation 1979-90.html",
+      true
+    ],
+    [
+      "09 - Recall and reasoning.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "10 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "10 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "10 - Recall and reasoning.html",
+      "10 - Government unions and the miners strike.html",
+      true
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "11 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "11 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "11 - Recall and reasoning.html",
+      "11 - Thatcher and the wider world.html",
+      true
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "12 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "12 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "12 - Recall and reasoning.html",
+      "12 - Victory and vulnerability.html",
+      true
+    ],
+    [
+      "13 - Women work and family.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "13 - Women work and family.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "13 - Women work and family.html",
+      "13 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "13 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "13 - Recall and reasoning.html",
+      "13 - Women work and family.html",
+      true
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "14 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "14 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "14 - Recall and reasoning.html",
+      "14 - Education and opportunity 1964-90.html",
+      true
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "15 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "15 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "15 - Recall and reasoning.html",
+      "15 - Crime punishment and the state 1964-90.html",
+      true
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "Britain - Course home.html",
+      true
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "16 - Recall and reasoning.html",
+      true
+    ],
+    [
+      "16 - Recall and reasoning.html",
+      "assets/history.css",
+      true
+    ],
+    [
+      "16 - Recall and reasoning.html",
+      "16 - Culture media and social change 1964-90.html",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/source-serif-4-latin-400-normal.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/source-serif-4-latin-400-italic.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/source-serif-4-latin-600-normal.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/source-serif-4-latin-600-italic.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/source-serif-4-latin-700-normal.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/source-serif-4-latin-700-italic.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/inter-latin-400-normal.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/inter-latin-500-normal.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/inter-latin-600-normal.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/inter-latin-700-normal.woff2",
+      true
+    ],
+    [
+      "assets\\history.css",
+      "fonts/inter-latin-800-normal.woff2",
+      true
+    ]
+  ],
+  "external_links": [
+    [
+      "Britain - Course home.html",
+      "https://claude.ai/artifact/3xJVEcVrVDpjUovRX7V4AF"
+    ],
+    [
+      "Britain - Course home.html",
+      "https://claude.ai/artifact/EnGismyJQgtJD94w9rHsAV"
+    ],
+    [
+      "01 - The Britain Wilson inherited.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-7529/CBP-7529.pdf"
+    ],
+    [
+      "01 - Recall and reasoning.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-7529/CBP-7529.pdf"
+    ],
+    [
+      "02 - Recall and reasoning.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-7529/CBP-7529.pdf"
+    ],
+    [
+      "04 - Private lives and the permissive society.html",
+      "https://lordslibrary.parliament.uk/research-briefings/lln-2019-0103/"
+    ],
+    [
+      "04 - Private lives and the permissive society.html",
+      "https://www.legislation.gov.uk/ukpga/1967/60/pdfs/ukpga_19670060_en.pdf"
+    ],
+    [
+      "04 - Private lives and the permissive society.html",
+      "https://www.legislation.gov.uk/ukpga/1988/9/pdfs/ukpga_19880009_en.pdf"
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "https://www.nam.ac.uk/explore/aden-emergency"
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "https://api.parliament.uk/historic-hansard/commons/1962/nov/13/aden"
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "https://documents.un.org/api/symbol/access?l=en&s=A%2F5446%2FRev.1&t=pdf"
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "https://api.parliament.uk/historic-hansard/commons/1967/nov/08/aden-withdrawal-of-british-forces"
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "https://www.rafmuseum.org.uk/research/research-enquiries/history-of-aviation-timeline/british-military-aviation/1967-2/"
+    ],
+    [
+      "05 - Britain in the world and the 1970 defeat.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-7529/CBP-7529.pdf"
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "https://api.parliament.uk/historic-hansard/commons/1971/mar/30/index.html"
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "https://www.legislation.gov.uk/ukpga/1971/72/pdfs/ukpga_19710072_en.pdf"
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "https://ehs.org.uk/legacies-and-lessons-from-the-upper-clyde-shipbuilders-work-in-of-1971-72/"
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/czbh"
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "https://api.parliament.uk/historic-hansard/commons/1971/mar/30/personal-direct-taxation"
+    ],
+    [
+      "06 - Heath in power 1970-74.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-7529/CBP-7529.pdf"
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "https://www.acas.org.uk/from-0-to-50-acas-celebrating-50-years"
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "https://commonslibrary.parliament.uk/research-briefings/cbp-7253/"
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "https://www.federalreserve.gov/monetarypolicy/files/FOMC19761221gbsup19761217.pdf"
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "https://api.parliament.uk/historic-hansard/written-answers/1978/nov/22/minimum-lending-rate"
+    ],
+    [
+      "07 - Wilson and Callaghan 1974-79.html",
+      "https://api.parliament.uk/historic-hansard/commons/1979/mar/28/her-majestys-government-opposition-motion"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/issues/discrimination/whyte.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/hmso/cameronx.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch65.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch67.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch68.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch69.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch69.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/hmso/hunt.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch69.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch70.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch71.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch72.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/organ/docs/ryan01.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch70.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch71.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch71.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch72.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/sutton/tables/Year.html"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch72.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch73.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch74.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch74.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://eprints.chi.ac.uk/id/eprint/3098/1/Aveyard%20IHS%20strikebreaking%20proofs%20-%20May%202014.pdf"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch76.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch72.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch74.htm"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://www.legislation.gov.uk/ukpga/1974/56/pdfs/ukpga_19740056_en.pdf"
+    ],
+    [
+      "08 - Northern Ireland 1964-79.html",
+      "https://cain.ulster.ac.uk/othelem/chron/ch79.htm"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://api.parliament.uk/historic-hansard/commons/1982/jan/27/employment-situation"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://webapps.ilo.org/ilostat-files/SSM/SSM4A/E/GB.html"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.elibrary.imf.org/view/journals/022/0023/004/article-A009-en.xml"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.elibrary.imf.org/display/book/9781557751430/ch05.xml"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.elibrary.imf.org/display/book/9781557751331/ch009.xml"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://hansard.parliament.uk/Commons/1992-02-13/debates/02f0835f-8db3-4366-b1ec-6ecc0766c2fd/ValueAddedTax"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.bankofengland.co.uk/-/media/boe/files/annual-report/1980/boe-1980.pdf"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.elibrary.imf.org/display/book/9781557759719/ch003.xml"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://api.parliament.uk/historic-hansard/commons/1980/mar/26/public-expenditure"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://ifs.org.uk/sites/default/files/2022-07/ebn2.pdf"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://api.parliament.uk/historic-hansard/lords/1981/nov/25/the-scarman-report"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.gov.uk/hmrc-internal-manuals/stamp-taxes-shares-manual/stsm121020"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://ifs.org.uk/articles/income-and-wealth-inequality-explained-5-charts"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1988/economic-commentary-qb-1988-q4.pdf"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://researchbriefings.files.parliament.uk/documents/RP14-61/RP14-61.pdf"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://publications.parliament.uk/pa/ld200607/ldselect/ldrgltrs/189/18905.htm"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://publications.parliament.uk/pa/cm199798/cmselect/cmtrdind/338ii/ti0207.htm"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://www.legislation.gov.uk/ukpga/1980/51/enacted"
+    ],
+    [
+      "09 - Thatcher domestic transformation 1979-90.html",
+      "https://publications.parliament.uk/pa/cm200607/cmselect/cmcomloc/380/380we07.htm"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-7882/CBP-7882.pdf"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.legislation.gov.uk/ukpga/1982/46/pdfs/ukpga_19820046_en.pdf"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.legislation.gov.uk/ukpga/1984/49/pdfs/ukpga_19840049_en.pdf"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.legislation.gov.uk/ukpga/1988/19/enacted?view=plain"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://sheffield.ac.uk/library/news/arthur-scargill-archive"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.margaretthatcher.org/archive/1984PREM19"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.sheffield.gov.uk/libraries-archives/access-archives-local-studies-library/research-guides/miners-strike"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://phm.org.uk/blogposts/miners-strike-1984-to-1985/"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.history.ox.ac.uk/miners-strike-1984-5-oral-history"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://eprints.gla.ac.uk/104494/1/104494.pdf"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.gov.uk/government/news/truth-for-victims-and-families-as-orgreave-inquiry-launches"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://phm.org.uk/blogposts/miners-strike-1984-to-1985-women-against-pit-closures/"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://hansard.parliament.uk/Commons/1984-10-29/debates/9e8557a8-f905-4441-9d13-84c3c9feb6e5/CoalIndustryDispute"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://miningheritage.co.uk/nacods-dispute/"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.londonmuseum.org.uk/collections/v/object-790262/wapping-post/"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://api.parliament.uk/historic-hansard/commons/1986/mar/03/printing-dispute-wapping"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/299291/bis-13-p77-trade-union-membership-2012-corrrection.pdf"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.bailii.org/uk/cases/UKHL/1984/9.html"
+    ],
+    [
+      "10 - Government unions and the miners strike.html",
+      "https://www.pcs.org.uk/campaigns/defending-trade-union-rights/gchq-ban-40-years"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.naa.gov.au/help-your-research/fact-sheets/independence-zimbabwe"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://history.blog.gov.uk/2019/12/23/the-lancaster-house-agreement-forty-years-on/"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://publications.parliament.uk/pa/cm200203/cmselect/cmfaff/339/3032509.htm?hl=en-GB"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://history.state.gov/milestones/1981-1988/south-atlantic"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.royalsignalsmuseum.co.uk/falklands-war/"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.royalnavymuseums.org.uk/news/falklands-40-impact"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.britishlegion.org.uk/get-involved/remembrance/stories/falklands-war"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://history.state.gov/historicaldocuments/frus1981-88v13/d208"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.margaretthatcher.org/document/109426"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://api.parliament.uk/historic-hansard/commons/1986/apr/15/engagements"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://api.parliament.uk/historic-hansard/commons/1986/apr/15/libya"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://hansard.parliament.uk/commons/1982-03-11/debates/8d43f4d7-82eb-4045-8d01-88dfffe76b1e/TridentMissileProgramme"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://publications.parliament.uk/pa/cm201719/cmselect/cmdfence/1734/173405.htm"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1983/12/23/final-communique"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.margaretthatcher.org/document/105592"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.margaretthatcher.org/document/109185"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.margaretthatcher.org/archive/us-reagan"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.nato.int/en/what-we-do/wider-activities/nato-and-the-inf-treaty"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://history.blog.gov.uk/2014/11/07/whats-the-context-the-fall-of-the-berlin-wall-9-10-november-1989/"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://api.parliament.uk/historic-hansard/commons/1984/jun/27/european-council-fontainebleau"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.consilium.europa.eu/en/policies/how-eu-treaties-shaped-the-council-of-the-eu-and-the-european-council/"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://api.parliament.uk/historic-hansard/commons/1986/mar/05/european-community"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://www.margaretthatcher.org/document/107332"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-8616/CBP-8616.pdf"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://api.parliament.uk/historic-hansard/commons/1984/dec/05/hong-kong"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://1997-2001.state.gov/regions/eap/fs-china_commit_hk_970620.html"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://cain.ulster.ac.uk/events/hstrike/summary.htm"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://cain.ulster.ac.uk/events/hstrike/chronology.htm"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://cain.ulst.ac.uk/proni/1981/proni_NIO-12-202_1981-10-19.pdf"
+    ],
+    [
+      "11 - Thatcher and the wider world.html",
+      "https://cain.ulster.ac.uk/events/aia/aiatext.htm"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-7529/CBP-7529.pdf"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://members.parliament.uk/member/831/career"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://archive.margaretthatcher.org/doc03/830516%20CRD%20bfg%20-%20LAB%20MFO%20-%20THCR%202-7-3-15%20f118.pdf"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://www.margaretthatcher.org/document/106825"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://doc.ukdataservice.ac.uk/doc/3280/mrdoc/pdf/a3280uab.pdf"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1990/the-exchange-rate-mechanism-of-the-european-monetary-system.pdf"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://www.margaretthatcher.org/archive/1990CAC6"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://api.parliament.uk/historic-hansard/commons/1990/nov/13/personal-statement"
+    ],
+    [
+      "12 - Victory and vulnerability.html",
+      "https://researchbriefings.files.parliament.uk/documents/SN01366/SN01366.pdf"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://wellcomecollection.org/stories/a-brief-history-of-contraception"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://blog.sciencemuseum.org.uk/celebrating-70-years-of-the-nhs/"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://hansard.parliament.uk/Commons/1976-11-16/debates/b462c815-87cd-46b3-a021-720e17591ad4/FamilyPlanningServices"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://navigator.health.org.uk/theme/formal-birth-control-services-married-women"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.legislation.gov.uk/ukpga/1970/45/pdfs/ukpga_19700045_en.pdf"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/industrycommunity/collections/equal-pay/ford-strike/"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://blogs.lse.ac.uk/lsereviewofbooks/2020/03/03/5-key-items-to-see-in-lse-library-exhibition-social-revolution-womens-liberation-and-gay-liberation-in-the-1970s-and-80s/"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.npg.org.uk/collections/reframing-narratives-women-in-portraiture/female-focus-page/sally-fraser-photographing-womens-lib"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://phm.org.uk/blogposts/jayaben-desai-grunwick-strike/"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.legislation.gov.uk/ukpga/1970/41/pdfs/ukpga_19700041_en.pdf"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://commonslibrary.parliament.uk/research-briefings/cbp-11481/"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.legislation.gov.uk/ukpga/1975/65/pdfs/ukpga_19750065_en.pdf"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://api.parliament.uk/historic-hansard/commons/1983/jul/20/sex-discrimination"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://webfs.oecd.org/Els-com/Family_Database/PF2_5_Trends_in_leave_entitlements_around_childbirth_annex.pdf"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf25"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/womeninthelabourmarket/2013-09-25/pdf"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://researchbriefings.files.parliament.uk/documents/RP01-75/RP01-75.pdf"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://manuscripts.nls.uk/agents/corporate_entities/7705"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://www.nls.uk/collections/stories/society-and-politics/beth-junor-s-greenham-common-archive/"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://phm.org.uk/blogposts/womens-liberation-movement/"
+    ],
+    [
+      "13 - Women work and family.html",
+      "https://api.parliament.uk/historic-hansard/written-answers/1990/jul/10/women-higher-education"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/educationreformact1988/"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://education-uk.org/documents/des/circular10-65.html"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://www.legislation.gov.uk/ukpga/1979/49/pdfs/ukpga_19790049_en.pdf"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://hansard.parliament.uk/commons/1979-06-19/debates/5351d373-a744-4868-9f10-40444e82408e/EducationBill"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/written-answers/1988/nov/14/pupil-statistics"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://researchbriefings.files.parliament.uk/documents/CBP-10155/CBP-10155.pdf"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://education-uk.org/documents/robbins/robbins1963.html"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://www.open.ac.uk/library/digital-archive/featured/151"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://about.open.ac.uk/policies-and-reports/facts-and-figures"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://university.open.ac.uk/scotland/about/our-story"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://education-uk.org/documents/speeches/1976ruskin"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://www.legislation.gov.uk/ukpga/1981/60/enacted/data.xht?view=snippet&wrap=true"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/special-services-education/"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://hansard.parliament.uk/Commons/1985-07-23/debates/28092ae0-5c4f-4535-a6e6-59f7e2842ce2/GeneralCertificateOfSecondaryEducation"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://www.cambridge.org/ge/news-and-insights/insights/what-have-GCSEs-ever-done-for-us"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://www.legislation.gov.uk/ukpga/1988/40/pdfs/ukpga_19880040_en.pdf"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://hansard.parliament.uk/commons/1989-01-31/debates/feee1852-8747-42c3-9e71-e577a11de40e/EducationReform"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/325816/DFE-RR359.pdf"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://researchbriefings.files.parliament.uk/documents/RP04-08/RP04-08.pdf"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://explore-education-statistics.service.gov.uk/methodology/student-loan-forecasts-for-england"
+    ],
+    [
+      "14 - Education and opportunity 1964-90.html",
+      "https://hansard.parliament.uk/Commons/1981-07-02/debates/44582ac8-8c48-4ab7-b6a9-2686a303eea8/UniversityGrants"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.gov.uk/government/statistics/historical-crime-data"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/methodologies/userguidetocrimestatisticsforenglandandwales"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.parliament.uk/contentassets/3c816b8b41994f35bfb9b7e912d8699e/olympicbritain.pdf"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://lordslibrary.parliament.uk/research-briefings/lif-2015-0044/"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://members.parliament.uk/member/732/career"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.legislation.gov.uk/ukpga/1967/80/pdfs/ukpga_19670080_en.pdf"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://assets.publishing.service.gov.uk/media/5a7c63bce5274a7ee256724a/1022.pdf"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/written-answers/1967/nov/09/parole-boards-guidance"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/written-answers/1996/nov/14/community-service"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://hansard.parliament.uk/lords/1978-03-13/debates/e2a8501b-c0cf-4ba3-927e-66ee930d5a49/Non-CustodialSentencingOfOffenders"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://hansard.parliament.uk/Commons/1980-12-03/debates/2f354b3d-e39f-4803-800e-841314ee9f65/DetentionCentreReleases%28Reconvictions%29"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/written-answers/1984/jul/30/detention-centre-regimes"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://hansard.parliament.uk/Commons/1986-06-26/debates/4215bf72-3360-4b00-b01c-dca3348b65fe/HomeDepartment"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/commons/1987/apr/01/death-penalty"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/lords/1990/apr/26/manchester-prison-violence"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/written-answers/1980/jan/16/police-complaints"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.policeconduct.gov.uk/sites/default/files/documents/IOPC_Appraisal_Policy.pdf"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-brixton-riots-and-the-scarman-report/"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/commons/1981/dec/10/scarman-report"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.legislation.gov.uk/ukpga/1981/47/pdfs/ukpga_19810047_en.pdf"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://hansard.parliament.uk/commons/1981-01-19/debates/c651759f-5c44-45f4-aa5c-34845dae970e/OrdersOfTheDay"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://www.legislation.gov.uk/ukpga/1984/60/enacted"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://hansard.parliament.uk/Commons/2008-01-22/debates/0801235000018/CriminalProceedingsDisclosureOfInformation"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://researchbriefings.files.parliament.uk/documents/RP09-97/RP09-97.pdf"
+    ],
+    [
+      "15 - Crime punishment and the state 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/commons/1989/oct/19/public-house-bombings-guildford-and"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.thebeatles.com/us-tour-timeline"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.thebeatles.com/beatles-anthology-0"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://downloads.bbc.co.uk/historyofthebbc/1980s.pdf"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://downloads.bbc.co.uk/historyofthebbc/1970s.pdf"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://phm.org.uk/blogposts/protest-playlist-a-djs-mancunian-highlights/"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://phm.org.uk/collections-display/?irn=50603"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://britishculturearchive.co.uk/acid-house/"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.bbfc.co.uk/release/my-beautiful-laundrette-q29sbgvjdglvbjpwwc0zmzewodc"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://researchbriefings.files.parliament.uk/documents/RP96-48/RP96-48.pdf"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://publications.parliament.uk/pa/ld200910/ldselect/ldcomuni/37/3707.htm"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://hansard.parliament.uk/Commons/1988-11-02/debates/a20ebc99-7b3b-4bd1-bed3-2434fc0a2de6/BroadcastingAndTerrorism"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.thefa.com/news/2014/Jul/29/england-west-germany-world-cup-final-1966-4-2"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://downloads.bbc.co.uk/mypension/en/prospero_october_2014.pdf"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.thefa.com/news/2018/oct/30/viv-anderson-black-history-month-301018"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://torvillanddean.com/history/"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://api.parliament.uk/historic-hansard/commons/1990/jan/29/hillsborough-stadium-disaster-taylor"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://library.essex.ac.uk/NVALA"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.bbfc.co.uk/film-media-resources/legislation/the-video-recordings-act"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://culturespacecoventry.com/two-tone"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.concern.net/news/ethiopia-timeline-history"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://researchbriefings.files.parliament.uk/documents/SN04597/SN04597.pdf"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.bbfc.co.uk/release/monty-pythons-life-of-brian-q29sbgvjdglvbjpwwc0yotc5odc"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://bfidatadigipres.github.io/big%20screen%20classics/2024/12/11/life-of-brian/"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.nhs.uk/conditions/hiv-and-aids/"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co148292/government-aids-awareness-leaflet-leaflets"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://researchbriefings.files.parliament.uk/documents/RP00-47/RP00-47.pdf"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://ipa.co.uk/knowledge/case-studies/dhsscoi-aids-public-education-1986-88"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://player.bfi.org.uk/free/film/watch-aids-monolith-1987-online"
+    ],
+    [
+      "16 - Culture media and social change 1964-90.html",
+      "https://www.legislation.gov.uk/ukpga/1988/9/pdfs/ukpga_19880009_en.pdf"
+    ]
+  ]
+}

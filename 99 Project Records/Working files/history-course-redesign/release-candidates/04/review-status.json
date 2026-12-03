@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-reviewed-sources\\ch04-permissive-society.html",
+  "source_sha256": "4c7d9433eb50902e63725b1c0caf5a1b0a928daec947275afac5521406b3393f",
+  "number": 4,
+  "reading": "04 - Private lives and the permissive society",
+  "companion": "04 - Recall and reasoning",
+  "design_version": "1.1.1",
+  "reviewed_at": "2026-11-04T02:02:45.783700",
+  "review_note": "Full revised text read, source corrections checked, all 14 reading and 7 companion pages inspected at full size; source-note pages rechecked after final citation addition. Repairs cover Wolfenden scope, privacy and age limits, divorce grounds, 1959 public-good defence, NHS access qualification and Section 28 scope. Separate authored Jenkins causation plan and blurt feedback examples.",
+  "files": {
+    "04 - Private lives and the permissive society.pdf": "8e4cd440fcf47b39f921d261bbf7e376f4984c24fcfe84eaab860ffd11401e31",
+    "04 - Recall and reasoning.pdf": "d40ca5efd8facba496ab6837e18d1596bbfbd3fe297e439dfd3ce0a89c644b3c"
+  }
+}

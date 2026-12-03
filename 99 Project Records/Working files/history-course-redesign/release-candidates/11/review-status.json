@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-drafts\\ch11-world.html",
+  "source_sha256": "2e0a2e4d15b4b795bf452f5c93f009b28da6573bb2ee8cecb0125cbf8e663044",
+  "number": 11,
+  "reading": "11 - Thatcher and the wider world",
+  "companion": "11 - Recall and reasoning",
+  "design_version": "1.2.0",
+  "reviewed_at": "2026-11-04T05:07:35.265587",
+  "review_note": "Independent Codex historical/teaching review and repair verification; every final page visually inspected, with changed-page rechecks; paragraph retention passed. See CH10-13-INTEGRATION and FINAL-VISUAL reports, or CH16-INDEPENDENT and FINAL-VISUAL reports. Actual Claude follow-up remains pending during usage cap.",
+  "files": {
+    "11 - Recall and reasoning.pdf": "f5a3bca15965b1b6a866a0d253fa7eb14e114087dea6a3996f4a8b24b54f5df4",
+    "11 - Thatcher and the wider world.pdf": "a291ef3c29b635964ab509d1cc5e2ead9c231a39afd82a9fb284e38100e8ec7e"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\06\\06 - Recall and reasoning.html",
+  "source_sha256": "3a36fab7c4fe9803c5203aab63e88d2e6a52cac9e9ca5faf74c9b9588ffdf090",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\06\\06 - Recall and reasoning.pdf",
+  "output_sha256": "42321c6adb7805df5696b5e232150c048a316ed61eab2241d4e73e33c2b8b710",
+  "pages": 9,
+  "title": "06 - Recall and reasoning",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1504,
+    584,
+    1578,
+    1690,
+    1653,
+    1629,
+    821,
+    1487,
+    1642
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

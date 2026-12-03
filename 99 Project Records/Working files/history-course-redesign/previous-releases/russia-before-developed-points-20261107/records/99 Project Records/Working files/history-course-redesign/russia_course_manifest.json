@@ -1,0 +1,134 @@
+{
+  "course": "Russia 1917–91",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "From revolution to one-party rule, 1917–24",
+      "status": "reviewed",
+      "html": "01 - From revolution to one-party rule 1917-24.html",
+      "pdf": "01 - From revolution to one-party rule 1917-24.pdf",
+      "companion": "01 - Recall and reasoning.html",
+      "pages": 14,
+      "companion_pages": 10,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 2,
+      "title": "How Stalin built personal rule, 1928–53",
+      "status": "reviewed",
+      "html": "02 - How Stalin built personal rule 1928-53.html",
+      "pdf": "02 - How Stalin built personal rule 1928-53.pdf",
+      "companion": "02 - Recall and reasoning.html",
+      "pages": 13,
+      "companion_pages": 10,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 3,
+      "title": "Reform, stability and stagnation, 1953–85",
+      "status": "reviewed",
+      "html": "03 - Reform, stability and stagnation 1953-85.html",
+      "pdf": "03 - Reform, stability and stagnation 1953-85.pdf",
+      "companion": "03 - Recall and reasoning.html",
+      "pages": 20,
+      "companion_pages": 18,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 4,
+      "title": "Reform and the end of the USSR, 1985–91",
+      "status": "reviewed",
+      "html": "04 - Reform and the end of the USSR 1985-91.html",
+      "pdf": "04 - Reform and the end of the USSR 1985-91.pdf",
+      "companion": "04 - Recall and reasoning.html",
+      "pages": 17,
+      "companion_pages": 17,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 5,
+      "title": "War Communism and the NEP, 1917–28",
+      "status": "reviewed",
+      "html": "05 - War Communism and the NEP 1917-28.html",
+      "pdf": "05 - War Communism and the NEP 1917-28.pdf",
+      "companion": "05 - Recall and reasoning.html",
+      "pages": 12,
+      "companion_pages": 15,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 6,
+      "title": "Stalin’s economic transformation, 1928–53",
+      "status": "reviewed",
+      "html": "06 - Stalin's economic transformation 1928-53.html",
+      "pdf": "06 - Stalin's economic transformation 1928-53.pdf",
+      "companion": "06 - Recall and reasoning.html",
+      "pages": 13,
+      "companion_pages": 14,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 7,
+      "title": "Economic reform and its limits, 1953–91",
+      "status": "reviewed",
+      "html": "07 - Economic reform and its limits 1953-91.html",
+      "pdf": "07 - Economic reform and its limits 1953-91.pdf",
+      "companion": "07 - Recall and reasoning.html",
+      "pages": 13,
+      "companion_pages": 13,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 8,
+      "title": "Media, propaganda and religion",
+      "status": "reviewed",
+      "html": "08 - Media, propaganda and religion 1917-91.html",
+      "pdf": "08 - Media, propaganda and religion 1917-91.pdf",
+      "companion": "08 - Recall and reasoning.html",
+      "pages": 13,
+      "companion_pages": 13,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 9,
+      "title": "Police, terror and dissent, 1917–91",
+      "status": "reviewed",
+      "html": "09 - Police, terror and dissent 1917-91.html",
+      "pdf": "09 - Police, terror and dissent 1917-91.pdf",
+      "companion": "09 - Recall and reasoning.html",
+      "pages": 12,
+      "companion_pages": 12,
+      "companion_method": "Complete essay-plan walkthrough v1.2.0"
+    },
+    {
+      "number": 10,
+      "title": "Culture and the boundaries of expression, 1917–91",
+      "status": "pending"
+    },
+    {
+      "number": 11,
+      "title": "Work, housing and security, 1917–91",
+      "status": "pending"
+    },
+    {
+      "number": 12,
+      "title": "Women and family, 1917–91",
+      "status": "pending"
+    },
+    {
+      "number": 13,
+      "title": "Education and young people, 1917–91",
+      "status": "pending"
+    }
+  ],
+  "source_guide": {
+    "status": "reviewed",
+    "html": "Source questions - value and weight.html",
+    "pdf": "Source questions - value and weight.pdf",
+    "pages": 15,
+    "sha256": "5cfe4a09513de6ff2f044ae77a9edd5439d61e22dc4fa6cd64743f9642762a1e",
+    "review": "RUSSIA-SOURCE-METHOD-REVIEW.md; RUSSIA-SOURCE-METHOD-VISUAL-REVIEW.md"
+  },
+  "status": "2 of 13 chapters released, plus source-method guide; chapters 03–13 remain to be rebuilt",
+  "checkpoint_at": "2026-11-04 05:34 UTC"
+}

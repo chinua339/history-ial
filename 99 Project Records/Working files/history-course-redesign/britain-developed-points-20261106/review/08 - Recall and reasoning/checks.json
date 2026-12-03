@@ -1,0 +1,38 @@
+{
+  "file": "08 - Recall and reasoning.html",
+  "source_text_preserved": true,
+  "pages": 12,
+  "previous_pages": 11,
+  "blocks": 49,
+  "missing_blocks": [],
+  "gloss_extraction_issues": [],
+  "teaching_bullets": 12,
+  "pdf_sha256": "6596ad7c39012dc40ca4434f6f739942123e85dbbb71c3188e94e95927c72a90",
+  "html_sha256": "e39e0f2f548825c482473b9632558aadd0345f21bf7a10e874334136a3007493",
+  "visual_review": "Complete: pages 1–12 individually inspected at 1400 px, plus final all-page contact sheet; every changed page re-inspected after pagination repairs. No unresolved clipping, overlap or missing text.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "visual_review_rechecked_pages": [
+    3,
+    4,
+    11,
+    12
+  ],
+  "visual_review_repairs": [
+    "p: Between 1969 and 1979 British governments — widows:3;orphans:3",
+    "p: Explain how an action intended to restore order — break-inside:avoid"
+  ],
+  "visual_reviewer": "/root/britain_07_11"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-drafts\\ch13-women.html",
+  "source_sha256": "fd51760761970e9429cc4dd93bc21bf25711854a7b5ef6895fbd91530106bd1e",
+  "number": 13,
+  "reading": "13 - Women work and family",
+  "companion": "13 - Recall and reasoning",
+  "design_version": "1.2.0",
+  "reviewed_at": "2026-11-04T05:09:45.971169",
+  "review_note": "CH13 independent historical/teaching review, education evidence supplement, CH10-13 companion integration repairs verified, CH10-13-FINAL-VISUAL-REVIEW closes all final pages; retention169 blocks passed. Actual Claude follow-up pending usage reset.",
+  "files": {
+    "13 - Recall and reasoning.pdf": "231f50be03e6e855f1b46874d0c9bcb22860c6528fe71e6f8d708694e5d1f15a",
+    "13 - Women work and family.pdf": "4a5e52c18e849db9df96bd920239927658a14a666b59e889294638fb14ee13f9"
+  }
+}

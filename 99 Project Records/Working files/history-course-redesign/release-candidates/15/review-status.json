@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-drafts\\ch15-crime.html",
+  "source_sha256": "ff0ea2081f7a6601ce32d517cf7be164582d18e0f400c94b1257c44037162b1e",
+  "number": 15,
+  "reading": "15 - Crime punishment and the state 1964-90",
+  "companion": "15 - Recall and reasoning",
+  "design_version": "1.2.0",
+  "reviewed_at": "2026-11-04T04:48:50.289871",
+  "review_note": "Independent CH15-INDEPENDENT-REVIEW including finalrepairverification; CH15-FINAL-VISUAL-REVIEW covers all15reading+11companionpages afterrerender.128blocks retainedonce. ActualClaude followuppending.",
+  "files": {
+    "15 - Crime punishment and the state 1964-90.pdf": "7cde03c507539b1e0e3d83e4558511b8b6fffb45950daca7cf41a06111990f4a",
+    "15 - Recall and reasoning.pdf": "88b1cd872443620140e92d45bb11f5a8ddba680dbb63188a2ffd564f14c70054"
+  }
+}

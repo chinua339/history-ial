@@ -1,0 +1,80 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\11\\11 - Thatcher and the wider world.html",
+  "source_sha256": "3743d130c8d447435d60d3eb28f902533c0128de7485461b4b49b9eb18a1df15",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\11\\11 - Thatcher and the wider world.pdf",
+  "output_sha256": "a291ef3c29b635964ab509d1cc5e2ead9c231a39afd82a9fb284e38100e8ec7e",
+  "pages": 19,
+  "title": "Thatcher and Britain's place in the world",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1705,
+    1623,
+    1877,
+    1642,
+    1824,
+    1825,
+    1654,
+    1767,
+    1839,
+    1701,
+    1710,
+    1765,
+    1706,
+    1735,
+    1825,
+    1851,
+    2098,
+    2657,
+    1404
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

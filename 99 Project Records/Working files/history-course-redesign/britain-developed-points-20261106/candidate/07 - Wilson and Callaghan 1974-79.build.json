@@ -1,0 +1,83 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\candidate\\07 - Wilson and Callaghan 1974-79.html",
+  "source_sha256": "95c812365057a449fc4f51058fdac9fcbdf4f09877fe55cfdabcf62451b012de",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\candidate\\07 - Wilson and Callaghan 1974-79.pdf",
+  "output_sha256": "4998abb4387e5567ca3780fccd2711878db9f6164649ea849af850cd52367817",
+  "pages": 22,
+  "title": "Wilson and Callaghan, 1974–79",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1275,
+    1795,
+    1532,
+    1532,
+    1540,
+    1738,
+    1551,
+    1601,
+    1488,
+    1681,
+    1743,
+    1708,
+    1134,
+    1555,
+    1199,
+    1644,
+    1338,
+    1233,
+    1501,
+    1112,
+    2732,
+    2426
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

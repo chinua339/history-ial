@@ -1,0 +1,29 @@
+{
+  "stewart": {
+    "source": "02 Textbooks and Reading\\Unit 1 Britain\\British Political History 1945-90 - Consensus and Conflict - Pearson 2010.pdf",
+    "pdf_offset": 10,
+    "extracted_printed_pages": [
+      1,
+      190
+    ],
+    "warning": "OCR may misread tables/numbers. Extraction is not independent verification; inspect original when in doubt."
+  },
+  "clayton": {
+    "source": "02 Textbooks and Reading\\Unit 1 Britain\\Mass Media Popular Culture and Social Change in Britain since 1945 - Pearson 2010.pdf",
+    "pdf_offset": 10,
+    "extracted_printed_pages": [
+      1,
+      177
+    ],
+    "warning": "OCR may misread tables/numbers. Extraction is not independent verification; inspect original when in doubt."
+  },
+  "russia": {
+    "source": "02 Textbooks and Reading\\Unit 2 Russia\\Communist States in the 20th Century - Pearson 2015.pdf",
+    "pdf_offset": 2,
+    "extracted_printed_pages": [
+      1,
+      138
+    ],
+    "warning": "OCR may misread tables/numbers. Extraction is not independent verification; inspect original when in doubt."
+  }
+}

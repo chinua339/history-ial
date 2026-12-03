@@ -1,0 +1,84 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\candidate\\11 - Thatcher and the wider world.html",
+  "source_sha256": "4111571d48c776bdb513785eef85d1164c8b9db9f4ee217ffd6708164ebde4f2",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\candidate\\11 - Thatcher and the wider world.pdf",
+  "output_sha256": "1252d511e54cc55e865fccf0dde7f07da9a7b05317f2f7d218b9d91eb9fd24e0",
+  "pages": 23,
+  "title": "Thatcher and Britain's place in the world",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1572,
+    1392,
+    1475,
+    1515,
+    1502,
+    1544,
+    1650,
+    1690,
+    1222,
+    1776,
+    1579,
+    1535,
+    1402,
+    1684,
+    1523,
+    1554,
+    1470,
+    1567,
+    1638,
+    1380,
+    2526,
+    2737,
+    216
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

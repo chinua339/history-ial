@@ -1,0 +1,97 @@
+# History IAL - shared working instructions
+
+## Folder organisation — 7 November 2026
+
+The user requested a full folder tidy-up. The current learner entry point is **`00 START HERE.html` at the project root**, with separate `00 START HERE.html` pages inside each unit:
+
+- `01 Unit 1 - Britain 1964-90`
+- `02 Unit 2 - Russia 1917-91`
+- `03 Unit 3 - USA Civil Rights 1865-2009`
+- `04 Unit 4 - Superpower Relations 1943-90`
+- `05 Shared Guides and Study Log`
+- `90 Previous Versions`
+- `99 Project Records`
+
+Each unit uses `01 Lessons and Practice`, `02 Revision Banks`, `03 My Answers and Feedback`, `04 Past Papers and Mark Schemes`, `05 Textbooks and Reading` and `06 Specification and Exemplars`. Britain/Russia retain their editable course files in `99 Reading Views and Course Sources`. Earlier Russia booklets remain under the Russia unit's `90 Earlier Study Materials`.
+
+The canonical shared handover and skill now physically reside in `99 Project Records/Shared Handover/`; working files are in `99 Project Records/Working files/`. Old root paths, including `07 Shared Handover/` and `work/`, remain as hidden compatibility links. Old single-file paths are retained as hard links. Do not delete these thinking they are duplicate copies. Use the visible unit folders for new work and new links. Read `FOLDER GUIDE.md`; the exact relocation map, preservation inventory and verification are in `99 Project Records/Working files/folder-organisation-2026-11-07/`.
+
+**Russia availability found during organisation:** rebuilt reading and companion files for chapters 01–09 are present, with per-chapter manifest entries and Claude review records dated 5 November for the additional chapters. Chapters 10–13 are pending in the manifest. The older summary field and 4 November handover still say only 01–02; this is a stale summary, not evidence that the newer files are absent. The new navigation says **available**, not newly independently audited. This folder task did not re-review the historical content or certify the later chapters. Consult the current files and their specific reviews before further production; do not recreate chapters 03–09 solely from the old summary.
+
+Original textbooks, official PDFs, answers and teaching PDFs were moved without content changes. Existing HTML navigation links were updated, with pre-edit copies preserved. The live tutor Google Doc was not changed.
+
+Help Chinua prepare for Pearson Edexcel International A Level History YHI01, January 2027. This is not Functional Skills and not OCR or the UK Edexcel 9HI0 assessment.
+
+## Britain reading-format update — 6 November 2026
+
+All 16 Britain teaching chapters and all 16 recall/reasoning companions now use introductory explanation with developed bullet points and connecting prose. Full model introductions, paragraphs and conclusions remain prose. All original historical wording, evidence, qualifications, figures and source references are retained; this is a format revision, not a new historical fact audit. The current set is 323 reading + 208 companion pages = 531 pages.
+
+The existing course filenames and the START HERE reading/test copies have been replaced. Previous files are preserved in `work/history-course-redesign/previous-releases/britain-before-developed-points-20261106/`. Review and final-file checks: `work/history-course-redesign/britain-developed-points-20261106/REVIEW.md`. Shared History method is now **1.3.0**. The map, story overview, original textbooks, official papers, Russia and live tutor Google Doc are unchanged. No learner progress is inferred. This supersedes the earlier Britain format/page-count snapshots only.
+
+## Saved course status — 4 November 2026
+Read the controlling checkpoint at the top of `07 Shared Handover/HANDOVER.md` and `07 Shared Handover/CURRENT-STATUS.md`. Britain: all 16 chapters released (475 pages). Russia: chapters 01–02 plus the source-method guide released (62 pages); 03–13 remain unfinished. The old teaching sets are previous references. Shared History skill version 1.3.0 controls the method (Britain reading format updated 6 November 2026); current manifests and review records control release status. Actual Claude follow-up is pending, distinct from completed additional Codex reviews. No automatic background continuation or learner mastery is claimed.
+
+## Papers and starting point
+- WHI01/1D Britain 1964-90: 12 January 2027. Studied a long time ago. Chinua clarified on 3 November 2026 that this should be taught from the beginning, not treated as quick relearning; assume no secure retained knowledge and build understanding in manageable sections.
+- WHI02/1C Russia 1917-91, From Lenin to Yeltsin: 15 January 2027. New learning.
+- WHI03/1D Civil Rights and Race Relations in the USA 1865-2009: 20 January 2027. Prior OCR knowledge; adapt scope and technique.
+- WHI04/1C The World Divided: Superpower Relations 1943-90: 25 January 2027. User says not really studied before.
+- Each paper is 2 hours, 50 raw marks and 25% of IAL. There is no coursework in this qualification.
+- User-provided clock times: first three 09:30, final paper 07:00. Britain end time was truncated; 11:30 is inferred only. Pearson lists first three Afternoon, final Morning. User has deferred clock-time administration; do not prioritise or repeatedly ask about it. Do not silently convert or create reminders.
+
+## Source order and boundaries
+Read 07 Shared Handover/HANDOVER.md first. The current navigation page is 00 Start Here/History IAL - Start here.html. The initial Research and setup PDF remains useful for textbook identification; its original source counts are superseded by the handover and archive index.
+Use 01 Official Specification and Guides/Specification - Issue 6.pdf as scope authority. Relevant printed pages: Britain 21-22, Russia 28-29, USA 42-44, Superpowers 51-52. PDF pages are printed page +6. Topic guides, resource mapping and older Getting Started guidance are supporting sources; current specification and exact paper control conflicts.
+Textbook resource mapping is a Pearson document from 2015, verified as available on 1 Nov 2026; its old publication forecasts and web links are not current availability guarantees. The user has supplied Communist States in the 20th Century (9781447985273), saved in 02 Textbooks and Reading/Unit 2 Russia. The user also supplied the two mapped 2010 Britain textbooks (9781846905056 and 9781846905063), saved unchanged in 02 Textbooks and Reading/Unit 1 Britain; see Book records.json and the handover for identity checks and mapping limits. The intended USA and Superpowers core textbooks are still to be acquired. This is a UK Edexcel book: use mapped historical content, not its UK exam format or coursework instructions. A purchase link, preview or contents page is not the full book.
+The old Civil Rights textbook is OCR 1865-1992, ISBN 9781510457935; use only relevant historical content, not OCR assessment instructions. The IAL USA unit concerns black-white race relations and reaches 2009; do not import the full OCR women/workers/Native Americans syllabus.
+Preserve source files. Use lawful purchased/owned books or public publisher samples; do not claim to possess an ebook that has only been identified. Map each source to the IAL specification before authoring.
+Do not invent quotations, statistics, historians' views, dates, marks or learner progress. Separate historical evidence from interpretation and uncertainty. Label generated questions and model answers as authored.
+
+## Teaching and assessment
+**Essay-plan clarification, 4 November 2026:** Chinua accepts the rebuilt continuous teaching direction but wants the recall/reasoning companions clearer and more precise. Each worked question should show a short introduction, distinct possible main-body paragraphs, specific evidence individually explained and linked to the question, developed evaluation, and a complete weighted judgement. Recommend the strongest/easiest-to-justify line from the evidence and explain other defensible routes and their limits. This is a walkthrough of an essay plan, not general advice or an unexplained evidence list. Keep recall prompts separate and precise. Apply this to the whole rebuilt course; chapter 01's 1964-only authored plan does not replace the two-election official plan in chapter 02.
+
+Use the canonical shared skill `07 Shared Handover/skills/teach-history-from-first-principles/SKILL.md` for History teaching, course production and blurt feedback. Its linked references contain the teaching, source-check, historical-reasoning and publishing standards. Both Codex and Claude must use the same project copy; installed skill copies are mirrors.
+
+**Controlling reset - Chinua, 4 November 2026:** the old Britain material is inadequate as a main teaching resource: too brief, insufficient context and bigger picture, unexplained terms, weak essay reasoning and cramped design. He explicitly authorised a complete rebuild of Britain, then Russia, in collaboration with Claude, starting with a small fully taught section and a new shared History skill. Sustained overnight work is authorised. Earlier claims that old resources were ready/usable do not constitute acceptance of their teaching quality.
+
+Do not use the Business revision-booklet skill, its template or pedagogical structure for History. Preserve it for Business. Teach as an excellent private history teacher: original continuous prose with textbook-level substance, clear UK English, the setting and inherited problems, people and institutions, chronology, aims and choices, causal mechanisms, consequences, connections and defensible competing interpretations. Define unfamiliar terms in context. Assume no secure retained knowledge. Manageable instalments form one complete connected course; do not shorten explanations to hit a page limit.
+
+Use supplied textbooks and the relevant current teaching section for historical knowledge, checked against the official scope and reliable evidence. Do not substitute generic web-fact lists. Separate fact, inference and interpretation. Prior reviews and handovers are not evidence that every source has been reread in this chat.
+
+Chinua's content routine is **read a manageable taught section -> cover -> unprompted blurt -> assess -> targeted repair -> explain back where needed**. Assess a blurt as recall and understanding, not an essay. Read the whole attempt; ignore typos, spelling, grammar and rough organisation when meaning is clear. Credit correct ideas in his own words. Assess significant coverage gaps and depth: events, dates, chronology, terminology, causes, consequences and links. Distinguish error/partial understanding, important omission, optional precision and material not yet taught. Give at most three priority repairs at once, explain exact missing connections and move on when the core is sound. Do not demand verbatim recall, repeat resolved corrections, invent mastery scores or impose a progress tracker. Delayed recall and independent application test retention; reading alone is not mastery.
+
+For requested essay plans, each distinct argument follows **Point -> Explanation -> Evidence**, with precise knowledge and a direct link to the exact claim. Develop relevant counterarguments properly and finish with a weighed judgement. This is Chinua's planning preference, not a compulsory Pearson formula. A brief introduction can establish context, factors/themes, criteria and a line of argument; developed arguments and mini-judgements lead to a conclusion applying the criteria. Evidence may precede explanation in finished prose. Weigh factors for causation/significance; compare themes or periods for extent/change/comparison. Do not enforce three paragraphs, equal sides or a counterargument in every paragraph. Do not paste generic argument blocks between questions.
+
+Provide a requested plan or answer directly; do not turn it into a quiz unless asked. Respect requests for only one paragraph or side. When testing, show the model after the student's attempt; honour skip/next promptly. Start appropriate timed writing during learning without allowing exam drilling to replace teaching.
+
+Mark only a complete student answer against the exact official question and matching mark scheme; consult a substantive examiner report when available. Inspect handwriting visually. Marks are estimates. Distinguish blurt comprehension from independent exam performance. Preserve the separate source/interpretation methods for each paper:
+Paper 1: choose two of four 25-mark essays evaluating the stated interpretation; no provided extracts.
+Paper 2: compulsory source questions 10 marks (value) and 15 marks (weight), plus one 25-mark essay from three. Q1a does not reward discussion of source limitations; Q1b requires weighed evaluation. Use nominated source areas from bold italics in the specification.
+Paper 3: compulsory 25-mark evaluation of two contemporary sources together, plus one 25-mark breadth essay from two. Compare across the question's required topics/periods.
+Paper 4: compulsory 25-mark historians' interpretations question (1943-53), plus one 25-mark essay from two on later specified topics. Test the views using contextual knowledge; do not substitute generic primary-source provenance criticism for interpretation evaluation.
+The January 2025 Britain examiner-report file is a one-page notice saying no report was published because of insufficient entries. Do not describe it as substantive examiner feedback.
+The collected public archive is indexed in 03 Past Papers/Archive index.html: 231 exam PDF files, with 15 notice-only reports clearly distinguished. January/June 2026 materials are restricted and not downloaded; three older public files remain unlocated. June 2021 materials were for teacher-assessed grades, not an ordinary examination sitting. See the manifest and handover for exact gaps.
+Russia Q1(a)'s top band is Level 3, 7-10. The June 2025 Russia mark scheme omits that generic grid; consult January 2025 or the sample assessment materials alongside the question-specific scheme.
+
+## Live shared tutor document
+Chinua's ongoing shared Google Doc with his tutor is "Chinua IAL History": https://docs.google.com/document/d/1aHCMaYna10q6Vj4VS2s4FfdwMaDMp3-_WTolH05q5Yw/edit?tab=t.0
+Keep this link available in this project. When tutor notes, lesson follow-up, related essay feedback or study planning are relevant, open the live document through the connected Google Drive tools and read its latest content; do not assume an earlier extract is current. This is tutor/student work, not a replacement for the official IAL specification or mark schemes.
+Read access through Codex's connected Google Drive was verified on 2 November 2026. The locally shared link does not itself grant Claude or another session Google access; each needs an authorised connection. If access fails, report that rather than claiming to have read updates. The document remains the live original, with no automatic local content sync or background monitoring configured.
+
+## Materials and collaboration
+The user commissioned an exam-answer pamphlet and full public exam archive. These are now delivered: 04 Revision Booklets/History IAL - How to answer every question.pdf, plus an official specification extract in 01 Official Specification and Guides. The earlier Russia method/design were approved at the time and Claude completed that set; the 4 November reset now authorises its replacement after Britain. Codex independently reviewed all 15 PDFs (137 pages) on 2 November 2026; corrections and late-period gaps remain, so do not describe them as cleared. See the latest handover and Russia full-check report. The original pilot restriction is superseded for Russia; do not extend production to another course without the applicable source mapping and user instruction.
+The 4 November rebuild replaces the old layout completely with a professional continuous-reading design. Retain the previously selected palette: warm-cream page (#fbf3e4, including margins), black text (#111111) and one strong red accent (#d62828), with gold (#b8860b) only for "Must know" and "Common confusion". No blue, no white, no rainbow or pastel schemes (earlier muted and multi-colour schemes were rejected). Britain retains a slightly brighter palette at the user’s request (page #fff8ea, red #ef233c, yellow #f2a900 / #ffe9a8 Must-know boxes). Preserve official original PDFs unchanged.
+When requested, build continuous-reading teaching booklets with chronology, precise evidence, explained causal links, competing arguments and source references; separate recall/practice and answer guides. Audit full specification coverage and render every finished PDF page.
+Both Codex and Claude use this same folder. Read the handover before editing. Preserve superseded versions, record meaningful changes and pending questions, and avoid editing the same file simultaneously. Read `07 Shared Handover/HISTORY-REBUILD-COORDINATION.md` for file ownership during the rebuild. Keep intermediate scripts in work. App conversation histories are not automatically shared; files are the shared record.
+Current week (user decision, 2 November 2026): Russia plus Britain with the tutor; Superpowers paused this week. The earlier 24-hour split was provisional, not a fixed user commitment. Review pace after actual study; protect sleep and gym. Learning pace determines adjustment, not a grade guarantee.
+
+## Productivity guard (user instruction, 4 November 2026) - applies to Codex/ChatGPT and Claude
+Chinua says he tends to over-optimise: refining setup, tools, formats, designs and checks when he should be doing the task at hand, and this wastes time. Getting things right is fine, but your job is to raise his productivity, not stall it.
+- Be obvious about it. When a request looks like over-optimising rather than studying or finishing the task in front of him, say so plainly at the start of your reply, e.g. "Warning: this looks like over-optimising. Is it worth the time, or should we just do X?"
+- Judge by whether the change helps him learn or produce exam answers soon. More polish, more redesigns, extra verification passes or setup tweaks with little study payoff count as over-optimising.
+- After the warning, recommend a practical stopping point and the concrete next study step (recall, timed writing or the next section). Complete useful fixes within the user's requested scope, then move on; don't keep polishing in silence.
+- Preserve accuracy, essential explanations and required source/layout checks. Do not impose arbitrary time or page limits, compress essential teaching, or override Chinua's explicit instructions in the name of productivity.
+
+## Shared tutor document style - 5 November 2026
+Keep tutor-facing edits as ordinary student essay plans in clear, natural language: introduction, points, explanations, examples, however/limits, and conclusion. Do not insert assistant process notes, authorship labels, source/audit sections, alternative-route coaching, or headings such as 'Weighted conclusion' and 'Other defensible route'. Keep source verification and editing records outside the shared tutor document. Preserve historical accuracy, original question images and the user's argument; do not invent personal experiences or deliberately add errors to imitate the student.
+

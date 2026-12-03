@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-reviewed-sources\\ch08-northern-ireland.html",
+  "source_sha256": "bb1f3de6d463ee3f9d221dc4575b106bc9e96e65f49dfdf3f7b7e02c658659e8",
+  "number": 8,
+  "reading": "08 - Northern Ireland 1964-79",
+  "companion": "08 - Recall and reasoning",
+  "design_version": "1.1.1",
+  "reviewed_at": "2026-11-04T02:37:30.082813",
+  "review_note": "Codex read the full revised Claude chapter, checked Cameron and Hunt reports, IRA-split research, UWC strike research, the actual 1974 Act and Sutton annual counts. Corrected franchise wording, expanded organisation names and security-policy explanations; authored separate developed companion. All 15 reading and 9 companion pages inspected individually, including the final changed pages 6-8. Chapter 11 will complete the Thatcher period; this chapter does not claim full 1980s treatment.",
+  "files": {
+    "08 - Northern Ireland 1964-79.pdf": "e79f5093085a4367fe74372b5040437ec619b17d3c04442346989e694f2717f2",
+    "08 - Recall and reasoning.pdf": "dc182b7af6de0f084ef2d62a0c9f290d0c0710945e75a089022be17fb0c7066d"
+  }
+}

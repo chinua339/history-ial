@@ -1,0 +1,84 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\07 Shared Handover\\skills\\teach-history-from-first-principles\\examples\\britain-developed-points.html",
+  "source_sha256": "57548dfe680c26870b507a1dbf34c328e0c23d1fd6fe995874bbef1a3098ef60",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\britain-developed-points-example.pdf",
+  "output_sha256": "8488317be261d84681ffb82621d9446c8e83ec5c0af984fba40599aad8ef37f3",
+  "pages": 23,
+  "title": "Chapter 01 — The Britain Wilson inherited",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1478,
+    1808,
+    1661,
+    1700,
+    1886,
+    1756,
+    1635,
+    1822,
+    1519,
+    1565,
+    1636,
+    1449,
+    1483,
+    1853,
+    1954,
+    1604,
+    1514,
+    1621,
+    1835,
+    1175,
+    1442,
+    897,
+    2536
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

@@ -1,0 +1,83 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\claude\\chapter.html",
+  "source_sha256": "eac171d9699d270c5cd62717a6ae4a69b0b067d352457970f5a89dea85fa68e9",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\pilot-v2-independent.pdf",
+  "output_sha256": "ef43a80c113feb6d27d9cf0159e66deba9d739c2b7ea50cf3663c6e4f790e729",
+  "pages": 22,
+  "title": "Britain 1964–90: The Britain Wilson inherited",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1423,
+    2328,
+    2020,
+    2316,
+    1749,
+    2156,
+    1945,
+    1896,
+    1925,
+    2084,
+    1952,
+    2112,
+    1853,
+    1698,
+    1845,
+    1549,
+    1633,
+    641,
+    2504,
+    1010,
+    1826,
+    634
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

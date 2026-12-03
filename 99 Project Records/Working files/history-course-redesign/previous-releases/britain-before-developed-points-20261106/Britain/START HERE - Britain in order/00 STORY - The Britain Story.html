@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body style="margin:0">
+<title>The Britain Story, 1964–90</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: a story told one scene at a time. Contents on the left, the scene in the middle, context (power, inflation, people, exam) on the right; a sticky "who was in power" strip tracks where you are. */
+:root{
+  --bg:#eef1ef; --surface:#ffffff; --ink:#16201c; --muted:#4c5953; --rule:#c6cfca;
+  --accent:#14563f; --accent-soft:#d9e8e0; --labour:#c2410c; --con:#1e3a8a; --on-band:#ffffff; --bar:#aab6b0;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --mono:"IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1513; --surface:#17201c; --ink:#e6ece9; --muted:#a2afa9; --rule:#2d3934;
+  --accent:#6cc9a0; --accent-soft:#1d3a2f; --labour:#d9541c; --con:#3654b8; --on-band:#ffffff; --bar:#3e4c46; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1513; --surface:#17201c; --ink:#e6ece9; --muted:#a2afa9; --rule:#2d3934;
+  --accent:#6cc9a0; --accent-soft:#1d3a2f; --labour:#d9541c; --con:#3654b8; --on-band:#ffffff; --bar:#3e4c46; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1320px;margin:0 auto}
+header.top{padding-block:28px 18px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-end;justify-content:space-between}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,5vw,56px);line-height:1;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.sub{margin:10px 0 0;max-width:60ch;color:var(--muted)}
+.threads{display:flex;flex-direction:column;gap:8px;min-width:0}
+.threads .label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:600 14px/1 var(--display);padding:10px 12px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.chip:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.strip-wrap{position:sticky;top:env(safe-area-inset-top, 0px);z-index:5;background:var(--bg);padding-block:10px 12px;border-bottom:1px solid var(--rule)}
+.strip{position:relative;height:34px;border-radius:6px;overflow:hidden;background:var(--rule)}
+.band{position:absolute;top:0;bottom:0;display:flex;align-items:center;padding:0 8px;font:600 13px/1 var(--display);color:var(--on-band);white-space:nowrap;overflow:hidden;border-right:2px solid var(--bg)}
+.band.lab{background:var(--labour)} .band.con{background:var(--con)}
+.marker{position:absolute;top:-1px;bottom:-1px;border:3px solid var(--ink);border-radius:6px;background:rgba(255,255,255,.18);transition:left .35s ease,width .35s ease;pointer-events:none}
+.years{position:relative;height:16px;margin-top:4px;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.years span{position:absolute;transform:translateX(-50%)}
+.progress{display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr) 300px;gap:28px;padding-block:26px 40px;align-items:start}
+nav.toc{position:sticky;top:calc(env(safe-area-inset-top, 0px) + 110px)}
+nav.toc ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+nav.toc button{width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:8px 10px;cursor:pointer;color:var(--ink);display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font:inherit}
+nav.toc button .n{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:3px}
+nav.toc button .t{font:600 15px/1.25 var(--display)}
+nav.toc button .d{grid-column:2;font-family:var(--mono);font-size:11px;color:var(--muted)}
+nav.toc button:hover{background:var(--surface)}
+nav.toc button[aria-current="true"]{background:var(--accent-soft)}
+nav.toc button.off{opacity:.38}
+.toc-select{display:none}
+
+article.scene{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r);padding:30px clamp(18px,4vw,44px) 26px;min-width:0}
+.dateline{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.04em;margin:0}
+article h2{font-family:var(--display);font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1.08;margin:8px 0 14px;text-wrap:balance}
+.lede{font-size:20px;line-height:1.5;font-style:italic;margin:0 0 18px;max-width:62ch}
+.story p{margin:0 0 14px;max-width:66ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;border-radius:4px;background:var(--accent-soft);color:var(--ink)}
+.result{display:inline-flex;gap:8px;align-items:center;margin:4px 0 16px;padding:8px 12px;border-radius:8px;border:1px solid var(--rule);font:600 15px/1.3 var(--display)}
+.dot{width:12px;height:12px;border-radius:3px;flex:none}
+.next{margin:20px 0 0;padding:16px 18px;border-radius:8px;background:var(--bg);display:flex;flex-direction:column;gap:4px}
+.next b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:22px;flex-wrap:wrap}
+.pager button{font:600 15px/1.2 var(--display);padding:12px 16px;border-radius:8px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer;min-height:44px;max-width:100%;text-align:left}
+.pager button.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.pager button:disabled{opacity:.4;cursor:default}
+.hint{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:10px}
+
+aside.panel{display:flex;flex-direction:column;gap:16px;min-width:0}
+.box{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r);padding:16px 18px}
+.box h3{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:0 0 10px}
+.box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.4}
+.chart svg{width:100%;height:auto;display:block}
+.chart .cap{font-size:13px;line-height:1.4;color:var(--muted);margin:8px 0 0}
+.readfull{font-size:15px;line-height:1.4;margin:0}
+footer{border-top:1px solid var(--rule);padding-block:18px 36px;font-size:14px;color:var(--muted)}
+footer p{max-width:90ch;margin:0}
+
+@media (max-width:1100px){
+  .layout{grid-template-columns:220px minmax(0,1fr)}
+  aside.panel{grid-column:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .layout{grid-template-columns:minmax(0,1fr);gap:18px}
+  nav.toc{position:static}
+  nav.toc ol{display:none}
+  .toc-select{display:block;width:100%;font:600 15px var(--display);padding:10px;border-radius:8px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);min-height:44px}
+  aside.panel{grid-column:1;display:flex}
+  .band{font-size:11px;padding:0 4px}
+  .lede{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){.marker{transition:none}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Edexcel IAL History · WHI01/1D · Britain 1964–90</p>
+      <h1>The Britain Story</h1>
+      <p class="sub">Twenty-six years in sixteen scenes, told in order. Each scene says what happened, why it happened and what it led to next.</p>
+    </div>
+    <div class="threads">
+      <span class="label" id="thread-label">Follow a thread</span>
+      <div class="chips" role="group" aria-labelledby="thread-label" id="threads"></div>
+    </div>
+  </header>
+
+  <div class="strip-wrap">
+    <div class="strip" id="strip" aria-label="Who was in power, 1964 to 1990"></div>
+    <div class="years" id="years" aria-hidden="true"></div>
+    <div class="progress"><span id="where"></span><span id="pos"></span></div>
+  </div>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Scenes">
+      <label for="scene-select" class="eyebrow" style="display:block">Scenes</label>
+      <select id="scene-select" class="toc-select"></select>
+      <ol id="toc"></ol>
+    </nav>
+
+    <article class="scene" id="scene" aria-live="polite">
+      <p class="dateline" id="s-date">1964</p>
+      <h2 id="s-title">"Thirteen wasted years"</h2>
+      <p class="lede" id="s-lede"></p>
+      <div class="tags" id="s-tags"></div>
+      <div id="s-result"></div>
+      <div class="story" id="s-body"></div>
+      <div class="next" id="s-next"></div>
+      <div class="pager">
+        <button type="button" id="prev">← Previous</button>
+        <button type="button" id="nextbtn" class="primary">Next scene →</button>
+      </div>
+      <p class="hint">Use the ← and → arrow keys to move between scenes.</p>
+    </article>
+
+    <aside class="panel">
+      <div class="box chart">
+        <h3>Inflation in this scene</h3>
+        <svg id="chart" viewBox="0 0 300 170" role="img" aria-label="UK inflation by year, 1964 to 1990, with this scene's years highlighted"></svg>
+        <p class="cap" id="chart-cap"></p>
+      </div>
+      <div class="box"><h3>People in this scene</h3><ul id="s-people"></ul></div>
+      <div class="box"><h3>Exam questions this helps with</h3><ul id="s-exam"></ul></div>
+      <div class="box"><h3>Read it in full</h3><p class="readfull" id="s-chapter"></p></div>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Built from the Britain teaching course (chapters 01–16) and the index of Paper 1 essay questions, June 2016 to June 2025. Inflation is the UK retail price index, annual average, rounded to one decimal place. This page is a story overview to read alongside the chapters, not a replacement for them.</p>
+  </footer>
+</div>
+
+<script>
+const STRANDS = {all:"Whole story", politics:"Politics & elections", economy:"Economy & unions", world:"Britain in the world & Europe", ni:"Northern Ireland", society:"Society & culture"};
+const GOVS = [
+  {n:"Wilson", p:"lab", a:1964.79, b:1970.46}, {n:"Heath", p:"con", a:1970.46, b:1974.17},
+  {n:"Wilson", p:"lab", a:1974.17, b:1976.26}, {n:"Callaghan", p:"lab", a:1976.26, b:1979.34},
+  {n:"Thatcher", p:"con", a:1979.34, b:1990.9}, {n:"", p:"con", a:1990.9, b:1991.3}
+];
+const T0 = 1964.5, T1 = 1991.3;
+const INFL = {1964:3.3,1965:4.8,1966:3.9,1967:2.5,1968:4.7,1969:5.4,1970:6.4,1971:9.4,1972:7.1,1973:9.2,1974:16.0,1975:24.2,1976:16.5,1977:15.8,1978:8.3,1979:13.4,1980:18.0,1981:11.9,1982:8.6,1983:4.6,1984:5.0,1985:6.1,1986:3.4,1987:4.2,1988:4.9,1989:7.8,1990:9.5};
+
+const SCENES = [
+{id:"s01", y:[1963,1964], date:"1963–64", title:"“Thirteen wasted years”", ch:"Chapter 01 · The Britain Wilson inherited and the 1964 election", strands:["politics","economy"],
+ lede:"Labour had been out of power since 1951. In October 1964 it came back, but only just.",
+ body:["Since 1945 both main parties had broadly agreed on how to run Britain: a welfare state, full employment, nationalised industries such as coal and the railways, and working with the trade unions. Historians call this the post-war consensus. Living standards were rising, but Britain grew more slowly than France or West Germany, and the economy kept lurching between booms and squeezes, a pattern called “stop-go”.",
+ "By 1963 the Conservatives looked tired and old-fashioned. The Profumo scandal damaged them, and their new leader, Sir Alec Douglas-Home, was an aristocrat who struggled on television. Labour’s Harold Wilson promised a Britain remade by the “white heat” of science and technology.",
+ "Labour won the October 1964 election with a majority of only four seats."],
+ result:{p:"lab", t:"October 1964 · Labour majority of 4"},
+ next:"A majority of four meant Wilson could be outvoted at any moment, and a large trade deficit was waiting for him.",
+ people:["Harold Wilson, Labour leader","Sir Alec Douglas-Home, Conservative Prime Minister 1963–64"],
+ exam:["Why did Labour win in 1964 and 1966?","Wilson’s leadership against Conservative weakness"]},
+
+{id:"s02", y:[1964,1966], date:"1964–66", title:"Governing on a majority of four", ch:"Chapter 02 · From survival to authority, 1964–66", strands:["politics","economy","world"],
+ lede:"Wilson’s first problem was money. His second was parliamentary arithmetic.",
+ body:["Labour inherited a trade deficit of about £800 million. Devaluing the pound would have made British exports cheaper, but Wilson refused: Labour had devalued in 1949 and he did not want it to be known as the party of devaluation. Instead he defended the pound and borrowed abroad.",
+ "To modernise industry he created the Department of Economic Affairs under George Brown. Its National Plan (1965) aimed for 25% growth in output by 1970. Abroad, white Rhodesians led by Ian Smith declared independence in November 1965 to keep minority rule. Britain imposed sanctions but would not use force.",
+ "Wilson used his eighteen months well, looking more competent than Edward Heath, the Conservatives’ new and untested leader. In March 1966 he called a snap election and won a majority of 96."],
+ result:{p:"lab", t:"March 1966 · Labour majority of 96"},
+ next:"With a big majority, Wilson now had to deliver, and the pound was still under attack.",
+ people:["Harold Wilson, Prime Minister","George Brown, Department of Economic Affairs","Ian Smith, leader of Rhodesia","Edward Heath, Conservative leader from 1965"],
+ exam:["Why did Labour win in 1964 and 1966?","Was Britain still a world power, 1964–70?"]},
+
+{id:"s03", y:[1966,1969], date:"1966–69", title:"The pound gives way", ch:"Chapter 03 · Modernisation and economic crisis, 1964–70", strands:["economy","world"],
+ lede:"Defending the pound cost Labour its growth plans. Then the pound fell anyway.",
+ body:["A seamen’s strike in the summer of 1966 hit exports and set off a run on the pound. In July 1966 the government responded with spending cuts, higher taxes and a wage freeze. Growth was sacrificed to protect sterling, and the National Plan was effectively dead.",
+ "More crises followed. In November 1967 the government devalued the pound from $2.80 to $2.40. Wilson told television viewers that “the pound in your pocket” had not lost its value, which many people found hard to believe. Callaghan resigned as Chancellor and Roy Jenkins replaced him. In the same month, de Gaulle vetoed Britain’s second application to join the EEC.",
+ "Jenkins imposed two years of tough budgets. By 1969 Britain had a trade surplus, but voters had felt the squeeze."],
+ next:"The economy was recovering, but Labour’s reputation for competence had been badly damaged.",
+ people:["Harold Wilson, Prime Minister","James Callaghan, Chancellor to 1967","Roy Jenkins, Chancellor 1967–70","Charles de Gaulle, French president"],
+ exam:["Did Labour manage the economy successfully, 1964–70?","Labour’s main problem: the EEC bid or the economy?"]},
+
+{id:"s04", y:[1965,1970], date:"1965–70", title:"The “civilised society”", ch:"Chapter 04 · Private lives and the permissive society", strands:["society"],
+ lede:"Some of the most lasting changes of the Wilson years had nothing to do with economics.",
+ body:["With Roy Jenkins as Home Secretary, and often through private members’ bills that the government gave time to, Parliament changed the law on private life. The death penalty for murder was suspended in 1965 and abolished for good in 1969. In 1967 the Sexual Offences Act partly decriminalised sex between men in England and Wales, and the Abortion Act made abortion legal under set conditions. The Theatres Act (1968) ended the censorship of plays, and the Divorce Reform Act (1969) made divorce easier.",
+ "Society was changing too: the contraceptive pill, rising incomes, the Beatles and the “swinging sixties”. But the change was uneven. Much of it was young, urban and centred on London, and campaigners such as Mary Whitehouse fought what they saw as a decline in moral standards.",
+ "Race became a political issue. The Race Relations Acts of 1965 and 1968 banned some kinds of discrimination, but the 1968 Commonwealth Immigrants Act restricted entry, and Enoch Powell’s “Rivers of Blood” speech that year showed how divisive immigration had become. In schools, Circular 10/65 began the move to comprehensives."],
+ next:"Exam questions ask whether these laws created the permissive society or followed changes that were already happening.",
+ people:["Roy Jenkins, Home Secretary 1965–67","Mary Whitehouse, campaigner","Enoch Powell, Conservative MP","Anthony Crosland, Education Secretary"],
+ exam:["What made the permissive society: censorship, other laws or social change?","Has the impact of the “swinging sixties” been exaggerated?","Labour’s main achievement, 1964–70"]},
+
+{id:"s05", y:[1968,1970], date:"1968–70", title:"Retreat, rows and a surprise defeat", ch:"Chapter 05 · Britain’s world role and Labour’s defeat in 1970", strands:["world","economy","politics"],
+ lede:"Labour ended the 1960s weaker abroad and divided at home.",
+ body:["Devaluation made Britain’s overseas bases unaffordable. In January 1968 the government announced that British forces would leave their bases “East of Suez”, in the Persian Gulf, Malaysia and Singapore, by 1971. Wilson kept Britain out of the Vietnam War despite American pressure. Britain still had its nuclear weapons and its permanent seat on the UN Security Council.",
+ "At home, unofficial strikes were blamed for Britain’s slow growth. In 1969 Barbara Castle’s white paper In Place of Strife proposed strike ballots and cooling-off periods. The unions and much of the cabinet, led by Callaghan, revolted, and the plan was dropped. Labour looked unable to control its own allies.",
+ "Labour went into the June 1970 election ahead in the polls. Bad trade figures published days before polling, a low turnout and Heath’s campaign on rising prices produced a Conservative majority of 30."],
+ result:{p:"con", t:"June 1970 · Conservative majority of 30"},
+ next:"Heath came to power promising a sharp break with the way Britain had been run.",
+ people:["Harold Wilson, Prime Minister","Barbara Castle, Employment Secretary","James Callaghan, Home Secretary","Edward Heath, new Prime Minister"],
+ exam:["Why did Labour lose the 1970 election?","Was Britain still a world power, 1964–70?","Were Labour and Conservative policies similar, 1964–74?"]},
+
+{id:"s06", y:[1968,1972], date:"1968–72", title:"Northern Ireland erupts", ch:"Chapter 08 · Northern Ireland", strands:["ni"],
+ lede:"A crisis that British governments had ignored for decades arrived on their desks.",
+ body:["Northern Ireland had its own government at Stormont, controlled by Protestant unionists who wanted to stay in the United Kingdom. Catholics, most of whom were nationalists, faced discrimination in housing, jobs and voting. From 1968 a civil rights movement marched for equal treatment, and the marches were met with violence from loyalists and the police.",
+ "In August 1969, after severe rioting in Derry and Belfast, the Labour government sent in the army. Many Catholics welcomed the troops at first. The Provisional IRA, formed at the end of 1969, set out to drive the British out by force.",
+ "In August 1971 Stormont introduced internment without trial. Almost all those held were Catholics, and support for the IRA grew. On Bloody Sunday, 30 January 1972, soldiers shot dead 13 people at a civil rights march in Derry. In March 1972 Heath’s government suspended Stormont and began ruling Northern Ireland directly from London."],
+ next:"Direct Rule made London responsible for finding a settlement that both communities would accept.",
+ people:["Ian Paisley, unionist leader","John Hume, nationalist leader (SDLP)","James Callaghan, Home Secretary in 1969","Edward Heath, Prime Minister in 1972"],
+ exam:["Why was a solution in Northern Ireland so hard to find in the 1970s?","Was Northern Ireland the main problem facing 1970s governments?"]},
+
+{id:"s07", y:[1970,1973], date:"1970–73", title:"Heath: from Selsdon to U-turn", ch:"Chapter 06 · Heath and the struggle to govern, 1970–74", strands:["economy","politics","world"],
+ lede:"Heath began as a free-marketeer and ended up doing what he had promised not to.",
+ body:["At the Selsdon Park meeting before the election, Heath’s team had planned a new approach: lower taxes, no more state help for failing “lame duck” firms, and tough laws on the unions. The Industrial Relations Act (1971) set up a court for industrial disputes, but most unions refused to register under it, and it never worked.",
+ "Unemployment rose towards a million. Heath rescued Rolls-Royce in 1971 by nationalising it and backed Upper Clyde Shipbuilders in 1972. In 1972 the miners struck; flying pickets closed the Saltley coke depot in Birmingham, and the miners won a large pay rise. That year Heath turned to state aid for industry and controls on pay and prices: the “U-turn”. His Chancellor, Anthony Barber, also cut taxes to speed up growth, which fed inflation.",
+ "Heath’s lasting achievement came on 1 January 1973, when Britain joined the European Economic Community."],
+ next:"The boom left Britain exposed just as the world economy was hit by a shock.",
+ people:["Edward Heath, Prime Minister","Anthony Barber, Chancellor","Arthur Scargill, Saltley picket leader"],
+ exam:["Were Labour and Conservative policies similar, 1964–74?","Did governments manage the economy successfully, 1970–79?","Was the main problem of the 1970s the unions?"]},
+
+{id:"s08", y:[1973,1974], date:"1973–74", title:"“Who governs Britain?”", ch:"Chapter 06 · Heath and the struggle to govern, and Chapter 08 · Northern Ireland", strands:["politics","economy","ni"],
+ lede:"In the winter of 1973–74 the lights went out, and so did Heath’s government.",
+ body:["After the Arab–Israeli war of October 1973, Arab oil producers cut supplies and the price of oil quadrupled. The miners, whose coal was suddenly more valuable, began an overtime ban and then a strike. To save power, Heath put industry on a three-day week from January 1974.",
+ "Heath called an election for February 1974 on the question “Who governs Britain?” The answer was unclear. The Conservatives won more votes but Labour won more seats, and no party had a majority. Talks with the Liberals failed, and Wilson returned at the head of a minority Labour government.",
+ "In Northern Ireland, the Sunningdale Agreement (December 1973) had set up a power-sharing executive of unionists and nationalists, along with a Council of Ireland. Many unionists rejected it. In May 1974 a strike by the loyalist Ulster Workers’ Council brought it down, and Direct Rule returned."],
+ result:{p:"lab", t:"February 1974 · No majority: Labour minority government"},
+ next:"Labour came back promising a new partnership with the unions to tame inflation.",
+ people:["Edward Heath, Prime Minister","Harold Wilson, returns as Prime Minister","Ian Paisley, opponent of power-sharing"],
+ exam:["What was the main problem facing 1970s governments?","Why was a solution in Northern Ireland so hard to find?","Was Britain in terminal decline in the 1970s?"]},
+
+{id:"s09", y:[1974,1976], date:"1974–76", title:"The Social Contract and the referendum", ch:"Chapter 07 · Wilson and Callaghan, 1974–79", strands:["economy","world","politics"],
+ lede:"Labour bet that friendship with the unions could do what Heath’s laws had not.",
+ body:["Under the Social Contract, the unions promised to hold wage claims down. In return the government repealed the Industrial Relations Act and improved pensions, food subsidies and workers’ rights. A second election in October 1974 gave Labour a majority of just three.",
+ "The deal did not stop inflation, which averaged about 24% in 1975 as wages chased prices. That summer the government and the unions agreed a flat-rate limit on pay rises.",
+ "Europe divided Labour. Wilson renegotiated Britain’s terms of membership and in June 1975 held the country’s first national referendum: 67% voted to stay in the EEC. In February 1975 the Conservatives replaced Heath with Margaret Thatcher. In March 1976 Wilson announced his resignation, and in April James Callaghan became Prime Minister."],
+ result:{p:"lab", t:"October 1974 · Labour majority of 3"},
+ next:"Callaghan inherited a currency crisis within months.",
+ people:["Harold Wilson, Prime Minister to 1976","Denis Healey, Chancellor","Margaret Thatcher, Conservative leader from 1975","James Callaghan, Prime Minister from 1976"],
+ exam:["Labour’s main issue 1974–79: the EEC or the economy?","Did governments manage the economy successfully, 1970–79?"]},
+
+{id:"s10", y:[1976,1979], date:"1976–79", title:"From the IMF to the Winter of Discontent", ch:"Chapter 07 · Wilson and Callaghan, 1974–79", strands:["economy","politics"],
+ lede:"Labour steadied the economy, then lost control of the unions it depended on.",
+ body:["In 1976 the pound fell sharply and Britain asked the International Monetary Fund for a loan of $3.9 billion, granted in December on condition of deep spending cuts. Callaghan told his party conference that Britain could no longer spend its way out of a recession. To some historians, this is the moment the post-war consensus began to end.",
+ "Things then improved. North Sea oil began to flow, inflation fell to about 8% in 1978, and the Lib-Lab Pact (1977–78) kept the minority government in office. Many expected an election in the autumn of 1978, but Callaghan waited.",
+ "He then set a 5% limit on pay rises. The unions rejected it, and over the winter of 1978–79 lorry drivers, refuse collectors, hospital workers and gravediggers went on strike. On 28 March 1979 the government lost a vote of confidence by one vote. In May the Conservatives, helped by their “Labour isn’t working” poster, won a majority of 43."],
+ result:{p:"con", t:"May 1979 · Conservative majority of 43"},
+ next:"Thatcher arrived convinced that the consensus itself was the problem.",
+ people:["James Callaghan, Prime Minister","Denis Healey, Chancellor","Margaret Thatcher, Conservative leader"],
+ exam:["Why did the Conservatives win in 1979?","Was Britain in terminal decline in the 1970s?","Was the Lib-Lab Pact Labour’s most significant decision?"]},
+
+{id:"s11", y:[1979,1983], date:"1979–83", title:"Monetarism, riots and the Falklands", ch:"Chapter 09 · Thatcher’s domestic transformation, and Chapter 12 · Electoral dominance", strands:["economy","politics","world","ni","society"],
+ lede:"Thatcher’s first term nearly destroyed her. Then a war made her.",
+ body:["Thatcher’s government believed that inflation came from too much money in the economy, and it put beating inflation ahead of protecting jobs. Geoffrey Howe’s 1981 Budget raised taxes in the middle of a recession, and 364 economists wrote to The Times in protest. Unemployment passed 3 million in 1982. In 1981 riots broke out in Brixton, Toxteth and other cities.",
+ "Labour moved to the left under Michael Foot. In 1981 four senior moderates left to found the Social Democratic Party (SDP), splitting the opposition. In Northern Ireland, republican prisoners went on hunger strike; Bobby Sands was elected an MP and then died in May 1981.",
+ "In April 1982 Argentina’s military government invaded the Falkland Islands. A British task force retook them by June. At the June 1983 election, with inflation down and the opposition divided, the Conservatives won a majority of 144."],
+ result:{p:"con", t:"June 1983 · Conservative majority of 144"},
+ next:"With a huge majority, Thatcher turned on the unions and the state-owned industries.",
+ people:["Margaret Thatcher, Prime Minister","Geoffrey Howe, Chancellor","Michael Foot, Labour leader","Roy Jenkins, SDP founder","Bobby Sands, hunger striker","General Galtieri, Argentine leader"],
+ exam:["Why did the Conservatives keep winning in the 1980s?","Was the Falklands the main reason for the 1983 win?","Division, riot or opportunity?"]},
+
+{id:"s12", y:[1984,1987], date:"1984–87", title:"Miners and markets", ch:"Chapter 10 · Government and trade unions under Thatcher, and Chapter 09", strands:["economy","society","politics"],
+ lede:"The second term was about who owned Britain and who ran its workplaces.",
+ body:["Laws passed step by step from 1980 required secret ballots and limited picketing. In March 1984 the National Coal Board announced pit closures, and the miners, led by Arthur Scargill, struck without a national ballot. The government had stockpiled coal, the police organised on a national scale, and many Nottinghamshire miners kept working. In March 1985, after a year on strike, the miners went back defeated. Union power never recovered.",
+ "Privatisation sold state industries to private shareholders: British Telecom in 1984, British Gas in 1986, and more later. Council tenants were buying their homes under the Right to Buy (1980). Thatcher called this “popular capitalism”. The City of London’s “Big Bang” in 1986 deregulated the stock market.",
+ "Some people prospered, especially in the south-east, while old industrial areas in the north, Scotland and Wales lost their mines and factories. In June 1987, with the economy booming, Thatcher won a third election with a majority of 102."],
+ result:{p:"con", t:"June 1987 · Conservative majority of 102"},
+ next:"The boom that won 1987 would come back to haunt her.",
+ people:["Arthur Scargill, NUM president","Margaret Thatcher, Prime Minister","Nigel Lawson, Chancellor from 1983"],
+ exam:["Was privatisation Thatcher’s main domestic achievement?","Did Conservative policies increase division in society?","Was the main impact of the 1980s improved opportunity?"]},
+
+{id:"s13", y:[1979,1989], date:"1979–89", title:"Thatcher in the world", ch:"Chapter 11 · Thatcher in the world", strands:["world","ni"],
+ lede:"Abroad, Thatcher was often more admired than she was at home.",
+ body:["Her alliance with the US president, Ronald Reagan, who shared her free-market and anti-Soviet views, was the closest for decades. The USA helped Britain during the Falklands War, and Britain allowed American cruise missiles to be based on its soil. In 1984 she said of Mikhail Gorbachev that “we can do business together”, and she helped build trust between him and Reagan as the Cold War came to an end in 1989.",
+ "With Europe the story was more mixed. At Fontainebleau in 1984 she won a rebate on Britain’s budget payments. She backed the single market in the Single European Act (1986), but in her Bruges speech (1988) she attacked moves towards a European “super-state”, which set her against senior ministers.",
+ "In 1984 she agreed with China that Hong Kong would return to Chinese rule in 1997. In Northern Ireland, the IRA bombed her party conference hotel in Brighton in October 1984, yet the next year she signed the Anglo-Irish Agreement, which gave Dublin a consultative role."],
+ next:"Europe was the issue that would split her cabinet.",
+ people:["Ronald Reagan, US president 1981–89","Mikhail Gorbachev, Soviet leader from 1985","Geoffrey Howe, Foreign Secretary 1983–89"],
+ exam:["Was Thatcher more successful abroad than at home?","Was the Reagan relationship the main reason for her influence?","Was dealing with Europe her main international achievement?"]},
+
+{id:"s14", y:[1987,1990], date:"1987–90", title:"The fall", ch:"Chapter 12 · Electoral dominance and the fall, 1983–90", strands:["politics","economy","world"],
+ lede:"Voters never defeated Thatcher. Her own party removed her.",
+ body:["The late-1980s boom overheated. Inflation climbed back towards 10% and interest rates reached 15% in October 1989. That month Nigel Lawson resigned as Chancellor after clashing with Thatcher’s economic adviser, Sir Alan Walters, over joining Europe’s exchange-rate system.",
+ "The Community Charge, or poll tax, replaced local rates with a flat charge on each adult: in Scotland from 1989 and in England and Wales from April 1990. Because a duke and a dustman paid the same, it looked unfair, and in March 1990 a demonstration in London turned into a riot. Conservative MPs began to fear for their seats.",
+ "On 1 November 1990 Geoffrey Howe resigned, and his resignation speech on the 13th attacked her handling of Europe. Michael Heseltine challenged her for the leadership. Thatcher fell four votes short of the margin she needed to win outright, and on 22 November she resigned. John Major became Prime Minister."],
+ result:{p:"con", t:"November 1990 · Thatcher resigns; John Major becomes Prime Minister"},
+ next:"Her governments had changed Britain’s economy and politics in ways her successors kept.",
+ people:["Margaret Thatcher, Prime Minister","Nigel Lawson, Chancellor to 1989","Geoffrey Howe, Deputy Prime Minister","Michael Heseltine, leadership challenger"],
+ exam:["Why did Thatcher fall from power in 1990?","The poll tax, her leadership style, or her ministers?"]},
+
+{id:"s15", y:[1964,1990], date:"1964–90", title:"Women, work and family", ch:"Chapter 13 · Women, work and family, 1964–90", strands:["society"],
+ lede:"Over twenty-five years the law began to treat women as equals. Everyday life caught up more slowly.",
+ body:["The law changed first. The Abortion Act (1967) and the Divorce Reform Act (1969) gave women more control over their lives. The Equal Pay Act (1970), which Barbara Castle pushed through after the 1968 strike by women machinists at Ford’s Dagenham plant, came into force in 1975 alongside the Sex Discrimination Act and the new Equal Opportunities Commission.",
+ "Society changed alongside the law. The pill became widely available, more married women went out to work, and the women’s liberation movement held its first national conference in 1970. In 1979 Margaret Thatcher became Britain’s first woman Prime Minister.",
+ "But equality was incomplete. Women still earned much less than men, were concentrated in lower-paid and part-time work, and still did most of the work at home."],
+ next:"Exam questions ask whether laws or wider social change did more for women, and how far their lives were really transformed.",
+ people:["Barbara Castle, Employment Secretary 1968–70","Margaret Thatcher, Prime Minister from 1979"],
+ exam:["How far did women gain equality?","Did the feminist revolution transform women’s lives?","Was feminism the most significant change in society?"]},
+
+{id:"s16", y:[1964,1990], date:"1964–90", title:"Schools, crime and culture", ch:"Chapters 14–16 · Education, crime and culture, 1964–90", strands:["society"],
+ lede:"The rest of Theme 4 asks how far everyday life changed, and for whom.",
+ body:["Education. Circular 10/65 asked councils to replace grammar and secondary modern schools with comprehensives, and by the end of the 1970s most pupils in England attended one. Critics said selection simply moved to house prices, and some grammar schools survived. The Open University (1969) opened degrees to adults. In 1988 the Education Reform Act brought in a national curriculum and national testing.",
+ "Crime. Recorded crime rose steeply from the 1960s to the 1980s. Explanations include new opportunities (cars, credit cards, computers), drugs, unemployment, and more crime being reported and recorded. The Police and Criminal Evidence Act (1984) set new rules for police powers after controversies over policing.",
+ "Culture. Television became the centre of home life, and BBC2 (1964) and Channel 4 (1982) widened what it offered. British pop music, from the Beatles to punk in 1976–77, sold around the world."],
+ next:"The exam asks which of these changes was most significant. Judge by how many people each one reached and how long it lasted.",
+ people:["Anthony Crosland, Education Secretary 1965–67","Margaret Thatcher, Education Secretary 1970–74"],
+ exam:["Did the comprehensive system transform education?","Why did crime rise in the 1970s and 1980s?","Popular music, TV or education: the most significant change?"]}
+];
+
+const $ = id => document.getElementById(id);
+const pct = y => ((Math.min(Math.max(y, T0), T1) - T0) / (T1 - T0)) * 100;
+let thread = "all", cur = 0;
+
+function inThread(s){ return thread === "all" || s.strands.includes(thread); }
+function visible(){ return SCENES.map((s,i)=>i).filter(i=>inThread(SCENES[i])); }
+
+function buildStatic(){
+  const th = $("threads");
+  Object.entries(STRANDS).forEach(([k,v])=>{
+    const b = document.createElement("button");
+    b.type="button"; b.className="chip"; b.textContent=v; b.dataset.k=k; b.id="thread-"+k;
+    b.setAttribute("aria-pressed", k===thread ? "true":"false");
+    b.addEventListener("click", ()=>setThread(k));
+    th.appendChild(b);
+  });
+  const strip = $("strip");
+  GOVS.forEach(g=>{
+    const d = document.createElement("div");
+    d.className = "band " + g.p; d.style.left = pct(g.a)+"%"; d.style.width = (pct(g.b)-pct(g.a))+"%";
+    d.textContent = g.n; d.title = g.n ? `${g.n} (${g.p==="lab"?"Labour":"Conservative"})` : "Major (Conservative)";
+    strip.appendChild(d);
+  });
+  const m = document.createElement("div"); m.className="marker"; m.id="marker"; strip.appendChild(m);
+  const yr = $("years");
+  [1965,1970,1975,1980,1985,1990].forEach(y=>{ const s=document.createElement("span"); s.style.left=pct(y)+"%"; s.textContent=y; yr.appendChild(s); });
+  const toc = $("toc"), sel = $("scene-select");
+  SCENES.forEach((s,i)=>{
+    const li = document.createElement("li");
+    const b = document.createElement("button"); b.type="button"; b.id="toc-"+s.id;
+    b.innerHTML = `<span class="n">${String(i+1).padStart(2,"0")}</span><span class="t">${s.title}</span><span class="d">${s.date}</span>`;
+    b.addEventListener("click", ()=>go(i));
+    li.appendChild(b); toc.appendChild(li);
+    const o = document.createElement("option"); o.value=i; o.textContent=`${String(i+1).padStart(2,"0")} · ${s.date} · ${s.title.replace(/[“”]/g,'"')}`; sel.appendChild(o);
+  });
+  sel.addEventListener("change", e=>go(+e.target.value));
+  $("prev").addEventListener("click", ()=>step(-1));
+  $("nextbtn").addEventListener("click", ()=>step(1));
+  document.addEventListener("keydown", e=>{
+    if (e.target.closest && e.target.closest("select,input,textarea")) return;
+    if (e.key==="ArrowRight") step(1); else if (e.key==="ArrowLeft") step(-1);
+  });
+  window.addEventListener("hashchange", fromHash);
+}
+
+function drawChart(s){
+  const svg = $("chart"), W=300, H=170, L=28, R=16, Tp=8, B=22;
+  const years = Object.keys(INFL).map(Number), max=25;
+  const bw = (W-L-R)/years.length;
+  const yv = v => Tp + (H-Tp-B) * (1 - v/max);
+  let out = "";
+  [0,10,20].forEach(t=>{
+    out += `<line x1="${L}" x2="${W-R}" y1="${yv(t)}" y2="${yv(t)}" stroke="var(--rule)" stroke-width="1"/>`;
+    out += `<text x="${L-5}" y="${yv(t)+4}" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--muted)">${t}%</text>`;
+  });
+  years.forEach((y,i)=>{
+    const on = y>=s.y[0] && y<=s.y[1];
+    const x = L + i*bw + 1, h = (H-Tp-B) * INFL[y]/max;
+    out += `<rect x="${x.toFixed(1)}" y="${(yv(INFL[y])).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" fill="${on?"var(--accent)":"var(--bar)"}"><title>${y}: ${INFL[y].toFixed(1)}%</title></rect>`;
+  });
+  [1965,1970,1975,1980,1985,1990].forEach(y=>{
+    const i = years.indexOf(y); const x = L + i*bw + bw/2;
+    out += `<text x="${x.toFixed(1)}" y="${H-6}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--muted)">${y}</text>`;
+  });
+  svg.innerHTML = out;
+  const ys = years.filter(y=>y>=s.y[0] && y<=s.y[1]);
+  const peak = ys.reduce((a,y)=>INFL[y]>INFL[a]?y:a, ys[0]);
+  $("chart-cap").textContent = ys.length > 1
+    ? `${ys[0]}–${ys[ys.length-1]}: inflation ranged from ${Math.min(...ys.map(y=>INFL[y])).toFixed(1)}% to ${INFL[peak].toFixed(1)}% (${peak}). The 1964–90 peak was 24.2% in 1975.`
+    : `${ys[0]}: inflation was ${INFL[ys[0]].toFixed(1)}%.`;
+}
+
+function render(){
+  const s = SCENES[cur];
+  $("s-date").textContent = s.date;
+  $("s-title").textContent = s.title;
+  $("s-lede").textContent = s.lede;
+  $("s-tags").innerHTML = s.strands.map(k=>`<span class="tag">${STRANDS[k]}</span>`).join("");
+  $("s-result").innerHTML = s.result ? `<div class="result"><span class="dot" style="background:var(--${s.result.p==="lab"?"labour":"con"})"></span>${s.result.t}</div>` : "";
+  $("s-body").innerHTML = s.body.map(p=>`<p>${p}</p>`).join("");
+  $("s-next").innerHTML = `<b>What this led to</b><span>${s.next}</span>`;
+  $("s-people").innerHTML = s.people.map(p=>`<li>${p}</li>`).join("");
+  $("s-exam").innerHTML = s.exam.map(p=>`<li>${p}</li>`).join("");
+  $("s-chapter").textContent = s.ch;
+  const m = $("marker"), a = pct(Math.max(s.y[0], 1964.5)), b = pct(s.y[1]+1);
+  m.style.left = a+"%"; m.style.width = (b-a)+"%";
+  drawChart(s);
+  const vis = visible(), k = vis.indexOf(cur);
+  $("where").textContent = thread==="all" ? `Scene ${cur+1} of ${SCENES.length}` : `${STRANDS[thread]} · scene ${k+1} of ${vis.length}`;
+  $("pos").textContent = s.date;
+  SCENES.forEach((x,i)=>{
+    const b = $("toc-"+x.id);
+    b.setAttribute("aria-current", i===cur ? "true":"false");
+    b.classList.toggle("off", !inThread(x));
+  });
+  $("scene-select").value = cur;
+  const pi = vis[k-1], ni = vis[k+1];
+  $("prev").disabled = pi===undefined;
+  $("nextbtn").disabled = ni===undefined;
+  $("prev").textContent = pi===undefined ? "← Previous" : `← ${SCENES[pi].title}`;
+  $("nextbtn").textContent = ni===undefined ? "End of this thread" : `${SCENES[ni].title} →`;
+}
+
+function go(i, push=true){
+  cur = i; render();
+  if (push && location.hash !== "#"+SCENES[i].id) { try{ history.replaceState(null,"","#"+SCENES[i].id); }catch(e){ location.hash = SCENES[i].id; } }
+}
+function step(d){
+  const vis = visible(); let k = vis.indexOf(cur);
+  if (k === -1) { const after = vis.find(i=>i>cur); go(after ?? vis[vis.length-1]); return; }
+  const t = vis[k+d]; if (t !== undefined) { go(t); if (window.innerWidth < 760) $("scene").scrollIntoView({block:"start"}); }
+}
+function setThread(k){
+  thread = k;
+  document.querySelectorAll("#threads .chip").forEach(b=>b.setAttribute("aria-pressed", b.dataset.k===k ? "true":"false"));
+  try{ localStorage.setItem("britain-story-thread", k); }catch(e){}
+  if (!inThread(SCENES[cur])) { const vis = visible(); go(vis.find(i=>i>cur) ?? vis[0]); } else render();
+}
+function fromHash(){
+  const id = location.hash.replace("#",""); const i = SCENES.findIndex(s=>s.id===id);
+  if (i >= 0 && i !== cur) go(i, false);
+}
+
+buildStatic();
+try{ const saved = localStorage.getItem("britain-story-thread"); if (saved && STRANDS[saved]) { thread = saved; document.querySelectorAll("#threads .chip").forEach(b=>b.setAttribute("aria-pressed", b.dataset.k===saved ? "true":"false")); } }catch(e){}
+const start = SCENES.findIndex(s=>"#"+s.id===location.hash);
+cur = start >= 0 ? start : (visible()[0] ?? 0);
+render();
+</script>
+
+</body></html>
+

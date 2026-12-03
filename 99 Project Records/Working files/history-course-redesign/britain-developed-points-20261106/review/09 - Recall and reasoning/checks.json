@@ -1,0 +1,42 @@
+{
+  "file": "09 - Recall and reasoning.html",
+  "source_text_preserved": true,
+  "pages": 16,
+  "previous_pages": 14,
+  "blocks": 61,
+  "missing_blocks": [],
+  "gloss_extraction_issues": [],
+  "teaching_bullets": 16,
+  "pdf_sha256": "a0d1e12f9a147aa27d8cb45f638246a041d5e2d56eca08ca60fbb5d57170d20e",
+  "html_sha256": "95f260e2684ff2279a95555ff747d3bff27b6c459443fa88ee45043dd97a9a9a",
+  "visual_review": "Complete: pages 1–16 individually inspected at 1400 px, plus final all-page contact sheet; every changed page re-inspected after pagination repairs. No unresolved clipping, overlap or missing text.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "visual_review_rechecked_pages": [
+    12,
+    13,
+    14
+  ],
+  "visual_review_repairs": [
+    "p: Thatcher's governments achieved substantial successes — widows:3;orphans:3",
+    "p: The following arguments illustrate transfer — break-inside:avoid",
+    "div: Adapting the argument — break-after:avoid"
+  ],
+  "visual_reviewer": "/root/britain_07_11"
+}

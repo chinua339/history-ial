@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-drafts\\ch14-education.html",
+  "source_sha256": "d781f89a31d2fb2ebecf94052f0a91a30b626bf5c7d66e5e0ebb79bbef37b686",
+  "number": 14,
+  "reading": "14 - Education and opportunity 1964-90",
+  "companion": "14 - Recall and reasoning",
+  "design_version": "1.2.0",
+  "reviewed_at": "2026-11-04T04:29:39.723296",
+  "review_note": "Root source-grounded authoring; independent Codex CH14-INDEPENDENT-REVIEW and complete CH14-FINAL-VISUAL-REVIEW including changed-page passes; all135 paragraph/list blocks retained exactly once. Actual Claude rereview pending usage reset.",
+  "files": {
+    "14 - Education and opportunity 1964-90.pdf": "0d8957cd358837d6845473d5ea8ed3665aa94769161b6a4e7b1140ad75107a1d",
+    "14 - Recall and reasoning.pdf": "3468a2c37551cc861a87470169712ffd5700e8ee327a517bedad0abc35156721"
+  }
+}

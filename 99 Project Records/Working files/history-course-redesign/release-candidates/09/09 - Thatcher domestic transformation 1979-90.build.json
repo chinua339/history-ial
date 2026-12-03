@@ -1,0 +1,85 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\09\\09 - Thatcher domestic transformation 1979-90.html",
+  "source_sha256": "7f321b3bf9d785a6991dfefb5dd70862c24f5d3271fccffce17772198f46d175",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\09\\09 - Thatcher domestic transformation 1979-90.pdf",
+  "output_sha256": "ab137e4b3856c19876c2c973e28fee08ecb2a2f1a692e5df7723d94332c550e5",
+  "pages": 24,
+  "title": "Thatcher's domestic transformation",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1225,
+    1711,
+    1702,
+    1684,
+    2002,
+    1599,
+    1775,
+    1823,
+    1606,
+    1538,
+    1745,
+    1834,
+    1624,
+    1668,
+    1775,
+    1825,
+    1859,
+    1902,
+    1799,
+    1663,
+    1650,
+    2663,
+    2644,
+    1161
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-reviewed-sources\\ch07-wilson-callaghan.html",
+  "source_sha256": "f033a4638f6dd21dfb33c3e317470075fcc87ebcd977c861212ae74faecf003f",
+  "number": 7,
+  "reading": "07 - Wilson and Callaghan 1974-79",
+  "companion": "07 - Recall and reasoning",
+  "design_version": "1.1.1",
+  "reviewed_at": "2026-11-04T02:37:29.781134",
+  "review_note": "Codex read the full revised Claude chapter and checked additional ACAS dates, referendum terms, IMF conditions, lending-rate chronology and the actual 1979 division list. Added developed original companion, repaired explanations and ambiguous claims. All 19 reading and 9 companion pages inspected individually; all changed pages re-rendered and inspected after paragraph and opener repairs. Sources and qualifications are recorded in finalise_ch07_08.py and the final-repairs record.",
+  "files": {
+    "07 - Recall and reasoning.pdf": "3e6033814e756f71aacf0f9c5d7d2f7cfc46922f92c73b32aafc44bbbba54647",
+    "07 - Wilson and Callaghan 1974-79.pdf": "e60af97d6f740f87acb30a7090df9e43091de5590eba9f1ff78a4c08c168d123"
+  }
+}

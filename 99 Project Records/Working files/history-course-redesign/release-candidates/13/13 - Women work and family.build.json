@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\13\\13 - Women work and family.html",
+  "source_sha256": "caf517725202dfb9b6844c0246ef1d8140dbef142effef65c4145f2b08c87849",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\13\\13 - Women work and family.pdf",
+  "output_sha256": "4a5e52c18e849db9df96bd920239927658a14a666b59e889294638fb14ee13f9",
+  "pages": 17,
+  "title": "Women, work and family, 1964–90",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1639,
+    1740,
+    1798,
+    1647,
+    1869,
+    1591,
+    1826,
+    1627,
+    1765,
+    1623,
+    1617,
+    1729,
+    1741,
+    1920,
+    1524,
+    3771,
+    893
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

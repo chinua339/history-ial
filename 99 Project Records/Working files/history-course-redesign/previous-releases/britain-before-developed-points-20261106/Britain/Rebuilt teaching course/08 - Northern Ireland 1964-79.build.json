@@ -1,0 +1,76 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\08\\08 - Northern Ireland 1964-79.html",
+  "source_sha256": "1bfaeb941fd498e7d3f095e95b74b7726bdd8d834278a8b21a621f4e016100a8",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\08\\08 - Northern Ireland 1964-79.pdf",
+  "output_sha256": "e79f5093085a4367fe74372b5040437ec619b17d3c04442346989e694f2717f2",
+  "pages": 15,
+  "title": "Northern Ireland, 1964–79",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1611,
+    2249,
+    1641,
+    1826,
+    1555,
+    2095,
+    1673,
+    1804,
+    1811,
+    1714,
+    1627,
+    1525,
+    651,
+    2881,
+    2153
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

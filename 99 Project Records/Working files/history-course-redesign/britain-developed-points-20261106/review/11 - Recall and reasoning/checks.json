@@ -1,0 +1,39 @@
+{
+  "file": "11 - Recall and reasoning.html",
+  "source_text_preserved": true,
+  "pages": 16,
+  "previous_pages": 15,
+  "blocks": 70,
+  "missing_blocks": [],
+  "gloss_extraction_issues": [],
+  "teaching_bullets": 14,
+  "pdf_sha256": "8b42a97eb91e1d50c73bcdf86f7e685c80193f97d0adbbeeb3e844b46bb74700",
+  "html_sha256": "0a8fcae3b34d3e9821fd0b83974ad07f6f9885964b1454f7555e70e8ce5061c0",
+  "visual_review": "Complete: pages 1–16 individually inspected at 1400 px, plus final all-page contact sheet; every changed page re-inspected after pagination repairs. No unresolved clipping, overlap or missing text.",
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "visual_review_rechecked_pages": [
+    9,
+    10
+  ],
+  "visual_review_repairs": [
+    "p: Recovery of the Falklands, the budget agreement and — break-inside:avoid"
+  ],
+  "visual_reviewer": "/root/britain_07_11"
+}

@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\10\\10 - Government unions and the miners strike.html",
+  "source_sha256": "c0895bece4cdd57ab04e15545f5a8196f905a91b4877b82dba8c811e7b49f172",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\release-candidates\\10\\10 - Government unions and the miners strike.pdf",
+  "output_sha256": "6b453bab596278f0e04ff19f8c859a9313271ae01c8465c58b31d0cefb280783",
+  "pages": 17,
+  "title": "Government and trade unions under Thatcher",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1721,
+    1609,
+    1676,
+    2048,
+    1576,
+    1736,
+    1727,
+    1670,
+    1735,
+    1746,
+    1690,
+    1740,
+    1444,
+    1781,
+    1232,
+    2800,
+    1305
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

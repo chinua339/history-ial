@@ -1,0 +1,242 @@
+{
+  "reviewer": "/root/britain_12_16",
+  "date": "2026-11-06",
+  "scope": "Structural formatting of ten staged Britain documents; not a new historical-source audit. No active release or shared CSS was edited.",
+  "documents": [
+    {
+      "file": "12 - Victory and vulnerability.html",
+      "pages": 20,
+      "full_size_pages_inspected": "1-20",
+      "contact_sheets_inspected": "1-5",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "1 How could a divided country produce a commanding government?",
+        "2 Why Labour could not convert the early recession into victory",
+        "3 Why 1983 became a Conservative landslide",
+        "4 Why the Conservatives won again in 1987",
+        "5 How success created new vulnerabilities",
+        "6 The poll tax: an argument about fairness became a crisis",
+        "7 Europe divided the people who had sustained Thatcher",
+        "8 How Thatcher actually lost office",
+        "9 Explaining the rise and fall together"
+      ],
+      "teaching_lists": 19,
+      "teaching_bullets": 42,
+      "repair": "None",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "35207565c282ae3e26b22547c8ec3ac623a0fca5410ffe043c5ac8cd5d292179",
+      "pdf_sha256": "e1f115761c9009a6c6d97665b63ef8adf0f0a4c31a6755b5521b4719a804d8dc"
+    },
+    {
+      "file": "13 - Women work and family.html",
+      "pages": 19,
+      "full_size_pages_inspected": "1-19",
+      "contact_sheets_inspected": "1-5",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "1 The starting point was not one shared experience",
+        "2 The pill changed what could be planned",
+        "3 Changing marriage changed women’s options",
+        "4 Women organised to change the terms of everyday life",
+        "5 What equality legislation changed—and what it could not do alone",
+        "6 More employment did not mean one kind of progress",
+        "7 Education opened doors, while expectations shaped which doors were used",
+        "8 A more visible public role was not the same as equal power",
+        "9 How much had changed by 1990?"
+      ],
+      "teaching_lists": 16,
+      "teaching_bullets": 36,
+      "repair": "Removed redundant added lead labels where the original bold wording already supplied the same lead (Unpaid work, Occupational segregation, The double burden).",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "c105e22f4aa8c07a676a59e7ba8271b507c303234deb90e2474257d479e114dd",
+      "pdf_sha256": "99d8fdb3ebd0f0dfef1ba87e2928364fcea17c92dcd280d31c2b1be3e5a70c3b"
+    },
+    {
+      "file": "14 - Education and opportunity 1964-90.html",
+      "pages": 19,
+      "full_size_pages_inspected": "1-19",
+      "contact_sheets_inspected": "1-5",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "1 The system selected children early",
+        "2 Crosland made comprehensive reform a national priority",
+        "3 Comprehensives spread beyond Labour's years in power",
+        "4 Higher education expanded for social and economic reasons",
+        "5 The Open University offered a different kind of second chance",
+        "6 The debate shifted towards standards and control",
+        "7 Higher education faced restraint, then renewed growth",
+        "8 What changed most by 1990?"
+      ],
+      "teaching_lists": 16,
+      "teaching_bullets": 36,
+      "repair": "Removed the redundant added Distance learning label, retaining the original bold lead.",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "12bb0148d45e80ac776f1fda96d0f58c6be1281503b601772959c1e1e47bd4b2",
+      "pdf_sha256": "2e829fd035a64ed6411754c58d47869286f6fa8702115c03c07f3ea42f3091ec"
+    },
+    {
+      "file": "15 - Crime punishment and the state 1964-90.html",
+      "pages": 16,
+      "full_size_pages_inspected": "1-16",
+      "contact_sheets_inspected": "1-4",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "1 What does a rise in crime actually mean?",
+        "2 Affluence and insecurity could both create opportunities for crime",
+        "3 Punishment had several purposes",
+        "4 Abolishing hanging was a major, bounded change",
+        "5 Jenkins changed the use of prison and the operation of justice",
+        "6 The 1970s and 1980s combined alternatives with tougher demands",
+        "7 Police power depended on public trust as well as authority",
+        "8 What changed most by 1990?"
+      ],
+      "teaching_lists": 12,
+      "teaching_bullets": 35,
+      "repair": "Set break-after:auto on the figure context note so the table and full source note remain together on page 2; reduced 17 to 16 pages. A cropped page-3 check confirmed the bullet dot was present, so no unnecessary marker alteration was made.",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "728a6f7716ff15ffd2d14903f108ae358b9baaca150871c321f4e65a838956e5",
+      "pdf_sha256": "dae37751b10ceb5a7e3d3cd8da8249245bc118fb6725986a8e39932d11fa99cb"
+    },
+    {
+      "file": "16 - Culture media and social change 1964-90.html",
+      "pages": 25,
+      "full_size_pages_inspected": "1-25",
+      "contact_sheets_inspected": "1-7",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "1 A larger audience could change the culture available",
+        "2 The Beatles made youth culture internationally prominent",
+        "3 Television brought social questions into the home",
+        "4 Satire challenged deference without necessarily destroying trust",
+        "5 Punk expressed conflict, but was not the whole younger generation",
+        "6 The 1980s offered several different cultural directions",
+        "7 More choice did not mean the disappearance of regulation",
+        "8 Sport combined shared identity with conflict and exclusion",
+        "9 Permissiveness provoked organised resistance",
+        "10 A more varied culture, with competing accounts of Britain"
+      ],
+      "teaching_lists": 17,
+      "teaching_bullets": 48,
+      "repair": "Kept source note 25 together with local break-inside:avoid, removing a four-word orphaned tail on page 25. Full source entry now starts page 25.",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "f3a909f67834b858328b344c632d956b1c91605d691747590c40b5ee7422cf69",
+      "pdf_sha256": "f03e9afb6255d1cf9e46100a74b540af71d1bfdcc9c614681218ef10a7ceff70"
+    },
+    {
+      "file": "12 - Recall and reasoning.html",
+      "pages": 15,
+      "full_size_pages_inspected": "1-15",
+      "contact_sheets_inspected": "1-4",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "Check misunderstandings precisely",
+        "Possible paragraph 1 Labour weakened its claim to govern",
+        "Possible paragraph 2 The Alliance affected the scale of the victory",
+        "Possible paragraph 3 The Falklands strengthened Thatcher’s authority",
+        "Possible paragraph 4 Recovery made the government’s case more credible",
+        "Possible paragraph 1 The poll tax created an urgent electoral problem",
+        "Possible paragraph 2 Economic difficulties widened vulnerability",
+        "Possible paragraph 3 Europe broke crucial relationships",
+        "Possible paragraph 4 The challenge converted discontent into removal"
+      ],
+      "teaching_lists": 17,
+      "teaching_bullets": 21,
+      "repair": "None",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "1770f69f75cb2f6f02327e999b901c0ddec2c2c36318babdf828b1c65e75b1ca",
+      "pdf_sha256": "232295b3ab11fd12824aa8931cebc4e364bd5bcbb52cb2463a29b817b539f7ec"
+    },
+    {
+      "file": "13 - Recall and reasoning.html",
+      "pages": 17,
+      "full_size_pages_inspected": "1-17",
+      "contact_sheets_inspected": "1-5",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "Useful checks after your attempt",
+        "Repair a connection, not just a missing date",
+        "Possible paragraph 1 Legislation changed the basis of employment rights",
+        "Possible paragraph 2 Family law widened the ability to leave an unworkable situation",
+        "Possible paragraph 3 Technology and the changing economy made wider participation possible",
+        "Possible paragraph 4 Campaigning helped turn dissatisfaction into reform",
+        "Possible paragraph 1 Reproductive and family choices widened substantially",
+        "Possible paragraph 2 Enforceable equality changed the institutional basis",
+        "Possible paragraph 3 Work and study made independence more feasible",
+        "Possible paragraph 4 Visibility grew faster than equal public authority"
+      ],
+      "teaching_lists": 18,
+      "teaching_bullets": 25,
+      "repair": "None",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "549f2578affcee60fc7d0df24d068487acbd5ebafba9aeee3b934801a3a34702",
+      "pdf_sha256": "0c2109d704bcc052b5ed937de3855ff1dd91865f7f4289e257ecbb99be686408"
+    },
+    {
+      "file": "14 - Recall and reasoning.html",
+      "pages": 12,
+      "full_size_pages_inspected": "1-12",
+      "contact_sheets_inspected": "1-3",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "Cover the section and explain it",
+        "Possible paragraph 1 Comprehensives changed the route through secondary education",
+        "Possible paragraph 2 Higher education reached a larger share of young people",
+        "Possible paragraph 3 The Open University changed who could return to study",
+        "Possible paragraph 4 The newest reforms had uncertain effects by 1990"
+      ],
+      "teaching_lists": 9,
+      "teaching_bullets": 10,
+      "repair": "Kept the authored-question kicker and question together by starting the worked-plan section on page 3; page count remains 12.",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "81baee8b3c5a6a46b78c3449cb1209606fd91597fb566a1a66ed7aa68c3e5fa0",
+      "pdf_sha256": "712f2d6b41f17ee7909b6bab22d1e3e9abcbcff6f2af2475365e4e553997d5d5"
+    },
+    {
+      "file": "15 - Recall and reasoning.html",
+      "pages": 11,
+      "full_size_pages_inspected": "1-11",
+      "contact_sheets_inspected": "1-3",
+      "reviewer": "/root/britain_12_16",
+      "sections_changed": [
+        "Repair the connection, not the whole lesson",
+        "Possible paragraph 1 The state surrendered a fundamental power",
+        "Possible paragraph 2 Alternatives changed the use of imprisonment",
+        "Possible paragraph 3 Tougher measures prevent a simple story of growing leniency",
+        "Possible paragraph 4 Safeguards widened the debate about legitimate authority"
+      ],
+      "teaching_lists": 9,
+      "teaching_bullets": 11,
+      "repair": "None",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "328f57752c8ffaea24b311e830267c64feecf8f33e82a0ffd29b1bde9b76c860",
+      "pdf_sha256": "b3ab02be07757cd6173d3d83c8db548141fc3bcf237696b72b9294c3ff7fd33f"
+    },
+    {
+      "file": "16 - Recall and reasoning.html",
+      "pages": 13,
+      "full_size_pages_inspected": "1-13",
+      "contact_sheets_inspected": "1-4",
+      "reviewer": "/root",
+      "sections_changed": [
+        "The misunderstandings to repair first",
+        "Possible paragraph 1 Television gave change a broad domestic audience",
+        "Possible paragraph 2 Performers and subcultures generated changes television did not invent",
+        "Possible paragraph 3 Income and commerce made new culture viable",
+        "Possible paragraph 4 Law, institutions and opposition shaped the boundaries"
+      ],
+      "teaching_lists": 9,
+      "teaching_bullets": 13,
+      "repair": "None",
+      "source_text_preserved_exact_whitespace_normalized": true,
+      "html_sha256": "cc71df0739e3889ebb4b2f2c9b6b46095573ef8be9f52af5e29bdb3635fe24dd",
+      "pdf_sha256": "91b0e44153cf0fdea77c123ae456044fa3187f8e57a1987b77f6a2c94da6ca33"
+    }
+  ],
+  "prose_exceptions": [
+    "Chapter opening explanations, definitions and context; connecting causal explanations and assessments that function as continuous reasoning rather than distinct enumerated points.",
+    "Full model introductions, paragraph/mini-judgements and complete conclusions; interpretive rationale and study instructions. Existing precise recall/evidence lists remain intact.",
+    "Source notes remain in their original format and order. New labels are explicitly marked data-added-label=true; all original body text remains unchanged in order."
+  ],
+  "visual_method": "Every page viewed individually at the shared 1400px render, plus contact-sheet overview. Final contact sheets for readings 13-16 and companions 12-15 were also viewed in compact labelled strips after the individual checks. Root separately inspected all 13 pages and four contacts of chapter 16 companion. Checks apply to the recorded final hashes.",
+  "final_page_total": 167
+}

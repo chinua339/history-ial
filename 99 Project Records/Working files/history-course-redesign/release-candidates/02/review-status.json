@@ -1,0 +1,14 @@
+{
+  "status": "Released after independent content and all-page visual review",
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\codex-reviewed-sources\\ch02-survival-to-authority.html",
+  "source_sha256": "ed745cab4e32de5c0ae59752f615b9c64f20b49664d941676c097c107e6bfb05",
+  "number": 2,
+  "reading": "02 - From survival to authority 1964-66",
+  "companion": "02 - Recall and reasoning",
+  "design_version": "1.1.1",
+  "reviewed_at": "2026-11-04T01:55:50.350769",
+  "files": {
+    "02 - From survival to authority 1964-66.pdf": "e60d7b509e97a88545f22d23c9521c8c60b7390a7ee26b6d4e2b5b23e87bfe6f",
+    "02 - Recall and reasoning.pdf": "cad4684c51b93978960768bf7d4736814a83459845c1840cb314d0faf330d274"
+  }
+}

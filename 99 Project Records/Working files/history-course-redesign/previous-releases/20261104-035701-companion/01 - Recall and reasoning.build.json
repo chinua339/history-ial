@@ -1,0 +1,64 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\01 - Recall and reasoning.html",
+  "source_sha256": "dbe746bf2ca84a0c0b47b8328b244e372b887b8489a9377ba451b137369c4487",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\01 - Recall and reasoning.pdf",
+  "output_sha256": "5c2c7e0a8d84d44f5183a369b90e8db654d9ab05b35926244f01ac45c178806b",
+  "pages": 3,
+  "title": "Recall and reasoning — The Britain Wilson inherited",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1239,
+    1884,
+    712
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}
