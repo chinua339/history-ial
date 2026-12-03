@@ -9,6 +9,8 @@ The tutor definitions live in [.codex/agents/history-ial-tutor.toml](.codex/agen
 
 ## Cloud setup
 
+On a fresh Linux checkout, run `python3 setup/restore-study-hardlinks.py` before editing to restore the original file aliases. For the local study dashboard, run `python3 setup/cloud-history-reader.py` and open the local address it reports.
+
 On a compatible Debian cloud computer, run `bash setup/install-google-chrome.sh` to install or update Google Chrome for the current user. The installer verifies Google's package and tests the browser before adding it to the application menu.
 
 For future tasks, attach the private repository to a saved Codex cloud environment. Your Dot can then start a task in that environment by name. Commit and push the project files you want the next task to receive.
