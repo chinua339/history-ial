@@ -21,6 +21,8 @@ Both Codex and Claude use this shared project copy. Read `CURRENT-STATUS.md` in 
 
 ## Open START HERE when beginning a project chat — user preference, 7 November 2026
 
+On a Codex cloud computer, follow [Cloud setup in the README](README.md#cloud-setup) when a study session starts or resumes. Check that the dashboard opens before sharing the current private preview. The PowerShell launcher below applies on Windows.
+
 Chinua wants **History IAL — Start Here** open in the in-app browser whenever he starts or returns to a chat in this project. On the first assistant turn of a new or resumed study session, do this automatically without asking again:
 
 1. Run `99 Project Records/Working files/start-here-browser-20261107/Start-StudyBrowser.ps1`. It checks the existing local reader and starts it if necessary, returning the saved browser address. Keep that address stable; do not regenerate `browser.json`.
