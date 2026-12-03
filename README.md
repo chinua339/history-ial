@@ -1,4 +1,5 @@
-# History IAL
+# history-ial
+History IAL revision workspace
 
 Open this folder in Codex or Claude Code to use the History IAL tutor. Ask it to quiz you on a topic, analyse a source with you, or give feedback on a timed answer using your mark scheme.
 
