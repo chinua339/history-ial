@@ -1,0 +1,1 @@
+Britain Evidence Bank belongs to the old Britain set; the rebuilt course has its own 'Recall and reasoning' packs. The Russia Evidence Bank stays in the parent folder because Russia is only partly rebuilt.

@@ -1,0 +1,74 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\01 - Recall and reasoning.html",
+  "source_sha256": "7c525c676bc54a969e83fe3f2555e314c88c4aa5d564caa7aa0bc860c8b892ff",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\01 - Recall and reasoning.pdf",
+  "output_sha256": "6dbd761fe69578e46057e0e2404e4310611220c2d023e7eb7e88cd8fb5cd16a3",
+  "pages": 10,
+  "title": "01 - Recall and reasoning",
+  "browser": "157.0.4341.42",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1474,
+    1602,
+    1471,
+    1478,
+    1512,
+    1359,
+    1549,
+    1578,
+    1554,
+    448
+  ],
+  "visual_review": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\REVIEW.md",
+  "staged_source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\01 - Recall and reasoning.html",
+  "staged_output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\01 - Recall and reasoning.pdf",
+  "format_version": "1.4.0"
+}

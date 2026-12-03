@@ -1,0 +1,80 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\13 - Recall and reasoning.html",
+  "source_sha256": "549f2578affcee60fc7d0df24d068487acbd5ebafba9aeee3b934801a3a34702",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\13 - Recall and reasoning.pdf",
+  "output_sha256": "0c2109d704bcc052b5ed937de3855ff1dd91865f7f4289e257ecbb99be686408",
+  "pages": 17,
+  "title": "13 - Recall and reasoning",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1468,
+    1527,
+    1511,
+    1553,
+    1487,
+    1297,
+    1566,
+    1381,
+    1565,
+    1503,
+    1534,
+    1304,
+    1118,
+    1408,
+    1421,
+    1444,
+    1207
+  ],
+  "visual_review": "Agent /root/britain_12_16 inspected all full-size pages 1-17 and contact sheets 1-5. Final changed pages were rechecked after repairs. No clipping, overlap or detached headings. Context, connecting explanation, models and judgements remain in prose; distinct developed points are bullets. No additional layout repair required.",
+  "reading_format": "Explanation and developed bullet points; History method 1.3.0",
+  "review_record": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\REVIEW.md"
+}

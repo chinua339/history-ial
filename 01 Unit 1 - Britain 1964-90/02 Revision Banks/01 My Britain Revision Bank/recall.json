@@ -1,0 +1,469 @@
+{
+  "updated": "2026-11-19",
+  "scope": "Chapters 01–06 and Chapter 07 sections 1–6, including Social Contract discussion through 1978.",
+  "method": "Recall the year and fact, then explain why it matters. Use expanded evidence for further detail. Months retained only where the sequence needs them.",
+  "prompts": [
+    {
+      "id": "BQ01",
+      "question": "Conservative scandals: which names and years?",
+      "answer": "1962: Vassall. 1963: Profumo, including his false denial to Parliament.",
+      "significance": "Damaged trust and the government’s image before 1964.",
+      "evidence_ids": [
+        "B07",
+        "B08"
+      ]
+    },
+    {
+      "id": "BQ02",
+      "question": "Labour’s recovery: who challenged Clause IV, and who offered “white heat”?",
+      "answer": "1959–60: Hugh Gaitskell’s attempt to revise Clause IV failed. 1963: Harold Wilson became leader and promoted modernisation.",
+      "significance": "Labour’s changing presentation and leadership mattered alongside Conservative weakness.",
+      "evidence_ids": [
+        "B11",
+        "B13"
+      ]
+    },
+    {
+      "id": "BQ03",
+      "question": "The 1964 result: majority and what changed?",
+      "answer": "1964: Labour majority 4; 44.1% Labour, 43.4% Conservative. Labour’s share rose only about 0.3 points from 1959.",
+      "significance": "A Conservative decline mattered more than a large new surge towards Labour.",
+      "evidence_ids": [
+        "B14",
+        "B15"
+      ]
+    },
+    {
+      "id": "BQ04",
+      "question": "Brown and Callaghan: which jobs and priorities?",
+      "answer": "1964: George Brown led the DEA for growth; James Callaghan was Chancellor, defending sterling and controlling finances.",
+      "significance": "Growth plans depended on decisions that financial restraint could undermine.",
+      "evidence_ids": [
+        "B18",
+        "B39"
+      ]
+    },
+    {
+      "id": "BQ05",
+      "question": "How did Wilson keep control of his Cabinet?",
+      "answer": "1964–70: consultation, divided rivals and trusted advisers such as Marcia Williams in his kitchen cabinet.",
+      "significance": "Helped party management, but competing centres could weaken coordinated decisions.",
+      "evidence_ids": [
+        "B19",
+        "B20"
+      ]
+    },
+    {
+      "id": "BQ06",
+      "question": "National Plan: year and target?",
+      "answer": "1965: about 4% annual growth, using planning and modernisation.",
+      "significance": "Defending sterling later displaced the growth ambition.",
+      "evidence_ids": [
+        "B25",
+        "B38",
+        "B46"
+      ]
+    },
+    {
+      "id": "BQ07",
+      "question": "What early measures defended sterling?",
+      "answer": "1964: 15% import surcharge and Bank Rate raised to 7%. Income tax increased from 1965.",
+      "significance": "Restraint began before the severe 1966 squeeze; do not call 1964–66 wholly expansionary.",
+      "evidence_ids": [
+        "B21",
+        "B22",
+        "B24"
+      ]
+    },
+    {
+      "id": "BQ08",
+      "question": "The 1966 election: result and contrast with 1964?",
+      "answer": "1966: Labour majority 96 and 48% of the vote, up about 4 points.",
+      "significance": "Stronger evidence of increased Labour support than the 1964 result.",
+      "evidence_ids": [
+        "B31",
+        "B33"
+      ]
+    },
+    {
+      "id": "BQ09",
+      "question": "What changed in pay policy during 1966?",
+      "answer": "1966: Prices and Incomes Act and a six-month wage-and-price standstill.",
+      "significance": "Statutory restraint showed the pressure of the sterling crisis.",
+      "evidence_ids": [
+        "B43",
+        "B44",
+        "B45"
+      ]
+    },
+    {
+      "id": "BQ10",
+      "question": "Devaluation: year, figures and Chancellor change?",
+      "answer": "1967: £1 fell from $2.80 to $2.40, about 14.3%. Roy Jenkins replaced Callaghan as Chancellor.",
+      "significance": "Could improve competitiveness, but damaged credibility and needed restraint to work.",
+      "evidence_ids": [
+        "B48",
+        "B49",
+        "B50"
+      ]
+    },
+    {
+      "id": "BQ11",
+      "question": "Prescription charges: abolished and restored when?",
+      "answer": "1965: abolished. 1968: restored.",
+      "significance": "A clear example of financial pressure restricting social promises.",
+      "evidence_ids": [
+        "B27",
+        "B51"
+      ]
+    },
+    {
+      "id": "BQ12",
+      "question": "In Place of Strife: who, when and outcome?",
+      "answer": "1969: Barbara Castle, backed by Wilson; proposed a 28-day pause and exceptional ballots. Resistance led to a voluntary TUC settlement.",
+      "significance": "Government could not secure its proposed compulsory strike powers.",
+      "evidence_ids": [
+        "B35",
+        "B56",
+        "B57",
+        "B58",
+        "B59"
+      ]
+    },
+    {
+      "id": "BQ13",
+      "question": "Books and censorship: Act and trial?",
+      "answer": "1959: Obscene Publications Act. 1960: Penguin acquitted over Lady Chatterley’s Lover.",
+      "significance": "Public-good/literary-merit defence widened freedom before Wilson’s government.",
+      "evidence_ids": [
+        "B112"
+      ]
+    },
+    {
+      "id": "BQ14",
+      "question": "Theatre: what did the major reform remove?",
+      "answer": "1968: Theatres Act ended the Lord Chamberlain’s advance censorship.",
+      "significance": "Greater cultural freedom, while obscenity law still applied.",
+      "evidence_ids": [
+        "B66"
+      ]
+    },
+    {
+      "id": "BQ15",
+      "question": "Television: one example of openness and one opponent?",
+      "answer": "1962–63: David Frost’s TW3. 1964: Mary Whitehouse’s Clean-Up TV campaign.",
+      "significance": "Declining deference faced organised opposition; neither was an Act.",
+      "evidence_ids": [
+        "B113",
+        "B114"
+      ]
+    },
+    {
+      "id": "BQ16",
+      "question": "Sexual Offences and Abortion Acts: year and limits?",
+      "answer": "1967: limited decriminalisation of private consensual sex between men aged 21 or over in England and Wales; abortion permitted on specified grounds with medical approval.",
+      "significance": "Greater legal choice, with important limits rather than unrestricted rights.",
+      "evidence_ids": [
+        "B63",
+        "B64"
+      ]
+    },
+    {
+      "id": "BQ17",
+      "question": "Family planning and divorce: key years?",
+      "answer": "1967: Family Planning Act widened local-authority provision. 1969: Divorce Reform Act, effective 1971, centred on irretrievable breakdown.",
+      "significance": "Changed access and family choices; divorce was not immediate on request.",
+      "evidence_ids": [
+        "B65",
+        "B67"
+      ]
+    },
+    {
+      "id": "BQ18",
+      "question": "Death penalty for murder: two stages?",
+      "answer": "1965: suspended in Great Britain. 1969: suspension made permanent.",
+      "significance": "A humane legal reform; do not claim every capital offence was abolished then.",
+      "evidence_ids": [
+        "B62"
+      ]
+    },
+    {
+      "id": "BQ19",
+      "question": "Who enabled liberal reform, and who led resistance?",
+      "answer": "Roy Jenkins as Home Secretary supported opportunities for reform; Mary Whitehouse campaigned against permissive culture.",
+      "significance": "Ministerial support and campaigning explain change and its limits.",
+      "evidence_ids": [
+        "B61",
+        "B68",
+        "B114"
+      ]
+    },
+    {
+      "id": "BQ20",
+      "question": "Rhodesia: leader, event and year?",
+      "answer": "1965: Ian Smith’s white-minority government declared UDI. Wilson used sanctions and talks, ruling out force.",
+      "significance": "Britain struggled to enforce its preferred outcome.",
+      "evidence_ids": [
+        "B70"
+      ]
+    },
+    {
+      "id": "BQ21",
+      "question": "Aden and east of Suez: decisions versus withdrawal?",
+      "answer": "Aden: decision 1966, departure 1967. Main east-of-Suez withdrawal accelerated in 1968, largely completed by 1971.",
+      "significance": "Shows economic and local pressures; Hong Kong and other commitments remained.",
+      "evidence_ids": [
+        "B54",
+        "B69"
+      ]
+    },
+    {
+      "id": "BQ22",
+      "question": "Defence cuts: minister and two aircraft dates?",
+      "answer": "Denis Healey, Defence Secretary 1964–70. TSR-2 cancelled in 1965; F-111 order cancelled in 1968.",
+      "significance": "Specific evidence that financial limits reduced ambitions.",
+      "evidence_ids": [
+        "B71"
+      ]
+    },
+    {
+      "id": "BQ23",
+      "question": "EEC: the vetoes and successful entry sequence?",
+      "answer": "1961 application; de Gaulle vetoes in 1963 and 1967. Heath secured political approval in 1971, the Act in 1972 and entry in 1973.",
+      "significance": "Entry was a major Heath success; approval, legislation and membership were different steps.",
+      "evidence_ids": [
+        "B34",
+        "B73",
+        "B86"
+      ]
+    },
+    {
+      "id": "BQ24",
+      "question": "The 1970 election result?",
+      "answer": "1970: Heath’s Conservatives won a majority of 30; Conservative 46.4%, Labour 43.1%.",
+      "significance": "Connect Labour’s record with Conservative preparation and campaign strengths.",
+      "evidence_ids": [
+        "B75",
+        "B76"
+      ]
+    },
+    {
+      "id": "BQ25",
+      "question": "Heath’s intervention U-turn: two examples?",
+      "answer": "1971: Rolls-Royce brought into state ownership; Upper Clyde’s work-in began, with government support following in 1972.",
+      "significance": "Employment and political pressure limited the promise to let failing firms fail.",
+      "evidence_ids": [
+        "B77",
+        "B78"
+      ]
+    },
+    {
+      "id": "BQ26",
+      "question": "Industrial Relations Act: year, institution and weakness?",
+      "answer": "1971: the Act created the NIRC. Union resistance, refusal to register and limited employer use undermined it.",
+      "significance": "Legal powers could not guarantee workable industrial cooperation.",
+      "evidence_ids": [
+        "B79",
+        "B80",
+        "B81"
+      ]
+    },
+    {
+      "id": "BQ27",
+      "question": "First miners’ strike: year and memorable names/place?",
+      "answer": "1972: miners’ strike, Saltley Gate in Birmingham and Arthur Scargill; flying pickets helped pressure the government into concessions.",
+      "significance": "A legal framework did not prevent effective industrial action.",
+      "evidence_ids": [
+        "B82"
+      ]
+    },
+    {
+      "id": "BQ28",
+      "question": "Barber and the pound: key years?",
+      "answer": "1971–72: Anthony Barber’s expansion. Bank Rate fell from 7% to 6% in 1971; sterling floated in 1972.",
+      "significance": "Separate Bank Rate from income tax; demand could rise faster than output.",
+      "evidence_ids": [
+        "B83",
+        "B84"
+      ]
+    },
+    {
+      "id": "BQ29",
+      "question": "Heath’s pay-and-price reversal?",
+      "answer": "1972: statutory standstill after failed talks; later stages extended controls.",
+      "significance": "Direct intervention contradicted his initial preference.",
+      "evidence_ids": [
+        "B85"
+      ]
+    },
+    {
+      "id": "BQ30",
+      "question": "Oil and miners: the sequence ending Heath’s government?",
+      "answer": "1973: oil shock and miners’ overtime ban. 1974: three-day week, then full strike and election.",
+      "significance": "International pressure and domestic conflict reinforced each other.",
+      "evidence_ids": [
+        "B87"
+      ]
+    },
+    {
+      "id": "BQ31",
+      "question": "The two 1974 elections: why keep their month labels?",
+      "answer": "February: Conservatives 297 seats, Labour 301; no majority, Wilson formed a minority government. October: Labour 319 seats, majority 3, 39.3% vote.",
+      "significance": "Labour gained authority, but its parliamentary position remained fragile.",
+      "evidence_ids": [
+        "B88",
+        "B90"
+      ]
+    },
+    {
+      "id": "BQ32",
+      "question": "Social Contract: the exchange and the Acts?",
+      "answer": "1974: repeal of Heath’s Act and restored union protections. 1975: Employment Protection Act. Unions were expected to restrain pay voluntarily.",
+      "significance": "Concessions and cooperation were meant to reduce conflict and inflation.",
+      "evidence_ids": [
+        "B93",
+        "B94",
+        "B95"
+      ]
+    },
+    {
+      "id": "BQ33",
+      "question": "Pay restraint: key limits and inflation?",
+      "answer": "1975: £6 weekly increase ceiling; inflation peaked near 27%. 1977–78: 10% guideline in both sectors. Inflation was about 15% by the end of 1976.",
+      "significance": "Partial success; a pay ceiling was not an inflation rate or guaranteed award.",
+      "evidence_ids": [
+        "B98",
+        "B99",
+        "B100"
+      ]
+    },
+    {
+      "id": "BQ34",
+      "question": "Firefighters: years and outcome?",
+      "answer": "1977–78: demanded 30%, settled for 10%.",
+      "significance": "Revealed discontent while showing the government holding its guideline.",
+      "evidence_ids": [
+        "B100"
+      ]
+    },
+    {
+      "id": "BQ35",
+      "question": "EEC referendum: year, result and party management?",
+      "answer": "1975: 67.2% Yes. Wilson suspended collective Cabinet responsibility; Jenkins supported Yes, Foot and Benn No.",
+      "significance": "Secured membership and short-term party unity without removing the division.",
+      "evidence_ids": [
+        "B102",
+        "B103",
+        "B104"
+      ]
+    },
+    {
+      "id": "BQ36",
+      "question": "Leadership changes: Thatcher, Wilson and Callaghan?",
+      "answer": "1975: Thatcher became Conservative leader. 1976: Wilson retired; Callaghan became PM, winning the final ballot 176–137 against Foot.",
+      "significance": "Party leadership is different from taking office as Prime Minister.",
+      "evidence_ids": [
+        "B92",
+        "B105"
+      ]
+    },
+    {
+      "id": "BQ37",
+      "question": "Crosland: roles and spending warning?",
+      "answer": "Environment Secretary 1974–76; Foreign Secretary 1976–77. “The party is over” warning: 1975.",
+      "significance": "Pressure to restrain spending preceded the IMF settlement.",
+      "evidence_ids": [
+        "B106"
+      ]
+    },
+    {
+      "id": "BQ38",
+      "question": "IMF: year, amount and significance?",
+      "answer": "1976: $3.9 billion facility agreed, with tighter borrowing and spending plans. About two-thirds was eventually drawn.",
+      "significance": "Weigh dependence and constraints against stabilisation and restored confidence.",
+      "evidence_ids": [
+        "B107",
+        "B108",
+        "B109",
+        "B110",
+        "B111"
+      ]
+    },
+    {
+      "id": "BQ39",
+      "question": "Thatcher under Heath: what is the milk example?",
+      "answer": "1971: free milk withdrawn from most primary pupils aged 7–11; she was Education Secretary, not PM.",
+      "significance": "An unpopular cut coexisted with continuity over comprehensives and the Open University.",
+      "evidence_ids": [
+        "B89",
+        "B115"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Harold Wilson",
+      "role": "Labour PM, 1964–70 and 1974–76; modernisation, party management and the referendum."
+    },
+    {
+      "name": "Edward Heath",
+      "role": "Conservative leader from 1965; PM 1970–74; industrial relations, EEC and U-turns."
+    },
+    {
+      "name": "James Callaghan",
+      "role": "Chancellor 1964–67; Foreign Secretary 1974–76; PM 1976–79."
+    },
+    {
+      "name": "Roy Jenkins",
+      "role": "Home Secretary 1965–67 and 1974–76; Chancellor 1967–70; liberal reform and pro-EEC."
+    },
+    {
+      "name": "George Brown",
+      "role": "DEA and the 1965 National Plan; growth priorities could clash with the Treasury."
+    },
+    {
+      "name": "Barbara Castle",
+      "role": "In Place of Strife, 1969, backed by Wilson and resisted by unions and colleagues."
+    },
+    {
+      "name": "Anthony Crosland",
+      "role": "Education reform under Wilson; Environment 1974–76; Foreign 1976–77."
+    },
+    {
+      "name": "Denis Healey",
+      "role": "Defence Secretary 1964–70; Chancellor 1974–79, including the IMF crisis."
+    },
+    {
+      "name": "Anthony Barber",
+      "role": "Heath’s Chancellor, 1970–74; expansionary budgets and the Barber boom."
+    },
+    {
+      "name": "Michael Foot / Tony Benn",
+      "role": "Foot: Employment Secretary and union legislation. Benn: Industry, then Energy from 1975; both opposed EEC membership in 1975."
+    },
+    {
+      "name": "Jack Jones / Arthur Scargill",
+      "role": "Jones: TGWU leader supporting wage restraint. Scargill: prominent at Saltley in 1972; not yet national NUM president."
+    },
+    {
+      "name": "Margaret Thatcher",
+      "role": "Education Secretary 1970–74; Conservative leader from 1975; became PM in 1979."
+    },
+    {
+      "name": "Charles de Gaulle / Georges Pompidou",
+      "role": "De Gaulle vetoed British EEC entry in 1963 and 1967; Pompidou reached agreement with Heath in 1971."
+    },
+    {
+      "name": "Ian Smith",
+      "role": "Rhodesia’s white-minority leader; UDI in 1965."
+    },
+    {
+      "name": "Mary Whitehouse / David Frost",
+      "role": "Whitehouse: Clean-Up TV, 1964. Frost: presenter of the satirical TW3."
+    },
+    {
+      "name": "Marcia Williams",
+      "role": "Wilson’s close adviser, associated with his kitchen cabinet."
+    }
+  ]
+}

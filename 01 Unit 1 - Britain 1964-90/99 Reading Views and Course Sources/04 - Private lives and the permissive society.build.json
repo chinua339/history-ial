@@ -1,0 +1,79 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\04 - Private lives and the permissive society.html",
+  "source_sha256": "fa6af680ca4e5813d12b558e117918f56807d4f101708958f7b87ca702add4fc",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\04 - Private lives and the permissive society.pdf",
+  "output_sha256": "890bfec6abc2599d0895e32738e0ab56ed302ddceaafa3005155508481ab8442",
+  "pages": 16,
+  "title": "Private lives and the permissive society",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1702,
+    1736,
+    1738,
+    1356,
+    1568,
+    1891,
+    1556,
+    1557,
+    1614,
+    1576,
+    1793,
+    1415,
+    1780,
+    799,
+    2660,
+    1145
+  ],
+  "visual_review": "Complete: inspected all full-size pages 1–16 and every contact sheet. No clipping, overlap, lost text, detached headings or unintended sparse spill page. Reforms comparison table p10 clear; normal continued list p11–12 remains readable.",
+  "reading_format": "Explanation and developed bullet points; History method 1.3.0",
+  "review_record": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\REVIEW.md"
+}

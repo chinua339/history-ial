@@ -1,0 +1,69 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\01 Unit 1 - Britain 1964-90\\02 Revision Banks\\01 My Britain Revision Bank\\Britain - Recall first.html",
+  "source_sha256": "713ee9073e28409b91cb5c3f02eca54c6aa88024f629936f03f099baa8593d2f",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\01 Unit 1 - Britain 1964-90\\02 Revision Banks\\01 My Britain Revision Bank\\Britain - Recall first.pdf",
+  "output_sha256": "25e35defa6daab3a7981387879210f4b33973f5256fd1843fc83d9ed0e755608",
+  "pages": 8,
+  "title": "Britain - Recall first",
+  "browser": "157.0.4341.60",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1841,
+    1607,
+    1824,
+    1591,
+    1850,
+    1886,
+    1273,
+    1044
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "British Political History 1945-90: Consensus and Conflict",
+    "author": "Geoff Stewart",
+    "isbn": "9781846905056",
+    "edition_year": 2010,
+    "file": "02 Textbooks and Reading\\Unit 1 Britain\\British Political History 1945-90 - Consensus and Conflict - Pearson 2010.pdf",
+    "provided_file": "C:\\Users\\chinu\\Downloads\\British political history 1945-90 _ consensus and conflict_ -- Unknown -- Edexcel GCE history, London, 2010 -- London _ Edexcel -- isbn13 9780435308056 -- 6ac8223ca245efc6207b61d6a353285d -- Anna’s Archive.pdf",
+    "provided_on": "2026-11-02",
+    "pdf_pages": 220,
+    "sha256": "3b1fc48880c5e068b9e853bb4d1be751b98460232a08e4653650ea975ce76c77",
+    "verification": "Opened supplied PDF; checked title, copyright ISBN, contents and final index/back cover; visually inspected selected pages. Scans include OCR. No exhaustive page-by-page completeness or factual audit.",
+    "mapping_source": "01 Official Specification and Guides/Textbook resource mapping.pdf, PDF p. 3",
+    "mapping_note": "Chapters 6-9, printed pp. 96-182. The supplied filename gives 9780435308056, but the internal copyright page and back cover give 9781846905056.",
+    "use": "WHI01/1D Britain 1964-90 historical content; old UK GCE Unit 2 exam instructions do not govern this IAL paper.",
+    "coverage_mapping": "Detailed IAL Issue 6 bullet-by-bullet mapping remains to be completed; no claim of complete coverage."
+  },
+  {
+    "title": "Mass Media, Popular Culture and Social Change in Britain since 1945",
+    "author": "Stuart Clayton",
+    "isbn": "9781846905063",
+    "edition_year": 2010,
+    "file": "02 Textbooks and Reading\\Unit 1 Britain\\Mass Media Popular Culture and Social Change in Britain since 1945 - Pearson 2010.pdf",
+    "provided_file": "C:\\Users\\chinu\\Downloads\\Edexcel GCE history_ Unit 2 student book _ mass media, -- Martin Collier -- Edexcel GCE history, London, 2010 -- Pearson Education Limited -- isbn13 9781846905063 -- a8c0e0f227d9b802031fa64af5b9a61b -- Anna’s Archi.pdf",
+    "provided_on": "2026-11-02",
+    "pdf_pages": 212,
+    "sha256": "41516166d4d2f888c8c4e6ce550186f73edc3481f1aa4cc17851245ff66ad064",
+    "verification": "Opened supplied PDF; checked title, copyright ISBN, contents and final index/back cover; visually inspected selected pages. Scans include OCR. No exhaustive page-by-page completeness or factual audit.",
+    "mapping_source": "01 Official Specification and Guides/Textbook resource mapping.pdf, PDF p. 3",
+    "mapping_note": "Chapters 3-6 and 8-9, printed pp. 30-109 and 135-177; select the IAL dates and requirements. Martin Collier and Rosemary Rees are series editors, not the named author.",
+    "use": "WHI01/1D Britain 1964-90 historical content; old UK GCE Unit 2 exam instructions do not govern this IAL paper.",
+    "coverage_mapping": "Detailed IAL Issue 6 bullet-by-bullet mapping remains to be completed; no claim of complete coverage."
+  }
+]

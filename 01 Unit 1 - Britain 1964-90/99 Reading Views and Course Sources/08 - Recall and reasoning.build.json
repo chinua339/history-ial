@@ -1,0 +1,75 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\08 - Recall and reasoning.html",
+  "source_sha256": "e39e0f2f548825c482473b9632558aadd0345f21bf7a10e874334136a3007493",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\08 - Recall and reasoning.pdf",
+  "output_sha256": "6596ad7c39012dc40ca4434f6f739942123e85dbbb71c3188e94e95927c72a90",
+  "pages": 12,
+  "title": "08 - Recall and essay planning",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1335,
+    1399,
+    1604,
+    1231,
+    1568,
+    1220,
+    1409,
+    1559,
+    1480,
+    1748,
+    1387,
+    702
+  ],
+  "visual_review": "Complete: pages 1–12 individually inspected at 1400 px, plus final all-page contact sheet; every changed page re-inspected after pagination repairs. No unresolved clipping, overlap or missing text.",
+  "reading_format": "Explanation and developed bullet points; History method 1.3.0",
+  "review_record": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\REVIEW.md"
+}

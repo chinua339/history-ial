@@ -1,0 +1,79 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\02 - How Stalin built personal rule 1928-53.html",
+  "source_sha256": "b8d61ae7b583be49c94083c1226ea6d97bf60596ce359a5c34505ac9f7ad9594",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\02 - How Stalin built personal rule 1928-53.pdf",
+  "output_sha256": "7f7c6e69f65c3972f383d4afe5cccf3535cdb69d8861ae2db58a7c77b59dcb1b",
+  "pages": 15,
+  "title": "02 - How Stalin built personal rule 1928-53",
+  "browser": "157.0.4341.42",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1585,
+    2063,
+    1530,
+    1664,
+    1651,
+    1709,
+    1500,
+    1697,
+    1844,
+    1374,
+    1719,
+    1372,
+    1712,
+    919,
+    2101
+  ],
+  "visual_review": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\REVIEW.md",
+  "staged_source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\02 - How Stalin built personal rule 1928-53.html",
+  "staged_output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-developed-points-20261107\\staged\\02 - How Stalin built personal rule 1928-53.pdf",
+  "format_version": "1.4.0"
+}

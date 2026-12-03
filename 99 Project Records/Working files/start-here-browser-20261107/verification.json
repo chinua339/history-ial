@@ -1,0 +1,13 @@
+{
+  "html_pages_checked": 139,
+  "unique_local_links_checked": 448,
+  "failed_links": [],
+  "checks": {
+    "outside_root_denied": true,
+    "unknown_key_denied": true,
+    "other_host_denied": true,
+    "other_origin_denied": true,
+    "writes_denied": true,
+    "pdf_range_matches_original": true
+  }
+}

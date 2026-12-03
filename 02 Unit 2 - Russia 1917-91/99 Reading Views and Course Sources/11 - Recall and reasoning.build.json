@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\11 - Recall and reasoning.html",
+  "source_sha256": "053d213a3096c5b8442553c70c80824bf84fd800146ceaa270e35208cbfdc204",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\11 - Recall and reasoning.pdf",
+  "output_sha256": "c860d4a43199bbe2267eaaf6247079d08c8b2b5764d11e8b232cc99fafdf05b8",
+  "pages": 14,
+  "title": "11 - Recall and reasoning",
+  "browser": "158.0.4370.45",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1389,
+    1076,
+    1553,
+    1345,
+    1412,
+    1500,
+    1621,
+    1007,
+    1552,
+    1436,
+    1351,
+    1278,
+    1498,
+    443
+  ],
+  "visual_review": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\RUSSIA-CH11-REVIEW.md",
+  "staged_source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-release-candidates\\11\\11 - Recall and reasoning.html",
+  "staged_output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-release-candidates\\11\\11 - Recall and reasoning.pdf",
+  "format_version": "1.4.2"
+}

@@ -1,0 +1,103 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Recall and Workbooks\\Britain - Essential evidence bank\\Britain - Essential evidence bank.html",
+  "source_sha256": "1b974293355695ca6ed4748c700a06e8125663b352b2bad8e4dcd74ff481a0cc",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\05 Recall and Workbooks\\Britain - Essential evidence bank\\Britain - Essential evidence bank.pdf",
+  "output_sha256": "35a885abb75053354db0554efade5fb880b7fdec65596f29a19f6ccebbcc3876",
+  "pages": 42,
+  "title": "Britain - Essential evidence bank",
+  "browser": "156.0.8078.4",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1940,
+    1235,
+    2163,
+    2272,
+    2358,
+    2358,
+    2211,
+    2175,
+    2151,
+    2208,
+    1506,
+    2116,
+    2194,
+    2360,
+    2235,
+    2171,
+    2342,
+    2476,
+    2132,
+    2222,
+    809,
+    2231,
+    1997,
+    1976,
+    2131,
+    2092,
+    2027,
+    1841,
+    2103,
+    2248,
+    663,
+    2010,
+    2322,
+    1988,
+    2042,
+    2086,
+    2035,
+    1837,
+    2029,
+    2257,
+    2160,
+    2407
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

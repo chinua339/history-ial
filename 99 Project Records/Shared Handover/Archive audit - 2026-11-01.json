@@ -1,0 +1,53 @@
+{
+  "verified": "2026-11-01",
+  "exam_files": 231,
+  "question_papers": 78,
+  "normal_series_question_files": 74,
+  "unseen_assessment_2021_papers": 4,
+  "final_mark_schemes": 77,
+  "provisional_mark_schemes": 4,
+  "report_files": 72,
+  "substantive_reports": 57,
+  "notice_only_reports": 15,
+  "restricted_2026_files": 24,
+  "official_source_pdf_count": 249,
+  "older_public_gaps": [
+    [
+      "1D",
+      "January 2019",
+      "Examiner report"
+    ],
+    [
+      "4C",
+      "January 2019",
+      "Examiner report"
+    ],
+    [
+      "4C",
+      "October 2019",
+      "Mark scheme"
+    ]
+  ],
+  "source_integrity": "All source SHA-256 hashes match",
+  "visual_checks": {
+    "Britain January 2020": "Cover code and option verified visually",
+    "Russia January 2020": "Source 1 and 2 present on PDF pp. 22\u201323; text extraction Fr om caused heuristic false flag",
+    "USA January 2019": "Scanned cover, sources pp. 2\u20133 and questions pp. 6/16 verified visually",
+    "USA June 2019": "Both sources present pp. 26\u201327; split text caused heuristic false flag",
+    "Superpowers January 2019": "Scanned cover, extracts p. 2 and questions pp. 4/14 verified visually"
+  },
+  "authored_outputs": {
+    "answer_guide_pages": 15,
+    "specification_extract_pages": 21,
+    "rendering": "All pages rendered; contact sheets visually inspected, with full-size checks of source-area pages, selected guide pages and cover."
+  },
+  "html_validation": {
+    "option_series_rows": 86,
+    "filters": "Passed: Russia 2025 and restricted entries",
+    "local_links_checked": 255,
+    "broken_links": 0,
+    "browser_errors": 0
+  },
+  "specification_extract": "All 20 copied pages match original extracted text exactly",
+  "output_copies": "PDFs in outputs and master folder are byte-identical"
+}

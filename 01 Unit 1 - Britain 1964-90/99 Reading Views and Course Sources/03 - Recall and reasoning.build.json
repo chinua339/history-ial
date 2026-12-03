@@ -1,0 +1,72 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\03 - Recall and reasoning.html",
+  "source_sha256": "1a69730ce174ea047575be2490013f3802cef01d82a5a596d6604b3bcb27cfd9",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Revision Booklets\\Britain\\Rebuilt teaching course\\03 - Recall and reasoning.pdf",
+  "output_sha256": "482c0206d05d7c0630c5293541cc8b59206f328b4c3be35dfbdd703087bdf9ab",
+  "pages": 9,
+  "title": "03 - Recall and essay planning",
+  "browser": "156.0.4314.58",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1202,
+    1688,
+    1348,
+    1381,
+    1641,
+    1379,
+    1576,
+    1511,
+    1424
+  ],
+  "visual_review": "Complete: inspected all full-size pages 1–9 and every contact sheet. No clipping, overlap, lost text, detached headings or unintended sparse spill page.",
+  "reading_format": "Explanation and developed bullet points; History method 1.3.0",
+  "review_record": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\work\\history-course-redesign\\britain-developed-points-20261106\\REVIEW.md"
+}

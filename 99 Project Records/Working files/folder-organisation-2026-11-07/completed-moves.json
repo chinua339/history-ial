@@ -1,0 +1,257 @@
+[
+  {
+    "source": "04 Revision Booklets/Britain/START HERE - Britain in order",
+    "destination": "01 Unit 1 - Britain 1964-90/01 Lessons and Practice",
+    "directory": true
+  },
+  {
+    "source": "04 Revision Booklets/Britain/Rebuilt teaching course",
+    "destination": "01 Unit 1 - Britain 1964-90/99 Reading Views and Course Sources",
+    "directory": true
+  },
+  {
+    "source": "02 Textbooks and Reading/Unit 1 Britain",
+    "destination": "01 Unit 1 - Britain 1964-90/05 Textbooks and Reading",
+    "directory": true
+  },
+  {
+    "source": "04 Revision Booklets/Russia/START HERE - Russia in order",
+    "destination": "02 Unit 2 - Russia 1917-91/01 Lessons and Practice",
+    "directory": true
+  },
+  {
+    "source": "04 Revision Booklets/Russia/Rebuilt teaching course",
+    "destination": "02 Unit 2 - Russia 1917-91/99 Reading Views and Course Sources",
+    "directory": true
+  },
+  {
+    "source": "02 Textbooks and Reading/Unit 2 Russia",
+    "destination": "02 Unit 2 - Russia 1917-91/05 Textbooks and Reading",
+    "directory": true
+  },
+  {
+    "source": "03 Past Papers/Unit 1 Britain",
+    "destination": "01 Unit 1 - Britain 1964-90/04 Past Papers and Mark Schemes",
+    "directory": true
+  },
+  {
+    "source": "01 Official Specification and Guides/Unit 1 Britain - Topic guide.pdf",
+    "destination": "01 Unit 1 - Britain 1964-90/06 Specification and Exemplars/Unit 1 Britain - Topic guide.pdf",
+    "directory": false
+  },
+  {
+    "source": "03 Past Papers/Unit 2 Russia",
+    "destination": "02 Unit 2 - Russia 1917-91/04 Past Papers and Mark Schemes",
+    "directory": true
+  },
+  {
+    "source": "01 Official Specification and Guides/Unit 2 Russia - Topic guide.pdf",
+    "destination": "02 Unit 2 - Russia 1917-91/06 Specification and Exemplars/Unit 2 Russia - Topic guide.pdf",
+    "directory": false
+  },
+  {
+    "source": "03 Past Papers/Unit 3 USA",
+    "destination": "03 Unit 3 - USA Civil Rights 1865-2009/04 Past Papers and Mark Schemes",
+    "directory": true
+  },
+  {
+    "source": "01 Official Specification and Guides/Unit 3 USA - Topic guide.pdf",
+    "destination": "03 Unit 3 - USA Civil Rights 1865-2009/06 Specification and Exemplars/Unit 3 USA - Topic guide.pdf",
+    "directory": false
+  },
+  {
+    "source": "03 Past Papers/Unit 4 Superpowers",
+    "destination": "04 Unit 4 - Superpower Relations 1943-90/04 Past Papers and Mark Schemes",
+    "directory": true
+  },
+  {
+    "source": "01 Official Specification and Guides/Unit 4 Superpowers - Topic guide.pdf",
+    "destination": "04 Unit 4 - Superpower Relations 1943-90/06 Specification and Exemplars/Unit 4 Superpowers - Topic guide.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Exemplars/IAL History Exemplars -  Unit 4 International Study with Historical Interpretations Section A.pdf",
+    "destination": "04 Unit 4 - Superpower Relations 1943-90/06 Specification and Exemplars/IAL History Exemplars -  Unit 4 International Study with Historical Interpretations Section A.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Exemplars/IAL History Exemplars -  Unit 4 International Study with Historical Interpretations Section B.pdf",
+    "destination": "04 Unit 4 - Superpower Relations 1943-90/06 Specification and Exemplars/IAL History Exemplars -  Unit 4 International Study with Historical Interpretations Section B.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Exemplars/IAL History Exemplars - Unit 1 - Depth Study with Interpretations.pdf",
+    "destination": "01 Unit 1 - Britain 1964-90/06 Specification and Exemplars/IAL History Exemplars - Unit 1 - Depth Study with Interpretations.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Exemplars/IAL History exemplars - Unit 2 - Breadth Study with Source Evaluation Section A.pdf",
+    "destination": "02 Unit 2 - Russia 1917-91/06 Specification and Exemplars/IAL History exemplars - Unit 2 - Breadth Study with Source Evaluation Section A.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Exemplars/IAL History Exemplars - Unit 2 - Breadth Study with Source Evaluation Section B essays.pdf",
+    "destination": "02 Unit 2 - Russia 1917-91/06 Specification and Exemplars/IAL History Exemplars - Unit 2 - Breadth Study with Source Evaluation Section B essays.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Exemplars/IAL History Exemplars - Unit 3 - Thematic Study with Source Evaluation Section A.pdf",
+    "destination": "03 Unit 3 - USA Civil Rights 1865-2009/06 Specification and Exemplars/IAL History Exemplars - Unit 3 - Thematic Study with Source Evaluation Section A.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Exemplars/IAL History Exemplars - Unit 3 - Thematic Study with Source Evaluation Section B.pdf",
+    "destination": "03 Unit 3 - USA Civil Rights 1865-2009/06 Specification and Exemplars/IAL History Exemplars - Unit 3 - Thematic Study with Source Evaluation Section B.pdf",
+    "directory": false
+  },
+  {
+    "source": "05 Recall and Workbooks/My Britain Revision Bank",
+    "destination": "01 Unit 1 - Britain 1964-90/02 Revision Banks/01 My Britain Revision Bank",
+    "directory": true
+  },
+  {
+    "source": "05 Recall and Workbooks/Britain - Essential evidence bank",
+    "destination": "01 Unit 1 - Britain 1964-90/02 Revision Banks/02 Essential Evidence Bank",
+    "directory": true
+  },
+  {
+    "source": "05 Recall and Workbooks/Russia Evidence Bank.pdf",
+    "destination": "02 Unit 2 - Russia 1917-91/02 Revision Banks/Russia Evidence Bank - earlier reference.pdf",
+    "directory": false
+  },
+  {
+    "source": "06 My Answers and Feedback/2026-11-07 Britain - 1964 Conservative weakness (handwritten).pdf",
+    "destination": "01 Unit 1 - Britain 1964-90/03 My Answers and Feedback/2026-11-07 - The 1964 election/2026-11-07 Britain - 1964 Conservative weakness (handwritten).pdf",
+    "directory": false
+  },
+  {
+    "source": "06 My Answers and Feedback/2026-11-07 Britain - 1964 election - Written work and feedback.pdf",
+    "destination": "01 Unit 1 - Britain 1964-90/03 My Answers and Feedback/2026-11-07 - The 1964 election/2026-11-07 Britain - 1964 election - Written work and feedback.pdf",
+    "directory": false
+  },
+  {
+    "source": "06 My Answers and Feedback/2026-11-07 Britain - 1964 Labour strengths (handwritten).pdf",
+    "destination": "01 Unit 1 - Britain 1964-90/03 My Answers and Feedback/2026-11-07 - The 1964 election/2026-11-07 Britain - 1964 Labour strengths (handwritten).pdf",
+    "directory": false
+  },
+  {
+    "source": "06 My Answers and Feedback/Originals",
+    "destination": "01 Unit 1 - Britain 1964-90/03 My Answers and Feedback/Original handwritten pages",
+    "directory": true
+  },
+  {
+    "source": "06 My Answers and Feedback/Study Session Log",
+    "destination": "05 Shared Guides and Study Log/03 Study Session Log",
+    "directory": true
+  },
+  {
+    "source": "04 Revision Booklets/Russia/Old booklets (still needed for chapters 03-13)",
+    "destination": "02 Unit 2 - Russia 1917-91/90 Earlier Study Materials",
+    "directory": true
+  },
+  {
+    "source": "08 Previous History Resources/OCR Civil Rights 1865-1992 - supporting content only.pdf",
+    "destination": "03 Unit 3 - USA Civil Rights 1865-2009/05 Textbooks and Reading/OCR Civil Rights 1865-1992 - supporting content only.pdf",
+    "directory": false
+  },
+  {
+    "source": "08 Previous History Resources/README.txt",
+    "destination": "90 Previous Versions/Earlier resources - original note.txt",
+    "directory": false
+  },
+  {
+    "source": "04 Revision Booklets/History IAL - How to answer every question.pdf",
+    "destination": "05 Shared Guides and Study Log/01 Exam Method/History IAL - How to answer every question.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Getting Started guide.pdf",
+    "destination": "05 Shared Guides and Study Log/02 Specification and Official Guides/Getting Started guide.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/History IAL - Your official specification extracts.pdf",
+    "destination": "05 Shared Guides and Study Log/02 Specification and Official Guides/History IAL - Your official specification extracts.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/January 2027 - Final timetable.pdf",
+    "destination": "05 Shared Guides and Study Log/02 Specification and Official Guides/January 2027 - Final timetable.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Sample assessment materials.pdf",
+    "destination": "05 Shared Guides and Study Log/02 Specification and Official Guides/Sample assessment materials.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Specification - Issue 6.pdf",
+    "destination": "05 Shared Guides and Study Log/02 Specification and Official Guides/Specification - Issue 6.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Textbook resource mapping.pdf",
+    "destination": "05 Shared Guides and Study Log/02 Specification and Official Guides/Textbook resource mapping.pdf",
+    "directory": false
+  },
+  {
+    "source": "01 Official Specification and Guides/Training",
+    "destination": "05 Shared Guides and Study Log/02 Specification and Official Guides/Pearson training",
+    "directory": true
+  },
+  {
+    "source": "03 Past Papers/Archive index.html",
+    "destination": "05 Shared Guides and Study Log/04 Full Exam Archive/Archive index.html",
+    "directory": false
+  },
+  {
+    "source": "03 Past Papers/Archive manifest.json",
+    "destination": "05 Shared Guides and Study Log/04 Full Exam Archive/Archive manifest.json",
+    "directory": false
+  },
+  {
+    "source": "00 Start Here/History IAL - Start here.html",
+    "destination": "00 START HERE.html",
+    "directory": false
+  },
+  {
+    "source": "00 Start Here/Shared tutor document.url",
+    "destination": "05 Shared Guides and Study Log/Shared tutor document.url",
+    "directory": false
+  },
+  {
+    "source": "00 Start Here/Archive",
+    "destination": "90 Previous Versions/Earlier start pages",
+    "directory": true
+  },
+  {
+    "source": "00 Start Here/History IAL - Research and setup.pdf",
+    "destination": "05 Shared Guides and Study Log/99 Setup and Source Records/History IAL - Research and setup.pdf",
+    "directory": false
+  },
+  {
+    "source": "00 Start Here/source-manifest.json",
+    "destination": "05 Shared Guides and Study Log/99 Setup and Source Records/source-manifest.json",
+    "directory": false
+  },
+  {
+    "source": "02 Textbooks and Reading/Textbooks to obtain.json",
+    "destination": "05 Shared Guides and Study Log/99 Setup and Source Records/Textbooks to obtain.json",
+    "directory": false
+  },
+  {
+    "source": "05 Recall and Workbooks/Old (reference only)",
+    "destination": "90 Previous Versions/Older recall notes",
+    "directory": true
+  },
+  {
+    "source": "07 Shared Handover",
+    "destination": "99 Project Records/Shared Handover",
+    "directory": true
+  },
+  {
+    "source": "work",
+    "destination": "99 Project Records/Working files",
+    "directory": true
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\11 - Work, housing and security 1917-91.html",
+  "source_sha256": "18eab7023d89383ef34070a301f39e3a2e0b18a31326de5f0ef0e45795c3cb24",
+  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\99 Reading Views and Course Sources\\11 - Work, housing and security 1917-91.pdf",
+  "output_sha256": "864617e90f329a8ed0662c88437425788f4af58a718e826d6d9188f2d651e5ce",
+  "pages": 14,
+  "title": "11 - Work, housing and security 1917-91",
+  "browser": "158.0.4370.45",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1669,
+    2011,
+    1590,
+    1674,
+    1855,
+    1275,
+    1723,
+    1637,
+    1555,
+    1529,
+    1458,
+    1855,
+    2387,
+    1966
+  ],
+  "visual_review": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\RUSSIA-CH11-REVIEW.md",
+  "staged_source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-release-candidates\\11\\11 - Work, housing and security 1917-91.html",
+  "staged_output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\99 Project Records\\Working files\\history-course-redesign\\russia-release-candidates\\11\\11 - Work, housing and security 1917-91.pdf",
+  "format_version": "1.4.2"
+}

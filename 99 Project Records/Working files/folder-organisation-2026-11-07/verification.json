@@ -1,0 +1,106 @@
+{
+  "files_accounted_for": 8520,
+  "original_files_hashed": 634,
+  "modified_html_preserved_before_edit": true,
+  "missing_original_files": [],
+  "html_files_checked": 79,
+  "local_links_checked": 1171,
+  "broken_links": [
+    {
+      "file": "01 Unit 1 - Britain 1964-90/02 Revision Banks/01 My Britain Revision Bank/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "01 Unit 1 - Britain 1964-90/02 Revision Banks/02 Essential Evidence Bank/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "01 Unit 1 - Britain 1964-90/99 Reading Views and Course Sources/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "02 Unit 2 - Russia 1917-91/99 Reading Views and Course Sources/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "05 Shared Guides and Study Log/03 Study Session Log/assets/chapter-template.html",
+      "link": "assets/history.css"
+    }
+  ],
+  "screen_checks": [
+    {
+      "page": "home",
+      "mobile_width": {
+        "width": 390,
+        "scroll": 390
+      },
+      "fits": true
+    },
+    {
+      "page": "britain",
+      "mobile_width": {
+        "width": 390,
+        "scroll": 390
+      },
+      "fits": true
+    },
+    {
+      "page": "russia",
+      "mobile_width": {
+        "width": 390,
+        "scroll": 390
+      },
+      "fits": true
+    },
+    {
+      "page": "usa",
+      "mobile_width": {
+        "width": 390,
+        "scroll": 390
+      },
+      "fits": true
+    },
+    {
+      "page": "superpowers",
+      "mobile_width": {
+        "width": 390,
+        "scroll": 390
+      },
+      "fits": true
+    },
+    {
+      "page": "shared",
+      "mobile_width": {
+        "width": 390,
+        "scroll": 390
+      },
+      "fits": true
+    }
+  ],
+  "legacy_path_compatibility": true,
+  "template_only_links": [
+    {
+      "file": "01 Unit 1 - Britain 1964-90/02 Revision Banks/01 My Britain Revision Bank/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "01 Unit 1 - Britain 1964-90/02 Revision Banks/02 Essential Evidence Bank/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "01 Unit 1 - Britain 1964-90/99 Reading Views and Course Sources/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "02 Unit 2 - Russia 1917-91/99 Reading Views and Course Sources/assets/chapter-template.html",
+      "link": "assets/history.css"
+    },
+    {
+      "file": "05 Shared Guides and Study Log/03 Study Session Log/assets/chapter-template.html",
+      "link": "assets/history.css"
+    }
+  ],
+  "broken_links_in_current_materials": [],
+  "visual_review": "Main dashboard, four unit dashboards, shared dashboard and mobile home inspected. No clipping or overlap. Shared log links labelled by format.",
+  "preserved_pdf_content": "All originally hashed PDFs and other non-HTML study files matched their original SHA-256."
+}

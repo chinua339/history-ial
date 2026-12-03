@@ -1,0 +1,421 @@
+{
+  "updated": "2026-11-19",
+  "scope": "First-pass Chapters 01–02; early Chapter 03 and Secret Speech discussion; separately labelled tutor-discussed education and later-politics overview.",
+  "method": "Recall the year and fact, then explain why it matters. Use expanded evidence for further detail. Months retained only where the sequence needs them.",
+  "prompts": [
+    {
+      "id": "RQ01",
+      "question": "Two revolutions: what changed in each?",
+      "answer": "1917: February removed the Tsar; October brought the Bolsheviks to power.",
+      "significance": "Keep the named revolutions distinct; the Provisional Government came between them.",
+      "evidence_ids": [
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ]
+    },
+    {
+      "id": "RQ02",
+      "question": "Lenin’s immediate promises and decrees?",
+      "answer": "1917: peace and land; landowners lost legal ownership while peasant families could cultivate plots.",
+      "significance": "Won support without immediately introducing compulsory collective farming.",
+      "evidence_ids": [
+        "R14",
+        "R18",
+        "R19"
+      ]
+    },
+    {
+      "id": "RQ03",
+      "question": "Constituent Assembly: election and closure?",
+      "answer": "1917: Bolsheviks won a minority in the election. 1918: the Assembly was dispersed after one sitting.",
+      "significance": "Removed an elected rival before the main Civil War.",
+      "evidence_ids": [
+        "R15",
+        "R16"
+      ]
+    },
+    {
+      "id": "RQ04",
+      "question": "Brest-Litovsk: year, reason and consequence?",
+      "answer": "1918: peace with Germany at enormous territorial and economic cost; Left SRs left the government.",
+      "significance": "Lenin prioritised regime survival over avoiding humiliation.",
+      "evidence_ids": [
+        "R17",
+        "R18",
+        "R19"
+      ]
+    },
+    {
+      "id": "RQ05",
+      "question": "Civil War: main period and reasons for Red survival?",
+      "answer": "1918–21: Trotsky’s organisation, central territory and railways, and divided opponents.",
+      "significance": "Military survival strengthened centralisation; it did not prove universal consent.",
+      "evidence_ids": [
+        "R21"
+      ]
+    },
+    {
+      "id": "RQ06",
+      "question": "Cheka and Red Terror: names and years?",
+      "answer": "1917: Cheka under Dzerzhinsky. 1918: Red Terror escalated.",
+      "significance": "Repression preceded and was intensified by the Civil War.",
+      "evidence_ids": [
+        "R22"
+      ]
+    },
+    {
+      "id": "RQ07",
+      "question": "Sovnarkom versus Politburo?",
+      "answer": "Sovnarkom was the government executive; the Politburo was the senior Party policy body, permanent from 1919.",
+      "significance": "Party dominance operated through separate but overlapping institutions.",
+      "evidence_ids": [
+        "R23",
+        "R24"
+      ]
+    },
+    {
+      "id": "RQ08",
+      "question": "What happened at Kronstadt, and what else changed that year?",
+      "answer": "1921: Red Army crushed the rebellion; NEP replaced requisitioning with tax and allowed sales of surplus while major industry stayed state-controlled; Party factions were banned.",
+      "significance": "Economic flexibility coexisted with tighter political control.",
+      "evidence_ids": [
+        "R25"
+      ]
+    },
+    {
+      "id": "RQ09",
+      "question": "USSR formation versus first Union Constitution?",
+      "answer": "1922: USSR formed. 1924: first Union Constitution.",
+      "significance": "Central powers could outweigh formal republican rights.",
+      "evidence_ids": [
+        "R26"
+      ]
+    },
+    {
+      "id": "RQ10",
+      "question": "Stalin’s key job and how it helped him?",
+      "answer": "1922: General Secretary; appointments and patronage built supporters.",
+      "significance": "Administrative influence became political power.",
+      "evidence_ids": [
+        "R27"
+      ]
+    },
+    {
+      "id": "RQ11",
+      "question": "Succession: when did Lenin die and which groups did Stalin defeat?",
+      "answer": "1924: Lenin died. Stalin isolated the Left/United Opposition by 1927, then Bukharin and the Right by 1929.",
+      "significance": "Shifting alliances prevented rivals acting together.",
+      "evidence_ids": [
+        "R28"
+      ]
+    },
+    {
+      "id": "RQ12",
+      "question": "Shakhty: year and target?",
+      "answer": "1928: engineers and specialists accused of sabotage.",
+      "significance": "Early use of enemy accusations; not a 1938 trial.",
+      "evidence_ids": [
+        "R29"
+      ]
+    },
+    {
+      "id": "RQ13",
+      "question": "Economic control under Stalin: two starting years?",
+      "answer": "1928: First Five-Year Plan. 1929: acceleration of mass collectivisation.",
+      "significance": "Jobs and production created dependence alongside terror.",
+      "evidence_ids": [
+        "R30"
+      ]
+    },
+    {
+      "id": "RQ14",
+      "question": "Kirov: year and why it matters?",
+      "answer": "1934: assassination used to justify intensified repression.",
+      "significance": "Do not claim Stalin’s order to murder him is established fact.",
+      "evidence_ids": [
+        "R31"
+      ]
+    },
+    {
+      "id": "RQ15",
+      "question": "Old Bolshevik trials: two useful dates?",
+      "answer": "1936: Zinoviev and Kamenev executed. 1938: Bukharin and Rykov executed.",
+      "significance": "Named examples of removing senior rivals.",
+      "evidence_ids": [
+        "R32"
+      ]
+    },
+    {
+      "id": "RQ16",
+      "question": "Army, police and Trotsky: distinguish the examples?",
+      "answer": "1937: Yakir executed. 1938: Yagoda executed. 1940: Trotsky assassinated in Mexico.",
+      "significance": "Different targets and methods; do not mix execution and assassination.",
+      "evidence_ids": [
+        "R32"
+      ]
+    },
+    {
+      "id": "RQ17",
+      "question": "Great Terror: years and what a troika did?",
+      "answer": "1937–38: mass operations. Troikas were three-person sentencing bodies; execution or labour-camp sentences.",
+      "significance": "Terror reached ordinary people beyond the famous show trials.",
+      "evidence_ids": [
+        "R33"
+      ]
+    },
+    {
+      "id": "RQ18",
+      "question": "1936 Constitution: promises versus practice?",
+      "answer": "1936: universal, equal, direct and secret voting; Article 126 recognised the Party’s leading role.",
+      "significance": "Rights and non-Party candidates did not produce free opposition.",
+      "evidence_ids": [
+        "R34"
+      ]
+    },
+    {
+      "id": "RQ19",
+      "question": "Stalin’s wartime command and a deportation example?",
+      "answer": "1941: GKO and Stavka. 1944: Chechen and Ingush deportations.",
+      "significance": "War concentrated authority and did not end repression.",
+      "evidence_ids": [
+        "R35"
+      ]
+    },
+    {
+      "id": "RQ20",
+      "question": "Post-war rivals: Zhukov and the Leningrad Affair?",
+      "answer": "1946: Zhukov demoted. 1949–50: Leningrad Affair and executions.",
+      "significance": "Victory did not end Stalin’s attacks on potential rivals.",
+      "evidence_ids": [
+        "R36"
+      ]
+    },
+    {
+      "id": "RQ21",
+      "question": "Party Congress gap and Presidium?",
+      "answer": "1939–52: no Party Congress. 1952: Politburo renamed Presidium.",
+      "significance": "Thirteen years without a congress; Presidium was a body, not the whole Party.",
+      "evidence_ids": [
+        "R37"
+      ]
+    },
+    {
+      "id": "RQ22",
+      "question": "The succession and Beria?",
+      "answer": "1953: Stalin died; Beria promoted an amnesty, then was arrested and executed.",
+      "significance": "Initial collective rule and elite fears shaped the succession.",
+      "evidence_ids": [
+        "R38"
+      ]
+    },
+    {
+      "id": "RQ23",
+      "question": "Khrushchev and Malenkov: key years?",
+      "answer": "1953: Khrushchev became First Secretary. 1955: Malenkov lost the premiership but stayed in the Presidium.",
+      "significance": "Party and government positions were different sources of power.",
+      "evidence_ids": [
+        "R39"
+      ]
+    },
+    {
+      "id": "RQ24",
+      "question": "KGB and socialist legality?",
+      "answer": "1954: KGB created under tighter Party supervision; greater emphasis on legal procedure.",
+      "significance": "Officials were safer, while surveillance and repression continued.",
+      "evidence_ids": [
+        "R40"
+      ]
+    },
+    {
+      "id": "RQ25",
+      "question": "Secret Speech: year, congress and limit?",
+      "answer": "1956: Twentieth Party Congress; attacked Stalin’s abuses and cult while protecting Lenin and Communist rule.",
+      "significance": "De-Stalinisation was not rejection of the Soviet system.",
+      "evidence_ids": [
+        "R41"
+      ]
+    },
+    {
+      "id": "RQ26",
+      "question": "Education’s new department and leader?",
+      "answer": "1917: Narkompros under Lunacharsky. 1918: state control of Church schools.",
+      "significance": "Expanded ambition and increased state control went together.",
+      "evidence_ids": [
+        "R42"
+      ]
+    },
+    {
+      "id": "RQ27",
+      "question": "Literacy: campaign year and one useful statistic?",
+      "answer": "1919: literacy campaign. Five million completed courses in 1920–26.",
+      "significance": "Use a precise gain without claiming illiteracy was already eliminated.",
+      "evidence_ids": [
+        "R43"
+      ]
+    },
+    {
+      "id": "RQ28",
+      "question": "Dalton Plan versus Stalin’s schooling?",
+      "answer": "1920s: pupil-led assignments with teacher guidance. 1930s: stronger discipline, examinations and prescribed textbooks.",
+      "significance": "Methods changed as state priorities changed.",
+      "evidence_ids": [
+        "R44"
+      ]
+    },
+    {
+      "id": "RQ29",
+      "question": "One statistic for expanding school access?",
+      "answer": "1929: 14 million enrolled; 1931: over 20 million.",
+      "significance": "Numbers grew rapidly, but enrolment is not proof of equal quality.",
+      "evidence_ids": [
+        "R45"
+      ]
+    },
+    {
+      "id": "RQ30",
+      "question": "Education and propaganda: a named example?",
+      "answer": "1938: Short Course, an official Party history elevating Stalin.",
+      "significance": "Skills and literacy could increase while intellectual freedom remained restricted.",
+      "evidence_ids": [
+        "R46"
+      ]
+    },
+    {
+      "id": "RQ31",
+      "question": "Fees: introduced and removed when?",
+      "answer": "1940: upper-secondary and higher-education fees introduced. 1956: remaining fees abolished.",
+      "significance": "Removing a financial barrier did not remove every inequality.",
+      "evidence_ids": [
+        "R47"
+      ]
+    },
+    {
+      "id": "RQ32",
+      "question": "Khrushchev’s school reform: year and meaning of eight?",
+      "answer": "1958: compulsory schooling extended to eight years, usually ages 7–15; greater vocational emphasis.",
+      "significance": "Eight was a duration, not the school-leaving age.",
+      "evidence_ids": [
+        "R48"
+      ]
+    },
+    {
+      "id": "RQ33",
+      "question": "Brezhnev’s education: main achievement and limit?",
+      "answer": "1964–82: continued expansion; elite and urban advantages and ideological control remained.",
+      "significance": "Judge wider opportunity alongside unequal benefits.",
+      "evidence_ids": [
+        "R49"
+      ]
+    },
+    {
+      "id": "RQ34",
+      "question": "Later leaders after Brezhnev?",
+      "answer": "Andropov 1982–84 → Chernenko 1984–85 → Gorbachev from 1985.",
+      "significance": "Overview already discussed; later chapters remain to be taught in full.",
+      "evidence_ids": [
+        "R50"
+      ]
+    },
+    {
+      "id": "RQ35",
+      "question": "Perestroika: two concrete laws?",
+      "answer": "1987: State Enterprises. 1988: Cooperatives.",
+      "significance": "Gorbachev sought to reform socialism through more initiative, not initially dissolve the USSR.",
+      "evidence_ids": [
+        "R51"
+      ]
+    },
+    {
+      "id": "RQ36",
+      "question": "Glasnost versus democratisation?",
+      "answer": "Glasnost: greater openness. Democratisation: more competitive elections, including the USSR Congress in 1989.",
+      "significance": "Criticism and new representative platforms could weaken Party control.",
+      "evidence_ids": [
+        "R52"
+      ]
+    },
+    {
+      "id": "RQ37",
+      "question": "Gorbachev’s presidency and Article 6?",
+      "answer": "1990: Party’s constitutional monopoly removed; Congress elected Gorbachev USSR President.",
+      "significance": "His presidential mandate was indirect.",
+      "evidence_ids": [
+        "R53"
+      ]
+    },
+    {
+      "id": "RQ38",
+      "question": "Yeltsin’s presidency: which country and how elected?",
+      "answer": "1991: directly elected President of the Russian Republic, not the whole USSR.",
+      "significance": "A rival popular mandate to Gorbachev’s Union presidency.",
+      "evidence_ids": [
+        "R54"
+      ]
+    },
+    {
+      "id": "RQ39",
+      "question": "The final 1991 sequence?",
+      "answer": "Yeltsin elected → hardline coup failed → republican independence accelerated → USSR dissolved.",
+      "significance": "The failed coup accelerated a wider crisis; it did not alone create it.",
+      "evidence_ids": [
+        "R55"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Lenin / Trotsky",
+      "role": "Lenin: Bolshevik political leader. Trotsky: important in the October seizure and organisation of the Red Army."
+    },
+    {
+      "name": "Dzerzhinsky",
+      "role": "First head of the Cheka, established in 1917."
+    },
+    {
+      "name": "Stalin",
+      "role": "General Secretary from 1922; alliances, appointments, economic control, propaganda and terror."
+    },
+    {
+      "name": "Zinoviev / Kamenev / Bukharin / Rykov",
+      "role": "Zinoviev: Leningrad Party base. Kamenev: Moscow Party base. Bukharin and Rykov: Right and defenders of the NEP; rivals defeated politically before later trials."
+    },
+    {
+      "name": "Yagoda / Yezhov / Beria",
+      "role": "Successive major police chiefs: Yagoda followed by Yezhov, then Beria. Yagoda executed 1938; Beria executed 1953."
+    },
+    {
+      "name": "Kirov / Yakir",
+      "role": "Kirov: assassination in 1934. Yakir: army commander executed in 1937."
+    },
+    {
+      "name": "Zhukov",
+      "role": "Prominent wartime marshal; demoted in 1946, survived Stalin."
+    },
+    {
+      "name": "Khrushchev",
+      "role": "First Secretary from 1953; Secret Speech 1956; education reforms in 1956 and 1958."
+    },
+    {
+      "name": "Malenkov / Bulganin",
+      "role": "Malenkov lost the premiership to Bulganin in 1955, while remaining in the Presidium."
+    },
+    {
+      "name": "Lunacharsky",
+      "role": "Headed Narkompros from 1917; education, literacy and cultural policy."
+    },
+    {
+      "name": "Brezhnev",
+      "role": "Leader 1964–82; education expanded, with continuing social advantage and ideological control."
+    },
+    {
+      "name": "Andropov / Chernenko",
+      "role": "Short leaderships: 1982–84 and 1984–85 respectively."
+    },
+    {
+      "name": "Gorbachev / Yeltsin",
+      "role": "Gorbachev: Soviet reform leader from 1985 and USSR President from 1990. Yeltsin: directly elected Russian President in 1991."
+    }
+  ]
+}
