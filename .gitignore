@@ -13,3 +13,7 @@ __pycache__/
 
 # Podcast audio stays on the laptop (published to Spotify); scripts and covers are kept.
 /99 Project Records/Working files/booklet-podcasts-*/*.wav
+
+# Laptop-only files written by the automatic GitHub sync.
+/99 Project Records/Working files/github-sync/sync-log.txt
+/99 Project Records/Working files/github-sync/sync.lock

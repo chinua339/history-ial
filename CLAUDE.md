@@ -1,3 +1,11 @@
+## GitHub sync — required every session (4 December 2026)
+
+This folder is a clone of `chinua339/history-ial` (branch `main`). Chinua does not use git; agents keep it in sync so cloud sessions can carry on when the laptop is off.
+
+- **At the start of every session**, before reading or editing anything, run `git pull --rebase origin main` in the project root.
+- **At the end of any session that changed files**, run `git add -A`, commit with a short plain description of what changed, then `git push origin main`.
+- Never force-push, never rewrite pushed history, and never resolve a conflict by discarding either side. If a pull or push conflicts, stop and tell Chinua in plain words.
+- A Windows scheduled task, "History IAL GitHub sync", runs `99 Project Records/Working files/github-sync/auto-sync.ps1` every 30 minutes and at sign-in as a safety net. Its notes go to `sync-log.txt` in that folder (kept on the laptop only). Check it if anything looks out of step.
 ## Russia chapters 10–13 completed — 1 December 2026
 
 At Chinua's request ("Yes, finish them"), Claude Code finished and released Russia chapters **10 Culture and the boundaries of expression, 11 Work, housing and security, 12 Women and family and 13 Education and young people**, each with its recall/reasoning companion. **All 13 Russia chapters are now available: 196 reading + 198 companion + 15 source-guide pages = 409 pages.** Daily copies are `10a`–`13b` in `02 Unit 2 - Russia 1917-91/01 Lessons and Practice`; course sources, the course home, the browser dashboard and `russia_course_manifest.json` are updated.
