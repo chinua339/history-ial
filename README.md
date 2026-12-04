@@ -26,4 +26,4 @@ On a fresh Linux checkout, run `python3 setup/restore-study-hardlinks.py` before
 
 On a compatible Debian cloud computer, run `bash setup/install-google-chrome.sh` to install or update Google Chrome for the current user. The installer verifies Google's package and tests the browser before adding it to the application menu.
 
-For future tasks, attach this repository to a saved Codex cloud environment. Your Dot can then start a task in that environment by name. Commit and push the project files you want the next task to receive.
+Continue revision in the existing History IAL chat. For a specific job that should carry on while the Surface is off, ask Dot to start it in the existing `history-ial` Codex cloud environment. That environment opens the `main` branch of this repository. Save the course changes the job needs to GitHub before starting it.
