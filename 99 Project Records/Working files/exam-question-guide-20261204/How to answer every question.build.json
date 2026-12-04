@@ -1,0 +1,80 @@
+{
+  "source": "/home/claude/history-ial/99 Project Records/Working files/exam-question-guide-20261204/How to answer every question.html",
+  "source_sha256": "e2ba15ec2872e6a51180b2a9f0a5e90138759d884c31a54682b2d0042259bfb7",
+  "output": "/home/claude/history-ial/99 Project Records/Working files/exam-question-guide-20261204/How to answer every question.pdf",
+  "output_sha256": "b809ae2c911325f8fab9b3db9cd459f4217f017011ece7683a33fdd26d21e439",
+  "pages": 19,
+  "title": "How to answer every question",
+  "browser": "158.0.8127.36",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    2316,
+    737,
+    1945,
+    1913,
+    1476,
+    951,
+    1604,
+    1245,
+    1142,
+    1660,
+    1697,
+    1741,
+    1062,
+    1510,
+    1493,
+    1289,
+    1009,
+    1222,
+    2081
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}
