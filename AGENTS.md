@@ -81,6 +81,10 @@ Use the canonical skill, **version 1.4.2**: `99 Project Records/Shared Handover/
   - Paper 3: compulsory 25-mark evaluation of two contemporary sources together; one 25-mark breadth essay from two, comparing across the required topics/periods.
   - Paper 4: compulsory 25-mark historians' interpretations question (1943–53), tested with contextual knowledge, not generic provenance criticism; one 25-mark essay from two.
 - **Records:** at natural checkpoints, record only observed work, significant unresolved repairs and the next step in `CURRENT-STATUS.md` (and `HANDOVER.md` for detail); factual corrections go in the evidence banks, user-confirmed time in the session log.
+- **When Chinua says "log this", "save this", "add this to my bank", "record today" or similar (4 Dec):**
+  1. Write it to the right existing file: study time in `sessions.json` (then rebuild the log), facts and corrections in that unit's revision or evidence bank, written work and feedback in the unit's `03 My Answers and Feedback`, the stopping point and next step in `CURRENT-STATUS.md`.
+  2. **Straight away**, commit and push it to GitHub: `git pull --rebase origin main`, `git add -A`, `git commit -m "Log: <what was saved>"`, `git push origin main`. Do not leave it for the 30-minute laptop sync. This is what lets Claude in the cloud see and update it when the laptop is off.
+  3. Tell Chinua in one line what was saved and that it is on GitHub. If the push fails, say so plainly and don't claim it is saved online.
 
 ## 7. Tutor documents
 
