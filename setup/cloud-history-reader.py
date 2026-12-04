@@ -53,7 +53,7 @@ def main():
     local_host = f"127.0.0.1:{reader.PORT}"
     reader.ORIGIN = f"http://{local_host}"
     if not args.preview_origin:
-        print(f"Local course reader listening on {local_host}. Use the address in 00 START HERE.md.", flush=True)
+        print(f"Local course reader listening on {local_host}. Use the dashboard address in README.md.", flush=True)
         ThreadingHTTPServer(("127.0.0.1", reader.PORT), reader.Handler).serve_forever()
         return
 
@@ -65,7 +65,7 @@ def main():
         *reader.NAVIGATION_PAGES, ARCHIVE + "/00 Archive index.html", RECORDS + "/00 Project records.html",
         HANDOVER + "/HANDOVER.md", HANDOVER + "/CURRENT-STATUS.md", MOVE_PLAN,
     }
-    archive_dirs = [ROOT / ARCHIVE / name for name in ("Earlier start pages", "Older recall notes")]
+    archive_dirs = [ROOT / ARCHIVE / name for name in ("Earlier start pages", "Older recall notes", "Russia - earlier booklets (before the 13-chapter course)")]
     # The course index links to these directories. List just their reviewed public entries.
     index_dirs = {
         HANDOVER: [HANDOVER + "/HANDOVER.md", HANDOVER + "/CURRENT-STATUS.md"],

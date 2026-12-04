@@ -1,8 +1,8 @@
 {
-  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Unit 4 - Superpower Relations 1943-90\\99 Reading Views and Course Sources\\Section A - historians' interpretations.html",
-  "source_sha256": "ced6fbad087fe83879657f8715fa1be9c81dc368494d7dec4b8a26358b8d180b",
-  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\04 Unit 4 - Superpower Relations 1943-90\\99 Reading Views and Course Sources\\Section A - historians' interpretations.pdf",
-  "output_sha256": "dd3b42e98e576b805a8c30772761436eeaf74c28984fa54109ae5cd7eda4f563",
+  "source": "/home/claude/history-ial/04 Unit 4 - Superpower Relations 1943-90/99 Reading Views and Course Sources/Section A - historians' interpretations.html",
+  "source_sha256": "7a0ac2a87ef1257867a283a4f038abedd4d78bd28a0cedb430ecb505e983710d",
+  "output": "/tmp/claude-0/render/sp.pdf",
+  "output_sha256": "f096d6c809d313e6f54e80f84e9cfecdb1bf3713ed97638132acc72f67d73a9b",
   "pages": 9,
   "title": "Section A - historians' interpretations",
   "browser": "158.0.8127.36",
@@ -56,16 +56,15 @@
   "outline_preserved": true,
   "structure_tree_preserved": true,
   "text_characters_per_page": [
-    1635,
-    1658,
+    1508,
+    1889,
     1644,
-    1526,
+    1527,
     1550,
     1663,
     1568,
     1394,
     1860
   ],
-  "visual_review": "Required separately; successful rendering is not visual clearance.",
-  "format_version": "1.4.2"
+  "visual_review": "Required separately; successful rendering is not visual clearance."
 }

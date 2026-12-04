@@ -12,9 +12,9 @@ $Lock   = Join-Path $Here 'sync.lock'
 $Branch = 'main'
 $MaxMB  = 95   # GitHub refuses files over 100 MB
 $MaxFiles = 400  # more changed files than this in one go needs a look first
-# Note: the old-name folder aliases (work, 07 Shared Handover, etc.) are Windows junctions,
-# tracked on GitHub as symlinks. On the laptop they are marked skip-worktree and listed in
-# .git/info/exclude so git never reads them as thousands of duplicate files.
+# Note: the old-name folder aliases (work, 07 Shared Handover, etc.) were removed from GitHub on
+# 4 December 2026. Any left on the laptop are hidden Windows junctions marked skip-worktree and
+# listed in .git/info/exclude, so git never reads them as thousands of duplicate files.
 
 $env:GIT_TERMINAL_PROMPT = '0'
 $env:GCM_INTERACTIVE     = 'never'

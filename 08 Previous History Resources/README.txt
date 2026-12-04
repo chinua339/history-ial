@@ -1,1 +1,0 @@
-This is the user's existing OCR textbook, copied unchanged and hash-verified. It is not the IAL syllabus or an IAL exam guide. Reuse relevant black civil-rights history only and check IAL omissions, especially c2000-2009. The originals and old notes remain in the A levels/History folder. No old answer has been newly marked.
