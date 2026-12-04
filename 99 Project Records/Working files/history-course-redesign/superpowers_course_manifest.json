@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "2 of 10 chapters are available (58 pages).",
+  "summary": "3 of 10 chapters are available (82 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -20,7 +20,9 @@
     {
       "chapter": "03",
       "title": "The Cold War goes global, 1949–53",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 12,
+      "companion_pages": 12
     },
     {
       "chapter": "04",
