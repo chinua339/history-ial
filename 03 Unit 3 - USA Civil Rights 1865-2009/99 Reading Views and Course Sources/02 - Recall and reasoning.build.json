@@ -1,0 +1,74 @@
+{
+  "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/02 - Recall and reasoning.html",
+  "source_sha256": "8483ecc0a93c826fd02812aeaea4a9b3669f345e4e0b8763c9db553cb88b228c",
+  "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/02 - Recall and reasoning.pdf",
+  "output_sha256": "cd31ac91634c9a2cc1f6e514aca940265be1289bfa43e21d6eb1b8f440d2a4c8",
+  "pages": 12,
+  "title": "02 - Recall and reasoning",
+  "browser": "158.0.8127.36",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1381,
+    1130,
+    1659,
+    1672,
+    1900,
+    1871,
+    654,
+    1663,
+    1208,
+    1232,
+    1489,
+    1399
+  ],
+  "visual_review": "99 Project Records/Working files/history-course-redesign/usa/USA-REVIEW.md",
+  "format_version": "1.4.2"
+}

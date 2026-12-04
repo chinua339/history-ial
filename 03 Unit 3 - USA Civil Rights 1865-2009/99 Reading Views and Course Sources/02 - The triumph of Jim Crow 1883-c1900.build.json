@@ -1,0 +1,76 @@
+{
+  "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/02 - The triumph of Jim Crow 1883-c1900.html",
+  "source_sha256": "8d576d51a939bd8d6865b7aa4aa67beafa87a590bb591d1f0ec7f370a9372aa7",
+  "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/02 - The triumph of Jim Crow 1883-c1900.pdf",
+  "output_sha256": "de8bf9acc9a88c58d0db318e8d67a98b4ff42d2341edabfdfe57660a34f22b66",
+  "pages": 14,
+  "title": "02 - The triumph of Jim Crow 1883-c1900",
+  "browser": "158.0.8127.36",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1898,
+    1575,
+    2070,
+    2015,
+    1812,
+    1614,
+    1405,
+    1534,
+    1568,
+    1590,
+    1625,
+    1585,
+    1831,
+    2891
+  ],
+  "visual_review": "99 Project Records/Working files/history-course-redesign/usa/USA-REVIEW.md",
+  "format_version": "1.4.2"
+}
