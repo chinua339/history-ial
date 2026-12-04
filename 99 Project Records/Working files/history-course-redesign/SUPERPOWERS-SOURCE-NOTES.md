@@ -35,6 +35,8 @@ Tutor notes = D. Swift, "Chinua: The World Divided: Superpower Relations 1943-90
 | 08 | Non-Proliferation Treaty signed by "USA, USSR, UK, France and China" | Signed 1968 by the USA, USSR and UK; France and China joined in 1992 | Standard |
 | 08 | SALT I limited "submarine-launched cruise missiles" | Submarine-launched ballistic missiles (SLBMs) | Standard |
 | 08 | "Nixon visited China May 1972" (détente section) | Nixon in China 21–28 February 1972; Moscow summit May 1972 | Notes give the correct date elsewhere |
+| 08 | Helsinki Basket 2: "USA would buy Soviet oil; USSR American wheat" | Basket 2 described as general economic, scientific and environmental cooperation; grain sales were separate bilateral deals | Standard |
+| 08 | NPT: "five recognised nuclear countries" | Five nuclear-weapon states recognised by the treaty; only three signed in 1968 | Standard |
 | 10 | Chernobyl cost "eighteen million roubles" | Gorbachev's own estimate of about 18 billion roubles; flagged as an estimate | Standard |
 | 10 | Jaruzelski "forced to give up power in 1989 to Lech Walesa" | Jaruzelski became president in July 1989; first non-communist PM Mazowiecki August 1989; Wałęsa elected president December 1990 | Standard |
 | 10 | Husák "leader of Czechoslovakia" in 1989 | Party leader until December 1987 (then Miloš Jakeš); state president until December 1989 | Standard |
