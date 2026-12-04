@@ -14,3 +14,7 @@ Author and reviewer: Claude Code (this is a Claude self-review, not a Codex, sub
 - READ 14 pages; TEST 13 pages. Section A walkthrough: January 2023 Q1 (Lewis 1935, Davis 1993; New Deal effectiveness). Essay: January 2022 Q2 (Southern Democrats, 1865–77 and 1933–45), with mark scheme and report.
 - Corrections recorded: tutor's "Hatton Towers" (Hatton Sumners); filibuster threshold in the 1930s (two-thirds, not 60%); textbook's "late 1945" armed-forces desegregation (EO 9981, 1948); De Priest's defeat (Nov 1934).
 - Weakest evidence: relief shares and black WPA share given as ranges; Black Cabinet size approximate.
+
+## Chapter 04 — The pressure for change 1954–65
+- READ 13 pages; TEST 12 pages. Section A walkthrough: June 2025 Q1 (Birmingham clergymen's letter and King's letter; mark scheme used, as Source 2's text did not extract from the paper). Essay: June 2024 Q3 (King's contribution, 1933–68), with mark scheme.
+- Corrections recorded: tutor notes call Parks an SCLC activist (NAACP; SCLC founded 1957) and date Kennedy's death to December 1963 (November); textbook "Selma to Alabama".
