@@ -36,14 +36,45 @@ SKIP_DIRS = {'assets', 'fonts', '.git'}
 esc = lambda s: html.escape(str(s), quote=True)
 
 
+GITHUB = 'https://github.com/chinua339/history-ial/'
+PHONE = False   # True while rendering the phone version: links go to the files on GitHub
+PHONE_OUT = HERE / 'phone' / 'History start page.html'
+PHONE_URL_FILE = HERE / 'phone' / 'artifact-url.txt'
+
+
+def phone_target(path):
+    """On GitHub an HTML file shows as code, so point index pages at their folder instead."""
+    path = Path(path)
+    if path.name in ('00 START HERE.html', '00 Past papers index.html', 'Archive index.html',
+                     '00 Archive index.html', '00 Project records.html'):
+        if path.name == '00 START HERE.html' and path.parent.name.startswith('0') and 'Unit' in path.parent.name:
+            return path.parent / '01 Lessons and Practice'
+        return path.parent
+    return path
+
+
 def href(path):
     """Link relative to the folder root (the page is served at <root>/00 START HERE.html)."""
+    if PHONE:
+        path = phone_target(path)
+        kind = 'blob' if path.suffix else 'tree'
+        return GITHUB + kind + '/main/' + quote(Path(path).relative_to(ROOT).as_posix(), safe='/')
     return quote(Path(path).relative_to(ROOT).as_posix(), safe='/')
 
 
 def link(path, label, cls=''):
+    if PHONE and Path(path).suffix.lower() == '.html' and phone_target(path) == Path(path):
+        return ''   # reading views only work on the laptop
     c = f' class="{cls}"' if cls else ''
     return f'<a{c} href="{href(path)}">{esc(label)}</a>'
+
+
+def page_link(path, page, label, cls=''):
+    """A link to one page of a PDF (the laptop reader opens at that page; GitHub can't)."""
+    c = f' class="{cls}"' if cls else ''
+    if PHONE:
+        return f'<a{c} href="{href(path)}">{esc(label)} <small>p.&nbsp;{page}</small></a>'
+    return f'<a{c} href="{href(path)}#page={page}">{esc(label)}</a>'
 
 
 def ext_link(url, label, cls=''):
@@ -264,10 +295,17 @@ def render():
     from datetime import date
     out = []
     w = out.append
-    w('<!doctype html><html lang="en-GB"><head><meta charset="utf-8">'
-      '<meta name="viewport" content="width=device-width,initial-scale=1">'
-      f'<title>History IAL — Start here</title><style>{CSS}</style></head><body data-reader="{esc(reader_base())}"><main>')
-    w('<p id="offline" class="resume" hidden>The study reader isn\'t running, so PDFs open in your normal browser viewer. '
+    if PHONE:
+        w('<title>History start page</title><meta name="claude:viewport-fit-sides" content="cover">'
+          f'<style>{CSS}{PHONE_CSS}</style><main>')
+        w('<p class="note phone">Phone version. Files open on GitHub (sign in to GitHub if asked). '
+          'On the laptop, use 00 START HERE.html at the top of the History IAL folder.</p>')
+    else:
+        w('<!doctype html><html lang="en-GB"><head><meta charset="utf-8">'
+          '<meta name="viewport" content="width=device-width,initial-scale=1">'
+          f'<title>History IAL — Start here</title><style>{CSS}</style></head><body data-reader="{esc(reader_base())}"><main>')
+    if not PHONE:
+      w('<p id="offline" class="resume" hidden>The study reader isn\'t running, so PDFs open in your normal browser viewer. '
       'To start it, sign out and back in to Windows, or run Start-StudyBrowser.ps1 in 99 Project Records\\Working files\\start-here-browser-20261107.</p>')
     w('<header><div class="kicker">Pearson Edexcel International A Level History · January 2027</div>'
       '<h1>Start here</h1><p class="sub">Everything for your four History papers in one place.</p></header>')
@@ -309,7 +347,7 @@ def render():
           'grade boundaries and what to expect in January, paper by paper.</p>')
         w(link(GUIDE, 'Whole guide', 'btn primary'))
         for u in units:
-            w(f'<a class="btn" href="{href(GUIDE)}#page={pages[u["key"]]}">{esc("USA" if u["key"] == "usa" else u["key"].title())}</a>')
+            w(page_link(GUIDE, pages[u["key"]], "USA" if u["key"] == "usa" else u["key"].title(), 'btn'))
         w('</div>')
     if HOWTO.is_file():
         w('<div class="tool"><h3>How to answer every question</h3><p>A step-by-step plan for each of the eight question types, '
@@ -336,7 +374,7 @@ def render():
             w(link(papers, 'Past papers', 'btn'))
         w('</div><div class="row">')
         if GUIDE.is_file():
-            w(f'<a class="chip" href="{href(GUIDE)}#page={pages[u["key"]]}">Exam research</a>')
+            w(page_link(GUIDE, pages[u["key"]], 'Exam research', 'chip'))
         if recall:
             w(link(recall, 'Recall first', 'chip'))
         for title, url in url_shortcuts(udir):
@@ -384,13 +422,38 @@ def render():
                      (ROOT / '90 Previous Versions' / '00 Archive index.html', 'Previous versions'),
                      (ROOT / '99 Project Records' / '00 Project records.html', 'Project records')):
         if p.is_file() or p.relative_to(ROOT).as_posix() == '05 Shared Guides and Study Log/00 START HERE.html':
-            w(f'<li>{link(p, label)}</li>')
+            a = link(p, label)
+            if a:
+                w(f'<li>{a}</li>')
     w('</ul></div></div>')
 
     w('<footer>This page builds itself from the History IAL folder, so new chapters, banks, answers and guides '
       'appear here on their own.</footer>')
-    w(f'</main><script>{JS}</script></body></html>')
+    if PHONE:
+        w('</main><script>{' + JS.split('(function(){if(location.protocol')[0] + '}</script>')
+    else:
+        w(f'</main><script>{JS}</script></body></html>')
     return '\n'.join(out) + '\n'
+
+
+PHONE_CSS = """
+main{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+*{min-width:0}body{overflow-x:clip}
+.note.phone{margin:0 0 14px}
+.btn small,.chip small{font-weight:500;opacity:.75}
+:root[data-theme=dark]{--page:#1b1712;--ink:#f3ead9;--muted:#c2b49b;--rule:#4a4032;--soft:#2a231a;--red:#ff6b5e}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--page:#1b1712;--ink:#f3ead9;--muted:#c2b49b;--rule:#4a4032;--soft:#2a231a;--red:#ff6b5e}}
+"""
+
+
+def render_phone():
+    """The phone version: same page, links to GitHub, written to phone/ for publishing as a private Artifact."""
+    global PHONE
+    PHONE = True
+    try:
+        return render()
+    finally:
+        PHONE = False
 
 
 def reader_base():
@@ -412,6 +475,19 @@ def build():
     return changed
 
 
+def build_phone():
+    text = render_phone()
+    PHONE_OUT.parent.mkdir(exist_ok=True)
+    old = PHONE_OUT.read_text(encoding='utf-8') if PHONE_OUT.is_file() else ''
+    if text != old:
+        PHONE_OUT.write_text(text, encoding='utf-8', newline='\n')
+        return True
+    return False
+
+
 if __name__ == '__main__':
-    changed = build()
-    print(('Updated ' if changed else 'No change: ') + str(OUT))
+    if '--phone' in sys.argv:
+        print(('Updated ' if build_phone() else 'No change: ') + str(PHONE_OUT))
+    else:
+        changed = build()
+        print(('Updated ' if changed else 'No change: ') + str(OUT))
