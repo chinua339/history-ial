@@ -280,7 +280,7 @@ function pick(id,scroll){
  $("qtype").textContent=TYPES[cur.type];
  $("qclaim").textContent="‘"+cur.claim+"’";
  $("qctx").textContent=cur.context;
- $("qtip").innerHTML=TIPS[cur.type]+" Aim for about 50 minutes of writing after 10 minutes of planning.";
+ $("qtip").innerHTML=TIPS[cur.type]+" With your 25% extra time you have about 75 minutes per essay: 10–15 minutes to plan, the rest to write.";
  $("qsrc").textContent=`Marked using: the ${cur.session} WHI01/1D mark scheme (levels and Question ${cur.num} indicative content), ${cur.report?`the ${cur.session} examiner report on Question ${cur.num}`:`no question-level examiner report (Pearson published none for this question), so the recurring examiner points`}, and the Pearson Unit 1 exemplar commentaries.`;
  $("ans").value=ls.get("draft:"+cur.id)||"";count();
  $("result").innerHTML="";say("");
@@ -518,7 +518,7 @@ ${dump}`,{modelTier:"complex",cache:false});
 function renderModel(){
  const P=$("pModel"),m=MODELS[cur.id];
  if(m){P.innerHTML=modelHtml(m);return}
- P.innerHTML=`<div class="empty" style="margin-top:16px"><p style="margin-top:0">An annotated model answer, written as a strong student could in 50 minutes, using facts from your own <b>Essential evidence bank</b> wherever possible. Each paragraph has red-pen notes explaining which part of the mark scheme it earns. Once written, it's saved here for next time.</p>
+ P.innerHTML=`<div class="empty" style="margin-top:16px"><p style="margin-top:0">An annotated model answer, written as a strong student could in your 75 minutes (with extra time), using facts from your own <b>Essential evidence bank</b> wherever possible. Each paragraph has red-pen notes explaining which part of the mark scheme it earns. Once written, it's saved here for next time.</p>
  ${canWrite||!db?`<button class="btn" id="mkModel">Write the model answer</button>`:`<p>No model answer has been written for this question yet.</p>`}<p class="status" id="mStatus"></p></div>`;
  const b=$("mkModel");if(b)b.onclick=writeModel;
 }
@@ -542,7 +542,7 @@ ${msBlock(q)}
 ${EXAMINER}
 
 RULES
-- Write it as a strong 17-year-old could in about 50 minutes after a 10-minute plan: about 900-1100 words, clear British English, no historiography or named historians needed.
+- Write it as a strong 17-year-old could in about 60 minutes after a 10-15 minute plan (the student has 25% extra time, so 75 minutes per essay): about 1000-1300 words, clear British English, no historiography or named historians needed.
 - Structure: introduction that sets out the argument and the criterion for judgement; a developed section on the stated view; two or three sections weighing other factors directly against it; a conclusion that applies the same criterion.
 - Use facts from the student's Essential evidence bank below wherever possible, citing packet ids (like 1.1-04) in "evidence". If you need a fact that is not in the bank, you may use it only if it is standard and certain, and list it in "outside_bank".
 - Stay strictly inside the question's dates.
@@ -567,7 +567,7 @@ function annotate(text,notes){
 }
 function modelHtml(m){
  const words=m.paragraphs.reduce((s,p)=>s+(String(p.text||"").match(/\S+/g)||[]).length,0);
- return `<p class="wc" style="margin-top:14px">Model answer · about ${words} words · written ${esc(fmtD(m.created))} from your evidence bank and the ${esc(cur.session)} mark scheme. Red numbers link each underlined phrase to its note.</p>
+ return `<p class="wc" style="margin-top:14px">Model answer · ${words} words · written ${esc(fmtD(m.created))} from your evidence bank and the ${esc(cur.session)} mark scheme. Red numbers link each underlined phrase to its note.</p>
  ${m.plan.length?`<h4>The 10-minute plan</h4><ul class="fb">${m.plan.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}
  <h4>The essay</h4>
  <div class="model">${m.paragraphs.map(p=>{const notes=arr(p.notes);return `<div class="mrow"><div><div class="mrole">${esc(p.role)}</div><p class="para">${annotate(String(p.text||""),notes)}</p>${arr(p.evidence).length?`<p class="wc" style="margin:6px 0 0">Evidence bank: ${arr(p.evidence).map(esc).join(", ")}</p>`:""}</div><div>${notes.map((n,i)=>`<p class="mnote"><sup>${i+1}</sup>${esc(n.note)}</p>`).join("")}</div></div>`}).join("")}</div>
