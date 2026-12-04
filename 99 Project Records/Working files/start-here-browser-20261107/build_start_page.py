@@ -24,6 +24,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 OUT = HERE / 'dashboard-pages' / 'home.html'
+ROOT_PAGE = ROOT / '00 START HERE.html'   # the one start page at the top of the folder (double-click it)
 CONFIG = HERE / 'start-page.json'
 SHARED = ROOT / '05 Shared Guides and Study Log'
 GUIDE = SHARED / '01 Exam Method' / 'History IAL - Exam question guide (every paper).pdf'
@@ -249,6 +250,10 @@ JS = """
 (function(){var t=new Date();t.setHours(0,0,0,0);document.querySelectorAll('[data-date]').forEach(function(el){
 var d=new Date(el.getAttribute('data-date')+'T00:00:00');var n=Math.round((d-t)/864e5);
 el.innerHTML=n>1?n+' <small>days</small>':n===1?'Tomorrow':n===0?'Today':'<small>Done</small>';});})();
+(function(){if(location.protocol!=='file:')return;var R=document.body.getAttribute('data-reader');
+document.querySelectorAll('a[data-unit]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-unit'));});
+var go=function(){location.replace(R+'files/00%20START%20HERE.html');};
+if(window.fetch&&R){fetch(R+'health',{mode:'no-cors',cache:'no-store'}).then(go).catch(function(){var b=document.getElementById('offline');if(b)b.hidden=false;});}})();
 """
 
 
@@ -261,7 +266,9 @@ def render():
     w = out.append
     w('<!doctype html><html lang="en-GB"><head><meta charset="utf-8">'
       '<meta name="viewport" content="width=device-width,initial-scale=1">'
-      f'<title>History IAL — Start here</title><style>{CSS}</style></head><body><main>')
+      f'<title>History IAL — Start here</title><style>{CSS}</style></head><body data-reader="{esc(reader_base())}"><main>')
+    w('<p id="offline" class="resume" hidden>The study reader isn\'t running, so PDFs open in your normal browser viewer. '
+      'To start it, sign out and back in to Windows, or run Start-StudyBrowser.ps1 in 99 Project Records\\Working files\\start-here-browser-20261107.</p>')
     w('<header><div class="kicker">Pearson Edexcel International A Level History · January 2027</div>'
       '<h1>Start here</h1><p class="sub">Everything for your four History papers in one place.</p></header>')
 
@@ -322,7 +329,7 @@ def render():
         answers = answers_count(udir)
         w(f'<section class="unit"><div class="kicker">Unit {u["number"]} · {esc(u["paper"])} · {d:%a} {d.day} {d:%B}</div>'
           f'<h3>{esc(u["name"])} {esc(u["years"])}</h3><p class="meta">{esc(u["format"])}</p><div class="row">')
-        w(f'<a class="btn primary" href="{href(udir / "00 START HERE.html")}">Lessons</a>')
+        w(f'<a class="btn primary" href="{href(udir / "00 START HERE.html")}" data-unit="{href(udir / "01 Lessons and Practice")}/">Lessons</a>')
         if bank:
             w(link(bank, 'Revision bank', 'btn'))
         if papers.is_file():
@@ -386,13 +393,23 @@ def render():
     return '\n'.join(out) + '\n'
 
 
+def reader_base():
+    try:
+        key = json.loads((HERE / 'browser.json').read_text(encoding='utf-8'))
+        return f"http://127.0.0.1:{key['port']}/study-{key['key']}/"
+    except (OSError, ValueError, KeyError):
+        return ''
+
+
 def build():
     text = render()
-    old = OUT.read_text(encoding='utf-8') if OUT.is_file() else ''
-    if text != old:
-        OUT.write_text(text, encoding='utf-8', newline='\n')
-        return True
-    return False
+    changed = False
+    for out in (OUT, ROOT_PAGE):
+        old = out.read_text(encoding='utf-8') if out.is_file() else ''
+        if text != old:
+            out.write_text(text, encoding='utf-8', newline='\n')
+            changed = True
+    return changed
 
 
 if __name__ == '__main__':

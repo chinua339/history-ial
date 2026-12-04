@@ -1,10 +1,12 @@
-# History IAL — start here
+# History IAL
 
 Pearson Edexcel International A Level History, January 2027.
 
+**The start page is `00 START HERE.html` at the top of this folder (on the laptop).** Double-click it. It builds itself from the folder, so it is always current. This README is only for viewing the folder on GitHub.
+
 ## Open your lessons
 
-**On the laptop:** [open the study dashboard](http://127.0.0.1:8765/study-898bbf4f848558ac20601641dac13fa2/). The reader starts when you sign in to Windows. PDFs open in it with page controls, zoom, search and a Save PDF button.
+**On the laptop:** double-click `00 START HERE.html`, or [open the study dashboard](http://127.0.0.1:8765/study-898bbf4f848558ac20601641dac13fa2/). The reader starts when you sign in to Windows. PDFs open in it with page controls, zoom, search and a Save PDF button.
 
 **From any device (laptop off):** open a unit's lessons on GitHub.
 
