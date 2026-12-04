@@ -11,14 +11,14 @@
 /* VOICE: a calm, exact revision tool — exam-room focus, no decoration that isn't information.
    IDEA: an archivist's card index. Every question is an index card from the evidence bank, filed by period.
    PICTURE: the topic map (a ruled register of periods with recall bars) on the home screen; the card itself while drilling, with a timeline strip placing each answer among its neighbours.
-   COLOUR and TYPE: white card stock, ink, Britain ultramarine, Russia red; Newsreader for prompts and answers, Inter Tight for controls, JetBrains Mono for years.
+   COLOUR and TYPE: white card stock, ink, Britain ultramarine, Russia red, USA green, Superpowers violet; Newsreader for prompts and answers, Inter Tight for controls, JetBrains Mono for years.
    LAYOUT: two columns on desktop (controls | topic map), one column on phones; the drill is a single centred card. */
 :root{
   color-scheme:light dark;
   --bg:light-dark(#eef0f2,#0f1114); --card:light-dark(#ffffff,#181b20); --card2:light-dark(#f6f7f8,#1f2329);
   --ink:light-dark(#15171b,#eceef1); --muted:light-dark(#5b626c,#9aa3ae); --line:light-dark(#dde1e6,#2c3139); --rule:light-dark(#e6b8b8,#5a2a2e);
   --accent:light-dark(#1d3fd0,#8ea6ff); --accent-ink:light-dark(#fff,#0c1124); --accent-soft:light-dark(#e8ecfd,#1e2647);
-  --uk:light-dark(#1d3fd0,#8ea6ff); --ru:light-dark(#c1121f,#ff7b84);
+  --uk:light-dark(#1d3fd0,#8ea6ff); --ru:light-dark(#c1121f,#ff7b84); --us:light-dark(#0b7a5f,#4fd1a8); --sp:light-dark(#7a3fc0,#c39bff);
   --good:light-dark(#18794e,#4cc98a); --good-soft:light-dark(#e4f4ec,#12301f);
   --bad:light-dark(#c1121f,#ff7b84); --bad-soft:light-dark(#fbe7e8,#3a1418);
   --part:light-dark(#a15c00,#f0b049); --part-soft:light-dark(#fcf0dc,#38280e);
@@ -38,7 +38,8 @@ h1{font:600 clamp(28px,4vw,40px)/1.05 var(--serif);margin:0;letter-spacing:-.01e
 .pill{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap}
 .pill b{font:600 15px var(--mono)}
 .dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
-.uk{background:var(--uk)}.ru{background:var(--ru)}
+.uk{background:var(--uk)}.ru{background:var(--ru)}.us{background:var(--us)}.sp{background:var(--sp)}
+.corebadge{display:inline-block;font:600 11px var(--sans);letter-spacing:.02em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:1px}
 nav.tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:16px;width:max-content;max-width:100%}
 nav.tabs a{padding:9px 16px;border-radius:9px;text-decoration:none;color:var(--muted);font-weight:600;font-size:15px;min-height:40px;display:flex;align-items:center}
 nav.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
@@ -227,9 +228,11 @@ nav.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
       <div>
         <p class="label">What to practise</p>
         <div class="seg" id="unitSeg" role="group" aria-label="Unit">
-          <button type="button" data-v="Both" aria-pressed="true">Both</button>
+          <button type="button" data-v="Both" aria-pressed="true">All</button>
           <button type="button" data-v="Britain" aria-pressed="false"><span class="dot uk"></span>&nbsp;Britain</button>
           <button type="button" data-v="Russia" aria-pressed="false"><span class="dot ru"></span>&nbsp;Russia</button>
+          <button type="button" data-v="USA" aria-pressed="false"><span class="dot us"></span>&nbsp;USA</button>
+          <button type="button" data-v="Superpowers" aria-pressed="false"><span class="dot sp"></span>&nbsp;Superpowers</button>
         </div>
       </div>
       <div>
@@ -348,9 +351,11 @@ nav.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
     <div class="btools">
       <input type="search" id="bSearch" placeholder="Search cards — e.g. devaluation, Kronstadt, 1967" aria-label="Search cards">
       <div class="seg" id="bUnit" role="group" aria-label="Unit">
-        <button type="button" data-v="Both" aria-pressed="true">Both</button>
+        <button type="button" data-v="Both" aria-pressed="true">All</button>
         <button type="button" data-v="Britain" aria-pressed="false">Britain</button>
         <button type="button" data-v="Russia" aria-pressed="false">Russia</button>
+        <button type="button" data-v="USA" aria-pressed="false">USA</button>
+        <button type="button" data-v="Superpowers" aria-pressed="false">Superpowers</button>
       </div>
       <label class="tog"><input type="checkbox" id="bCover"> Cover details (read, cover, blurt)</label>
     </div>
@@ -367,7 +372,11 @@ const $ = id => document.getElementById(id);
 let DATA = null, Q = [], CARDS = {}, TOPIC_ORDER = [];
 const state = { unit:"Both", topics:new Set(), mode:"mixed", len:"20", focus:"smart" };
 let round = null;
-const EXAMS = [["Britain","2027-01-12","uk"],["Russia","2027-01-15","ru"],["USA","2027-01-20",""],["Superpowers","2027-01-25",""]];
+const EXAMS = [["Britain","2027-01-12","uk"],["Russia","2027-01-15","ru"],["USA","2027-01-20","us"],["Superpowers","2027-01-25","sp"]];
+const UNITS = ["Britain","Russia","USA","Superpowers"];
+const DOT = { Britain:"uk", Russia:"ru", USA:"us", Superpowers:"sp" };
+const UNIT_LABEL = { Britain:"Britain 1964–90", Russia:"Russia 1917–91", USA:"USA Civil Rights 1865–2009", Superpowers:"Superpower Relations 1943–90" };
+const MAX_YEAR = { Britain:1990, Russia:1991, USA:2009, Superpowers:1990 };
 const DAY = 864e5;
 
 /* ---------- progress storage (format unchanged from v1) ---------- */
@@ -464,7 +473,7 @@ const topicKey = (u, t) => u + "|" + t;
 function renderCountdown(){
   const box = $("countdown"); box.innerHTML = "";
   const today = new Date(); today.setHours(0,0,0,0);
-  EXAMS.slice(0, 2).forEach(([name, date, cls]) => {
+  EXAMS.forEach(([name, date, cls]) => {
     const d = Math.round((new Date(date + "T00:00:00") - today) / DAY);
     if (d < 0) return;
     const p = el("span", "pill"); p.append(el("span", "dot " + cls));
@@ -512,7 +521,7 @@ function startRound(list){
 function yearOptions(q){
   const y = q.a, unitYears = [...new Set(Q.filter(o => o.unit === q.unit && o.kind === "year").map(o => o.a))];
   const out = new Set(pick(unitYears.filter(v => v !== y && Math.abs(v - y) <= 4), 2));
-  for (const o of shuffle([-3,-2,-1,1,2,3])){ if (out.size >= 3) break; const v = y + o; if (v <= 1991) out.add(v); }
+  for (const o of shuffle([-3,-2,-1,1,2,3])){ if (out.size >= 3) break; const v = y + o; if (v <= MAX_YEAR[q.unit]) out.add(v); }
   return shuffle([y, ...[...out].slice(0,3)]);
 }
 function reverseOptions(q){
@@ -558,7 +567,7 @@ function show(){
   const it = round.items[round.i], q = it.q;
   $("qCount").textContent = (round.i + 1) + " of " + round.items.length;
   $("qBar").style.width = (round.i / round.items.length * 100) + "%";
-  const tag = $("qTag"); tag.firstElementChild.className = "dot " + (q.unit === "Britain" ? "uk" : "ru");
+  const tag = $("qTag"); tag.firstElementChild.className = "dot " + DOT[q.unit];
   tag.lastElementChild.textContent = q.unit + " · " + q.topic;
   ["qOpts","qTyped","typedExtra","reveal","fb","selfMark","nextBtn","qHint"].forEach(id => $(id).hidden = true);
   $("flip").classList.remove("on"); $("flip").querySelector(".back").setAttribute("aria-hidden", "true");
@@ -633,7 +642,7 @@ function feedback(kind, verdict, yours, note){
     if (c.limit) dl.append(el("dt", "lim", "Careful"), el("dd", null, c.limit));
     m.append(dl);
   }
-  m.append(el("div", "src", q.card + (q.src ? " · extra fact from " + q.src : "") + " · your evidence bank"));
+  m.append(el("div", "src", q.card + (q.src ? " · extra fact from " + q.src : "") + (c.core ? " · core fact from the mark schemes (in your revision bank)" : " · your evidence bank")));
   fb.hidden = false;
 }
 
@@ -730,7 +739,7 @@ function endRound(){
   $("dLine").textContent = !n ? "No questions answered." : uniq.length ? uniq.length + " to revisit. Missed questions are first in line next time." : "Nothing missed this round.";
   const tb = $("dTopics"); tb.innerHTML = "";
   Object.entries(round.byTopic).forEach(([k, [a, s]]) => {
-    const [u, t] = k.split("|"), row = el("div", "br"), name = el("span"); name.append(el("span", "dot " + (u === "Britain" ? "uk" : "ru")), document.createTextNode(" " + t));
+    const [u, t] = k.split("|"), row = el("div", "br"), name = el("span"); name.append(el("span", "dot " + DOT[u]), document.createTextNode(" " + t));
     const meter = el("div", "meter"); const i = el("i", s / a >= .8 ? "m-solid" : s / a >= .5 ? "m-ok" : "m-miss"); i.style.width = (s / a * 100) + "%"; meter.append(i);
     const top = el("div", "bl"); top.append(name, meter);
     row.append(top, el("span", "tnum", (Math.round(s * 10) / 10) + "/" + a)); tb.append(row);
@@ -766,14 +775,15 @@ function counts(qs){
 function renderHome(){
   if (!DATA) return;
   const map = $("topicMap"); map.innerHTML = "";
-  ["Britain", "Russia"].filter(u => state.unit === "Both" || state.unit === u).forEach(u => {
-    const g = el("div", "unitgrp"), h = el("h3"); h.append(el("span", "dot " + (u === "Britain" ? "uk" : "ru")), document.createTextNode(u === "Britain" ? "Britain 1964–90" : "Russia 1917–91"));
+  UNITS.filter(u => state.unit === "Both" || state.unit === u).forEach(u => {
+    const g = el("div", "unitgrp"), h = el("h3"); h.append(el("span", "dot " + DOT[u]), document.createTextNode(UNIT_LABEL[u]));
     g.append(h);
     TOPIC_ORDER.filter(t => t.unit === u).forEach(t => {
       const qs = Q.filter(q => q.unit === u && q.topic === t.topic); if (!qs.length) return;
       const key = topicKey(u, t.topic), c = counts(qs), n = qs.length;
       const b = el("button", "trow"); b.type = "button"; b.setAttribute("aria-pressed", String(state.topics.has(key)));
       const name = el("span", "tname", t.topic);
+      if (qs.every(q => (CARDS[q.card] || {}).core)) name.append(el("span", "corebadge", "core facts"));
       name.append(el("small", null, n + " questions" + (c.due ? " · " + c.due + " due" : "") + (c.miss ? " · " + c.miss + " missed" : "")));
       const meter = el("span", "meter"); meter.setAttribute("aria-hidden", "true");
       [["solid","m-solid"],["ok","m-ok"],["miss","m-miss"]].forEach(([k, cls]) => { if (c[k]){ const i = el("i", cls); i.style.width = (c[k] / n * 100) + "%"; meter.append(i); } });
@@ -814,13 +824,14 @@ function renderBrowse(){
         Q.some(q => q.card === id && norm(q.q + " " + q.a).includes(bState.q))));
     if (!cards.length) return;
     shown += cards.length;
-    const g = el("div", "bgrp"), h = el("h3"); h.append(el("span", "dot " + (t.unit === "Britain" ? "uk" : "ru")), document.createTextNode(t.topic), el("small", null, cards.length + " cards"));
+    const g = el("div", "bgrp"), h = el("h3"); h.append(el("span", "dot " + DOT[t.unit]), document.createTextNode(t.topic), el("small", null, cards.length + " cards"));
     const grid = el("div", "bgrid");
     cards.forEach(([id, c]) => {
       const card = el("article", "icard"), head = el("button"); head.type = "button";
       const [cls, lbl] = cardStatus(id);
       const ih = el("div", "ih"), st = el("span", "st " + cls); st.append(el("i"), document.createTextNode(lbl));
-      ih.append(el("span", null, id + " · " + c.date), st);
+      const idl = el("span", null, id + " · " + c.date); if (c.core) idl.append(el("span", "corebadge", "core"));
+      ih.append(idl, st);
       head.append(ih, el("div", "it", c.title));
       const open = !bState.cover || bState.open.has(id);
       head.setAttribute("aria-expanded", String(open));
@@ -861,8 +872,8 @@ renderCountdown();
 fetch("questions.json", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   DATA = d; Q = d.questions; CARDS = d.cards; TOPIC_ORDER = d.topics;
   d.topics.forEach(t => state.topics.add(topicKey(t.unit, t.topic)));
-  const b = Q.filter(q => q.unit === "Britain").length;
-  $("meta").textContent = Q.length + " questions from " + Object.keys(CARDS).length + " evidence cards · Britain " + b + " · Russia " + (Q.length - b) + " · updated " + d.updated.split("-").reverse().join("/");
+  const per = UNITS.map(u => u + " " + Q.filter(q => q.unit === u).length).join(" · ");
+  $("meta").textContent = Q.length + " questions from " + Object.keys(CARDS).length + " evidence cards · " + per + " · updated " + d.updated.split("-").reverse().join("/");
   showView(location.hash === "#cards" ? "browse" : "home"); connectSync();
 }).catch(() => { $("meta").textContent = "Couldn’t load the questions. Reload the page to try again."; });
 }

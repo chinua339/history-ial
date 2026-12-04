@@ -1,11 +1,11 @@
 {
-  "source": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\02 Revision Banks\\01 My Russia Revision Bank\\My Russia Revision Bank.html",
-  "source_sha256": "75f99e71714c46a24a2f4f4180be2efe0835baeff883923b93c09815e1ca624a",
-  "output": "C:\\Users\\chinu\\Documents\\Codex\\History IAL\\02 Unit 2 - Russia 1917-91\\02 Revision Banks\\01 My Russia Revision Bank\\My Russia Revision Bank.pdf",
-  "output_sha256": "f6ba385a25bdd8c23418b317e024273e96fa3cf04e8d7705bb23c37c638f5536",
-  "pages": 19,
+  "source": "/home/claude/history-ial/02 Unit 2 - Russia 1917-91/02 Revision Banks/01 My Russia Revision Bank/.render-My Russia Revision Bank.html",
+  "source_sha256": "fbd15e29d8868f88782fae43f3dbf13081f5613e89a789cfc52f66eeca7fe889",
+  "output": "/home/claude/history-ial/02 Unit 2 - Russia 1917-91/02 Revision Banks/01 My Russia Revision Bank/My Russia Revision Bank.pdf",
+  "output_sha256": "2404d61983b06c99d1251b478618a325339ed15b733f2d8452f0d42c1b06c123",
+  "pages": 25,
   "title": "My Russia Revision Bank",
-  "browser": "157.0.4341.60",
+  "browser": "158.0.8127.36",
   "background": "rgb(251, 243, 228)",
   "fonts": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "family": "InterW",
-      "status": "unloaded"
+      "status": "loaded"
     },
     {
       "family": "InterW",
@@ -56,25 +56,31 @@
   "outline_preserved": true,
   "structure_tree_preserved": true,
   "text_characters_per_page": [
-    1541,
-    1770,
-    1805,
-    1791,
-    1903,
-    1797,
+    1815,
+    1769,
+    1804,
+    1790,
+    1902,
+    1796,
+    1854,
+    1902,
+    1620,
+    1810,
+    1914,
+    1693,
+    2034,
+    1558,
+    2130,
+    1974,
+    1593,
+    1534,
+    1967,
+    1857,
+    1819,
+    1916,
     1855,
-    1903,
-    1621,
-    1811,
-    1915,
-    1694,
-    2035,
-    1559,
-    2131,
-    1975,
-    1594,
-    2205,
-    1039
+    2402,
+    400
   ],
   "visual_review": "Required separately; successful rendering is not visual clearance."
 }

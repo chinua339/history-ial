@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-19",
+"updated": "2026-12-04",
 "topics": [
 {
 "unit": "Britain",
@@ -31,11 +31,39 @@
 },
 {
 "unit": "Britain",
+"topic": "Northern Ireland 1968–79"
+},
+{
+"unit": "Britain",
 "topic": "Wilson and Callaghan 1974–78"
 },
 {
 "unit": "Britain",
 "topic": "Referendum and IMF 1974–77"
+},
+{
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79"
+},
+{
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90"
+},
+{
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86"
+},
+{
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90"
+},
+{
+"unit": "Britain",
+"topic": "Elections and fall 1981–90"
+},
+{
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture"
 },
 {
 "unit": "Russia",
@@ -51,11 +79,39 @@
 },
 {
 "unit": "Russia",
+"topic": "Economy 1917–28"
+},
+{
+"unit": "Russia",
 "topic": "Stalin 1924–53"
 },
 {
 "unit": "Russia",
+"topic": "Stalin’s economy 1928–53"
+},
+{
+"unit": "Russia",
 "topic": "Khrushchev"
+},
+{
+"unit": "Russia",
+"topic": "Government 1957–82"
+},
+{
+"unit": "Russia",
+"topic": "Economy 1953–91"
+},
+{
+"unit": "Russia",
+"topic": "Culture 1917–64"
+},
+{
+"unit": "Russia",
+"topic": "Religion and dissent"
+},
+{
+"unit": "Russia",
+"topic": "Women, family and work"
 },
 {
 "unit": "Russia",
@@ -64,6 +120,70 @@
 {
 "unit": "Russia",
 "topic": "Gorbachev to 1991 (overview)"
+},
+{
+"unit": "USA",
+"topic": "Reconstruction 1865–77"
+},
+{
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900"
+},
+{
+"unit": "USA",
+"topic": "Roosevelt 1933–45"
+},
+{
+"unit": "USA",
+"topic": "Pressure for change 1954–65"
+},
+{
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68"
+},
+{
+"unit": "USA",
+"topic": "Obama and race c2000–09"
+},
+{
+"unit": "USA",
+"topic": "Migration and housing 1883–2009"
+},
+{
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45"
+},
+{
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49"
+},
+{
+"unit": "Superpowers",
+"topic": "The Cold War goes global 1949–53"
+},
+{
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64"
+},
+{
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split"
+},
+{
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79"
+},
+{
+"unit": "Superpowers",
+"topic": "Détente 1969–79"
+},
+{
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85"
+},
+{
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90"
 }
 ],
 "cards": {
@@ -994,6 +1114,236 @@
 "use": "Use the “milk snatcher” controversy as a specific unpopular spending reduction alongside continuity over comprehensives and the Open University.",
 "limit": "It was not a withdrawal from every child, nor a policy introduced when she became Prime Minister. Her Education Secretary role was in 1970–74."
 },
+"BK01": {
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"date": "1967–69",
+"title": "Civil rights marches, then troops",
+"evidence": "NICRA (founded 1967) marched against discrimination in housing, jobs and voting from 1968. After the Battle of the Bogside in Derry in August 1969, British troops were deployed; many Catholics first saw them as protection.",
+"use": "Show the crisis began over civil rights before the IRA campaign and before Direct Rule.",
+"limit": "Some mark schemes say Direct Rule “put troops on the streets”. Troops arrived in 1969; Direct Rule came in 1972.",
+"core": true
+},
+"BK02": {
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"date": "9 August 1971",
+"title": "Internment without trial",
+"evidence": "Brian Faulkner’s Stormont government, with Heath’s agreement, interned suspects without trial. 342 were arrested in the first raids, almost all from the nationalist community; no loyalists were held at first.",
+"use": "Explain why nationalists were alienated and IRA recruitment rose.",
+"limit": "It was a Stormont decision backed by London, not a Westminster policy alone.",
+"core": true
+},
+"BK03": {
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"date": "30 January 1972",
+"title": "Bloody Sunday",
+"evidence": "Paratroopers shot dead 13 civil rights marchers in Derry; a fourteenth died later. The Widgery Report largely cleared the soldiers, which deepened nationalist anger.",
+"use": "Use as the turning point that discredited the army and boosted the Provisional IRA.",
+"limit": "The Saville Inquiry (2010) found the killings unjustified; that is outside the 1964–90 period, so use it only as hindsight.",
+"core": true
+},
+"BK04": {
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"date": "March 1972",
+"title": "Stormont suspended: Direct Rule",
+"evidence": "Heath suspended the Stormont Parliament and ruled Northern Ireland from London through a new Secretary of State, William Whitelaw. 1972 was the most violent year of the Troubles.",
+"use": "Judge whether Westminster’s direct responsibility made a solution easier or harder.",
+"limit": "Direct Rule was meant to be temporary; it lasted, apart from early 1974, beyond 1979.",
+"core": true
+},
+"BK05": {
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"date": "December 1973–May 1974",
+"title": "Sunningdale and the Ulster Workers’ Council strike",
+"evidence": "The Sunningdale Agreement created a power-sharing executive (Faulkner’s Unionists with the SDLP) and a Council of Ireland. It took office in January 1974 but collapsed after a two-week loyalist Ulster Workers’ Council strike in May 1974.",
+"use": "Show that a political settlement existed but could not survive loyalist opposition.",
+"limit": "Wilson’s government did not use the army to break the strike; that choice is part of the explanation.",
+"core": true
+},
+"BK06": {
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"date": "1969–79",
+"title": "Paramilitaries on both sides",
+"evidence": "The Provisional IRA split from the Official IRA in 1969–70 and took its campaign to the mainland; the Birmingham pub bombings (November 1974) killed 21 and led to the Prevention of Terrorism Act. Loyalist groups such as the Ulster Defence Association (1971) and the Ulster Volunteer Force killed Catholics in reprisal.",
+"use": "Weigh paramilitary violence against government decisions (internment, Direct Rule) as the obstacle to a solution.",
+"limit": "The January 2025 mark scheme names an “Ulster Defence Force (UDF)”; the group is the Ulster Volunteer Force (UVF).",
+"core": true
+},
+"BK07": {
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"date": "March 1977–August 1978",
+"title": "The Lib-Lab Pact",
+"evidence": "After by-election losses removed Labour’s majority, Callaghan agreed a pact with David Steel’s Liberals: Liberal votes in return for consultation and devolution legislation. Devolution referendums in March 1979 failed (Scotland missed the 40% threshold; Wales voted no).",
+"use": "Explain how Labour survived 1977–78 and why the end of the pact left it exposed.",
+"limit": "The Liberals gained little in policy; it was a parliamentary arrangement, not a coalition.",
+"core": true
+},
+"BK08": {
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"date": "Winter 1978–79",
+"title": "The Winter of Discontent",
+"evidence": "Callaghan delayed the expected autumn 1978 election and set a 5% pay limit. Ford workers won 17%; lorry drivers and public-sector workers (NUPE) followed, leaving rubbish uncollected in Leicester Square and the dead unburied in Liverpool.",
+"use": "Use to show the Social Contract had broken down and Labour’s union link had become a liability.",
+"limit": "Inflation and unemployment had been falling in 1977–78; the damage was sudden, which is why the timing of the election matters.",
+"core": true
+},
+"BK09": {
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"date": "28 March–3 May 1979",
+"title": "No-confidence vote and the 1979 election",
+"evidence": "Callaghan’s government lost a vote of no confidence by 311 to 310. In the May election the Conservatives won a majority of 43, helped by Saatchi and Saatchi’s “Labour isn’t working” poster and a swing among skilled workers.",
+"use": "Balance the Winter of Discontent against Thatcher’s appeal, Liberal and SNP decline and Labour divisions.",
+"limit": "“Labour isn’t working” appeared in 1978, before the Winter of Discontent.",
+"core": true
+},
+"BK10": {
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"date": "1979–82",
+"title": "Monetarism, unemployment and riots",
+"evidence": "Geoffrey Howe’s budgets cut direct tax, raised VAT and squeezed the money supply. Unemployment passed 3 million in 1982 and manufacturing shrank. Riots broke out in Bristol (1980), Brixton and Toxteth (1981); the Scarman Report pointed to deprivation and policing.",
+"use": "Evidence for social division and the “have and have nots” argument.",
+"limit": "Growth returned from 1982 and inflation fell to about 5% by 1983; the record looks different by 1987.",
+"core": true
+},
+"BK11": {
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"date": "1980–90",
+"title": "Popular capitalism: privatisation and Right to Buy",
+"evidence": "British Telecom (1984) and British Gas (1986) led a programme that sold most state industry. Shareholders rose from about 3 million (1979) to about 11 million (1990). The Housing Act 1980 gave council tenants the Right to Buy; over a million homes were sold during the 1980s.",
+"use": "The strongest case for “improved opportunities for individuals” and for electoral appeal.",
+"limit": "Many new shareholders held shares in only one or two companies, and council housing was not replaced.",
+"core": true
+},
+"BK12": {
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"date": "1979–90",
+"title": "Rolling back the state and tax cuts",
+"evidence": "Public spending fell from about 44% of GDP (1979) to under 40% (1990). Nigel Lawson’s 1988 Budget cut the basic rate of income tax to 25% and the top rate to 40% (it had been 83% in 1979).",
+"use": "Use for the claim that Thatcher achieved her core economic aim.",
+"limit": "Total tax as a share of GDP did not fall much: VAT and National Insurance rose while income tax fell.",
+"core": true
+},
+"BK13": {
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"date": "1980–84",
+"title": "Step-by-step union laws",
+"evidence": "The Employment Acts of 1980 (Prior) and 1982 (Tebbit) restricted secondary picketing, weakened the closed shop and made unions liable for damages. The Trade Union Act 1984 required secret ballots before strikes.",
+"use": "Contrast with Heath’s single Industrial Relations Act, which unions defeated.",
+"limit": "Union membership was already falling with unemployment; the laws were not the only cause.",
+"core": true
+},
+"BK14": {
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"date": "March 1984–March 1985",
+"title": "The miners’ strike",
+"evidence": "The National Coal Board under Ian MacGregor announced pit closures. Arthur Scargill’s NUM struck without a national ballot; Nottinghamshire miners kept working. The Battle of Orgreave (June 1984) became the symbol of mass picketing against mass policing. The strike collapsed after a year; Wapping (1986) followed in print.",
+"use": "The decisive defeat of union power and a cause of community division.",
+"limit": "Coal stocks had been built up in advance; preparation, not only the law, explains the outcome.",
+"core": true
+},
+"BK15": {
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"date": "April–June 1982",
+"title": "The Falklands War",
+"evidence": "Argentina invaded on 2 April 1982. A task force retook the islands; the Argentine cruiser General Belgrano was sunk on 2 May and Argentina surrendered on 14 June. 255 British servicemen died.",
+"use": "Use for prestige abroad and the 1983 election, while testing it against economic recovery and Labour’s divisions.",
+"limit": "Defence cuts (the withdrawal of HMS Endurance) had encouraged the invasion in the first place.",
+"core": true
+},
+"BK16": {
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"date": "1984–90",
+"title": "Europe: rebate, single market, Bruges",
+"evidence": "At Fontainebleau (1984) Thatcher won a rebate of 66% of Britain’s net contribution. She backed the Single European Act (1986) to create a single market, and agreed the Channel Tunnel with Mitterrand (1986). The Bruges speech (1988) attacked a European “super-state”; Britain joined the ERM in October 1990.",
+"use": "Show success and growing division: Europe split her Cabinet and triggered Howe’s resignation.",
+"limit": "The single market also brought more majority voting, which she later resented.",
+"core": true
+},
+"BK17": {
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"date": "1979–89",
+"title": "Rhodesia, Reagan and Gorbachev",
+"evidence": "The Lancaster House Agreement (December 1979) led to an independent Zimbabwe in 1980. Thatcher allowed US Cruise missiles at Greenham Common (from 1983) and the 1986 raid on Libya from British bases, but objected to the US invasion of Grenada (1983). In 1984 she said of Gorbachev, “We can do business together.”",
+"use": "Evidence of influence beyond Britain’s size, especially as a go-between for Reagan and Gorbachev.",
+"limit": "She could not stop Grenada, and the end of the Cold War was driven by Moscow and Washington.",
+"core": true
+},
+"BK18": {
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"date": "1981–87",
+"title": "A divided opposition",
+"evidence": "The “Gang of Four” (Jenkins, Owen, Williams, Rodgers) founded the SDP in March 1981. In 1983 Labour under Michael Foot won 27.6% to the Alliance’s 25.4%, and the Conservatives took a majority of 144 on 42%. In 1987 the majority was 102.",
+"use": "The vote split explains the size of the majorities better than a surge for the Conservatives.",
+"limit": "The Conservative vote share fell slightly between 1979 and 1983.",
+"core": true
+},
+"BK19": {
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"date": "1989–November 1990",
+"title": "Poll Tax and the fall of Thatcher",
+"evidence": "The Community Charge replaced rates in Scotland (1989) and England and Wales (April 1990); a riot in Trafalgar Square followed on 31 March 1990. Lawson resigned in 1989; Howe’s resignation speech (13 November 1990) prompted Michael Heseltine’s challenge. Thatcher won 204 to 152, four votes short of outright victory, and withdrew; John Major succeeded her.",
+"use": "Weigh the Poll Tax against Europe and the loss of ministerial support.",
+"limit": "Westland (1986), when Heseltine resigned, shows the strains began long before 1990.",
+"core": true
+},
+"BK20": {
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"date": "1970–76",
+"title": "Laws for women",
+"evidence": "The Equal Pay Act (1970) came fully into force in December 1975. The Sex Discrimination Act (1975) set up the Equal Opportunities Commission. The Matrimonial Property Act (1970) recognised housework in divorce settlements; the Domestic Violence Act (1976) gave injunctions. Germaine Greer’s The Female Eunuch (1970) and the Miss World protest (1970) publicised the movement.",
+"use": "The legal side of the “feminist revolution”, to weigh against attitudes and representation.",
+"limit": "Equal pay was hard to enforce; women’s hourly pay stayed around three-quarters of men’s.",
+"core": true
+},
+"BK21": {
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"date": "1965–88",
+"title": "From comprehensives to the national curriculum",
+"evidence": "Crosland’s Circular 10/65 asked councils to plan comprehensive schools to replace the eleven-plus; Thatcher’s Circular 10/70 withdrew the pressure, yet comprehensives kept growing. The Open University received its charter in 1969. Kenneth Baker’s Education Reform Act (1988) brought a national curriculum; GCSEs were first sat in 1988.",
+"use": "Compare change in structure (comprehensives) with change in content and control (1988).",
+"limit": "Some grammar schools survived and selection by house price replaced selection by exam.",
+"core": true
+},
+"BK22": {
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"date": "1964–90",
+"title": "Rising crime and how it was counted",
+"evidence": "Recorded crime in England and Wales rose from about 1.1 million (1964) to about 4.5 million (1990). Car theft, credit-card and computer fraud and drug offences grew. The British Crime Survey (from 1982) showed much crime was never reported. PACE (1984) regulated police powers; the Crown Prosecution Service began in 1986.",
+"use": "Separate real rises from changes in reporting and recording.",
+"limit": "Recorded figures are not the same as actual crime; say which you mean.",
+"core": true
+},
+"BK23": {
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"date": "1964–82",
+"title": "Swinging London, pop and television",
+"evidence": "Time magazine’s “London: The Swinging City” (April 1966) shows how far the image was media-made. Pirate Radio Caroline (1964) was closed by law in 1967, when the BBC launched Radio 1. Colour TV arrived in 1967 and Channel 4 in 1982; by the 1970s over 90% of households had a television.",
+"use": "Use for national reach (TV, radio) against the London-only “swinging sixties”.",
+"limit": "Ownership figures show access, not how people’s attitudes changed.",
+"core": true
+},
 "R01": {
 "unit": "Russia",
 "topic": "1917",
@@ -1443,6 +1793,536 @@
 "evidence": "Hardliners attempted a coup against Gorbachev in 1991 as a New Union Treaty was being negotiated. Yeltsin resisted; the coup failed. Republican independence accelerated, and the USSR dissolved later that year.",
 "use": "Connect the failed attempt to preserve the old system with the weakening of Gorbachev and the acceleration of the Union’s collapse.",
 "limit": "Keep the sequence: Yeltsin’s election, then the failed coup, then dissolution. The coup was a trigger within a wider crisis, not the sole cause."
+},
+"RK01": {
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"date": "1918–21",
+"title": "War Communism",
+"evidence": "From mid-1918 large industry was nationalised and run through Vesenkha, private trade was banned and grain was seized by forced requisitioning (prodrazverstka). By 1921 industrial output had fallen to about a fifth of 1913 and grain to under half; famine killed about five million.",
+"use": "Show how ideology and Civil War emergency combined; compare with collectivisation.",
+"limit": "Historians disagree whether it was a planned leap to communism or emergency improvisation; argue it, do not assume it.",
+"core": true
+},
+"RK02": {
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"date": "1921–28",
+"title": "The NEP and its strains",
+"evidence": "The NEP kept the “commanding heights” (heavy industry, banks, foreign trade) in state hands but let peasants sell surplus and Nepmen trade. Output recovered to about 1913 levels by 1926–27. The 1923 “scissors crisis” and the 1927–28 grain procurement crisis exposed the tension with industrial goals.",
+"use": "Judge success by recovery, and failure by ideology and grain supply.",
+"limit": "Recovery from a very low 1921 base made growth look faster than it was.",
+"core": true
+},
+"RK03": {
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"date": "1928–41",
+"title": "Five-Year Plans and Stakhanovism",
+"evidence": "Gosplan set targets for heavy industry; the First Plan was declared complete in four years. New industrial centres such as Magnitogorsk were built. Alexei Stakhanov cut 102 tonnes of coal in one shift in 1935, about 14 times his quota, launching a campaign of record-breaking.",
+"use": "Heavy industry grew rapidly; consumer goods, quality and living standards suffered.",
+"limit": "Official output figures were inflated; use them as claims, not facts.",
+"core": true
+},
+"RK04": {
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"date": "1929–37",
+"title": "Collectivisation",
+"evidence": "From December 1929 Stalin called for the “liquidation of the kulaks as a class”; millions were deported. “Dizzy with Success” (March 1930) briefly paused the drive. About 93% of households were in collective (kolkhoz) or state (sovkhoz) farms by 1937, with machinery held in Machine Tractor Stations. Livestock numbers roughly halved and famine in 1932–33 killed millions, especially in Ukraine.",
+"use": "Show control and grain extraction were achieved; production and lives were the price.",
+"limit": "“Kulak” was applied to any peasant who resisted, not only rich ones.",
+"core": true
+},
+"RK05": {
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"date": "1954–64",
+"title": "Khrushchev’s farming campaigns",
+"evidence": "The Virgin Lands scheme (from 1954) ploughed up land in Kazakhstan and western Siberia, and harvests rose at first. Khrushchev raised procurement prices, abolished the MTS (1958) and pushed maize. Soil erosion and the poor 1963 harvest forced grain imports from North America.",
+"use": "Early gains versus later failure: a good test of “success” questions.",
+"limit": "Agriculture still employed a large share of workers; productivity stayed far below the USA’s.",
+"core": true
+},
+"RK06": {
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"date": "1957–62",
+"title": "Khrushchev’s industry and Novocherkassk",
+"evidence": "In 1957 Khrushchev replaced many central ministries with 105 regional economic councils (sovnarkhozy). The Seven-Year Plan (1959–65) favoured chemicals, housing and consumer goods. Price rises in 1962 provoked a strike at Novocherkassk, where troops killed over twenty protesters.",
+"use": "Shows reform of planning structure and the limits of consumer improvement.",
+"limit": "Decentralisation caused regional favouritism and was reversed in 1965.",
+"core": true
+},
+"RK07": {
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"date": "1964–82",
+"title": "Kosygin reform, defence spending and stagnation",
+"evidence": "Kosygin’s 1965 reform gave enterprises profit and sales targets but faded after 1968. Living standards rose (more TVs, fridges, housing) while growth slowed. Defence took a large and rising share of GDP (estimates run from about 12% to over 15%), and the USSR imported grain.",
+"use": "Supports both “stability” and “stagnation” readings of Brezhnev.",
+"limit": "Soviet defence spending figures are Western estimates; give a range, not one number.",
+"core": true
+},
+"RK08": {
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"date": "1985–90",
+"title": "Gorbachev’s economic reforms",
+"evidence": "Gorbachev began with “acceleration” (uskorenie) and an anti-alcohol campaign (1985) that cost the budget heavily. Chernobyl (April 1986) exposed secrecy and cost billions. Later laws allowed enterprise independence and co-operatives, but the 500 Days plan for a fast market transition was shelved in 1990.",
+"use": "Half-reform: the old system was weakened before a market one existed.",
+"limit": "Falling world oil prices from 1986 hit revenue whatever the reforms.",
+"core": true
+},
+"RK09": {
+"unit": "Russia",
+"topic": "Government 1957–82",
+"date": "1957–64",
+"title": "Khrushchev’s challenges and fall",
+"evidence": "In 1957 the “Anti-Party Group” (Molotov, Malenkov, Kaganovich) outvoted Khrushchev in the Presidium, but the Central Committee backed him. At the 22nd Congress (1961) Stalin’s body was removed from the Mausoleum. Khrushchev split the Party into industrial and agricultural wings (1962) and was removed in October 1964.",
+"use": "Shows de-Stalinisation had political limits and that reforms angered the Party elite.",
+"limit": "His removal was peaceful and he retired: itself a sign of change since Stalin.",
+"core": true
+},
+"RK10": {
+"unit": "Russia",
+"topic": "Government 1957–82",
+"date": "1964–82",
+"title": "Brezhnev: stability of cadres",
+"evidence": "Brezhnev (First Secretary 1964, General Secretary from 1966) promised “stability of cadres”: officials kept their posts, the leadership aged and corruption grew. The 1977 Constitution’s Article 6 named the Party the “leading and guiding force” of society.",
+"use": "Explain stability as a deliberate choice that became stagnation.",
+"limit": "Stability also meant no purges and rising living standards, which many valued.",
+"core": true
+},
+"RK11": {
+"unit": "Russia",
+"topic": "Religion and dissent",
+"date": "1918–90",
+"title": "Religion: attack, truce, attack, toleration",
+"evidence": "A 1918 decree separated Church and state. The League of the Militant Godless (founded 1925) led atheist propaganda. In 1943 Stalin allowed the election of a Patriarch in return for wartime support. Khrushchev’s campaign from 1958 roughly halved the number of open churches. The 1988 millennium of Christianity in Rus and a 1990 freedom of conscience law brought toleration.",
+"use": "A clear change-and-continuity theme across all leaders.",
+"limit": "Islam and Judaism were also restricted; do not write only about the Orthodox Church.",
+"core": true
+},
+"RK12": {
+"unit": "Russia",
+"topic": "Religion and dissent",
+"date": "1966–86",
+"title": "Dissent under Brezhnev and Andropov",
+"evidence": "The trial of writers Sinyavsky and Daniel (1966) began the crackdown. Dissidents circulated samizdat; the Moscow Helsinki Group (1976) monitored rights. Under KGB chairman Yuri Andropov (1967–82) critics were exiled, imprisoned or sent to psychiatric hospitals: Solzhenitsyn was expelled in 1974 and Sakharov exiled to Gorky in 1980 until Gorbachev freed him in 1986.",
+"use": "Shows repression was targeted and quieter than under Stalin.",
+"limit": "Dissidents were few; most people conformed, so suppression “worked” partly because the movement was small.",
+"core": true
+},
+"RK13": {
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"date": "1932–53",
+"title": "Socialist Realism and Zhdanovism",
+"evidence": "A 1932 decree dissolved independent groups into a single Union of Soviet Writers; its 1934 congress made Socialist Realism compulsory. In 1946 Zhdanov’s decrees attacked Akhmatova and Zoshchenko, and in 1948 composers such as Shostakovich.",
+"use": "The contrast with the relative variety of the 1920s answers “change” questions on culture.",
+"limit": "The 1920s were not free: Glavlit censorship began in 1922.",
+"core": true
+},
+"RK14": {
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"date": "1954–64",
+"title": "The Thaw and its limits",
+"evidence": "Ehrenburg’s The Thaw (1954) named the era. The 1957 World Youth Festival brought foreign visitors. Pasternak’s Doctor Zhivago was published abroad and he was forced to refuse the 1958 Nobel Prize. Khrushchev approved One Day in the Life of Ivan Denisovich (Novy Mir, 1962), then attacked abstract art at the Manege exhibition weeks later.",
+"use": "Liberalisation was real but controlled from above.",
+"limit": "Khrushchev allowed criticism of Stalin, not of the system.",
+"core": true
+},
+"RK15": {
+"unit": "Russia",
+"topic": "Women, family and work",
+"date": "1918–30",
+"title": "Revolutionary family law",
+"evidence": "The 1918 Family Code created civil marriage and easy divorce. Abortion was legalised in 1920, the first country to do so. The Zhenotdel (women’s department, 1919–30) was led first by Inessa Armand, then Alexandra Kollontai. Easy “postcard divorce” often left women abandoned.",
+"use": "Legal equality versus practical outcomes for women.",
+"limit": "Few women reached political power; the Zhenotdel was closed in 1930.",
+"core": true
+},
+"RK16": {
+"unit": "Russia",
+"topic": "Women, family and work",
+"date": "1936–55",
+"title": "The Great Retreat and the double burden",
+"evidence": "In 1936 abortion was banned and divorce made harder. The 1944 Family Law honoured mothers of ten or more as “Mother Heroine” and stopped recognising unregistered marriages. Women in the workforce rose from about 3 million (1928) to 13 million (1940), yet still did most housework: the “double burden”. Abortion was legal again from 1955.",
+"use": "Shows both opportunity (work, education) and pressure (family duty).",
+"limit": "Women were paid less and were concentrated in lower-status jobs.",
+"core": true
+},
+"RK17": {
+"unit": "Russia",
+"topic": "Women, family and work",
+"date": "1932–80s",
+"title": "Controlling and rewarding workers",
+"evidence": "Internal passports (1932) limited movement; labour books (1938) and the 1940 law made lateness and quitting crimes. Khrushchev repealed the 1940 law in 1956 and launched mass housing: the five-storey khrushchevki. By the 1980s most families had their own flat rather than a shared communal one.",
+"use": "Compare Stalin’s coercion with Khrushchev and Brezhnev’s social contract.",
+"limit": "Housing remained short and waiting lists long.",
+"core": true
+},
+"UC01": {
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"date": "1865–70",
+"title": "The three Reconstruction Amendments",
+"evidence": "The 13th Amendment (1865) abolished slavery. The 14th (1868) made freed people citizens with “equal protection of the laws”. The 15th (1870) said the vote could not be denied on grounds of race.",
+"use": "The legal foundation every later campaign appealed to, from Plessy to Brown.",
+"limit": "The 15th did not stop poll taxes and literacy tests, which avoided mentioning race.",
+"core": true
+},
+"UC02": {
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"date": "1865–68",
+"title": "Andrew Johnson’s Presidential Reconstruction",
+"evidence": "Johnson let Southern states back with few conditions; they passed Black Codes restricting freed people’s work and movement. He vetoed the Freedmen’s Bureau extension and the Civil Rights Act of 1866, which Congress passed over his veto. He was impeached in 1868 and acquitted by one vote.",
+"use": "Clear evidence for presidents hindering civil rights.",
+"limit": "Congress overrode him; his power to block change was limited after 1866.",
+"core": true
+},
+"UC03": {
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"date": "1865–77",
+"title": "Radical Reconstruction",
+"evidence": "The Freedmen’s Bureau (1865) ran schools and labour contracts. The Military Reconstruction Act (1867) divided the South into five military districts and required black male suffrage; about 703,000 black men registered. Hiram Revels became the first black US senator in 1870.",
+"use": "The high point of federal protection before 1954.",
+"limit": "Gains depended on federal troops and faded when they left.",
+"core": true
+},
+"UC04": {
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"date": "1865–77",
+"title": "The Klan, white terror and the end of Reconstruction",
+"evidence": "The Ku Klux Klan was founded in Pulaski, Tennessee in 1865–66. The Ku Klux Klan Act (1871) temporarily broke it, but the White League and massacres such as Colfax (1873) continued. In the Compromise of 1877 Republican Rutherford Hayes became President and federal troops left the South.",
+"use": "Explain why Reconstruction failed: violence plus Northern loss of will.",
+"limit": "Violence alone did not end it; the economic depression of 1873 and Northern priorities mattered too.",
+"core": true
+},
+"UC05": {
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"date": "1873–98",
+"title": "The Supreme Court retreats",
+"evidence": "The Slaughterhouse Cases (1873) narrowed the 14th Amendment. The Civil Rights Cases (1883) struck down the 1875 Civil Rights Act for private businesses. Plessy v Ferguson (1896) upheld “separate but equal”, with Justice Harlan the lone dissenter. Williams v Mississippi (1898) upheld literacy tests.",
+"use": "Central to “Supreme Court as obstacle” questions.",
+"limit": "The Court followed Northern indifference as much as it led it.",
+"core": true
+},
+"UC06": {
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"date": "1890–1900",
+"title": "Disfranchisement",
+"evidence": "Mississippi’s 1890 constitution introduced a poll tax, literacy test and “understanding clause”; other states copied it and added grandfather clauses. In Louisiana registered black voters fell from about 130,000 (1896) to about 5,300 (1900).",
+"use": "The political side of the “economic or political problems” debate.",
+"limit": "The laws never mentioned race; that is how they survived the 15th Amendment.",
+"core": true
+},
+"UC07": {
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"date": "1881–1909",
+"title": "Responses: Washington, Wells, Du Bois",
+"evidence": "Booker T. Washington (Tuskegee, 1881) urged economic self-help in the Atlanta Compromise speech (1895). Ida B. Wells campaigned against lynching, which peaked in the early 1890s. W.E.B. Du Bois rejected accommodation, leading the Niagara Movement (1905) and co-founding the NAACP (1909).",
+"use": "Individual campaigners in 1883–c1900 and the roots of later organisations.",
+"limit": "Washington also funded legal challenges in secret; accommodation was a public strategy.",
+"core": true
+},
+"UC08": {
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"date": "1933–45",
+"title": "The New Deal: help and harm",
+"evidence": "The AAA (1933) paid landowners to cut production, and many black sharecroppers were evicted. Relief agencies were segregated but reached many: the WPA employed about a million black Americans by 1939. Mary McLeod Bethune led an informal “Black Cabinet” of advisers. About 71% of black voters backed Roosevelt in 1936.",
+"use": "Material help without civil rights laws: the core of Roosevelt questions.",
+"limit": "Local Southern officials ran many programmes and often paid black workers less.",
+"core": true
+},
+"UC09": {
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"date": "1934–45",
+"title": "Roosevelt’s limits and the war",
+"evidence": "Roosevelt would not back anti-lynching bills (Costigan-Wagner, Gavagan) because he needed Southern Democrats. Eleanor Roosevelt helped arrange Marian Anderson’s 1939 Lincoln Memorial concert. A. Philip Randolph’s threatened March on Washington won Executive Order 8802 (1941), banning discrimination in defence industries. The Double V campaign and CORE (1942) followed.",
+"use": "Shows federal action came when campaigners applied pressure.",
+"limit": "The FEPC had little power to enforce 8802; the armed forces stayed segregated until 1948.",
+"core": true
+},
+"UC10": {
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"date": "1954–57",
+"title": "Brown and massive resistance",
+"evidence": "Brown v Board of Education (May 1954), argued by Thurgood Marshall for the NAACP, ruled school segregation unconstitutional. Brown II (1955) required only “all deliberate speed”. 101 Southern members of Congress signed the Southern Manifesto (1956). At Little Rock (1957) Eisenhower sent the 101st Airborne to protect nine black students.",
+"use": "Legal breakthrough versus slow enforcement.",
+"limit": "By 1964 only about 1–2% of black children in the former Confederate states attended desegregated schools.",
+"core": true
+},
+"UC11": {
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"date": "1955–57",
+"title": "The Montgomery Bus Boycott",
+"evidence": "After Rosa Parks’ arrest on 1 December 1955, the Montgomery Improvement Association, led by Martin Luther King, organised a boycott that lasted 381 days. It ended when Browder v Gayle (1956) ruled bus segregation unconstitutional. The SCLC was founded in 1957.",
+"use": "Mass non-violent action and King’s emergence.",
+"limit": "The court case, not the boycott alone, ended segregation on the buses.",
+"core": true
+},
+"UC12": {
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"date": "1960–63",
+"title": "Sit-ins, Freedom Rides, Birmingham",
+"evidence": "The Greensboro sit-in (February 1960) spread across the South and led to SNCC (April 1960). CORE’s Freedom Rides (1961) tested desegregated bus terminals. In Birmingham (1963) police chief Bull Connor’s dogs and hoses against children won national sympathy; King wrote his “Letter from Birmingham Jail”. About 250,000 joined the March on Washington in August 1963.",
+"use": "Use for the role of SNCC and CORE alongside King.",
+"limit": "Albany (1961–62) failed because police avoided violence; media images mattered.",
+"core": true
+},
+"UC13": {
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"date": "1964–65",
+"title": "Freedom Summer and Selma",
+"evidence": "Freedom Summer (1964) brought volunteers to register voters in Mississippi; three workers were murdered. In Selma, state troopers attacked marchers on “Bloody Sunday” (7 March 1965). In Mississippi black voter registration was about 7% in 1964 and about 60% by 1967.",
+"use": "Links protest to the Voting Rights Act.",
+"limit": "Registration rose mainly after federal examiners arrived, not from protest alone.",
+"core": true
+},
+"UC14": {
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"date": "1964–68",
+"title": "The landmark laws",
+"evidence": "The Civil Rights Act (July 1964) outlawed segregation in public places and job discrimination (Title VII, enforced by the EEOC). The Voting Rights Act (August 1965) suspended literacy tests and sent federal examiners. The Fair Housing Act (April 1968) followed King’s assassination.",
+"use": "Lyndon Johnson’s strongest evidence as an effective President.",
+"limit": "Laws did not change de facto segregation and poverty in Northern cities.",
+"core": true
+},
+"UC15": {
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"date": "1965–68",
+"title": "Black Power and the cities",
+"evidence": "Malcolm X left the Nation of Islam in 1964 and was killed in February 1965. Riots in Watts (August 1965, 34 dead) and Detroit (1967, 43 dead) exposed Northern ghetto conditions. Stokely Carmichael popularised “Black Power” in 1966; the Black Panthers formed in Oakland that year. The Kerner Report (1968) warned of “two societies, one black, one white”.",
+"use": "Assess the contribution of militancy: pride and community programmes versus white backlash.",
+"limit": "Black Power was not one movement; SNCC, the Panthers and the NOI wanted different things.",
+"core": true
+},
+"UC16": {
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"date": "2001–09",
+"title": "Progress and its limits in the 2000s",
+"evidence": "Colin Powell (2001) and Condoleezza Rice (2005) became the first black Secretaries of State. Hurricane Katrina (2005) showed poorer black areas of New Orleans suffering most and the federal response failing. Black poverty and unemployment stayed roughly double white rates.",
+"use": "Use for “changed little” versus “transformed” in 2000–09.",
+"limit": "Individual success at the top does not show average conditions changed.",
+"core": true
+},
+"UC17": {
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"date": "2008–09",
+"title": "Obama’s victory",
+"evidence": "Obama beat Hillary Clinton for the nomination after winning Iowa (January 2008) and out-raising her online. His “A More Perfect Union” speech (March 2008) answered the Jeremiah Wright controversy. On 4 November 2008 he beat John McCain with 365 electoral votes and about 53% of the vote, winning about 95% of black voters.",
+"use": "The symbolic peak of the long story; weigh symbolism against material change.",
+"limit": "He also won because of the financial crisis and Bush’s unpopularity, not race alone.",
+"core": true
+},
+"UC18": {
+"unit": "USA",
+"topic": "Migration and housing 1883–2009",
+"date": "1910–2009",
+"title": "Migration, ghettos and housing",
+"evidence": "About 1.6 million black Southerners moved north in the first Great Migration (1910–40) and about 5 million in the second (1940–70). Federal mortgage “redlining” from the 1930s and whites-only suburbs such as Levittown kept black families in inner cities. Shelley v Kraemer (1948) made racial covenants unenforceable. In the 2000s more black families moved to the suburbs.",
+"use": "Essential for settlement-and-housing Section B questions and for showing racial tension was national, not only Southern.",
+"limit": "Northern segregation was mostly de facto, which made it harder to challenge in court.",
+"core": true
+},
+"SK01": {
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"date": "1943–45",
+"title": "The wartime conferences",
+"evidence": "At Tehran (1943) the Allies agreed a second front. At Yalta (February 1945) they agreed to divide Germany into zones, set Poland’s eastern border and signed the Declaration on Liberated Europe promising free elections; Stalin promised to fight Japan. At Potsdam (July–August 1945) Truman and Attlee replaced Roosevelt and Churchill and relations cooled.",
+"use": "Use to show co-operation turning into suspicion over Poland and Germany.",
+"limit": "Yalta did not “give” Eastern Europe to Stalin: the Red Army was already there.",
+"core": true
+},
+"SK02": {
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"date": "1944–49",
+"title": "Spheres, losses and the bomb",
+"evidence": "In the 1944 “percentages agreement” Churchill and Stalin divided influence in the Balkans. The USSR lost an estimated 20–27 million people in the war. The USA used the atomic bomb in August 1945 without sharing it; the Soviet Union tested its own in August 1949.",
+"use": "Explains Soviet security fears and the start of the arms race.",
+"limit": "Casualty figures are estimates; give the range.",
+"core": true
+},
+"SK03": {
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"date": "1946",
+"title": "Telegrams and the Iron Curtain",
+"evidence": "George Kennan’s Long Telegram (February 1946) described a Soviet threat to be contained. Churchill’s “Iron Curtain” speech at Fulton, Missouri (March 1946) publicised it. The Soviet ambassador Novikov’s telegram (September 1946) described US policy as a bid for world domination.",
+"use": "Shows mutual misperception: both sides read the other as expansionist.",
+"limit": "Churchill was out of office; Truman did not formally endorse the speech.",
+"core": true
+},
+"SK04": {
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"date": "1947",
+"title": "Truman Doctrine, Marshall Plan, Cominform",
+"evidence": "The Truman Doctrine (March 1947) asked Congress for $400 million for Greece and Turkey and promised to support “free peoples”. The Marshall Plan (June 1947) provided about $13 billion to Western Europe in 1948–52; the USSR made its satellites refuse it. Stalin answered with the Cominform (September 1947), and Zhdanov described the world as “two camps”.",
+"use": "The clearest turning point to containment; key for Section A interpretations of who was to blame.",
+"limit": "One mark scheme gives Marshall Aid as “$17 million”: it was about $13 billion delivered (about $17 billion was first proposed).",
+"core": true
+},
+"SK05": {
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"date": "1948–49",
+"title": "Prague, Berlin and two Germanys",
+"evidence": "Communists took power in Czechoslovakia in February 1948. After the Western zones introduced the Deutschmark, Stalin blockaded West Berlin from June 1948 to May 1949; the airlift supplied the city. NATO was founded in April 1949, Comecon in January 1949, and the two German states in 1949.",
+"use": "The division of Europe was complete by 1949.",
+"limit": "The blockade was a Soviet defeat in propaganda terms: it speeded the creation of West Germany.",
+"core": true
+},
+"SK06": {
+"unit": "Superpowers",
+"topic": "The Cold War goes global 1949–53",
+"date": "1949–53",
+"title": "China, NSC-68 and Korea",
+"evidence": "Mao proclaimed the People’s Republic in October 1949 and signed a treaty with the USSR in 1950. NSC-68 (April 1950) called for a huge military build-up. North Korea invaded the South in June 1950; UN forces under MacArthur and then Chinese troops fought until the armistice of July 1953.",
+"use": "Shows containment becoming global and militarised.",
+"limit": "Stalin approved the invasion but avoided direct combat; China carried the fighting.",
+"core": true
+},
+"SK07": {
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"date": "1953–56",
+"title": "Thaw and crackdown in Eastern Europe",
+"evidence": "After Stalin’s death (March 1953), Soviet tanks crushed the East German uprising (June 1953). The Austrian State Treaty and Geneva summit (1955) eased tension, but the Warsaw Pact was formed in May 1955 after West Germany joined NATO. Khrushchev spoke of peaceful coexistence in 1956, yet crushed Imre Nagy’s Hungarian rising in November 1956.",
+"use": "Shows coexistence with the West alongside control of the bloc.",
+"limit": "The West gave Hungary words but no help, which shows the limits of “rollback”.",
+"core": true
+},
+"SK08": {
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"date": "1953–60",
+"title": "Eisenhower, Sputnik and the U-2",
+"evidence": "Eisenhower’s New Look relied on nuclear “massive retaliation” (announced by Dulles in 1954). Sputnik (October 1957) suggested a Soviet missile lead. The Camp David talks (1959) raised hopes, but the U-2 spy plane flown by Gary Powers was shot down in May 1960 and the Paris summit collapsed.",
+"use": "Summits that helped versus incidents that hindered.",
+"limit": "The “missile gap” was in the USA’s favour; Kennedy exploited it in 1960.",
+"core": true
+},
+"SK09": {
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"date": "1958–63",
+"title": "Berlin: ultimatum and Wall",
+"evidence": "In November 1958 Khrushchev demanded the West leave Berlin within six months. After the Vienna summit (June 1961) went badly for Kennedy, East Germany built the Wall on 13 August 1961. US and Soviet tanks faced each other at Checkpoint Charlie in October 1961.",
+"use": "The Wall stopped the refugee flow and, oddly, stabilised Berlin.",
+"limit": "Kennedy privately accepted the Wall as better than war.",
+"core": true
+},
+"SK10": {
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"date": "1961–63",
+"title": "The Cuban Missile Crisis and after",
+"evidence": "After the failed Bay of Pigs invasion (April 1961), Soviet missiles were placed in Cuba. In October 1962 Kennedy imposed a naval “quarantine”; after thirteen days Khrushchev withdrew the missiles in return for a no-invasion pledge and the secret removal of US Jupiter missiles from Turkey. A hotline (1963) and the Partial Test Ban Treaty (1963) followed.",
+"use": "The standard turning-point argument: crisis management led to arms control.",
+"limit": "The arms race continued; the Test Ban did not cover underground tests.",
+"core": true
+},
+"SK11": {
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"date": "1956–69",
+"title": "The Sino-Soviet split",
+"evidence": "Mao rejected de-Stalinisation and peaceful coexistence. The USSR withdrew its advisers from China in 1960, and the split became public. China tested its own atomic bomb in 1964. Border clashes on Zhenbao (Damansky) Island in 1969 brought the two near war and pushed China towards the USA.",
+"use": "Ideology and national interest together; the split made triangular diplomacy possible.",
+"limit": "Questions of blame need both sides: Soviet refusal of nuclear help mattered as much as Mao’s ideology.",
+"core": true
+},
+"SK12": {
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"date": "1964–75",
+"title": "Vietnam and Prague",
+"evidence": "After the Gulf of Tonkin incident (August 1964) US troops in Vietnam rose to over half a million by 1968; the Tet Offensive (January 1968) undermined US confidence and Saigon fell in April 1975. In August 1968 Warsaw Pact troops ended the Prague Spring; the Brezhnev Doctrine claimed the right to intervene to protect socialism.",
+"use": "War by proxy alongside the first steps to détente.",
+"limit": "Neither superpower fought the other directly; that is the point of “proxy”.",
+"core": true
+},
+"SK13": {
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"date": "1973–78",
+"title": "Middle East and Africa",
+"evidence": "During the Yom Kippur War (October 1973) the USA raised its nuclear alert when the USSR threatened to intervene. Cuban troops backed by Soviet supplies fought in Angola (1975) and Ethiopia (1977–78), which Americans saw as détente being exploited.",
+"use": "Evidence that rivalry continued in the Third World throughout détente.",
+"limit": "Cuba acted partly on its own initiative in Angola.",
+"core": true
+},
+"SK14": {
+"unit": "Superpowers",
+"topic": "Détente 1969–79",
+"date": "1969–79",
+"title": "The détente agreements",
+"evidence": "Willy Brandt’s Ostpolitik eased relations with the East. Nixon visited China in February 1972, then signed SALT I and the ABM Treaty in Moscow in May 1972. The Helsinki Final Act (1975) accepted Europe’s borders, with a “third basket” on human rights. SALT II was signed in June 1979 but never ratified.",
+"use": "The high point of co-operation; motives included cost, Vietnam and fear of China.",
+"limit": "SALT I froze launchers, not warheads, so MIRVs kept the race going.",
+"core": true
+},
+"SK15": {
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"date": "1979–80",
+"title": "Afghanistan and the end of détente",
+"evidence": "Soviet troops entered Afghanistan in December 1979. Carter withdrew SALT II from the Senate, imposed a grain embargo, announced the Carter Doctrine and led a boycott of the 1980 Moscow Olympics. NATO had already decided (December 1979) to deploy 572 Cruise and Pershing II missiles unless the SS-20s were withdrawn.",
+"use": "The trigger of the “Second Cold War”, before Reagan.",
+"limit": "Tension was rising from 1977 over the SS-20s; Afghanistan was the last straw, not the only cause.",
+"core": true
+},
+"SK16": {
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"date": "1980–83",
+"title": "Reagan, Poland and the war scare",
+"evidence": "Solidarity, led by Lech Wałęsa, was formed in Gdańsk in 1980; General Jaruzelski declared martial law in December 1981. Reagan called the USSR an “evil empire” and announced SDI (“Star Wars”) in March 1983. The Soviets shot down airliner KAL 007 (September 1983), and NATO’s Able Archer exercise (November 1983) alarmed Moscow as Cruise and Pershing deployment began.",
+"use": "1983 as the most dangerous year since 1962.",
+"limit": "Reagan’s rhetoric hid a wish to negotiate; he softened from 1984.",
+"core": true
+},
+"SK17": {
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"date": "1985–89",
+"title": "Gorbachev’s new thinking and arms control",
+"evidence": "Gorbachev met Reagan at Geneva (1985) and Reykjavik (1986). The INF Treaty (December 1987) abolished a whole class of nuclear missiles. In a UN speech (December 1988) Gorbachev announced a cut of 500,000 troops; the last Soviet troops left Afghanistan in February 1989. The “Sinatra Doctrine” (1989) let Eastern Europe go its own way.",
+"use": "Gorbachev as the most significant individual, tested against Reagan and Soviet economic weakness.",
+"limit": "Falling oil prices (1986), Chernobyl and the cost of Afghanistan pushed him as much as ideas did.",
+"core": true
+},
+"SK18": {
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"date": "1989–90",
+"title": "1989 and German reunification",
+"evidence": "Solidarity won Poland’s semi-free elections (June 1989), Hungary opened its border, and the Berlin Wall was opened on 9 November 1989. Bush and Gorbachev met at Malta (December 1989). The Two-plus-Four Treaty let a united Germany join NATO, and reunification came on 3 October 1990.",
+"use": "The breakdown of Soviet control as the immediate end of the Cold War in Europe.",
+"limit": "The USSR itself survived until December 1991, after the period of this paper.",
+"core": true
 }
 },
 "questions": [
@@ -5698,6 +6578,3380 @@
 "Dissolution, then Yeltsin elected, then coup",
 "Yeltsin elected, then dissolution, then coup"
 ]
+},
+{
+"id": "BK01-1",
+"card": "BK01",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "year",
+"q": "British troops deployed to Northern Ireland",
+"a": 1969
+},
+{
+"id": "BK01-2",
+"card": "BK01",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "name",
+"q": "Civil rights group founded in 1967 (initials)",
+"a": "NICRA",
+"wrong": [
+"SDLP",
+"UDA",
+"RUC"
+],
+"accept": [
+"nicra",
+"northern ireland civil rights association"
+]
+},
+{
+"id": "BK02-1",
+"card": "BK02",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "year",
+"q": "Internment introduced",
+"a": 1971
+},
+{
+"id": "BK02-2",
+"card": "BK02",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "name",
+"q": "Northern Ireland Prime Minister who introduced internment",
+"a": "Brian Faulkner",
+"wrong": [
+"Terence O’Neill",
+"James Chichester-Clark",
+"Ian Paisley"
+],
+"accept": [
+"faulkner"
+]
+},
+{
+"id": "BK02-3",
+"card": "BK02",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "number",
+"q": "People arrested in the first internment raids",
+"a": 342,
+"wrong": [
+42,
+1200,
+3400
+]
+},
+{
+"id": "BK03-1",
+"card": "BK03",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "year",
+"q": "Bloody Sunday",
+"a": 1972
+},
+{
+"id": "BK03-2",
+"card": "BK03",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "number",
+"q": "Marchers shot dead on Bloody Sunday itself",
+"a": 13,
+"wrong": [
+4,
+27,
+41
+]
+},
+{
+"id": "BK04-1",
+"card": "BK04",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "year",
+"q": "Stormont suspended; Direct Rule begins",
+"a": 1972
+},
+{
+"id": "BK04-2",
+"card": "BK04",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "name",
+"q": "First Secretary of State for Northern Ireland",
+"a": "William Whitelaw",
+"wrong": [
+"Merlyn Rees",
+"Roy Mason",
+"Francis Pym"
+],
+"accept": [
+"whitelaw"
+]
+},
+{
+"id": "BK05-1",
+"card": "BK05",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "year",
+"q": "Sunningdale Agreement",
+"a": 1973
+},
+{
+"id": "BK05-2",
+"card": "BK05",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "year",
+"q": "Ulster Workers’ Council strike brings down power-sharing",
+"a": 1974
+},
+{
+"id": "BK05-3",
+"card": "BK05",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "meaning",
+"q": "Power-sharing",
+"a": "Unionists and nationalists governing together in one executive",
+"wrong": [
+"Rule from London through a Secretary of State",
+"Joint rule of Northern Ireland by Britain and Ireland",
+"Separate councils for Catholic and Protestant areas"
+]
+},
+{
+"id": "BK06-1",
+"card": "BK06",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "year",
+"q": "Birmingham pub bombings",
+"a": 1974
+},
+{
+"id": "BK06-2",
+"card": "BK06",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "name",
+"q": "Act rushed through after the Birmingham bombings",
+"a": "Prevention of Terrorism Act",
+"wrong": [
+"Emergency Powers Act",
+"Special Powers Act",
+"Public Order Act"
+],
+"accept": [
+"prevention of terrorism act",
+"pta"
+]
+},
+{
+"id": "BK06-3",
+"card": "BK06",
+"unit": "Britain",
+"topic": "Northern Ireland 1968–79",
+"kind": "name",
+"q": "Largest loyalist paramilitary group, founded 1971",
+"a": "Ulster Defence Association",
+"wrong": [
+"Ulster Volunteer Force",
+"Royal Ulster Constabulary",
+"Ulster Unionist Party"
+],
+"accept": [
+"uda",
+"ulster defence association"
+]
+},
+{
+"id": "BK07-1",
+"card": "BK07",
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"kind": "year",
+"q": "Lib-Lab Pact begins",
+"a": 1977
+},
+{
+"id": "BK07-2",
+"card": "BK07",
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"kind": "name",
+"q": "Liberal leader in the Lib-Lab Pact",
+"a": "David Steel",
+"wrong": [
+"Jeremy Thorpe",
+"Jo Grimond",
+"David Owen"
+],
+"accept": [
+"steel"
+]
+},
+{
+"id": "BK08-1",
+"card": "BK08",
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"kind": "number",
+"q": "Callaghan’s pay limit for 1978–79",
+"a": 5,
+"wrong": [
+10,
+3,
+8
+],
+"unitLabel": "%"
+},
+{
+"id": "BK08-2",
+"card": "BK08",
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"kind": "number",
+"q": "Pay rise won by Ford workers, 1978",
+"a": 17,
+"wrong": [
+5,
+10,
+25
+],
+"unitLabel": "%"
+},
+{
+"id": "BK09-1",
+"card": "BK09",
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"kind": "number",
+"q": "Margin by which Callaghan lost the no-confidence vote",
+"a": 1,
+"wrong": [
+3,
+7,
+12
+],
+"unitLabel": "vote"
+},
+{
+"id": "BK09-2",
+"card": "BK09",
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"kind": "number",
+"q": "Conservative majority, 1979",
+"a": 43,
+"wrong": [
+21,
+102,
+144
+],
+"unitLabel": "seats"
+},
+{
+"id": "BK09-3",
+"card": "BK09",
+"unit": "Britain",
+"topic": "Labour’s fall 1977–79",
+"kind": "name",
+"q": "Agency behind “Labour isn’t working”",
+"a": "Saatchi and Saatchi",
+"wrong": [
+"Ogilvy and Mather",
+"J. Walter Thompson",
+"Bartle Bogle Hegarty"
+],
+"accept": [
+"saatchi",
+"saatchi and saatchi",
+"saatchi & saatchi"
+]
+},
+{
+"id": "BK10-1",
+"card": "BK10",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "number",
+"q": "Unemployment passed this figure in 1982",
+"a": 3,
+"wrong": [
+1,
+2,
+5
+],
+"unitLabel": "million"
+},
+{
+"id": "BK10-2",
+"card": "BK10",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "year",
+"q": "Brixton and Toxteth riots",
+"a": 1981
+},
+{
+"id": "BK10-3",
+"card": "BK10",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "name",
+"q": "Judge who reported on the Brixton riots",
+"a": "Lord Scarman",
+"wrong": [
+"Lord Widgery",
+"Lord Denning",
+"Lord Hailsham"
+],
+"accept": [
+"scarman",
+"lord scarman"
+]
+},
+{
+"id": "BK10-4",
+"card": "BK10",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "name",
+"q": "Chancellor, 1979–83",
+"a": "Geoffrey Howe",
+"wrong": [
+"Nigel Lawson",
+"John Major",
+"Norman Tebbit"
+],
+"accept": [
+"howe"
+]
+},
+{
+"id": "BK11-1",
+"card": "BK11",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "year",
+"q": "British Telecom privatised",
+"a": 1984
+},
+{
+"id": "BK11-2",
+"card": "BK11",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "year",
+"q": "Right to Buy introduced",
+"a": 1980
+},
+{
+"id": "BK11-3",
+"card": "BK11",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "number",
+"q": "Individual shareholders by 1990 (approx.)",
+"a": 11,
+"wrong": [
+3,
+6,
+20
+],
+"unitLabel": "million"
+},
+{
+"id": "BK11-4",
+"card": "BK11",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "meaning",
+"q": "Popular capitalism",
+"a": "Spreading ownership of shares and homes to ordinary people",
+"wrong": [
+"Nationalising key industries for the public",
+"Workers’ control of their own firms",
+"Raising taxes to fund popular services"
+]
+},
+{
+"id": "BK12-1",
+"card": "BK12",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "number",
+"q": "Top income-tax rate after Lawson’s 1988 Budget",
+"a": 40,
+"wrong": [
+60,
+25,
+50
+],
+"unitLabel": "%"
+},
+{
+"id": "BK12-2",
+"card": "BK12",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "number",
+"q": "Basic income-tax rate after the 1988 Budget",
+"a": 25,
+"wrong": [
+30,
+33,
+20
+],
+"unitLabel": "%"
+},
+{
+"id": "BK12-3",
+"card": "BK12",
+"unit": "Britain",
+"topic": "Thatcher at home 1979–90",
+"kind": "name",
+"q": "Chancellor of the 1988 tax-cutting Budget",
+"a": "Nigel Lawson",
+"wrong": [
+"Geoffrey Howe",
+"John Major",
+"Norman Lamont"
+],
+"accept": [
+"lawson"
+]
+},
+{
+"id": "BK13-1",
+"card": "BK13",
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"kind": "year",
+"q": "Trade Union Act requiring strike ballots",
+"a": 1984
+},
+{
+"id": "BK13-2",
+"card": "BK13",
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"kind": "name",
+"q": "Employment Secretary behind the 1982 Act",
+"a": "Norman Tebbit",
+"wrong": [
+"James Prior",
+"Michael Heseltine",
+"Kenneth Clarke"
+],
+"accept": [
+"tebbit"
+]
+},
+{
+"id": "BK14-1",
+"card": "BK14",
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"kind": "year",
+"q": "Miners’ strike begins",
+"a": 1984
+},
+{
+"id": "BK14-2",
+"card": "BK14",
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"kind": "name",
+"q": "NUM president in 1984–85",
+"a": "Arthur Scargill",
+"wrong": [
+"Joe Gormley",
+"Mick McGahey",
+"Jack Jones"
+],
+"accept": [
+"scargill"
+]
+},
+{
+"id": "BK14-3",
+"card": "BK14",
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"kind": "name",
+"q": "Site of the mass picket clash, June 1984",
+"a": "Orgreave",
+"wrong": [
+"Saltley",
+"Grunwick",
+"Wapping"
+],
+"accept": [
+"orgreave"
+]
+},
+{
+"id": "BK14-4",
+"card": "BK14",
+"unit": "Britain",
+"topic": "Unions and the miners 1979–86",
+"kind": "meaning",
+"q": "Why the lack of a national ballot mattered",
+"a": "It let critics call the strike undemocratic and split the miners",
+"wrong": [
+"It made the strike illegal under the 1971 Act",
+"It stopped the TUC paying strike pay",
+"It meant the strike lasted only weeks"
+]
+},
+{
+"id": "BK15-1",
+"card": "BK15",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "year",
+"q": "Falklands War",
+"a": 1982
+},
+{
+"id": "BK15-2",
+"card": "BK15",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "number",
+"q": "British servicemen killed in the Falklands",
+"a": 255,
+"wrong": [
+55,
+650,
+1200
+]
+},
+{
+"id": "BK15-3",
+"card": "BK15",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "name",
+"q": "Argentine cruiser sunk, 2 May 1982",
+"a": "General Belgrano",
+"wrong": [
+"Santa Fe",
+"Veinticinco de Mayo",
+"Hercules"
+],
+"accept": [
+"belgrano",
+"general belgrano"
+]
+},
+{
+"id": "BK16-1",
+"card": "BK16",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "year",
+"q": "Fontainebleau rebate",
+"a": 1984
+},
+{
+"id": "BK16-2",
+"card": "BK16",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "year",
+"q": "Single European Act",
+"a": 1986
+},
+{
+"id": "BK16-3",
+"card": "BK16",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "year",
+"q": "Bruges speech",
+"a": 1988
+},
+{
+"id": "BK17-1",
+"card": "BK17",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "year",
+"q": "Lancaster House Agreement on Rhodesia",
+"a": 1979
+},
+{
+"id": "BK17-2",
+"card": "BK17",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "name",
+"q": "Base of the women’s peace camp against Cruise missiles",
+"a": "Greenham Common",
+"wrong": [
+"Molesworth",
+"Holy Loch",
+"Faslane"
+],
+"accept": [
+"greenham",
+"greenham common"
+]
+},
+{
+"id": "BK17-3",
+"card": "BK17",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "name",
+"q": "Commonwealth island invaded by the USA in 1983",
+"a": "Grenada",
+"wrong": [
+"Jamaica",
+"Belize",
+"Barbados"
+],
+"accept": [
+"grenada"
+]
+},
+{
+"id": "BK17-4",
+"card": "BK17",
+"unit": "Britain",
+"topic": "Thatcher abroad 1979–90",
+"kind": "year",
+"q": "“We can do business together”",
+"a": 1984
+},
+{
+"id": "BK18-1",
+"card": "BK18",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "year",
+"q": "SDP founded",
+"a": 1981
+},
+{
+"id": "BK18-2",
+"card": "BK18",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "number",
+"q": "Conservative majority, 1983",
+"a": 144,
+"wrong": [
+43,
+102,
+21
+],
+"unitLabel": "seats"
+},
+{
+"id": "BK18-3",
+"card": "BK18",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "number",
+"q": "Conservative majority, 1987",
+"a": 102,
+"wrong": [
+43,
+144,
+21
+],
+"unitLabel": "seats"
+},
+{
+"id": "BK18-4",
+"card": "BK18",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "name",
+"q": "Labour leader at the 1983 election",
+"a": "Michael Foot",
+"wrong": [
+"Neil Kinnock",
+"James Callaghan",
+"Tony Benn"
+],
+"accept": [
+"foot"
+]
+},
+{
+"id": "BK19-1",
+"card": "BK19",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "name",
+"q": "Official name of the Poll Tax",
+"a": "Community Charge",
+"wrong": [
+"Council Tax",
+"Domestic Rates",
+"Local Income Tax"
+],
+"accept": [
+"community charge"
+]
+},
+{
+"id": "BK19-2",
+"card": "BK19",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "year",
+"q": "Poll Tax riot in Trafalgar Square",
+"a": 1990
+},
+{
+"id": "BK19-3",
+"card": "BK19",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "name",
+"q": "Challenged Thatcher for the leadership in 1990",
+"a": "Michael Heseltine",
+"wrong": [
+"Geoffrey Howe",
+"John Major",
+"Douglas Hurd"
+],
+"accept": [
+"heseltine"
+]
+},
+{
+"id": "BK19-4",
+"card": "BK19",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "number",
+"q": "Votes Thatcher was short of a first-ballot win",
+"a": 4,
+"wrong": [
+2,
+16,
+30
+],
+"unitLabel": "votes"
+},
+{
+"id": "BK19-5",
+"card": "BK19",
+"unit": "Britain",
+"topic": "Elections and fall 1981–90",
+"kind": "year",
+"q": "Westland affair",
+"a": 1986
+},
+{
+"id": "BK20-1",
+"card": "BK20",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "Equal Pay Act passed",
+"a": 1970
+},
+{
+"id": "BK20-2",
+"card": "BK20",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "Sex Discrimination Act",
+"a": 1975
+},
+{
+"id": "BK20-3",
+"card": "BK20",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "name",
+"q": "Body created by the Sex Discrimination Act",
+"a": "Equal Opportunities Commission",
+"wrong": [
+"Commission for Racial Equality",
+"ACAS",
+"Women’s National Commission"
+],
+"accept": [
+"eoc",
+"equal opportunities commission"
+]
+},
+{
+"id": "BK20-4",
+"card": "BK20",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "name",
+"q": "Author of The Female Eunuch",
+"a": "Germaine Greer",
+"wrong": [
+"Mary Whitehouse",
+"Shirley Williams",
+"Barbara Castle"
+],
+"accept": [
+"greer"
+]
+},
+{
+"id": "BK21-1",
+"card": "BK21",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "name",
+"q": "Circular asking councils for comprehensive plans",
+"a": "Circular 10/65",
+"wrong": [
+"Circular 10/70",
+"Circular 7/66",
+"Circular 4/74"
+],
+"accept": [
+"10/65",
+"circular 10/65"
+]
+},
+{
+"id": "BK21-2",
+"card": "BK21",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "Open University charter",
+"a": 1969
+},
+{
+"id": "BK21-3",
+"card": "BK21",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "name",
+"q": "Minister behind the 1988 Education Reform Act",
+"a": "Kenneth Baker",
+"wrong": [
+"Keith Joseph",
+"Kenneth Clarke",
+"Shirley Williams"
+],
+"accept": [
+"baker"
+]
+},
+{
+"id": "BK21-4",
+"card": "BK21",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "First GCSE exams",
+"a": 1988
+},
+{
+"id": "BK22-1",
+"card": "BK22",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "number",
+"q": "Recorded crime in England and Wales, 1990 (approx.)",
+"a": 4.5,
+"wrong": [
+1.1,
+2.5,
+9
+],
+"unitLabel": "million"
+},
+{
+"id": "BK22-2",
+"card": "BK22",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "name",
+"q": "1984 Act regulating police powers (initials)",
+"a": "PACE",
+"wrong": [
+"CPS",
+"PTA",
+"BCS"
+],
+"accept": [
+"pace",
+"police and criminal evidence act"
+]
+},
+{
+"id": "BK22-3",
+"card": "BK22",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "First British Crime Survey",
+"a": 1982
+},
+{
+"id": "BK23-1",
+"card": "BK23",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "Time’s “London: The Swinging City”",
+"a": 1966
+},
+{
+"id": "BK23-2",
+"card": "BK23",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "name",
+"q": "Pirate radio station launched in 1964",
+"a": "Radio Caroline",
+"wrong": [
+"Radio Luxembourg",
+"Radio 1",
+"Capital Radio"
+],
+"accept": [
+"caroline",
+"radio caroline"
+]
+},
+{
+"id": "BK23-3",
+"card": "BK23",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "BBC Radio 1 launched",
+"a": 1967
+},
+{
+"id": "BK23-4",
+"card": "BK23",
+"unit": "Britain",
+"topic": "Society: women, education, crime, culture",
+"kind": "year",
+"q": "Channel 4 launched",
+"a": 1982
+},
+{
+"id": "RK01-1",
+"card": "RK01",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "year",
+"q": "Decree nationalising large-scale industry",
+"a": 1918
+},
+{
+"id": "RK01-2",
+"card": "RK01",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "meaning",
+"q": "Prodrazverstka",
+"a": "Forced requisitioning of grain from peasants",
+"wrong": [
+"A tax in kind on peasant surplus",
+"State farms run by workers",
+"Rationing of bread in towns"
+]
+},
+{
+"id": "RK01-3",
+"card": "RK01",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "number",
+"q": "Industrial output in 1921 as a share of 1913 (approx.)",
+"a": 20,
+"wrong": [
+50,
+75,
+5
+],
+"unitLabel": "%"
+},
+{
+"id": "RK01-4",
+"card": "RK01",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "name",
+"q": "Province of the great peasant revolt of 1920–21",
+"a": "Tambov",
+"wrong": [
+"Kronstadt",
+"Kharkov",
+"Novocherkassk"
+],
+"accept": [
+"tambov"
+]
+},
+{
+"id": "RK02-1",
+"card": "RK02",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "meaning",
+"q": "Commanding heights",
+"a": "Heavy industry, banks and foreign trade kept under state control",
+"wrong": [
+"Leading posts in the Party",
+"Large farms owned by kulaks",
+"The Politburo’s control of the army"
+]
+},
+{
+"id": "RK02-2",
+"card": "RK02",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "meaning",
+"q": "Scissors crisis",
+"a": "Farm prices fell while factory prices rose",
+"wrong": [
+"Wages rose faster than prices",
+"Grain exports fell while imports rose",
+"Party and state split over policy"
+]
+},
+{
+"id": "RK02-3",
+"card": "RK02",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "year",
+"q": "Scissors crisis",
+"a": 1923
+},
+{
+"id": "RK02-4",
+"card": "RK02",
+"unit": "Russia",
+"topic": "Economy 1917–28",
+"kind": "year",
+"q": "Stalin’s Urals-Siberian method of grain seizure",
+"a": 1928
+},
+{
+"id": "RK03-1",
+"card": "RK03",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "name",
+"q": "State planning agency",
+"a": "Gosplan",
+"wrong": [
+"Vesenkha",
+"Narkompros",
+"Sovnarkhoz"
+],
+"accept": [
+"gosplan"
+]
+},
+{
+"id": "RK03-2",
+"card": "RK03",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "name",
+"q": "Steel city built in the Urals",
+"a": "Magnitogorsk",
+"wrong": [
+"Novocherkassk",
+"Norilsk",
+"Dneprostroi"
+],
+"accept": [
+"magnitogorsk"
+]
+},
+{
+"id": "RK03-3",
+"card": "RK03",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "year",
+"q": "Stakhanov’s coal record",
+"a": 1935
+},
+{
+"id": "RK03-4",
+"card": "RK03",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "number",
+"q": "Coal Stakhanov cut in one shift",
+"a": 102,
+"wrong": [
+14,
+47,
+250
+],
+"unitLabel": "tonnes"
+},
+{
+"id": "RK04-1",
+"card": "RK04",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "year",
+"q": "“Dizzy with Success” article",
+"a": 1930
+},
+{
+"id": "RK04-2",
+"card": "RK04",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "number",
+"q": "Share of peasant households collectivised by 1937",
+"a": 93,
+"wrong": [
+50,
+70,
+100
+],
+"unitLabel": "%"
+},
+{
+"id": "RK04-3",
+"card": "RK04",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "meaning",
+"q": "Machine Tractor Stations",
+"a": "State depots holding farm machinery and watching the kolkhozes",
+"wrong": [
+"Private workshops of the Nepmen",
+"Factories making tractors for export",
+"Training colleges for agronomists"
+]
+},
+{
+"id": "RK04-4",
+"card": "RK04",
+"unit": "Russia",
+"topic": "Stalin’s economy 1928–53",
+"kind": "year",
+"q": "Famine in Ukraine and Kazakhstan",
+"a": 1932
+},
+{
+"id": "RK05-1",
+"card": "RK05",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "Virgin Lands scheme launched",
+"a": 1954
+},
+{
+"id": "RK05-2",
+"card": "RK05",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "Machine Tractor Stations abolished",
+"a": 1958
+},
+{
+"id": "RK05-3",
+"card": "RK05",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "Harvest failure leads to grain imports",
+"a": 1963
+},
+{
+"id": "RK06-1",
+"card": "RK06",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "name",
+"q": "Regional economic councils of 1957",
+"a": "Sovnarkhozy",
+"wrong": [
+"Gosplan",
+"Kolkhozy",
+"Soviets"
+],
+"accept": [
+"sovnarkhozy",
+"sovnarkhoz"
+]
+},
+{
+"id": "RK06-2",
+"card": "RK06",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "number",
+"q": "Number of regional economic councils created in 1957",
+"a": 105,
+"wrong": [
+15,
+50,
+300
+]
+},
+{
+"id": "RK06-3",
+"card": "RK06",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "Novocherkassk shootings",
+"a": 1962
+},
+{
+"id": "RK07-1",
+"card": "RK07",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "Kosygin reform",
+"a": 1965
+},
+{
+"id": "RK07-2",
+"card": "RK07",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "name",
+"q": "Premier behind the 1965 economic reform",
+"a": "Alexei Kosygin",
+"wrong": [
+"Nikolai Podgorny",
+"Mikhail Suslov",
+"Yuri Andropov"
+],
+"accept": [
+"kosygin"
+]
+},
+{
+"id": "RK07-3",
+"card": "RK07",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "meaning",
+"q": "Era of stagnation",
+"a": "Gorbachev’s label for slowing growth under Brezhnev",
+"wrong": [
+"Stalin’s pause in collectivisation",
+"The NEP’s low-growth years",
+"The economic collapse of 1991"
+]
+},
+{
+"id": "RK08-1",
+"card": "RK08",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "meaning",
+"q": "Uskorenie",
+"a": "Acceleration",
+"wrong": [
+"Openness",
+"Restructuring",
+"Democratisation"
+]
+},
+{
+"id": "RK08-2",
+"card": "RK08",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "Anti-alcohol campaign",
+"a": 1985
+},
+{
+"id": "RK08-3",
+"card": "RK08",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "Chernobyl disaster",
+"a": 1986
+},
+{
+"id": "RK08-4",
+"card": "RK08",
+"unit": "Russia",
+"topic": "Economy 1953–91",
+"kind": "year",
+"q": "500 Days plan shelved",
+"a": 1990
+},
+{
+"id": "RK09-1",
+"card": "RK09",
+"unit": "Russia",
+"topic": "Government 1957–82",
+"kind": "year",
+"q": "Anti-Party Group defeated",
+"a": 1957
+},
+{
+"id": "RK09-2",
+"card": "RK09",
+"unit": "Russia",
+"topic": "Government 1957–82",
+"kind": "year",
+"q": "Stalin’s body removed from the Mausoleum",
+"a": 1961
+},
+{
+"id": "RK09-3",
+"card": "RK09",
+"unit": "Russia",
+"topic": "Government 1957–82",
+"kind": "year",
+"q": "Khrushchev removed",
+"a": 1964
+},
+{
+"id": "RK10-1",
+"card": "RK10",
+"unit": "Russia",
+"topic": "Government 1957–82",
+"kind": "meaning",
+"q": "Stability of cadres",
+"a": "Officials kept their posts long-term",
+"wrong": [
+"Regular purges of the Party",
+"Election of officials by workers",
+"Rotation of posts every three years"
+]
+},
+{
+"id": "RK10-2",
+"card": "RK10",
+"unit": "Russia",
+"topic": "Government 1957–82",
+"kind": "year",
+"q": "Brezhnev Constitution",
+"a": 1977
+},
+{
+"id": "RK10-3",
+"card": "RK10",
+"unit": "Russia",
+"topic": "Government 1957–82",
+"kind": "year",
+"q": "Brezhnev becomes General Secretary",
+"a": 1966
+},
+{
+"id": "RK11-1",
+"card": "RK11",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "name",
+"q": "Atheist mass organisation founded in 1925",
+"a": "League of the Militant Godless",
+"wrong": [
+"Komsomol",
+"Zhenotdel",
+"Proletkult"
+],
+"accept": [
+"league of the militant godless",
+"militant godless",
+"league of the godless"
+]
+},
+{
+"id": "RK11-2",
+"card": "RK11",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "year",
+"q": "Stalin allows a Patriarch to be elected",
+"a": 1943
+},
+{
+"id": "RK11-3",
+"card": "RK11",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "year",
+"q": "Khrushchev’s anti-religious campaign begins",
+"a": 1958
+},
+{
+"id": "RK11-4",
+"card": "RK11",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "year",
+"q": "Millennium of Christianity celebrated",
+"a": 1988
+},
+{
+"id": "RK12-1",
+"card": "RK12",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "year",
+"q": "Sinyavsky–Daniel trial",
+"a": 1966
+},
+{
+"id": "RK12-2",
+"card": "RK12",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "name",
+"q": "KGB chairman 1967–82",
+"a": "Yuri Andropov",
+"wrong": [
+"Lavrenti Beria",
+"Konstantin Chernenko",
+"Mikhail Suslov"
+],
+"accept": [
+"andropov"
+]
+},
+{
+"id": "RK12-3",
+"card": "RK12",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "meaning",
+"q": "Samizdat",
+"a": "Self-published writing copied by hand and passed secretly",
+"wrong": [
+"State-approved literature",
+"Foreign radio broadcasts",
+"Official Party newspapers"
+]
+},
+{
+"id": "RK12-4",
+"card": "RK12",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "year",
+"q": "Solzhenitsyn expelled",
+"a": 1974
+},
+{
+"id": "RK12-5",
+"card": "RK12",
+"unit": "Russia",
+"topic": "Religion and dissent",
+"kind": "name",
+"q": "City to which Sakharov was exiled",
+"a": "Gorky",
+"wrong": [
+"Novosibirsk",
+"Perm",
+"Sverdlovsk"
+],
+"accept": [
+"gorky",
+"gorki",
+"nizhny novgorod"
+]
+},
+{
+"id": "RK13-1",
+"card": "RK13",
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"kind": "year",
+"q": "Union of Soviet Writers created",
+"a": 1932
+},
+{
+"id": "RK13-2",
+"card": "RK13",
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"kind": "meaning",
+"q": "Socialist Realism",
+"a": "Art showing life heroically as it should become under socialism",
+"wrong": [
+"Experimental abstract art",
+"Art criticising Soviet reality honestly",
+"Folk art from the republics"
+]
+},
+{
+"id": "RK13-3",
+"card": "RK13",
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"kind": "year",
+"q": "Zhdanov’s decrees on literature",
+"a": 1946
+},
+{
+"id": "RK14-1",
+"card": "RK14",
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"kind": "year",
+"q": "One Day in the Life of Ivan Denisovich published",
+"a": 1962
+},
+{
+"id": "RK14-2",
+"card": "RK14",
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"kind": "year",
+"q": "Pasternak forced to refuse the Nobel Prize",
+"a": 1958
+},
+{
+"id": "RK14-3",
+"card": "RK14",
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"kind": "name",
+"q": "Journal that published Ivan Denisovich",
+"a": "Novy Mir",
+"wrong": [
+"Pravda",
+"Izvestia",
+"Krokodil"
+],
+"accept": [
+"novy mir"
+]
+},
+{
+"id": "RK14-4",
+"card": "RK14",
+"unit": "Russia",
+"topic": "Culture 1917–64",
+"kind": "year",
+"q": "World Youth Festival in Moscow",
+"a": 1957
+},
+{
+"id": "RK15-1",
+"card": "RK15",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "year",
+"q": "Abortion legalised",
+"a": 1920
+},
+{
+"id": "RK15-2",
+"card": "RK15",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "year",
+"q": "Zhenotdel closed",
+"a": 1930
+},
+{
+"id": "RK15-3",
+"card": "RK15",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "name",
+"q": "First head of the Zhenotdel",
+"a": "Inessa Armand",
+"wrong": [
+"Alexandra Kollontai",
+"Nadezhda Krupskaya",
+"Valentina Tereshkova"
+],
+"accept": [
+"armand",
+"inessa armand"
+]
+},
+{
+"id": "RK16-1",
+"card": "RK16",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "year",
+"q": "Abortion banned",
+"a": 1936
+},
+{
+"id": "RK16-2",
+"card": "RK16",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "name",
+"q": "Title for mothers of ten or more children",
+"a": "Mother Heroine",
+"wrong": [
+"Hero of Socialist Labour",
+"Order of Lenin",
+"Stakhanovite"
+],
+"accept": [
+"mother heroine"
+]
+},
+{
+"id": "RK16-3",
+"card": "RK16",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "year",
+"q": "Abortion legal again",
+"a": 1955
+},
+{
+"id": "RK16-4",
+"card": "RK16",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "number",
+"q": "Women in the workforce by 1940",
+"a": 13,
+"wrong": [
+3,
+6,
+25
+],
+"unitLabel": "million"
+},
+{
+"id": "RK16-5",
+"card": "RK16",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "meaning",
+"q": "Double burden",
+"a": "Paid work plus most of the housework and childcare",
+"wrong": [
+"Two jobs in different factories",
+"Military service and factory work",
+"Higher taxes on unmarried women"
+]
+},
+{
+"id": "RK17-1",
+"card": "RK17",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "year",
+"q": "Internal passports introduced",
+"a": 1932
+},
+{
+"id": "RK17-2",
+"card": "RK17",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "year",
+"q": "1940 labour law repealed",
+"a": 1956
+},
+{
+"id": "RK17-3",
+"card": "RK17",
+"unit": "Russia",
+"topic": "Women, family and work",
+"kind": "meaning",
+"q": "Khrushchevki",
+"a": "Cheap prefabricated five-storey blocks of flats",
+"wrong": [
+"Collective farms in the Virgin Lands",
+"Communal apartments shared by families",
+"Labour camps for workers"
+]
+},
+{
+"id": "UC01-1",
+"card": "UC01",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "year",
+"q": "13th Amendment abolishes slavery",
+"a": 1865
+},
+{
+"id": "UC01-2",
+"card": "UC01",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "year",
+"q": "14th Amendment: citizenship and equal protection",
+"a": 1868
+},
+{
+"id": "UC01-3",
+"card": "UC01",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "year",
+"q": "15th Amendment: race no bar to voting",
+"a": 1870
+},
+{
+"id": "UC02-1",
+"card": "UC02",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "meaning",
+"q": "Black Codes",
+"a": "Southern laws restricting freed people’s work, movement and rights",
+"wrong": [
+"Federal laws protecting black voters",
+"Union army rules for occupied states",
+"Rules of the Freedmen’s Bureau schools"
+]
+},
+{
+"id": "UC02-2",
+"card": "UC02",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "year",
+"q": "Civil Rights Act passed over Johnson’s veto",
+"a": 1866
+},
+{
+"id": "UC02-3",
+"card": "UC02",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "number",
+"q": "Margin by which Johnson was acquitted",
+"a": 1,
+"wrong": [
+3,
+10,
+19
+],
+"unitLabel": "vote"
+},
+{
+"id": "UC03-1",
+"card": "UC03",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "year",
+"q": "Military Reconstruction Act",
+"a": 1867
+},
+{
+"id": "UC03-2",
+"card": "UC03",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "number",
+"q": "Military districts in the Reconstruction Act",
+"a": 5,
+"wrong": [
+3,
+7,
+11
+]
+},
+{
+"id": "UC03-3",
+"card": "UC03",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "name",
+"q": "First black US senator",
+"a": "Hiram Revels",
+"wrong": [
+"Frederick Douglass",
+"Blanche Bruce",
+"Robert Smalls"
+],
+"accept": [
+"revels"
+]
+},
+{
+"id": "UC04-1",
+"card": "UC04",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "name",
+"q": "Town where the Ku Klux Klan was founded",
+"a": "Pulaski",
+"wrong": [
+"Selma",
+"Colfax",
+"Memphis"
+],
+"accept": [
+"pulaski"
+]
+},
+{
+"id": "UC04-2",
+"card": "UC04",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "year",
+"q": "Ku Klux Klan Act",
+"a": 1871
+},
+{
+"id": "UC04-3",
+"card": "UC04",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "year",
+"q": "Compromise ends Reconstruction",
+"a": 1877
+},
+{
+"id": "UC04-4",
+"card": "UC04",
+"unit": "USA",
+"topic": "Reconstruction 1865–77",
+"kind": "name",
+"q": "President after the 1877 Compromise",
+"a": "Rutherford Hayes",
+"wrong": [
+"Ulysses Grant",
+"Andrew Johnson",
+"Grover Cleveland"
+],
+"accept": [
+"hayes"
+]
+},
+{
+"id": "UC05-1",
+"card": "UC05",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "year",
+"q": "Civil Rights Cases",
+"a": 1883
+},
+{
+"id": "UC05-2",
+"card": "UC05",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "year",
+"q": "Plessy v Ferguson",
+"a": 1896
+},
+{
+"id": "UC05-3",
+"card": "UC05",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "name",
+"q": "Lone dissenter in Plessy",
+"a": "John Marshall Harlan",
+"wrong": [
+"Oliver Wendell Holmes",
+"Earl Warren",
+"Roger Taney"
+],
+"accept": [
+"harlan"
+]
+},
+{
+"id": "UC05-4",
+"card": "UC05",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "name",
+"q": "1898 case upholding Mississippi’s voting tests",
+"a": "Williams v Mississippi",
+"wrong": [
+"Plessy v Ferguson",
+"Guinn v United States",
+"Smith v Allwright"
+],
+"accept": [
+"williams v mississippi",
+"williams"
+]
+},
+{
+"id": "UC06-1",
+"card": "UC06",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "year",
+"q": "Mississippi constitution introduces voting tests",
+"a": 1890
+},
+{
+"id": "UC06-2",
+"card": "UC06",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "meaning",
+"q": "Grandfather clause",
+"a": "Voters were exempt from tests if their grandfathers could vote",
+"wrong": [
+"Only property owners over 60 could vote",
+"Voting passed from father to son",
+"Elderly voters paid no poll tax"
+]
+},
+{
+"id": "UC06-3",
+"card": "UC06",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "number",
+"q": "Registered black voters in Louisiana, 1900 (approx.)",
+"a": 5300,
+"wrong": [
+130000,
+50000,
+900
+]
+},
+{
+"id": "UC07-1",
+"card": "UC07",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "year",
+"q": "Atlanta Compromise speech",
+"a": 1895
+},
+{
+"id": "UC07-2",
+"card": "UC07",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "name",
+"q": "Journalist who led the anti-lynching campaign",
+"a": "Ida B. Wells",
+"wrong": [
+"Mary McLeod Bethune",
+"Rosa Parks",
+"Ella Baker"
+],
+"accept": [
+"wells",
+"ida b wells",
+"ida wells"
+]
+},
+{
+"id": "UC07-3",
+"card": "UC07",
+"unit": "USA",
+"topic": "Jim Crow 1883–c1900",
+"kind": "year",
+"q": "NAACP founded",
+"a": 1909
+},
+{
+"id": "UC08-1",
+"card": "UC08",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "name",
+"q": "Leader of the “Black Cabinet”",
+"a": "Mary McLeod Bethune",
+"wrong": [
+"Eleanor Roosevelt",
+"Ida B. Wells",
+"Ella Baker"
+],
+"accept": [
+"bethune",
+"mary mcleod bethune"
+]
+},
+{
+"id": "UC08-2",
+"card": "UC08",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "meaning",
+"q": "Main harm of the AAA to black farmers",
+"a": "Landowners evicted sharecroppers when paid to cut output",
+"wrong": [
+"It banned black farmers from owning land",
+"It set lower crop prices for black farmers",
+"It drafted farm workers into the army"
+]
+},
+{
+"id": "UC08-3",
+"card": "UC08",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "number",
+"q": "Black vote for Roosevelt in 1936 (approx.)",
+"a": 71,
+"wrong": [
+30,
+50,
+95
+],
+"unitLabel": "%"
+},
+{
+"id": "UC09-1",
+"card": "UC09",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "number",
+"q": "Executive Order banning discrimination in defence industries",
+"a": 8802,
+"wrong": [
+9981,
+10925,
+11246
+]
+},
+{
+"id": "UC09-2",
+"card": "UC09",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "year",
+"q": "Executive Order 8802",
+"a": 1941
+},
+{
+"id": "UC09-3",
+"card": "UC09",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "name",
+"q": "Threatened the 1941 March on Washington",
+"a": "A. Philip Randolph",
+"wrong": [
+"Martin Luther King",
+"W.E.B. Du Bois",
+"Bayard Rustin"
+],
+"accept": [
+"randolph",
+"a philip randolph",
+"philip randolph"
+]
+},
+{
+"id": "UC09-4",
+"card": "UC09",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "meaning",
+"q": "Double V campaign",
+"a": "Victory over fascism abroad and racism at home",
+"wrong": [
+"Two votes for every black veteran",
+"Victory in Europe and the Pacific",
+"Voting rights and victory bonds"
+]
+},
+{
+"id": "UC09-5",
+"card": "UC09",
+"unit": "USA",
+"topic": "Roosevelt 1933–45",
+"kind": "year",
+"q": "Marian Anderson at the Lincoln Memorial",
+"a": 1939
+},
+{
+"id": "UC10-1",
+"card": "UC10",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "year",
+"q": "Brown v Board of Education",
+"a": 1954
+},
+{
+"id": "UC10-2",
+"card": "UC10",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "name",
+"q": "NAACP lawyer who argued Brown",
+"a": "Thurgood Marshall",
+"wrong": [
+"Earl Warren",
+"Medgar Evers",
+"Charles Houston"
+],
+"accept": [
+"marshall",
+"thurgood marshall"
+]
+},
+{
+"id": "UC10-3",
+"card": "UC10",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "year",
+"q": "Little Rock Central High crisis",
+"a": 1957
+},
+{
+"id": "UC10-4",
+"card": "UC10",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "number",
+"q": "Signatories of the Southern Manifesto",
+"a": 101,
+"wrong": [
+19,
+50,
+435
+]
+},
+{
+"id": "UC11-1",
+"card": "UC11",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "number",
+"q": "Length of the Montgomery Bus Boycott",
+"a": 381,
+"wrong": [
+100,
+200,
+500
+],
+"unitLabel": "days"
+},
+{
+"id": "UC11-2",
+"card": "UC11",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "name",
+"q": "Court case that ended Montgomery bus segregation",
+"a": "Browder v Gayle",
+"wrong": [
+"Brown v Board",
+"Morgan v Virginia",
+"Boynton v Virginia"
+],
+"accept": [
+"browder v gayle",
+"browder"
+]
+},
+{
+"id": "UC11-3",
+"card": "UC11",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "year",
+"q": "SCLC founded",
+"a": 1957
+},
+{
+"id": "UC12-1",
+"card": "UC12",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "year",
+"q": "Greensboro sit-in",
+"a": 1960
+},
+{
+"id": "UC12-2",
+"card": "UC12",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "year",
+"q": "Freedom Rides",
+"a": 1961
+},
+{
+"id": "UC12-3",
+"card": "UC12",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "name",
+"q": "Birmingham police commissioner, 1963",
+"a": "Bull Connor",
+"wrong": [
+"George Wallace",
+"Jim Clark",
+"Laurie Pritchett"
+],
+"accept": [
+"connor",
+"bull connor",
+"eugene connor"
+]
+},
+{
+"id": "UC12-4",
+"card": "UC12",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "number",
+"q": "Marchers at the March on Washington (approx.)",
+"a": 250000,
+"wrong": [
+50000,
+1000000,
+100000
+]
+},
+{
+"id": "UC13-1",
+"card": "UC13",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "year",
+"q": "Selma’s “Bloody Sunday”",
+"a": 1965
+},
+{
+"id": "UC13-2",
+"card": "UC13",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "number",
+"q": "Black voter registration in Mississippi, 1964 (approx.)",
+"a": 7,
+"wrong": [
+25,
+40,
+60
+],
+"unitLabel": "%"
+},
+{
+"id": "UC13-3",
+"card": "UC13",
+"unit": "USA",
+"topic": "Pressure for change 1954–65",
+"kind": "year",
+"q": "Mississippi Freedom Summer",
+"a": 1964
+},
+{
+"id": "UC14-1",
+"card": "UC14",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "year",
+"q": "Civil Rights Act",
+"a": 1964
+},
+{
+"id": "UC14-2",
+"card": "UC14",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "year",
+"q": "Voting Rights Act",
+"a": 1965
+},
+{
+"id": "UC14-3",
+"card": "UC14",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "year",
+"q": "Fair Housing Act",
+"a": 1968
+},
+{
+"id": "UC14-4",
+"card": "UC14",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "name",
+"q": "Body enforcing Title VII (initials)",
+"a": "EEOC",
+"wrong": [
+"FEPC",
+"NAACP",
+"HUD"
+],
+"accept": [
+"eeoc",
+"equal employment opportunity commission"
+]
+},
+{
+"id": "UC15-1",
+"card": "UC15",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "year",
+"q": "Malcolm X assassinated",
+"a": 1965
+},
+{
+"id": "UC15-2",
+"card": "UC15",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "year",
+"q": "Watts riot",
+"a": 1965
+},
+{
+"id": "UC15-3",
+"card": "UC15",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "name",
+"q": "Popularised “Black Power” in 1966",
+"a": "Stokely Carmichael",
+"wrong": [
+"Huey Newton",
+"Malcolm X",
+"John Lewis"
+],
+"accept": [
+"carmichael",
+"stokely carmichael",
+"kwame ture"
+]
+},
+{
+"id": "UC15-4",
+"card": "UC15",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "name",
+"q": "City where the Black Panthers were founded",
+"a": "Oakland",
+"wrong": [
+"Chicago",
+"Detroit",
+"Los Angeles"
+],
+"accept": [
+"oakland"
+]
+},
+{
+"id": "UC15-5",
+"card": "UC15",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "year",
+"q": "Kerner Report",
+"a": 1968
+},
+{
+"id": "UC15-6",
+"card": "UC15",
+"unit": "USA",
+"topic": "Laws and a divided movement 1964–68",
+"kind": "year",
+"q": "Martin Luther King assassinated",
+"a": 1968
+},
+{
+"id": "UC16-1",
+"card": "UC16",
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"kind": "name",
+"q": "First black Secretary of State",
+"a": "Colin Powell",
+"wrong": [
+"Condoleezza Rice",
+"Jesse Jackson",
+"Eric Holder"
+],
+"accept": [
+"powell",
+"colin powell"
+]
+},
+{
+"id": "UC16-2",
+"card": "UC16",
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"kind": "year",
+"q": "Hurricane Katrina",
+"a": 2005
+},
+{
+"id": "UC17-1",
+"card": "UC17",
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"kind": "name",
+"q": "Republican defeated by Obama in 2008",
+"a": "John McCain",
+"wrong": [
+"Mitt Romney",
+"George W. Bush",
+"Sarah Palin"
+],
+"accept": [
+"mccain"
+]
+},
+{
+"id": "UC17-2",
+"card": "UC17",
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"kind": "number",
+"q": "Obama’s electoral votes, 2008",
+"a": 365,
+"wrong": [
+270,
+332,
+426
+]
+},
+{
+"id": "UC17-3",
+"card": "UC17",
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"kind": "name",
+"q": "Pastor at the centre of the 2008 controversy",
+"a": "Jeremiah Wright",
+"wrong": [
+"Jesse Jackson",
+"Al Sharpton",
+"Louis Farrakhan"
+],
+"accept": [
+"wright",
+"jeremiah wright"
+]
+},
+{
+"id": "UC17-4",
+"card": "UC17",
+"unit": "USA",
+"topic": "Obama and race c2000–09",
+"kind": "year",
+"q": "Obama inaugurated",
+"a": 2009
+},
+{
+"id": "UC18-1",
+"card": "UC18",
+"unit": "USA",
+"topic": "Migration and housing 1883–2009",
+"kind": "meaning",
+"q": "Redlining",
+"a": "Marking black areas as too risky for mortgages",
+"wrong": [
+"Drawing voting districts to split black voters",
+"Segregating buses by a painted line",
+"Limiting black migration across state lines"
+]
+},
+{
+"id": "UC18-2",
+"card": "UC18",
+"unit": "USA",
+"topic": "Migration and housing 1883–2009",
+"kind": "name",
+"q": "1948 case making racial covenants unenforceable",
+"a": "Shelley v Kraemer",
+"wrong": [
+"Plessy v Ferguson",
+"Smith v Allwright",
+"Brown v Board"
+],
+"accept": [
+"shelley v kraemer",
+"shelley"
+]
+},
+{
+"id": "UC18-3",
+"card": "UC18",
+"unit": "USA",
+"topic": "Migration and housing 1883–2009",
+"kind": "number",
+"q": "Black Southerners who moved in the second Great Migration, 1940–70 (approx.)",
+"a": 5,
+"wrong": [
+1,
+2,
+10
+],
+"unitLabel": "million"
+},
+{
+"id": "SK01-1",
+"card": "SK01",
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"kind": "year",
+"q": "Tehran Conference",
+"a": 1943
+},
+{
+"id": "SK01-2",
+"card": "SK01",
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"kind": "month",
+"q": "Yalta Conference",
+"a": "February 1945",
+"wrong": [
+"July 1945",
+"November 1943",
+"April 1945"
+]
+},
+{
+"id": "SK01-3",
+"card": "SK01",
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"kind": "name",
+"q": "British leader who replaced Churchill at Potsdam",
+"a": "Clement Attlee",
+"wrong": [
+"Anthony Eden",
+"Ernest Bevin",
+"Harold Macmillan"
+],
+"accept": [
+"attlee"
+]
+},
+{
+"id": "SK01-4",
+"card": "SK01",
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"kind": "meaning",
+"q": "Declaration on Liberated Europe",
+"a": "A promise of free elections in liberated countries",
+"wrong": [
+"A plan to divide Germany permanently",
+"A treaty creating NATO",
+"Agreement to share the atomic bomb"
+]
+},
+{
+"id": "SK02-1",
+"card": "SK02",
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"kind": "year",
+"q": "Percentages agreement",
+"a": 1944
+},
+{
+"id": "SK02-2",
+"card": "SK02",
+"unit": "Superpowers",
+"topic": "Allies to rivals 1943–45",
+"kind": "year",
+"q": "First Soviet atomic test",
+"a": 1949
+},
+{
+"id": "SK03-1",
+"card": "SK03",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "name",
+"q": "Author of the Long Telegram",
+"a": "George Kennan",
+"wrong": [
+"Dean Acheson",
+"George Marshall",
+"John Foster Dulles"
+],
+"accept": [
+"kennan"
+]
+},
+{
+"id": "SK03-2",
+"card": "SK03",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "year",
+"q": "“Iron Curtain” speech",
+"a": 1946
+},
+{
+"id": "SK03-3",
+"card": "SK03",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "name",
+"q": "Town of the “Iron Curtain” speech",
+"a": "Fulton",
+"wrong": [
+"Zurich",
+"Potsdam",
+"Harvard"
+],
+"accept": [
+"fulton",
+"fulton missouri"
+]
+},
+{
+"id": "SK03-4",
+"card": "SK03",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "name",
+"q": "Soviet ambassador whose 1946 telegram mirrored Kennan’s",
+"a": "Nikolai Novikov",
+"wrong": [
+"Andrei Gromyko",
+"Vyacheslav Molotov",
+"Andrei Zhdanov"
+],
+"accept": [
+"novikov"
+]
+},
+{
+"id": "SK04-1",
+"card": "SK04",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "number",
+"q": "Aid asked for Greece and Turkey in the Truman Doctrine",
+"a": 400,
+"wrong": [
+40,
+4000,
+13000
+],
+"unitLabel": "$ million"
+},
+{
+"id": "SK04-2",
+"card": "SK04",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "number",
+"q": "Marshall Aid delivered, 1948–52 (approx.)",
+"a": 13,
+"wrong": [
+1.3,
+17,
+130
+],
+"unitLabel": "$ billion"
+},
+{
+"id": "SK04-3",
+"card": "SK04",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "year",
+"q": "Truman Doctrine",
+"a": 1947
+},
+{
+"id": "SK04-4",
+"card": "SK04",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "year",
+"q": "Cominform set up",
+"a": 1947
+},
+{
+"id": "SK04-5",
+"card": "SK04",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "name",
+"q": "Soviet official behind the “two camps” speech",
+"a": "Andrei Zhdanov",
+"wrong": [
+"Vyacheslav Molotov",
+"Lavrenti Beria",
+"Nikolai Novikov"
+],
+"accept": [
+"zhdanov"
+]
+},
+{
+"id": "SK05-1",
+"card": "SK05",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "year",
+"q": "Communist coup in Czechoslovakia",
+"a": 1948
+},
+{
+"id": "SK05-2",
+"card": "SK05",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "year",
+"q": "Berlin Blockade begins",
+"a": 1948
+},
+{
+"id": "SK05-3",
+"card": "SK05",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "year",
+"q": "NATO founded",
+"a": 1949
+},
+{
+"id": "SK05-4",
+"card": "SK05",
+"unit": "Superpowers",
+"topic": "Division of Europe 1946–49",
+"kind": "name",
+"q": "Currency whose introduction triggered the blockade",
+"a": "Deutschmark",
+"wrong": [
+"Reichsmark",
+"Ostmark",
+"Dollar"
+],
+"accept": [
+"deutschmark",
+"deutsche mark",
+"d-mark"
+]
+},
+{
+"id": "SK06-1",
+"card": "SK06",
+"unit": "Superpowers",
+"topic": "The Cold War goes global 1949–53",
+"kind": "year",
+"q": "People’s Republic of China proclaimed",
+"a": 1949
+},
+{
+"id": "SK06-2",
+"card": "SK06",
+"unit": "Superpowers",
+"topic": "The Cold War goes global 1949–53",
+"kind": "name",
+"q": "1950 US document calling for a military build-up",
+"a": "NSC-68",
+"wrong": [
+"Long Telegram",
+"NSC 162/2",
+"Truman Doctrine"
+],
+"accept": [
+"nsc-68",
+"nsc 68",
+"nsc68"
+]
+},
+{
+"id": "SK06-3",
+"card": "SK06",
+"unit": "Superpowers",
+"topic": "The Cold War goes global 1949–53",
+"kind": "year",
+"q": "Korean War begins",
+"a": 1950
+},
+{
+"id": "SK06-4",
+"card": "SK06",
+"unit": "Superpowers",
+"topic": "The Cold War goes global 1949–53",
+"kind": "year",
+"q": "Korean armistice",
+"a": 1953
+},
+{
+"id": "SK06-5",
+"card": "SK06",
+"unit": "Superpowers",
+"topic": "The Cold War goes global 1949–53",
+"kind": "year",
+"q": "First US hydrogen bomb",
+"a": 1952
+},
+{
+"id": "SK07-1",
+"card": "SK07",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "East German uprising",
+"a": 1953
+},
+{
+"id": "SK07-2",
+"card": "SK07",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "Warsaw Pact formed",
+"a": 1955
+},
+{
+"id": "SK07-3",
+"card": "SK07",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "name",
+"q": "Hungarian leader in 1956",
+"a": "Imre Nagy",
+"wrong": [
+"János Kádár",
+"Mátyás Rákosi",
+"Władysław Gomułka"
+],
+"accept": [
+"nagy",
+"imre nagy"
+]
+},
+{
+"id": "SK07-4",
+"card": "SK07",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "Hungarian Rising crushed",
+"a": 1956
+},
+{
+"id": "SK08-1",
+"card": "SK08",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "name",
+"q": "US Secretary of State who announced massive retaliation",
+"a": "John Foster Dulles",
+"wrong": [
+"Dean Acheson",
+"Dean Rusk",
+"Henry Kissinger"
+],
+"accept": [
+"dulles",
+"john foster dulles"
+]
+},
+{
+"id": "SK08-2",
+"card": "SK08",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "Sputnik launched",
+"a": 1957
+},
+{
+"id": "SK08-3",
+"card": "SK08",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "Camp David talks",
+"a": 1959
+},
+{
+"id": "SK08-4",
+"card": "SK08",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "name",
+"q": "U-2 pilot shot down in 1960",
+"a": "Gary Powers",
+"wrong": [
+"John Glenn",
+"Rudolf Anderson",
+"Alan Shepard"
+],
+"accept": [
+"powers",
+"gary powers",
+"francis gary powers"
+]
+},
+{
+"id": "SK09-1",
+"card": "SK09",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "Khrushchev’s Berlin ultimatum",
+"a": 1958
+},
+{
+"id": "SK09-2",
+"card": "SK09",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "Vienna summit",
+"a": 1961
+},
+{
+"id": "SK09-3",
+"card": "SK09",
+"unit": "Superpowers",
+"topic": "Coexistence and the Iron Curtain 1953–64",
+"kind": "year",
+"q": "Berlin Wall built",
+"a": 1961
+},
+{
+"id": "SK10-1",
+"card": "SK10",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "year",
+"q": "Bay of Pigs",
+"a": 1961
+},
+{
+"id": "SK10-2",
+"card": "SK10",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "month",
+"q": "Cuban Missile Crisis",
+"a": "October 1962",
+"wrong": [
+"April 1961",
+"August 1961",
+"June 1963"
+]
+},
+{
+"id": "SK10-3",
+"card": "SK10",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "name",
+"q": "Country from which US Jupiter missiles were secretly removed",
+"a": "Turkey",
+"wrong": [
+"Italy",
+"West Germany",
+"Britain"
+],
+"accept": [
+"turkey"
+]
+},
+{
+"id": "SK10-4",
+"card": "SK10",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "year",
+"q": "Partial Test Ban Treaty",
+"a": 1963
+},
+{
+"id": "SK10-5",
+"card": "SK10",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "year",
+"q": "Moscow–Washington hotline",
+"a": 1963
+},
+{
+"id": "SK11-1",
+"card": "SK11",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "year",
+"q": "Soviet advisers withdrawn from China",
+"a": 1960
+},
+{
+"id": "SK11-2",
+"card": "SK11",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "year",
+"q": "First Chinese atomic test",
+"a": 1964
+},
+{
+"id": "SK11-3",
+"card": "SK11",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "year",
+"q": "Sino-Soviet border clashes",
+"a": 1969
+},
+{
+"id": "SK11-4",
+"card": "SK11",
+"unit": "Superpowers",
+"topic": "Cuba and the Sino-Soviet split",
+"kind": "name",
+"q": "River island fought over in 1969",
+"a": "Zhenbao",
+"wrong": [
+"Quemoy",
+"Hainan",
+"Sakhalin"
+],
+"accept": [
+"zhenbao",
+"damansky"
+]
+},
+{
+"id": "SK12-1",
+"card": "SK12",
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"kind": "year",
+"q": "Gulf of Tonkin incident",
+"a": 1964
+},
+{
+"id": "SK12-2",
+"card": "SK12",
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"kind": "year",
+"q": "Warsaw Pact invades Czechoslovakia",
+"a": 1968
+},
+{
+"id": "SK12-3",
+"card": "SK12",
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"kind": "meaning",
+"q": "Brezhnev Doctrine",
+"a": "The USSR could intervene to defend socialism in any bloc state",
+"wrong": [
+"Each bloc state could choose its own path",
+"The USSR would never use nuclear weapons first",
+"Soviet troops would leave Eastern Europe"
+]
+},
+{
+"id": "SK12-4",
+"card": "SK12",
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"kind": "year",
+"q": "Fall of Saigon",
+"a": 1975
+},
+{
+"id": "SK12-5",
+"card": "SK12",
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"kind": "year",
+"q": "Nuclear Non-Proliferation Treaty signed",
+"a": 1968
+},
+{
+"id": "SK13-1",
+"card": "SK13",
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"kind": "year",
+"q": "Yom Kippur War",
+"a": 1973
+},
+{
+"id": "SK13-2",
+"card": "SK13",
+"unit": "Superpowers",
+"topic": "Proxy wars 1964–79",
+"kind": "name",
+"q": "African country where Cuban troops fought from 1975",
+"a": "Angola",
+"wrong": [
+"Ethiopia",
+"Mozambique",
+"Somalia"
+],
+"accept": [
+"angola"
+]
+},
+{
+"id": "SK14-1",
+"card": "SK14",
+"unit": "Superpowers",
+"topic": "Détente 1969–79",
+"kind": "year",
+"q": "Nixon visits China",
+"a": 1972
+},
+{
+"id": "SK14-2",
+"card": "SK14",
+"unit": "Superpowers",
+"topic": "Détente 1969–79",
+"kind": "year",
+"q": "SALT I and ABM Treaty",
+"a": 1972
+},
+{
+"id": "SK14-3",
+"card": "SK14",
+"unit": "Superpowers",
+"topic": "Détente 1969–79",
+"kind": "year",
+"q": "Helsinki Final Act",
+"a": 1975
+},
+{
+"id": "SK14-4",
+"card": "SK14",
+"unit": "Superpowers",
+"topic": "Détente 1969–79",
+"kind": "meaning",
+"q": "Helsinki’s “third basket”",
+"a": "Human rights and contacts between people",
+"wrong": [
+"Recognition of post-war borders",
+"Trade and technology",
+"Nuclear arms limits"
+]
+},
+{
+"id": "SK14-5",
+"card": "SK14",
+"unit": "Superpowers",
+"topic": "Détente 1969–79",
+"kind": "name",
+"q": "West German Chancellor of Ostpolitik",
+"a": "Willy Brandt",
+"wrong": [
+"Helmut Schmidt",
+"Konrad Adenauer",
+"Helmut Kohl"
+],
+"accept": [
+"brandt"
+]
+},
+{
+"id": "SK14-6",
+"card": "SK14",
+"unit": "Superpowers",
+"topic": "Détente 1969–79",
+"kind": "year",
+"q": "SALT II signed",
+"a": 1979
+},
+{
+"id": "SK15-1",
+"card": "SK15",
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"kind": "year",
+"q": "Soviet invasion of Afghanistan",
+"a": 1979
+},
+{
+"id": "SK15-2",
+"card": "SK15",
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"kind": "number",
+"q": "Cruise and Pershing II missiles in NATO’s 1979 decision",
+"a": 572,
+"wrong": [
+108,
+1000,
+250
+]
+},
+{
+"id": "SK15-3",
+"card": "SK15",
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"kind": "year",
+"q": "US boycott of the Moscow Olympics",
+"a": 1980
+},
+{
+"id": "SK16-1",
+"card": "SK16",
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"kind": "name",
+"q": "Leader of Solidarity",
+"a": "Lech Wałęsa",
+"wrong": [
+"Wojciech Jaruzelski",
+"Karol Wojtyła",
+"Władysław Gomułka"
+],
+"accept": [
+"walesa",
+"wałęsa",
+"lech walesa"
+]
+},
+{
+"id": "SK16-2",
+"card": "SK16",
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"kind": "year",
+"q": "Martial law in Poland",
+"a": 1981
+},
+{
+"id": "SK16-3",
+"card": "SK16",
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"kind": "year",
+"q": "SDI announced",
+"a": 1983
+},
+{
+"id": "SK16-4",
+"card": "SK16",
+"unit": "Superpowers",
+"topic": "Renewed confrontation 1979–85",
+"kind": "name",
+"q": "NATO exercise that alarmed Moscow in November 1983",
+"a": "Able Archer",
+"wrong": [
+"Reforger",
+"Desert Shield",
+"Operation Anadyr"
+],
+"accept": [
+"able archer",
+"able archer 83"
+]
+},
+{
+"id": "SK17-1",
+"card": "SK17",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "year",
+"q": "Reykjavik summit",
+"a": 1986
+},
+{
+"id": "SK17-2",
+"card": "SK17",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "year",
+"q": "INF Treaty",
+"a": 1987
+},
+{
+"id": "SK17-3",
+"card": "SK17",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "number",
+"q": "Troop cut Gorbachev announced at the UN, 1988",
+"a": 500000,
+"wrong": [
+50000,
+100000,
+1000000
+]
+},
+{
+"id": "SK17-4",
+"card": "SK17",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "meaning",
+"q": "Sinatra Doctrine",
+"a": "Eastern European states could choose their own way",
+"wrong": [
+"The USSR would intervene to protect socialism",
+"US troops would leave Europe",
+"Arms cuts would be matched one for one"
+]
+},
+{
+"id": "SK17-5",
+"card": "SK17",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "year",
+"q": "Last Soviet troops leave Afghanistan",
+"a": 1989
+},
+{
+"id": "SK18-1",
+"card": "SK18",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "month",
+"q": "Berlin Wall opened",
+"a": "November 1989",
+"wrong": [
+"October 1990",
+"June 1989",
+"December 1989"
+]
+},
+{
+"id": "SK18-2",
+"card": "SK18",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "year",
+"q": "Malta summit",
+"a": 1989
+},
+{
+"id": "SK18-3",
+"card": "SK18",
+"unit": "Superpowers",
+"topic": "End of the Cold War 1985–90",
+"kind": "year",
+"q": "German reunification",
+"a": 1990
 }
 ]
 }

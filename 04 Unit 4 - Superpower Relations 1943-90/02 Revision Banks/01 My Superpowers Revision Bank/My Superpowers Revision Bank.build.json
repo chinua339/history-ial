@@ -1,0 +1,68 @@
+{
+  "source": "/home/claude/history-ial/04 Unit 4 - Superpower Relations 1943-90/02 Revision Banks/01 My Superpowers Revision Bank/.render-My Superpowers Revision Bank.html",
+  "source_sha256": "e65be336ebe7997acf4e919813b1aac64e0478be86945de438e39a5e0f129319",
+  "output": "/home/claude/history-ial/04 Unit 4 - Superpower Relations 1943-90/02 Revision Banks/01 My Superpowers Revision Bank/My Superpowers Revision Bank.pdf",
+  "output_sha256": "5ec9290b14b340113779411c67393c4c3cd090cbd28b10df28621df6aedb9dc3",
+  "pages": 7,
+  "title": "My Superpowers Revision Bank",
+  "browser": "158.0.8127.36",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1719,
+    1840,
+    2009,
+    1765,
+    1726,
+    2042,
+    1645
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

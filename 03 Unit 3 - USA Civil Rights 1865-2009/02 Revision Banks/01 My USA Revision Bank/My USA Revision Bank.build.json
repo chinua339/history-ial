@@ -1,0 +1,68 @@
+{
+  "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/02 Revision Banks/01 My USA Revision Bank/.render-My USA Revision Bank.html",
+  "source_sha256": "e9f09f2288f2ac2b10c2dba45026b2096e9ebd1c1d84abce2b12d174af0f8928",
+  "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/02 Revision Banks/01 My USA Revision Bank/My USA Revision Bank.pdf",
+  "output_sha256": "60e6dd2ce47c6d86b92905f64ecaa29232022b8753a02412746a2c095871588c",
+  "pages": 7,
+  "title": "My USA Revision Bank",
+  "browser": "158.0.8127.36",
+  "background": "rgb(255, 248, 234)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1474,
+    2210,
+    1744,
+    1834,
+    1747,
+    1860,
+    1170
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}

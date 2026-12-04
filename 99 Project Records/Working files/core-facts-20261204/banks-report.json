@@ -1,0 +1,20 @@
+{
+  "Britain": {
+    "kept": 115,
+    "added": 23,
+    "first": "BK01",
+    "last": "BK23"
+  },
+  "Russia": {
+    "kept": 55,
+    "added": 17,
+    "first": "RK01",
+    "last": "RK17"
+  },
+  "USA": {
+    "created": 18
+  },
+  "Superpowers": {
+    "created": 18
+  }
+}
