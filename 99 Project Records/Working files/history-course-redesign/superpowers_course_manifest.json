@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "10 of 10 chapters are available (255 pages).",
+  "summary": "10 of 10 chapters are available with the Section A guide (264 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -72,6 +72,12 @@
       "status": "available",
       "reading_pages": 12,
       "companion_pages": 11
+    },
+    {
+      "chapter": "00",
+      "title": "Section A: historians' interpretations",
+      "status": "available",
+      "pages": 9
     }
   ]
 }
