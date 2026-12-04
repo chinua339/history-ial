@@ -53,7 +53,7 @@ def main():
     local_host = f"127.0.0.1:{reader.PORT}"
     reader.ORIGIN = f"http://{local_host}"
     if not args.preview_origin:
-        print(f"Local course reader listening on {local_host}. Use the address in 00 START HERE.md.", flush=True)
+        print(f"Local course reader listening on {local_host}. Use the dashboard address in README.md.", flush=True)
         ThreadingHTTPServer(("127.0.0.1", reader.PORT), reader.Handler).serve_forever()
         return
 
