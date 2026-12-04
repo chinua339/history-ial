@@ -9,3 +9,8 @@ Author and reviewer: Claude Code (this is a Claude self-review, not a Codex, sub
 ## Chapter 02 — The triumph of Jim Crow 1883–c1900
 - READ 14 pages; TEST 12 pages. Section A walkthrough: January 2022 Q1 (1883 judgements: Bradley and Douglass), with mark scheme and examiners' report. Essay: June 2025 Q2 (1883 as turning point, 1865–1900), with mark scheme and report.
 - Corrections recorded: textbook attributes the 1875 Act's defeat to US v Harris (it was the Civil Rights Cases); textbook's Louisiana 13,000 figure (130,000); tutor notes' "1982" typo and Missouri-only hotel cases.
+
+## Chapter 03 — Roosevelt and race relations 1933–45
+- READ 14 pages; TEST 13 pages. Section A walkthrough: January 2023 Q1 (Lewis 1935, Davis 1993; New Deal effectiveness). Essay: January 2022 Q2 (Southern Democrats, 1865–77 and 1933–45), with mark scheme and report.
+- Corrections recorded: tutor's "Hatton Towers" (Hatton Sumners); filibuster threshold in the 1930s (two-thirds, not 60%); textbook's "late 1945" armed-forces desegregation (EO 9981, 1948); De Priest's defeat (Nov 1934).
+- Weakest evidence: relief shares and black WPA share given as ranges; Black Cabinet size approximate.
