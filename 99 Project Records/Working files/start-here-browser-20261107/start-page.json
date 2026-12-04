@@ -1,0 +1,27 @@
+{
+  "_about": "Settings for the generated START HERE page. Files in the unit folders are found automatically; this file only holds things that are not files (online tools, tutor documents) and fallbacks. Edit it, then run build_start_page.py (the 30-minute sync and the reader also run it).",
+  "units": [
+    {"key": "britain", "folder": "01 Unit 1 - Britain 1964-90", "name": "Britain", "years": "1964–90", "paper": "WHI01/1D", "number": 1, "date": "2027-01-12",
+     "format": "Two essays from four. Each 25 marks, 75 minutes.",
+     "guide_section": "Paper 1 · Britain", "guide_page": 6,
+     "tutor_doc": "https://docs.google.com/document/d/1aHCMaYna10q6Vj4VS2s4FfdwMaDMp3-_WTolH05q5Yw/edit?tab=t.0"},
+    {"key": "russia", "folder": "02 Unit 2 - Russia 1917-91", "name": "Russia", "years": "1917–91", "paper": "WHI02/1C", "number": 2, "date": "2027-01-15",
+     "format": "Q1(a) value, 30 min. Q1(b) weight, 45 min. One essay, 75 min.",
+     "guide_section": "Paper 2 · Russia", "guide_page": 11,
+     "tutor_doc": "https://docs.google.com/document/d/1FdENCnbWqNudOt7P71UnxGa4jp3EoXPEbHOu9TpANek/edit?tab=t.0"},
+    {"key": "usa", "folder": "03 Unit 3 - USA Civil Rights 1865-2009", "name": "USA Civil Rights", "years": "1865–2009", "paper": "WHI03/1D", "number": 3, "date": "2027-01-20",
+     "format": "Two sources together, 75 min. One breadth essay, 75 min.",
+     "guide_section": "Paper 3 · USA", "guide_page": 16,
+     "tutor_doc": "https://docs.google.com/document/d/1ZDrtf1bU38wYerrOJdHOxPoWUrzTfQjR6rUiA7JGViY/edit"},
+    {"key": "superpowers", "folder": "04 Unit 4 - Superpower Relations 1943-90", "name": "Superpower Relations", "years": "1943–90", "paper": "WHI04/1C", "number": 4, "date": "2027-01-25",
+     "format": "Historians' extracts, 75 min. One essay, 75 min.",
+     "guide_section": "Paper 4 · Superpower", "guide_page": 21,
+     "tutor_doc": "https://docs.google.com/document/d/1zcrr3nR9QrQWrKee7TOApD0PEbw0aDLdLX39JPvIPT0/edit?usp=drivesdk"}
+  ],
+  "tools": [
+    {"title": "Recall quiz", "text": "Quick questions from all four units, from your banks and the mark schemes.", "url": "https://claude.ai/artifact/6dTF8jNZQhoHebh4UyMV1E"}
+  ],
+  "tutor": [
+    {"title": "Zoom lesson with David", "url": "https://us02web.zoom.us/j/86939129792?pwd=DQTQyvEbfMbZsYH9aP39bkHvfib2fm.1"}
+  ]
+}

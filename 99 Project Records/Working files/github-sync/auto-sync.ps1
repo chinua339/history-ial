@@ -86,5 +86,18 @@ try {
     exit 0
 }
 finally {
+    # 4. Rebuild the START HERE page from the folder (local file only; not tracked in git).
+    try {
+        $build = Join-Path $Repo '99 Project Records\Working files\start-here-browser-20261107\build_start_page.py'
+        $py = @(
+            (Get-Command python.exe -CommandType Application -All -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source)
+            (Get-Item -Path "$env:LOCALAPPDATA\Programs\Python\Python*\python.exe" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName)
+            (Join-Path $env:USERPROFILE '.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe')
+        ) | Where-Object { $_ -and ($_ -notmatch 'WindowsApps') -and (Test-Path $_) } | Select-Object -First 1
+        if ($py -and (Test-Path $build)) {
+            $null = & $py -B $build 2>&1
+            if ($LASTEXITCODE -ne 0) { Write-Log 'NOTE: START HERE page rebuild failed; the reader still builds it live.' }
+        }
+    } catch { Write-Log "NOTE: START HERE page rebuild skipped. $_" }
     Remove-Item $Lock -ErrorAction SilentlyContinue
 }

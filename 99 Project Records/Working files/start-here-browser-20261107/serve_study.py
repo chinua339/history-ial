@@ -29,6 +29,9 @@ NAVIGATION_PAGES = {
     '05 Shared Guides and Study Log/00 START HERE.html': WORK / 'dashboard-pages' / 'shared.html',
     '00 Start Here/History IAL - Start here.html': WORK / 'dashboard-pages' / 'home.html',
 }
+HOME_PAGE = (WORK / 'dashboard-pages' / 'home.html').resolve()
+import sys
+sys.path.insert(0, str(WORK))
 CSS = 'body{margin:0;background:#fff8ea;color:#111;font:18px/1.6 Georgia,serif}main{max-width:1000px;margin:auto;padding:36px}h1{border-top:5px solid #ef233c;padding-top:20px;font:32px Segoe UI,sans-serif}a{color:#ac1730}li{margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
 
 def page(title, body):
@@ -123,7 +126,15 @@ class Handler(BaseHTTPRequestHandler):
                     rows.append(f'<li><a href="{browser_url(child)}">{html.escape(label)}</a></li>')
                 return self.reply(200, page(target.name, '<ul>' + ''.join(rows) + '</ul>'), body=body)
             if target.suffix.lower() in ('.html', '.htm'):
-                markup = rewrite_links(target.read_text(encoding='utf-8-sig'))
+                markup = None
+                if target == HOME_PAGE:
+                    # Build the start page live from the folder, so it is always current.
+                    try:
+                        import build_start_page
+                        markup = build_start_page.render()
+                    except Exception:
+                        markup = None
+                markup = rewrite_links(markup if markup is not None else target.read_text(encoding='utf-8-sig'))
                 if target in NAVIGATION_PAGES.values():
                     markup = re.sub(r'<a\b(?=\s)', '<a target="_blank" rel="noopener noreferrer"', markup, flags=re.I)
                 data = markup.encode('utf-8')

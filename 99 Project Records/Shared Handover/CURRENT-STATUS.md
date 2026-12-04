@@ -23,4 +23,6 @@ All four courses are released (see `AGENTS.md` section 4). No production work is
 
 ## Changes log
 
+- **4 December 2026 — START HERE page rebuilt (Claude Code):** the home dashboard is now generated from the folder by `start-here-browser-20261107/build_start_page.py` (live in the reader, and rebuilt by the 30-minute sync). It shows exam countdowns, where study resumes (from this file's first section, so keep it current), the tools (essay marker, recall quiz, exam research per paper, how to answer), each unit's chapters, banks, past papers and answers, and official and tutor links.
+
 - **4 December 2026 — folder clean-up (Claude Code, at Chinua's request):** removed build leftovers from Working files (page images, release candidates, old PDF snapshots, bundled fonts/packages, the 3 December podcast folder), removed the duplicate old root folders and aliases, moved the pre-rebuild Russia booklets to `90 Previous Versions`, rewrote `AGENTS.md`/`CLAUDE.md`/this file, merged the root intro files into `README.md`, and recorded the 25% extra time. Everything removed remains in git history.
