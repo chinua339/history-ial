@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "8 of 10 chapters are available (208 pages).",
+  "summary": "9 of 10 chapters are available (232 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -62,7 +62,9 @@
     {
       "chapter": "09",
       "title": "Renewed confrontation, 1979–85",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 13,
+      "companion_pages": 11
     },
     {
       "chapter": "10",
