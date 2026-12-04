@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "4 of 10 chapters are available (106 pages).",
+  "summary": "5 of 10 chapters are available (135 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -34,7 +34,9 @@
     {
       "chapter": "05",
       "title": "Peaceful coexistence and the Iron Curtain, 1953–64",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 17,
+      "companion_pages": 12
     },
     {
       "chapter": "06",

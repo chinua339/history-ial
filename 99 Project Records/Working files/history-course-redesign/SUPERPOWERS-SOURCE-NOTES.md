@@ -16,6 +16,9 @@ Tutor notes = D. Swift, "Chinua: The World Divided: Superpower Relations 1943-90
 | 05 | Hungary: "1,000 tanks / 30,000 troops" and elsewhere "200,000 troops" | "Around 1,000 tanks and many tens of thousands of troops" | Estimates vary; notes inconsistent |
 | 05 | 1959 Geneva "summit" of Khrushchev and Eisenhower | Geneva foreign ministers' conference (May–August 1959); leaders met at Camp David (September 1959) | Standard |
 | 05 | U-2 pilot "Gary Power" | Francis Gary Powers | Standard |
+| 05 | Warsaw Pact members listed without Albania | Albania was a founding member (left 1968) | Standard |
+| 05 | 3 million left Eastern Europe via West Berlin, 1945–61 | Given as 2.5–3 million from East Germany, 1949–61 | Figures vary by source |
+| 05 | Hungary death toll and troop numbers | Given as ranges (about 2,500–3,000 Hungarians killed) | Estimates vary |
 | 06 | Castro announced he was a communist "in 1960" | Declared the revolution socialist in April 1961 and himself a Marxist-Leninist in December 1961 | Standard |
 | 06 | China developed its first warhead "in 1960" | First Chinese nuclear test 16 October 1964 (the specification's "China's first nuclear test") | Standard |
 | 06 | "Moscow Conference of 1958" | Moscow conference of communist parties, November 1957; Khrushchev visits to Beijing 1958 and 1959 | Standard |
