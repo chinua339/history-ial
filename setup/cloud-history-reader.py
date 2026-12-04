@@ -65,7 +65,7 @@ def main():
         *reader.NAVIGATION_PAGES, ARCHIVE + "/00 Archive index.html", RECORDS + "/00 Project records.html",
         HANDOVER + "/HANDOVER.md", HANDOVER + "/CURRENT-STATUS.md", MOVE_PLAN,
     }
-    archive_dirs = [ROOT / ARCHIVE / name for name in ("Earlier start pages", "Older recall notes")]
+    archive_dirs = [ROOT / ARCHIVE / name for name in ("Earlier start pages", "Older recall notes", "Russia - earlier booklets (before the 13-chapter course)")]
     # The course index links to these directories. List just their reviewed public entries.
     index_dirs = {
         HANDOVER: [HANDOVER + "/HANDOVER.md", HANDOVER + "/CURRENT-STATUS.md"],
