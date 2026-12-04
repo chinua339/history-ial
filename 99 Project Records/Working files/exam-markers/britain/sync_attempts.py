@@ -32,14 +32,21 @@ else:
             attempts.append(doc)
 attempts.sort(key=lambda a: a.get("created", ""))
 
+GRADES = [("A", 38), ("B", 33), ("C", 29), ("D", 25), ("E", 21)]  # WHI01 June 2026, out of 50
+
+def grade(m):
+    return next((g for g, b in GRADES if m * 2 >= b), "U")
+
 def md(a):
     r, q = a.get("result") or {}, QS.get(a.get("qid"), {})
     L = lambda k: r.get(k) or []
-    lines = [f"# Britain WHI01/1D, {a['session']} Question {a['num']}: {a['mark']}/25 (Level {a['level']})", "",
+    ex = (a.get("who") or "me") != "me"
+    lines = ([f"> EXAMPLE ATTEMPT by '{a.get('who')}', written to demonstrate the marker. This is not Chinua's work.", ""] if ex else []) + [f"# Britain WHI01/1D, {a['session']} Question {a['num']}: {a['mark']}/25 (Level {a['level']})", "",
              f"**Question:** {q.get('context','')} '{a.get('claim','')}' Assess this view using your own knowledge of the issue. (25 marks)", "",
              f"Marked {a.get('created','')[:10]} in the Britain essay marker · {a.get('words')} words · "
              f"{'timed, closed book' if a.get('timed') else 'conditions not stated'} · {'handwritten, transcribed by Claude' if a.get('source')=='photo' else 'typed'}", "",
-             f"**Verdict:** {r.get('position','')}. {r.get('headline','')}", ""]
+             f"**Verdict:** {r.get('position','')}. {r.get('headline','')}", "",
+             f"**Grade equivalent:** about {grade(a['mark'])}, if both essays on the paper scored {a['mark']}/25 ({a['mark']*2}/50), using the June 2026 WHI01 boundaries (A 38, B 33, C 29, D 25, E 21 out of 50). One question is only half the paper.", ""]
     lines += [f"- **{s.get('name')}** ({s.get('level')}): {s.get('comment')}" for s in L("strands")]
     lines += ["", f"Why not lower: {r.get('why_not_lower','')}", f"Why not higher: {r.get('why_not_higher','')}", "", "## To move up"]
     lines += [f"{i}. {f.get('fix')} ({f.get('why')}) [{f.get('kind','')}]" for i, f in enumerate(L("improvements"), 1)]
@@ -56,7 +63,10 @@ written = 0
 for a in attempts:
     name = f"{a.get('created','')[:10]} - {a['session']} Q{a['num']} - {a['mark']} of 25 [{a['id']}].md"
     name = re.sub(r'[<>:"/\\|?*]', "", name)
-    p = OUT / name
+    who = a.get("who") or "me"
+    folder = OUT if who == "me" else OUT / "Examples (not Chinua's work)" / who.replace("-", " ").title()
+    folder.mkdir(parents=True, exist_ok=True)
+    p = folder / name
     if not p.exists():
         p.write_text(md(a), encoding="utf-8"); written += 1
 

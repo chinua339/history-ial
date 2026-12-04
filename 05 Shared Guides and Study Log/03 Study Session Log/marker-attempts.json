@@ -1,0 +1,250 @@
+{
+ "attempts": [
+  {
+   "claim": "The poor management of the economy, in the years 1964–70, was the main reason for the Labour Party’s electoral defeat in 1970.",
+   "created": "2026-11-28T18:20:00.000Z",
+   "id": "ex1-1",
+   "level": 3,
+   "mark": 13,
+   "num": 1,
+   "qid": "June_2025-Q1",
+   "result": {
+    "accuracy": [
+     {
+      "correct": "Devaluation was on 18 November 1967 ($2.80 to $2.40). 1966 was the July sterling crisis and pay freeze.",
+      "tag": "dates and chronology",
+      "wrote": "the pound was devalued in 1966"
+     },
+     {
+      "correct": "It was a white paper (January 1969). Cabinet dropped it in June 1969, so it never became law; the damage came from the retreat.",
+      "tag": "In Place of Strife",
+      "wrote": "In Place of Strife in 1969 which was a law to control the unions"
+     }
+    ],
+    "caveat": "",
+    "could_have_used": [
+     "Balance of payments surplus by autumn 1969 (counter-evidence)",
+     "Jenkins refused a pre-election giveaway budget in 1970",
+     "Conservatives 46.4% to Labour 43.1%; Heath majority of 30"
+    ],
+    "examiner_watch": "The examiner report praised answers with 'extensive knowledge' of the economy and that weighed unions, In Place of Strife and Powell. This answer has the knowledge but not the weighing.",
+    "headline": "Relevant and broadly accurate, but mostly a list of reasons described in turn, with the judgement only asserted in the last line.",
+    "improvements": [
+     {
+      "fix": "State two criteria in the introduction, for example 'which factor most damaged trust in Labour's competence' and 'which was still felt in the 1970 campaign', and use them in every paragraph.",
+      "kind": "official requirement",
+      "tag": "criteria for judgement",
+      "why": "Level 3-4 judgement requires criteria for judgement to be established and applied; at the moment they are missing."
+     },
+     {
+      "fix": "End the unions, Powell and campaign paragraphs with a sentence comparing that factor with the economy (for example: In Place of Strife mattered mainly because it was further proof of a government that could not deliver).",
+      "kind": "official requirement",
+      "tag": "weighing factors",
+      "why": "This turns description into analysis of relationships between factors, which is what separates Level 3 from Level 4."
+     },
+     {
+      "fix": "Add the counter-evidence that the balance of payments was in surplus by autumn 1969 and Labour led polls in spring 1970.",
+      "kind": "optional advice",
+      "tag": "counter-argument depth",
+      "why": "Shows the stated view is not simply accepted; deals with the strongest objection to it."
+     },
+     {
+      "fix": "Explain the late trade figures: one sentence on why bad figures days before polling revived memories of crisis.",
+      "kind": "optional advice",
+      "tag": "evidence explained",
+      "why": "Currently mentioned but not used; it links economy to the campaign."
+     }
+    ],
+    "level": 3,
+    "mark": 13,
+    "position": "low Level 3",
+    "strands": [
+     {
+      "comment": "The economic paragraphs explain why voters lost faith (devaluation looked incompetent), which is Level 3 analysis, but the unions, Powell and campaign paragraphs describe each factor without saying how it compares with the economy.",
+      "level": "Level 2/3",
+      "name": "Analysis of the stated view"
+     },
+     {
+      "comment": "Good range for the stated factor: £800 million deficit, DEA, National Plan, 1966 crisis, Jenkins' austerity, 600,000 unemployed. The devaluation date is wrong and In Place of Strife is misdescribed, which weakens precision.",
+      "level": "Level 3",
+      "name": "Knowledge: range and depth"
+     },
+     {
+      "comment": "No criteria are set out. The conclusion says 'the economy was the main reason' without explaining why it outweighs the unions or Powell.",
+      "level": "Level 2",
+      "name": "Criteria and judgement"
+     }
+    ],
+    "strengths": [
+     "Precise opening knowledge of the inherited £800 million deficit and the reason Wilson resisted devaluation (fear of repeating 1949).",
+     "Links devaluation to 'the pound in your pocket' and to a loss of trust, which is the key analytical point the mark scheme looks for.",
+     "Covers all four counter-arguments the examiner report names: unions, In Place of Strife, Powell and the campaign."
+    ],
+    "why_not_higher": "The counter-factors are described rather than weighed against the economy, and the judgement is asserted, not reached through criteria, so it cannot reach mid Level 3 or above.",
+    "why_not_lower": "Explanation of how devaluation and austerity damaged Labour's credibility is analytical and linked to the question, and the knowledge on the economy is wide enough for Level 3."
+   },
+   "session": "June 2025",
+   "source": "typed",
+   "timed": true,
+   "type": "cause",
+   "who": "example-one",
+   "words": 393
+  },
+  {
+   "claim": "The main problem facing British governments in the 1970s came from the trade unions.",
+   "created": "2026-12-01T19:05:00.000Z",
+   "id": "ex1-2",
+   "level": 3,
+   "mark": 16,
+   "num": 2,
+   "qid": "June_2024-Q2",
+   "result": {
+    "accuracy": [
+     {
+      "correct": "1972 brought a state of emergency and power cuts. The three-day week ran from 1 January to March 1974, after the miners' overtime ban of November 1973.",
+      "tag": "dates and chronology",
+      "wrote": "The 1972 miners' strike ... forced Heath to introduce the three-day week"
+     },
+     {
+      "correct": "The IMF loan was agreed in late 1976 (about $3.9 billion), with spending cuts attached.",
+      "tag": "dates and chronology",
+      "wrote": "Labour had to borrow from the IMF in 1978"
+     }
+    ],
+    "caveat": "",
+    "could_have_used": [
+     "Social Contract 1974 as Labour's answer to union-inflation link",
+     "Internment 1971",
+     "Inflation peaked at about 27% in 1975"
+    ],
+    "examiner_watch": "The report credits detailed knowledge of strikes balanced by inflation, the oil crisis, the IMF and Northern Ireland. This answer meets the first three; Northern Ireland is the gap.",
+    "headline": "A clear argument that the economy, not the unions, was the main problem, with good knowledge; held back by a thin treatment of Northern Ireland and the EEC and by two date errors.",
+    "improvements": [
+     {
+      "fix": "Define 'main problem' in the introduction (for example: the problem that did most damage to governments' ability to govern, or that caused the others).",
+      "kind": "official requirement",
+      "tag": "criteria for judgement",
+      "why": "Gives Strand 3 explicit criteria and lets the conclusion test every factor against them."
+     },
+     {
+      "fix": "Give Northern Ireland a developed paragraph (internment August 1971, Bloody Sunday January 1972, direct rule March 1972) and judge whether it threatened governments as much as inflation did.",
+      "kind": "official requirement",
+      "tag": "counter-argument depth",
+      "why": "The mark scheme lists it as a counter-argument; at present it is asserted, so range is uneven."
+     },
+     {
+      "fix": "In the conclusion, concede what the unions did on their own (bringing down two governments) before explaining why inflation still ranks higher.",
+      "kind": "optional advice",
+      "tag": "weighing factors",
+      "why": "A weighed judgement deals with the strongest version of the stated view."
+     }
+    ],
+    "level": 3,
+    "mark": 16,
+    "position": "upper-mid Level 3",
+    "strands": [
+     {
+      "comment": "The link that inflation drove union militancy is a genuine analytical argument about the relationship between factors, and it is sustained into the conclusion.",
+      "level": "Level 3/4",
+      "name": "Analysis of the stated view"
+     },
+     {
+      "comment": "Strong on unions (Industrial Relations Act, Pentonville Five, Saltley, Wilberforce, 'Who governs Britain?'). Northern Ireland and the EEC are one or two lines each, and two dates are wrong.",
+      "level": "Level 3",
+      "name": "Knowledge: range and depth"
+     },
+     {
+      "comment": "The judgement is reached through a reason (inflation caused the strikes), but no explicit criteria define 'main problem', so Northern Ireland is not assessed against them.",
+      "level": "Level 3",
+      "name": "Criteria and judgement"
+     }
+    ],
+    "strengths": [
+     "Opening states a clear line of argument and a reason for it.",
+     "Uses the Pentonville Five and Wilberforce inquiry, both precise details the mark scheme rewards.",
+     "Connects the IMF cuts to the 5% pay limit and the Winter of Discontent, linking economy and unions."
+    ],
+    "why_not_higher": "Criteria are implicit; Northern Ireland and the EEC are listed, not evaluated; and the 1972 and IMF date errors reduce accuracy below the 'secure' knowledge Level 4 expects.",
+    "why_not_lower": "A sustained line of argument about cause and effect between inflation and union action, supported by precise union evidence, is above low Level 3."
+   },
+   "session": "June 2024",
+   "source": "typed",
+   "timed": true,
+   "type": "significance",
+   "who": "example-one",
+   "words": 380
+  },
+  {
+   "claim": "The poor management of the economy, in the years 1964–70, was the main reason for the Labour Party’s electoral defeat in 1970.",
+   "created": "2026-12-04T16:40:00.000Z",
+   "id": "ex1-3",
+   "level": 4,
+   "mark": 20,
+   "num": 1,
+   "qid": "June_2025-Q1",
+   "result": {
+    "accuracy": [
+     {
+      "correct": "Heath's conventional majority was 30 (Conservatives 46.4%, Labour 43.1%).",
+      "tag": "dates and chronology",
+      "wrote": "Heath's victory, with a majority of 43"
+     }
+    ],
+    "caveat": "",
+    "could_have_used": [
+     "Turnout fell to about 72%",
+     "Heath's campaign on prices ('at a stroke')"
+    ],
+    "examiner_watch": "Matches the strongest answers described in the report: extensive economic knowledge, In Place of Strife and Powell weighed against it.",
+    "headline": "Criteria set out and applied, counter-evidence weighed, and a sustained judgement: secure Level 4, with one inaccurate figure and a thin Powell paragraph.",
+    "improvements": [
+     {
+      "fix": "Develop Powell with evidence: Heath sacked him from the shadow cabinet in April 1968, and say what the uncertain evidence on West Midlands swing suggests, then rank him against your criteria.",
+      "kind": "optional advice",
+      "tag": "counter-argument depth",
+      "why": "The examiner report singled out Powell arguments as 'very interesting'; a developed version would add range at the top of Level 4."
+     },
+     {
+      "fix": "Use your second criterion more fully: name the late trade figures as the deficit released days before 18 June 1970.",
+      "kind": "optional advice",
+      "tag": "evidence explained",
+      "why": "Ties the campaign trigger directly to the stated factor and sharpens the judgement."
+     }
+    ],
+    "level": 4,
+    "mark": 20,
+    "position": "low Level 4",
+    "strands": [
+     {
+      "comment": "Explores the stated view and tests it against the strongest counter-evidence (the 1969 surplus and spring polls), then explains how In Place of Strife relates to the economic failure rather than treating it separately.",
+      "level": "Level 4",
+      "name": "Analysis of the stated view"
+     },
+     {
+      "comment": "Accurate and precise: 18 November 1967, $2.40, 28-day pause, June 1969 retreat, surplus by autumn 1969. Powell is thin and the size of Heath's majority is wrong.",
+      "level": "Level 4",
+      "name": "Knowledge: range and depth"
+     },
+     {
+      "comment": "Two clear criteria (damage to credibility; effect in the campaign) are set out and used in each paragraph and the conclusion.",
+      "level": "Level 4",
+      "name": "Criteria and judgement"
+     }
+    ],
+    "strengths": [
+     "Introduction sets criteria and a clear line of argument in three sentences.",
+     "Deals directly with the best counter-evidence (surplus by autumn 1969) instead of ignoring it.",
+     "Explains the relationship between In Place of Strife and the economic record, which is the kind of weighing the earlier attempt lacked."
+    ],
+    "why_not_higher": "The Powell paragraph is asserted rather than evidenced, and the campaign criterion is only partly developed, so the answer is secure Level 4 rather than high Level 4.",
+    "why_not_lower": "The criteria-led judgement and the analysis of how factors interact meet the Level 4 descriptors, not just Level 3's 'some analysis'."
+   },
+   "session": "June 2025",
+   "source": "typed",
+   "timed": true,
+   "type": "cause",
+   "who": "example-one",
+   "words": 535
+  }
+ ]
+}

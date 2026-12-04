@@ -146,7 +146,24 @@ mark sup,.mnote sup{font:700 13px Kalam,cursive;color:var(--red);margin-left:2px
 .mnote sup{margin:0 4px 0 0}
 .src li{margin:8px 0}
 .src code{font-size:13px;background:var(--tint);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
-.hist button{all:unset;cursor:pointer;color:var(--blue);text-decoration:underline}
+.hist button,.linkb{all:unset;cursor:pointer;color:var(--blue);text-decoration:underline}
+.grade{margin:14px 0 0;font-size:15px;color:var(--mute)}
+.grade b{color:var(--ink)}
+.fig.mini{min-height:90px;margin-top:8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.legend i.dash{width:18px;height:0;border-top:2px dashed var(--ink);border-radius:0;vertical-align:3px}
+table.grid td{font-size:14px}
+table.grid td.lv1{background:light-dark(#fbe3e1,#3a1b19)}
+table.grid td.lv2{background:light-dark(#fdeedd,#3a2a17)}
+table.grid td.lv3{background:light-dark(#e9eefb,#1b2440)}
+table.grid td.lv4{background:light-dark(#dff2e8,#143024)}
+.tally{display:grid;gap:6px;max-width:760px}
+.trow{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.tbar{height:14px;background:var(--tint);border-radius:3px;overflow:hidden}
+.tbar i{display:block;height:100%;background:var(--red)}
+@media(max-width:600px){.trow{grid-template-columns:minmax(0,1fr) auto}.tbar{grid-column:1/-1;grid-row:2}}
+.next{background:var(--tint);padding:8px 12px;border-radius:6px}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l) ": ";font-weight:600;color:var(--mute)}}
 </style>
 
@@ -244,7 +261,11 @@ const EXAMINER="Recurring Principal Examiner points for WHI01 1D (reports 2016-2
 const FEEDBACK_RULE="Feedback rule set by the student (15 November 2026): give the actual number of worthwhile corrections and important omissions, specific to this attempt and grounded in the criteria above. Do not pad, group artificially or hold back to fit a number. Explain each repair and why it would raise the mark. Keep official requirements separate from optional advice, and never invent fixed mark penalties or examiner preferences that the material does not support.";
 
 let Q=[],cur=null,fs={slot:0,type:"",key:true},imgs=[],sample=null,limits=null,db=null,canWrite=false,dl=null;
-let ATT=[],MODELS={},INS=null,EVID=null,viewAtt=null;
+let ALL=[],ATT=[],PROF="me",MODELS={},INS=null,INSM={},EVID=null,viewAtt=null;
+const PNAME={"example-one":"Example One"};
+const GB_SERIES="June 2026";
+const GRADES=[["A",38],["B",33],["C",29],["D",25],["E",21]];
+function setAll(x){ALL=x;ATT=ALL.filter(a=>(a.who||"me")===PROF);INS=INSM[PROF]||null}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const arr=a=>Array.isArray(a)?a:[];
@@ -256,7 +277,7 @@ const qAtt=id=>ATT.filter(a=>a.qid===id).sort((a,b)=>a.created<b.created?-1:1);
 /* ---------- storage ---------- */
 async function saveAttempt(a){
  if(db&&canWrite){try{await db.collection("attempts").doc(a.id).set(a);return "db"}catch(e){}}
- const l=ls.get("attempts")||[];l.push(a);ls.set("attempts",l);ATT=l;refresh();return "local";
+ const l=ls.get("attempts")||[];l.push(a);ls.set("attempts",l);setAll(l);refresh();return "local";
 }
 function refresh(){list();if(cur){histTab();if(!$("pHist").hidden)renderHist()}if(!$("vProg").hidden)renderProg()}
 
@@ -288,7 +309,7 @@ function pick(id,scroll){
  try{history.replaceState(null,"","#"+cur.id.replace("_","-").toLowerCase())}catch(e){}
  if(scroll&&innerWidth<=860)$("sheet").scrollIntoView({behavior:"smooth"});
 }
-function histTab(){const n=qAtt(cur.id).length;$("histTab").textContent="Your attempts"+(n?" ("+n+")":"")}
+function histTab(){const n=qAtt(cur.id).length;$("histTab").textContent=(PROF==="me"?"Your attempts":(PNAME[PROF]||PROF)+"'s attempts")+(n?" ("+n+")":"")}
 function tab(t){document.querySelectorAll(".tabs [data-t]").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));["pWrite","pModel","pHist"].forEach(x=>$(x).hidden=x!==t);if(t==="pModel")renderModel();if(t==="pHist")renderHist();}
 document.querySelector(".tabs").onclick=e=>{const b=e.target.closest("[data-t]");if(b)tab(b.dataset.t)};
 function count(){$("wc").textContent=($("ans").value.match(/\S+/g)||[]).length+" words"}
@@ -298,7 +319,7 @@ document.addEventListener("click",e=>{
  if(s){fs.slot=+s.dataset.s;chips();list()}
  if(t){fs.type=t.dataset.ty;chips();list()}
  if(b)pick(b.dataset.id,true);
- if(o){const a=ATT.find(x=>x.id===o.dataset.open);if(a){show("vMark");if(!cur||cur.id!==a.qid)pick(a.qid,false);viewAtt=a.id;tab("pHist");$("sheet").scrollIntoView({behavior:"smooth"})}}
+ if(o){const a=ALL.find(x=>x.id===o.dataset.open);if(a){show("vMark");if(!cur||cur.id!==a.qid)pick(a.qid,false);viewAtt=a.id;tab("pHist");$("sheet").scrollIntoView({behavior:"smooth"})}}
 });
 $("fkey").onclick=()=>{fs.key=!fs.key;chips();list()};
 $("ans").addEventListener("input",()=>{count();if(cur)ls.set("draft:"+cur.id,$("ans").value)});
@@ -390,7 +411,8 @@ $("mark").onclick=async()=>{
   const r=await sample.json(markPrompt(text),{modelTier:"complex",cache:false});
   if(typeof r!=="object"||r===null||typeof r.mark!=="number")throw{code:"invalid_json"};
   r.mark=Math.max(0,Math.min(25,Math.round(r.mark)));
-  const a={id:"a"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),qid:cur.id,session:cur.session,num:cur.num,claim:cur.claim,type:cur.type,created:new Date().toISOString(),words,timed:$("timed").checked,source:fromPhoto?"photo":"typed",mark:r.mark,level:lvlOf(r.mark),result:r,answer:text};
+  if(PROF!=="me"){PROF="me";setAll(ALL)}
+  const a={who:"me",id:"a"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),qid:cur.id,session:cur.session,num:cur.num,claim:cur.claim,type:cur.type,created:new Date().toISOString(),words,timed:$("timed").checked,source:fromPhoto?"photo":"typed",mark:r.mark,level:lvlOf(r.mark),result:r,answer:text};
   const where=await saveAttempt(a);
   $("result").innerHTML=renderResult(a,false);
   say(where==="db"?"Saved to your attempts.":"Saved in this browser only (your saved history isn't available in this view).");
@@ -403,6 +425,7 @@ function renderResult(a,old){
  const r=a.result||{},m=a.mark,lvl=lvlOf(m),L=(m/25*100).toFixed(1)+"%",q=Q.find(x=>x.id===a.qid)||cur;
  return `<div class="verdict"><div class="ring"><div><span class="m">${m}</span><span class="o">/25</span></div></div>
  <div><h2>Level ${lvl}${r.position?" · "+esc(r.position):""}</h2><p>${esc(r.headline)}</p>${old?`<p class="wc">Marked ${esc(fmtD(a.created))} · ${a.words} words · ${a.timed?"timed, closed book":"conditions not stated"}</p>`:""}</div></div>
+ ${gradeLine(m)}
  <div class="ruler"><div class="bands">${["L1 · 1–6","L2 · 7–12","L3 · 13–18","L4 · 19–25"].map((t,i)=>`<div class="${i+1===lvl?"on":""}">${t}</div>`).join("")}<span class="pin" data-l="calc(${L} - 1.5px)" style="left:${old?`calc(${L} - 1.5px)`:"0"}"></span></div>
  <div class="ticks"><span>0</span><span>6</span><span>12</span><span>18</span><span>25</span></div></div>
  <div class="strands">${arr(r.strands).map(s=>`<div class="strand"><div><h3>${esc(s.name)}</h3><span class="lv">${esc(s.level)}</span></div><p>${esc(s.comment)}</p></div>`).join("")}</div>
@@ -424,7 +447,7 @@ function plain(a){
  return [`## ${a.session} Question ${a.num}: ${a.mark}/25 (Level ${a.level})`,``,`Question: ${q.context||""} '${a.claim}' Assess this view using your own knowledge of the issue.`,`Marked: ${fmtD(a.created)} · ${a.words} words · ${a.timed?"timed, closed book":"conditions not stated"} · ${a.source==="photo"?"handwritten (transcribed)":"typed"}`,``,`**Verdict:** ${r.position||""}. ${r.headline||""}`,``,...arr(r.strands).map(s=>`- **${s.name}** (${s.level}): ${s.comment}`),``,`Why not lower: ${r.why_not_lower||""}`,`Why not higher: ${r.why_not_higher||""}`,``,`**To move up**`,...arr(r.improvements).map((f,i)=>`${i+1}. ${f.fix} (${f.why}) [${f.kind||""}]`),``,`**Accuracy repairs**`,...arr(r.accuracy).map(x=>`- ${x.wrote} → ${x.correct}`),``,`**Strengths**`,...arr(r.strengths).map(s=>"- "+s),``,`**Against the examiner report:** ${r.examiner_watch||""}`,``,`### My answer`,``,a.answer,``,`_Indicative mark by Claude using the official ${a.session} WHI01/1D mark scheme and examiner report; not an official Pearson mark._`,``].join("\n");
 }
 async function copy(txt,btn){try{await navigator.clipboard.writeText(txt);btn.textContent="Copied"}catch(e){btn.textContent="Copy blocked here"}}
-document.addEventListener("click",e=>{const c=e.target.closest("[data-copy]");if(c){const a=ATT.find(x=>x.id===c.dataset.copy);if(a)copy(plain(a),c)}});
+document.addEventListener("click",e=>{const c=e.target.closest("[data-copy]");if(c){const a=ALL.find(x=>x.id===c.dataset.copy);if(a)copy(plain(a),c)}});
 
 /* ---------- per-question history ---------- */
 function renderHist(){
@@ -444,72 +467,90 @@ const charts=new Map();
 function chart(el,pts,o={}){
  const draw=()=>{
   const W=el.clientWidth,H=el.clientHeight;if(!W)return;
-  const ml=34,mr=14,mt=10,mb=28,iw=W-ml-mr,ih=H-mt-mb,y=v=>mt+ih-(v/25)*ih,n=pts.length,x=i=>ml+(n<2?iw/2:i*(iw/(n-1)));
+  const ml=30,mr=o.grades?30:12,mt=12,mb=26,iw=W-ml-mr,ih=H-mt-mb,y=v=>mt+ih-(v/25)*ih,n=pts.length,x=i=>ml+(n<2?iw/2:i*(iw/(n-1)));
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Marks over time">`;
-  [[0,6,"var(--l1)"],[6,12,"var(--l2)"],[12,18,"var(--l3)"],[18,25,"var(--l4)"]].forEach(([a,b,c],i)=>{s+=`<rect x="${ml}" y="${y(b)}" width="${iw}" height="${y(a)-y(b)}" fill="${c}"/><text x="${ml+iw-4}" y="${y(b)+15}" text-anchor="end">L${i+1}</text>`});
-  [0,6,12,18,25].forEach(v=>{s+=`<text x="${ml-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
-  if(o.slots){[1,2,3,4].forEach(k=>{const idx=pts.map((p,i)=>[p,i]).filter(([p])=>p.num===k);if(idx.length>1)s+=`<polyline fill="none" stroke="${COL[k]}" stroke-width="2" opacity=".55" points="${idx.map(([p,i])=>x(i)+","+y(p.mark)).join(" ")}"/>`})}
-  else if(n>1)s+=`<polyline fill="none" stroke="var(--red)" stroke-width="2.5" points="${pts.map((p,i)=>x(i)+","+y(p.mark)).join(" ")}"/>`;
-  pts.forEach((p,i)=>{s+=`<circle cx="${x(i)}" cy="${y(p.mark)}" r="${o.small?6:5.5}" fill="${o.slots?COL[p.num]:"var(--red)"}" stroke="var(--paper)" stroke-width="2"><title>${esc(fmtD(p.created))}: ${esc(p.session)} Q${p.num}, ${p.mark}/25</title></circle>`;if(o.small||n<=12)s+=`<text x="${x(i)}" y="${y(p.mark)-10}" text-anchor="middle" style="fill:var(--ink)">${p.mark}</text>`});
-  const step=Math.max(1,Math.ceil(n/(W<520?4:8)));
-  pts.forEach((p,i)=>{if(i%step===0||i===n-1)s+=`<text x="${x(i)}" y="${H-8}" text-anchor="${n<2?"middle":i===0?"start":i===n-1?"end":"middle"}">${esc(new Date(p.created).toLocaleDateString(undefined,{day:"numeric",month:"short"}))}</text>`});
+  [[0,6,"var(--l1)"],[6,12,"var(--l2)"],[12,18,"var(--l3)"],[18,25,"var(--l4)"]].forEach(([a,b,c],i)=>{s+=`<rect x="${ml}" y="${y(b)}" width="${iw}" height="${y(a)-y(b)}" fill="${c}"/>`;if(!o.mini)s+=`<text x="${ml+6}" y="${y(b)+15}">Level ${i+1}</text>`});
+  if(!o.mini)[0,6,12,18,25].forEach(v=>{s+=`<text x="${ml-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
+  if(o.grades)GRADES.forEach(([g,m])=>{const v=m/2;if(v>0&&v<=25)s+=`<line x1="${ml}" x2="${ml+iw}" y1="${y(v)}" y2="${y(v)}" stroke="var(--ink)" stroke-dasharray="3 4" opacity=".35"/><text x="${ml+iw+6}" y="${y(v)+4}" style="fill:var(--ink)">${g}</text>`});
+  if(o.slots){[1,2,3,4].forEach(k=>{const idx=pts.map((p,i)=>[p,i]).filter(([p])=>p.num===k);if(idx.length>1)s+=`<polyline fill="none" stroke="${COL[k]}" stroke-width="2" opacity=".5" points="${idx.map(([p,i])=>x(i)+","+y(p.mark)).join(" ")}"/>`})}
+  else if(n>1)s+=`<polyline fill="none" stroke="${o.color||"var(--red)"}" stroke-width="2.5" points="${pts.map((p,i)=>x(i)+","+y(p.mark)).join(" ")}"/>`;
+  if(o.avg&&n>=3){const av=pts.map((p,i)=>{const w=pts.slice(Math.max(0,i-2),i+1);return w.reduce((t,q)=>t+q.mark,0)/w.length});s+=`<polyline fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 4" points="${av.map((v,i)=>x(i)+","+y(v)).join(" ")}"/>`}
+  pts.forEach((p,i)=>{s+=`<circle cx="${x(i)}" cy="${y(p.mark)}" r="${o.mini?4:6}" fill="${o.slots?COL[p.num]:(o.color||"var(--red)")}" stroke="var(--paper)" stroke-width="2"><title>${esc(fmtD(p.created))}: ${esc(p.session)} Q${p.num}, ${p.mark}/25</title></circle>`;if(!o.mini&&n<=14)s+=`<text x="${x(i)}" y="${y(p.mark)-11}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${p.mark}</text>`});
+  if(!o.mini){const step=Math.max(1,Math.ceil(n/(W<520?4:8)));pts.forEach((p,i)=>{if(i%step===0||i===n-1)s+=`<text x="${x(i)}" y="${H-7}" text-anchor="${n<2?"middle":i===0?"start":i===n-1?"end":"middle"}">${esc(new Date(p.created).toLocaleDateString(undefined,{day:"numeric",month:"short"}))}</text>`})}
   el.innerHTML=s+"</svg>";
  };
  if(charts.has(el))charts.get(el).disconnect();
  const ro=new ResizeObserver(draw);ro.observe(el);charts.set(el,ro);draw();
 }
 
+/* ---------- grades ---------- */
+function gradeOf(m){const p=m*2;for(const [g,b] of GRADES)if(p>=b)return g;return "U"}
+function gradeLine(m){return `<p class="grade"><b>Grade equivalent ≈ ${gradeOf(m)}</b>, if both your essays on the paper scored ${m}/25 (${m*2}/50). Based on the ${esc(GB_SERIES)} WHI01 boundaries: ${GRADES.map(([g,b])=>g+" "+b).join(" · ")} out of 50. One question is only half the paper, and boundaries move a few marks each series.</p>`}
+
 /* ---------- progress ---------- */
+function stLevel(s){const m=String(s||"").match(/[1-4]/g);if(!m)return 0;return m.map(Number).reduce((a,b)=>a+b,0)/m.length}
 function renderProg(){
  const P=$("vProg"),at=[...ATT].sort((a,b)=>a.created<b.created?-1:1);
- const store=db&&canWrite?"Your attempts are saved to your account, so they follow you to any device.":"Your attempts are being kept in this browser only.";
- if(!at.length){P.innerHTML=`<h3 class="sec" style="margin-top:0">My progress</h3><div class="empty">No marked essays yet. Mark your first answer and your scores, history and recurring mistakes build up here.<br><br>${store}</div>`;return}
- const avg=(at.reduce((s,a)=>s+a.mark,0)/at.length).toFixed(1),best=Math.max(...at.map(a=>a.mark)),last=at[at.length-1];
- const slot=k=>{const s=at.filter(a=>a.num===k);return s.length?`<div class="slot"><h5 style="color:${COL[k]}">Q${k} · ${SLOTS[k]}</h5><p>${s.length} attempt${s.length>1?"s":""} · average ${(s.reduce((t,a)=>t+a.mark,0)/s.length).toFixed(1)} · best ${Math.max(...s.map(a=>a.mark))} · latest ${s[s.length-1].mark}</p></div>`:`<div class="slot"><h5 style="color:${COL[k]}">Q${k} · ${SLOTS[k]}</h5><p>Not attempted yet</p></div>`};
- P.innerHTML=`<h3 class="sec" style="margin-top:0">My progress</h3>
- <div class="stats"><div><b>${at.length}</b><span>essays marked</span></div><div><b>${avg}</b><span>average mark</span></div><div><b>${best}</b><span>best mark</span></div><div><b>L${last.level}</b><span>latest level (${last.mark}/25)</span></div></div>
- <h4>Marks over time, coloured by question slot</h4>
+ const profs=[...new Set(ALL.map(a=>a.who||"me"))];if(!profs.includes("me"))profs.unshift("me");
+ const sel=profs.length>1?`<div class="chips" style="margin-bottom:10px">${profs.map(p=>`<button class="chip" data-prof="${esc(p)}" aria-pressed="${p===PROF}">${p==="me"?"My attempts":esc(PNAME[p]||p)}</button>`).join("")}</div>`:"";
+ const who=PROF==="me"?"":` <span class="tag">${esc(PNAME[PROF]||PROF)}: example, not your work</span>`;
+ const store=db&&canWrite?"Attempts are saved to your account, so they follow you to any device, and are copied into your History folder every evening.":"Attempts are being kept in this browser only.";
+ if(!at.length){P.innerHTML=`<h3 class="sec" style="margin-top:0">My progress</h3>${sel}<div class="empty">No marked essays yet. Mark your first answer and your scores, history and recurring mistakes build up here.<br><br>${store}</div>`;return}
+ const avg=at.reduce((s,a)=>s+a.mark,0)/at.length,best=Math.max(...at.map(a=>a.mark)),last=at[at.length-1],first=at[0];
+ const slot=k=>{const s=at.filter(a=>a.num===k);return `<div class="slot"><h5 style="color:${COL[k]}">Q${k} · ${SLOTS[k]}</h5>${s.length?`<p>${s.length} attempt${s.length>1?"s":""} · average ${(s.reduce((t,a)=>t+a.mark,0)/s.length).toFixed(1)} · best ${Math.max(...s.map(a=>a.mark))} · latest <b class="pen">${s[s.length-1].mark}</b></p><div class="fig mini" data-slot="${k}"></div>`:`<p>Not attempted yet</p>`}</div>`};
+ const rows=at.slice(-10);
+ P.innerHTML=`<h3 class="sec" style="margin-top:0">${PROF==="me"?"My progress":"Progress"}${who}</h3>${sel}
+ <div class="stats"><div><b>${at.length}</b><span>essays marked</span></div><div><b>${avg.toFixed(1)}</b><span>average mark (≈ ${gradeOf(Math.round(avg))})</span></div><div><b>${best}</b><span>best mark (≈ ${gradeOf(best)})</span></div><div><b class="pen">${last.mark}</b><span>latest, Level ${last.level} (≈ ${gradeOf(last.mark)})</span></div><div><b>${last.mark-first.mark>=0?"+":""}${last.mark-first.mark}</b><span>change since first essay</span></div></div>
+ <h4>Marks over time</h4>
+ <p class="wc">Dots are coloured by question slot. The dashed black line is your average over the last three essays; dashed grade lines show what each mark would mean on a whole paper.</p>
  <div class="fig" id="pfig"></div>
- <div class="slots" style="margin-top:14px">${[1,2,3,4].map(slot).join("")}</div>
+ <div class="legend">${[1,2,3,4].map(k=>`<span><i style="background:${COL[k]}"></i>Q${k} ${SLOTS[k]}</span>`).join("")}<span><i class="dash"></i>3-essay average</span></div>
+ <div class="slots" style="margin-top:16px">${[1,2,3,4].map(slot).join("")}</div>
+ <h4>Which skill is holding the mark back</h4>
+ <p class="wc">The examiner's level for each of the three strands, essay by essay (latest ${rows.length}). The lightest column is the one to work on.</p>
+ <div class="scroll"><table class="grid"><thead><tr><th>Essay</th><th>Analysis of the view</th><th>Knowledge</th><th>Criteria and judgement</th></tr></thead><tbody>${rows.map(a=>{const st=arr((a.result||{}).strands);return `<tr><td><button class="linkb" data-open="${a.id}">${esc(fmtD(a.created))} · ${esc(a.session)} Q${a.num}</button> <span class="pen">${a.mark}</span></td>${[0,1,2].map(i=>{const v=stLevel(st[i]&&st[i].level);return `<td class="lv${Math.round(v)}">${v?esc(st[i].level):"–"}</td>`}).join("")}</tr>`}).join("")}</tbody></table></div>
  <h3 class="sec">Recurring mistakes</h3>
  <div id="insights"></div>
  <h3 class="sec">Every attempt</h3>
- <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Question</th><th>Mark</th><th></th></tr></thead><tbody>${[...at].reverse().map(a=>`<tr><td class="n" data-l="Date">${esc(fmtD(a.created))}</td><td data-l="Question">${esc(a.session)} Q${a.num}: ${esc(a.claim)}</td><td class="n pen" data-l="Mark">${a.mark}/25 · L${a.level}</td><td><button class="btn q s" data-open="${a.id}">Open</button></td></tr>`).join("")}</tbody></table></div>
+ <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Question</th><th>Mark</th><th></th></tr></thead><tbody>${[...at].reverse().map(a=>`<tr><td class="n" data-l="Date">${esc(fmtD(a.created))}</td><td data-l="Question">${esc(a.session)} Q${a.num}: ${esc(a.claim)}</td><td class="n pen" data-l="Mark">${a.mark}/25 · L${a.level} · ≈${gradeOf(a.mark)}</td><td><button class="btn q s" data-open="${a.id}">Open</button></td></tr>`).join("")}</tbody></table></div>
  <h3 class="sec">Export</h3>
- <p style="max-width:70ch">One document with every question, your full answer, the mark and all the feedback, oldest first. Paste it into ChatGPT or save it to your folder.</p>
+ <p style="max-width:70ch">One document with every question, the full answer, the mark and all the feedback, oldest first. Paste it into ChatGPT or save it to your folder.</p>
  <div class="acts"><button class="btn q" id="expCopy">Copy everything</button><button class="btn q" id="expSave">Save as a file</button></div>
  <p class="note">${store}</p>`;
- chart($("pfig"),at,{slots:true});
+ chart($("pfig"),at,{slots:true,avg:true,grades:true});
+ P.querySelectorAll("[data-slot]").forEach(el=>{const k=+el.dataset.slot;chart(el,at.filter(a=>a.num===k),{mini:true,color:COL[k]})});
  renderIns();
  $("expCopy").onclick=e=>copy(exportMd(),e.target);
- $("expSave").onclick=async e=>{if(!dl){e.target.textContent="Saving isn't available here; use Copy";return}try{const r=await dl.save({filename:"Britain essay marker - all attempts.md",data:exportMd()});e.target.textContent=r&&r.status==="saved"?"Saved":"Save as a file"}catch(err){e.target.textContent="Couldn't save; use Copy"}};
+ $("expSave").onclick=async e=>{if(!dl){e.target.textContent="Saving isn't available here; use Copy";return}try{const r=await dl.save({filename:`Britain essay marker - ${PROF==="me"?"all attempts":PNAME[PROF]||PROF}.md`,data:exportMd()});e.target.textContent=r&&r.status==="saved"?"Saved":"Save as a file"}catch(err){e.target.textContent="Couldn't save; use Copy"}};
 }
-function exportMd(){const at=[...ATT].sort((a,b)=>a.created<b.created?-1:1);return `# Britain WHI01/1D essay attempts\n\nExported ${new Date().toLocaleString()} · ${at.length} marked essays\n\n`+at.map(plain).join("\n---\n\n")}
+document.addEventListener("click",e=>{const p=e.target.closest("[data-prof]");if(p){PROF=p.dataset.prof;setAll(ALL);refresh();renderProg()}});
+function exportMd(){const at=[...ATT].sort((a,b)=>a.created<b.created?-1:1);return `# Britain WHI01/1D essay attempts${PROF==="me"?"":" ("+(PNAME[PROF]||PROF)+", example)"}\n\nExported ${new Date().toLocaleString()} · ${at.length} marked essays\n\n`+at.map(plain).join("\n---\n\n")}
 
 function tagTally(){
- const t={};ATT.forEach(a=>{const r=a.result||{};[...arr(r.improvements),...arr(r.accuracy)].forEach(x=>{const k=String(x.tag||"").toLowerCase().trim();if(k)t[k]=(t[k]||0)+1})});
- return Object.entries(t).sort((a,b)=>b[1]-a[1]).slice(0,10);
+ const t={};ATT.forEach(a=>{const r=a.result||{},seen=new Set();[...arr(r.improvements),...arr(r.accuracy)].forEach(x=>{const k=String(x.tag||"").toLowerCase().trim();if(k&&!seen.has(k)){seen.add(k);t[k]=(t[k]||0)+1}})});
+ return Object.entries(t).sort((a,b)=>b[1]-a[1]).slice(0,8);
 }
 function renderIns(){
- const el=$("insights");if(!el)return;const tally=tagTally(),stale=INS&&INS.count!==ATT.length;
- el.innerHTML=`${tally.length?`<p>Most frequent feedback tags so far: ${tally.map(([k,n])=>`<span class="tag">${esc(k)} <span class="cnt">×${n}</span></span>`).join(" ")}</p>`:""}
- ${INS?`<p class="wc">Analysis of ${INS.count} essay${INS.count>1?"s":""}, ${esc(fmtD(INS.created))}${stale?" · new attempts since, so run it again":""}</p>${arr(INS.patterns).map(p=>`<div class="pat"><h5>${esc(p.title)} <span class="cnt">${esc(p.count)}</span></h5><p>${esc(p.detail)}</p><p><b>Fix:</b> ${esc(p.fix)}</p>${p.drill?`<p><b>Practice:</b> ${esc(p.drill)}</p>`:""}</div>`).join("")}${INS.next_focus?`<p><b>Next focus:</b> ${esc(INS.next_focus)}</p>`:""}`:`<p style="max-width:70ch">Claude reads all your marked essays together and lists the mistakes that keep coming back, with a fix for each.</p>`}
- <div class="acts"><button class="btn${INS?" q":""}" id="insBtn" ${ATT.length<2?"disabled":""}>${INS?"Run the analysis again":"Find my recurring mistakes"}</button></div>${ATT.length<2?`<p class="note">Needs at least two marked essays.</p>`:""}<p class="status" id="insStatus"></p>`;
+ const el=$("insights");if(!el)return;const tally=tagTally(),stale=INS&&INS.count!==ATT.length,n=ATT.length;
+ el.innerHTML=`${tally.length?`<p class="wc">How many of the ${n} essays each kind of repair came up in:</p><div class="tally">${tally.map(([k,c])=>`<div class="trow"><span>${esc(k)}</span><span class="tbar"><i style="width:${(c/n*100).toFixed(0)}%"></i></span><span class="pen">${c} of ${n}</span></div>`).join("")}</div>`:""}
+ ${INS?`<p class="wc" style="margin-top:16px">Claude's analysis of ${INS.count} essay${INS.count>1?"s":""}, ${esc(fmtD(INS.created))}${stale?" · there are new essays since, so run it again":""}</p>${arr(INS.patterns).map(p=>`<div class="pat"><h5>${esc(p.title)} <span class="cnt">${esc(p.count)}</span></h5><p>${esc(p.detail)}</p><p><b>Fix:</b> ${esc(p.fix)}</p>${p.drill?`<p><b>Practice:</b> ${esc(p.drill)}</p>`:""}</div>`).join("")}${INS.next_focus?`<p class="next"><b>Next focus:</b> ${esc(INS.next_focus)}</p>`:""}`:`<p style="max-width:70ch;margin-top:12px">Claude reads all the marked essays together and lists the mistakes that keep coming back, with a fix and a practice task for each.</p>`}
+ <div class="acts"><button class="btn${INS?" q":""}" id="insBtn" ${n<2?"disabled":""}>${INS?"Run the analysis again":"Find my recurring mistakes"}</button></div>${n<2?`<p class="note">Needs at least two marked essays.</p>`:""}<p class="status" id="insStatus"></p>`;
  const b=$("insBtn");if(b)b.onclick=analyse;
 }
 async function analyse(){
  if(!sample){say("This needs the page open inside Claude.",1,$("insStatus"));return}
- const b=$("insBtn");b.disabled=true;say("Reading all your marked essays… about a minute.",0,$("insStatus"));
+ const b=$("insBtn");b.disabled=true;say("Reading all the marked essays… about a minute.",0,$("insStatus"));
  const at=[...ATT].sort((a,b)=>a.created<b.created?-1:1).slice(-30);
  const dump=at.map(a=>{const r=a.result||{};return `[${fmtD(a.created)}] ${a.session} Q${a.num} '${a.claim}' = ${a.mark}/25 (${r.position||""})\nStrands: ${arr(r.strands).map(s=>s.name+": "+s.level).join("; ")}\nImprovements: ${arr(r.improvements).map(f=>f.fix+(f.tag?" {"+f.tag+"}":"")).join(" | ")}\nAccuracy: ${arr(r.accuracy).map(x=>x.wrote+" -> "+x.correct).join(" | ")}`}).join("\n\n");
  try{
-  const r=await sample.json(`You are an experienced Edexcel IAL History teacher reviewing one student's marked WHI01/1D Britain 1964–90 essays (25-mark 'Assess this view' questions). Below is the feedback from each marking, oldest first. Identify the mistakes and weaknesses that RECUR across two or more essays: skills (use of the stated view, criteria for judgement, date range, balance, structure) and knowledge (repeated factual errors or thin topics). Ignore one-off slips. Note whether each pattern is improving or persisting in later essays. ${FEEDBACK_RULE.replace("this attempt","these attempts")}
+  const r=await sample.json(`You are an experienced Edexcel IAL History teacher reviewing one student's marked WHI01/1D Britain 1964–90 essays (25-mark 'Assess this view' questions). Below is the feedback from each marking, oldest first. Identify the mistakes and weaknesses that RECUR across two or more essays: skills (use of the stated view, criteria for judgement, date range, balance, structure) and knowledge (repeated factual errors or thin topics). Ignore one-off slips. Say whether each pattern is improving or persisting in later essays. ${FEEDBACK_RULE.replace("this attempt","these attempts")}
 
 Reply with ONLY JSON: {"patterns":[{"title":"short name","count":"in 3 of 5 essays","detail":"what keeps happening, with examples from named essays, and whether it is improving","fix":"the exact repair","drill":"one short practice task"}],"next_focus":"one or two sentences"}
 
 ${dump}`,{modelTier:"complex",cache:false});
-  INS={patterns:arr(r.patterns),next_focus:r.next_focus||"",count:ATT.length,created:new Date().toISOString()};
-  if(db&&canWrite){try{await db.doc("insights/latest").set(INS)}catch(e){}}else ls.set("insights",INS);
+  const v={patterns:arr(r.patterns),next_focus:r.next_focus||"",count:ATT.length,created:new Date().toISOString()};
+  INSM[PROF]=v;INS=v;
+  if(db&&canWrite){try{await db.doc("insights/"+(PROF==="me"?"latest":PROF)).set(v)}catch(e){}}else ls.set("insights",v);
   renderIns();
  }catch(e){say(why(e),1,$("insStatus"));b.disabled=false}
 }
@@ -584,6 +625,7 @@ function renderSources(){
  <li><b>Examiner reports.</b> Each question's own comment is used where Pearson published one. Pearson gave no question-by-question comment for ${noRep.map(esc).join(", ")} (small entries; there is no January 2019 report at all), so those questions use only the recurring points below.</li>
  <li><b>Pearson IAL History Exemplars, Unit 1 WHI01 (Issue 1, January 2018).</b> The examiner commentaries on what separates Level 3 from mid and high Level 4. In your folder: <code>01 Unit 1 - Britain 1964-90/06 Specification and Exemplars</code>.</li>
  <li><b>Your Essential evidence bank (6 November 2026, 225 packets).</b> Model answers draw their facts from it and cite packet numbers. In your folder: <code>01 Unit 1 - Britain 1964-90/02 Revision Banks/02 Essential Evidence Bank</code>.</li>
+ <li><b>Pearson IAL grade boundaries, June 2026</b> (WHI01 1D: A 38, B 33, C 29, D 25, E 21 out of 50). Used for the rough grade shown beside each mark. Earlier series are in <code>05 Shared Guides and Study Log/02 Specification and Official Guides/Grade boundaries - all four papers.md</code>.</li>
  <li><b>Your feedback rule (15 November 2026).</b> Every worthwhile correction, with no cap and no padding, and official requirements kept separate from optional advice.</li>
  <li><b>Who marks.</b> Claude marks on your own Claude account each time you press Mark. Handwriting is transcribed by Claude first, so check the text before marking.</li>`;
  $("srcRec").innerHTML=RECUR.map(r=>`<li>${esc(r)}</li>`).join("");
@@ -597,7 +639,7 @@ fetch("questions.json").then(r=>r.json()).then(d=>{
  pick(hit?hit.id:Q.find(q=>q.key).id,false);
 }).catch(()=>{$("list").innerHTML='<li style="padding:12px">The question bank failed to load. Reload the page.</li>'});
 
-ATT=ls.get("attempts")||[];INS=ls.get("insights");
+INSM.me=ls.get("insights");setAll(ls.get("attempts")||[]);
 (async()=>{
  const c=window.claude;
  const [s,d,u,w]=await Promise.all(["sample","db","user","downloads"].map(n=>c?.use?.(n).catch(()=>null)??null));
@@ -607,9 +649,9 @@ ATT=ls.get("attempts")||[];INS=ls.get("insights");
  else say("Marking works when this page is opened inside Claude. You can still browse the questions and mark schemes.");
  if(db&&canWrite){
   const local=ls.get("attempts")||[];
-  db.collection("attempts").onSnapshot(sn=>{ATT=sn.docs.map(x=>x.data());refresh()},()=>{});
+  db.collection("attempts").onSnapshot(sn=>{setAll(sn.docs.map(x=>x.data()));refresh()},()=>{});
   db.collection("models").onSnapshot(sn=>{sn.docs.forEach(x=>{MODELS[x.id]=x.data()});if(cur&&!$("pModel").hidden)renderModel()},()=>{});
-  db.doc("insights/latest").onSnapshot(sn=>{if(sn.exists){INS=sn.data();renderIns()}},()=>{});
+  db.collection("insights").onSnapshot(sn=>{sn.docs.forEach(x=>{INSM[x.id==="latest"?"me":x.id]=x.data()});INS=INSM[PROF]||null;renderIns()},()=>{});
   for(const a of local){try{await db.collection("attempts").doc(a.id).set(a)}catch(e){break}}
   if(local.length)ls.set("attempts",[]);
  }else if(db){

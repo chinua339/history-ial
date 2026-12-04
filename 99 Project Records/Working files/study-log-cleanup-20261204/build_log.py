@@ -19,6 +19,8 @@ sessions = sorted(json.loads((FOLDER / "sessions.json").read_text(encoding="utf-
 mp = FOLDER / "marker-attempts.json"
 attempts = json.loads(mp.read_text(encoding="utf-8")).get("attempts", []) if mp.exists() else []
 attempts.sort(key=lambda a: a.get("created", ""))
+examples = [a for a in attempts if (a.get("who") or "me") != "me"]
+attempts = [a for a in attempts if (a.get("who") or "me") == "me"]
 
 def d(iso, year=True):
     x = datetime.date.fromisoformat(iso[:10])
@@ -111,6 +113,9 @@ def detail(s):
     if s.get("evidence_entries_added"): out += "<h4>Added to my evidence bank</h4>" + ul(s["evidence_entries_added"], "small")
     if notes_for(s): out += f'<h4>Recording notes</h4><ul class="small">{"".join(notes_for(s))}</ul>'
     return '<section class="card">' + out + '</section>'
+if examples:
+    marked += (f'<p class="small" style="margin-top:12px"><b>Example attempts (not Chinua\'s work):</b> {len(examples)} essays by a demonstration profile, '
+               f'marks {", ".join(str(a.get("mark")) for a in examples)}. They are kept in the Essay marker\'s Examples folder and are not counted in any total here.</p>')
 notes = "".join(detail(s) for s in reversed(sessions))
 today = datetime.date.today()
 
