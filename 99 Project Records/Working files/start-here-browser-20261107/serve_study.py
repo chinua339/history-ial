@@ -113,6 +113,12 @@ class Handler(BaseHTTPRequestHandler):
                 return self.reply(404, b'Not found.', 'text/plain', body)
             if mount == 'files' and tail in NAVIGATION_PAGES:
                 target = NAVIGATION_PAGES[tail].resolve()
+            if target == HOME_PAGE and not target.exists():
+                try:
+                    import build_start_page
+                    build_start_page.build()
+                except Exception:
+                    pass
             if not target.is_relative_to(root) or not target.exists():
                 return self.reply(404, page('File not found', '<p>This study file is not available at this address.</p>'), body=body)
             if target.is_dir():
@@ -196,5 +202,10 @@ class Handler(BaseHTTPRequestHandler):
             self.reply(404, b'File unavailable.', 'text/plain', body)
 
 if __name__ == '__main__':
+    try:
+        import build_start_page
+        build_start_page.build()
+    except Exception:
+        pass
     print(ORIGIN + BASE, flush=True)
     ThreadingHTTPServer(('127.0.0.1', PORT), Handler).serve_forever()
