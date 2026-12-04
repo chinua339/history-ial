@@ -1,9 +1,9 @@
 {
   "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/04 - The pressure for change 1954-65.html",
-  "source_sha256": "0ebd32aa9394fcea169be9153652ec80f59c77f90f2818ea21c257f4fef7420d",
+  "source_sha256": "4d0da1d618e624a171285c9f3abb8bf461f9999b85560cec67ac6f695f03ec53",
   "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/04 - The pressure for change 1954-65.pdf",
-  "output_sha256": "70119875a069266a0b7a3bf3ebf53ba63bbf213f46f2776f66201efeed960bfc",
-  "pages": 13,
+  "output_sha256": "19a3a469c4a031f2be7d20455726103d0b7176f046d0894e426b5e411ed805f3",
+  "pages": 14,
   "title": "04 - The pressure for change 1954-65",
   "browser": "158.0.8127.36",
   "background": "rgb(251, 243, 228)",
@@ -65,10 +65,11 @@
     1654,
     1777,
     1435,
-    1543,
+    1584,
     1436,
     1780,
-    2862
+    2790,
+    339
   ],
   "visual_review": "99 Project Records/Working files/history-course-redesign/usa/USA-REVIEW.md",
   "format_version": "1.4.2"

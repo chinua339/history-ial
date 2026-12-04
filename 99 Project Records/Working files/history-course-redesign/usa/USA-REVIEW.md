@@ -16,8 +16,8 @@ Author and reviewer: Claude Code (this is a Claude self-review, not a Codex, sub
 - Weakest evidence: relief shares and black WPA share given as ranges; Black Cabinet size approximate.
 
 ## Chapter 04 — The pressure for change 1954–65
-- READ 13 pages; TEST 12 pages. Section A walkthrough: June 2025 Q1 (Birmingham clergymen's letter and King's letter; mark scheme used, as Source 2's text did not extract from the paper). Essay: June 2024 Q3 (King's contribution, 1933–68), with mark scheme.
-- Corrections recorded: tutor notes call Parks an SCLC activist (NAACP; SCLC founded 1957) and date Kennedy's death to December 1963 (November); textbook "Selma to Alabama".
+- READ 14 pages (13 at first release; one page added by the 1960 correction below); TEST 12 pages. Section A walkthrough: June 2025 Q1 (Birmingham clergymen's letter and King's letter; mark scheme used, as Source 2's text did not extract from the paper). Essay: June 2024 Q3 (King's contribution, 1933–68), with mark scheme.
+- Corrections recorded: tutor notes call Parks an SCLC activist (NAACP; SCLC founded 1957) and date Kennedy's death to December 1963 (November); textbook "Selma to Alabama". Later correction (4 Dec, during Chapter 07): the reading said half of black Americans lived outside the South by 1960; corrected to about four in ten (census: about 60 per cent in the South in 1960).
 
 ## Chapter 05 — Landmark laws and a divided movement 1964–68
 - READ 12 pages; TEST 13 pages. Section A walkthrough: June 2018 Q1 (Malcolm X, 12 March 1964; Sir Patrick Dean, 5 August 1966), with mark scheme and examiners' report warnings. Essay: January 2024 Q3 (Johnson vs Roosevelt), with mark scheme and report.
@@ -27,3 +27,7 @@ Author and reviewer: Claude Code (this is a Claude self-review, not a Codex, sub
 - READ 14 pages; TEST 13 pages. Section A walkthrough: June 2024 Q1 (New York Times 4 Nov 2008; Politico 5 Nov 2008), with mark scheme and report. Essay: January 2022 Q3 (Obama's election as most significant event, 1954–2009), with mark scheme and report.
 - No textbook covers this topic: content rests on the specification, topic guide, mark schemes, past-paper sources, the tutor's notes and standard published figures (Census, Joint Center, exit polls, BLS, Pew, Orfield), all marked "standard" in endnotes. This is the chapter with the weakest independent sourcing; figures should be treated as approximate.
 - Corrections recorded: June 2024 MS "two days after" (one day); MS $650m fundraising vs usual ~$750m; Politico's 334 electoral votes (final 365) and its turnout claim; tutor's "four times" fundraising ratio and "did not advance notably" on representation; textbook's five officers in the Rodney King case (four tried). Unchecked figures (MS 300,000 suburban movers; tutor's 300,000 Florida registrations) flagged or omitted.
+
+## Chapter 07 — The five themes 1865–2009
+- READ 14 pages; TEST 13 pages. A synthesis chapter for Section B: how questions use date ranges, each theme across the five key topics with patterns and judgements, official questions grouped by theme, turning points. TEST: mark-scheme level targets; complete plans for January 2021 Q2 (tension mainly in the South, 1883–2009) and January 2017 Q3 (presidents hindered more than helped, 1865–2009). No Section A walkthrough (Section A method is covered by guide 00).
+- Corrections recorded: January 2017 MS (EO 8802 did not cover the armed forces; Andrew Johnson's "literacy tests" overstated; post-2009 Obama points); January 2021 MS (90 per cent in "former confederate states" in 1900; New Deal "racial quotas" and migration). January 2019 Q2 wording taken from the MS (question paper is a scan).
