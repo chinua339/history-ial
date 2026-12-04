@@ -5,22 +5,27 @@
 <style>
 /* VOICE everyday study tool, exam-serious
    IDEA a Pearson answer booklet handed back with an examiner's red pen
-   PICTURE the 0-25 level ruler with the mark circled in red, plus three strand rows
+   PICTURE the 0-25 level ruler with the mark circled in red; on Progress, marks over time across the four level bands
    COLOUR white paper, near-black ink, examiner red #d7261e leading, ink blue #1d3c8f supporting
-   TYPE Sofia Sans Condensed 800 + Instrument Sans, Kalam for the red-pen marks only
-   LAYOUT laptop: question list left (320px), script right; phone: title, question picker, script, result */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--paper:light-dark(#ffffff,#1a1c20);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a8a7a3);--rule:light-dark(#dcdad5,#34363b);--tint:light-dark(#f4f3f0,#202227);--red:light-dark(#d7261e,#ff6a5c);--redt:light-dark(#fdecea,#3a1b19);--blue:light-dark(#1d3c8f,#8fb0ff);--bluet:light-dark(#e9eefb,#1b2440)}
+   TYPE Sofia Sans Condensed 800 + Instrument Sans, Kalam for red-pen marks only
+   LAYOUT laptop: question list left, script right; Progress: chart full width, slots and table below; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--paper:light-dark(#ffffff,#1a1c20);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#5b5b5b,#a8a7a3);--rule:light-dark(#dcdad5,#34363b);--tint:light-dark(#f4f3f0,#202227);--red:light-dark(#d7261e,#ff6a5c);--redt:light-dark(#fdecea,#3a1b19);--blue:light-dark(#1d3c8f,#8fb0ff);--bluet:light-dark(#e9eefb,#1b2440);--l1:light-dark(#f7f6f3,#1d1f23);--l2:light-dark(#f1efea,#212328);--l3:light-dark(#eae7e0,#26282d);--l4:light-dark(#e2ded5,#2c2e34)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
-header{border-bottom:3px solid var(--ink);padding-block:22px 14px}
-header .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px}
+header{border-bottom:3px solid var(--ink);padding-block:22px 0}
+header .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px}
 h1{font:800 clamp(34px,5vw,50px)/1.02 "Sofia Sans Condensed",sans-serif;letter-spacing:-.02em;margin:0}
 .sub{color:var(--mute);margin:4px 0 0;max-width:62ch}
 .ref{font-weight:600;white-space:nowrap;border:1.5px solid var(--ink);padding:4px 10px;border-radius:4px}
-main.wrap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;padding-block:22px 60px}
-@media(max-width:860px){main.wrap{grid-template-columns:minmax(0,1fr)}}
+nav{display:flex;gap:4px;margin-top:16px;overflow-x:auto}
+nav button{font:700 16px "Instrument Sans";background:none;border:0;border-bottom:4px solid transparent;padding:10px 14px;color:var(--mute);cursor:pointer;min-height:44px;white-space:nowrap}
+nav button[aria-current=true]{color:var(--ink);border-bottom-color:var(--red)}
+.view{padding-block:22px 60px}
+#vMark{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px}
+@media(max-width:860px){#vMark{grid-template-columns:minmax(0,1fr)}}
 .side{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);display:flex;flex-direction:column;gap:10px}
 @media(max-width:860px){.side{position:static;max-height:none}}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -47,12 +52,13 @@ main.wrap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:2
 .assess{margin:6px 0 0;font-weight:600}
 .tip{margin-top:14px;border-left:3px solid var(--blue);background:var(--bluet);padding:10px 14px;font-size:15px}
 .tip b{color:var(--blue)}
-.tabs{display:flex;gap:0;margin:22px 0 0;border-bottom:1.5px solid var(--ink)}
-.tabs button{font:600 15px "Instrument Sans";background:none;border:0;border-bottom:3px solid transparent;padding:10px 16px;margin-bottom:-1.5px;color:var(--mute);cursor:pointer;min-height:44px}
+.tabs{display:flex;margin:22px 0 0;border-bottom:1.5px solid var(--ink);overflow-x:auto}
+.tabs button{font:600 15px "Instrument Sans";background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;margin-bottom:-1.5px;color:var(--mute);cursor:pointer;min-height:44px;white-space:nowrap}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
-textarea{width:100%;min-height:340px;font:16px/1.7 "Instrument Sans";color:var(--ink);background:repeating-linear-gradient(var(--paper) 0 26.2px,var(--rule) 26.2px 27.2px);background-attachment:local;border:1px solid var(--rule);border-top:0;padding:4px 14px 14px;resize:vertical;line-height:27.2px}
+.sw{display:flex;gap:8px;margin:12px 0 0}
+textarea{width:100%;min-height:340px;font:16px "Instrument Sans";color:var(--ink);background:repeating-linear-gradient(var(--paper) 0 26.2px,var(--rule) 26.2px 27.2px);background-attachment:local;border:1px solid var(--rule);padding:4px 14px 14px;resize:vertical;line-height:27.2px;margin-top:10px}
 textarea:focus{outline:2px solid var(--blue);outline-offset:-2px}
-.drop{border:2px dashed var(--rule);border-top:0;padding:26px 16px;text-align:center;color:var(--mute)}
+.drop{border:2px dashed var(--rule);padding:26px 16px;text-align:center;color:var(--mute);margin-top:10px}
 .drop.over{border-color:var(--blue);background:var(--bluet)}
 .drop label{color:var(--blue);font-weight:600;cursor:pointer;text-decoration:underline}
 .thumbs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
@@ -66,17 +72,17 @@ textarea:focus{outline:2px solid var(--blue);outline-offset:-2px}
 .btn:hover{filter:brightness(1.07)}
 .btn:disabled{opacity:.5;cursor:default}
 .btn.q{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.s{font-size:14px;padding:8px 14px;min-height:38px}
 .chk{display:flex;gap:8px;align-items:center;font-size:15px}
 .chk input{width:18px;height:18px}
 .status{margin-top:16px;font-size:15px;color:var(--mute)}
 .status.err{color:var(--red)}
 .pen{font-family:Kalam,cursive;color:var(--red)}
-#result{margin-top:26px}
-.verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;border-top:3px solid var(--ink);padding-top:18px}
+.verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;border-top:3px solid var(--ink);padding-top:18px;margin-top:26px}
 .ring{width:118px;height:118px;border:3.5px solid var(--red);border-radius:50% 46% 52% 48%;display:grid;place-items:center;transform:rotate(-6deg);text-align:center;line-height:1}
 .ring .m{font:700 46px Kalam,cursive;color:var(--red)}
 .ring .o{font:700 16px Kalam,cursive;color:var(--red);display:block}
-.verdict h2{font:800 clamp(26px,3.4vw,34px)/1.05 "Sofia Sans Condensed";margin:0 0 6px;letter-spacing:-.01em}
+.verdict h2{font:800 clamp(26px,3.4vw,34px)/1.05 "Sofia Sans Condensed";margin:0 0 6px}
 .verdict p{margin:0}
 .ruler{margin:22px 0 6px}
 .bands{display:grid;grid-template-columns:6fr 6fr 6fr 7fr;height:44px;position:relative;border:1.5px solid var(--ink);border-radius:4px}
@@ -84,9 +90,9 @@ textarea:focus{outline:2px solid var(--blue);outline-offset:-2px}
 .bands div:last-child{border-right:0}
 .bands div.on{background:var(--redt);color:var(--red)}
 .pin{position:absolute;top:-10px;bottom:-10px;width:3px;background:var(--red);border-radius:2px;transition:left .6s ease}
-.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;margin-top:4px}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:4px}
 @media(prefers-reduced-motion:reduce){.pin{transition:none}}
-.strands{display:grid;gap:0;margin:18px 0;border-top:1px solid var(--rule)}
+.strands{margin:18px 0;border-top:1px solid var(--rule)}
 .strand{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 18px;padding:12px 0;border-bottom:1px solid var(--rule)}
 @media(max-width:600px){.strand{grid-template-columns:minmax(0,1fr)}.verdict{grid-template-columns:minmax(0,1fr)}}
 .strand h3{margin:0;font-size:15px}
@@ -96,6 +102,7 @@ textarea:focus{outline:2px solid var(--blue);outline-offset:-2px}
 .why div{background:var(--tint);padding:12px 14px;border-radius:6px;font-size:15px}
 .why b{display:block;margin-bottom:2px}
 h4{font:800 22px/1.1 "Sofia Sans Condensed";margin:26px 0 8px}
+h3.sec{font:800 clamp(24px,3vw,30px)/1.1 "Sofia Sans Condensed";margin:34px 0 10px}
 ul.fb{margin:0;padding-left:20px}
 ul.fb li{margin:6px 0}
 .fix{border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:12px 0}
@@ -105,33 +112,61 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{font-size:13px;color:var(--mute)}
 td.x{text-decoration:line-through;text-decoration-color:var(--red);color:var(--mute)}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
 .scroll{overflow-x:auto}
 details{margin-top:18px;border-top:1px solid var(--rule);padding-top:10px}
 summary{cursor:pointer;font-weight:600}
-details ul{font-size:15px}
+details ul,details p{font-size:15px}
 .note{font-size:13px;color:var(--mute);margin-top:20px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l) ": ";font-weight:600;color:var(--mute);text-decoration:none}}
+.fig{position:relative;min-height:300px;margin-top:8px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig.sm{min-height:170px}
+svg text{font:13px "Instrument Sans";fill:var(--mute);paint-order:stroke;stroke:var(--paper);stroke-width:4px}
+.empty{background:var(--tint);border-radius:6px;padding:22px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px;margin:8px 0 6px}
+.stats div{border-top:3px solid var(--ink);padding-top:8px}
+.stats b{display:block;font:800 clamp(30px,4vw,42px)/1 "Sofia Sans Condensed"}
+.stats span{font-size:14px;color:var(--mute)}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.slot{border:1px solid var(--rule);border-radius:6px;padding:14px}
+.slot h5{margin:0;font-size:15px}
+.slot p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.pat{border-left:3px solid var(--red);padding:4px 0 4px 14px;margin:14px 0}
+.pat h5{margin:0;font-size:17px}
+.pat p{margin:4px 0;font-size:15px}
+.cnt{font:700 15px Kalam,cursive;color:var(--red);white-space:nowrap}
+.model p.para{margin:0}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:18px;padding:16px 0;border-bottom:1px solid var(--rule)}
+@media(max-width:700px){.mrow{grid-template-columns:minmax(0,1fr)}}
+.mrole{font-size:13px;font-weight:700;color:var(--blue);margin-bottom:4px}
+mark{background:none;color:inherit;text-decoration:underline 2px var(--red);text-underline-offset:3px}
+mark sup,.mnote sup{font:700 13px Kalam,cursive;color:var(--red);margin-left:2px}
+.mnote{font-size:14px;color:var(--ink);margin:0 0 8px;padding-left:4px}
+.mnote sup{margin:0 4px 0 0}
+.src li{margin:8px 0}
+.src code{font-size:13px;background:var(--tint);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+.hist button{all:unset;cursor:pointer;color:var(--blue);text-decoration:underline}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l) ": ";font-weight:600;color:var(--mute)}}
 </style>
 
 <header><div class="wrap">
-<div><h1>Britain essay marker</h1>
-<p class="sub">Choose a past-paper question, type or photograph your answer, and get it marked against that paper's own mark scheme and examiner reports.</p></div>
-<span class="ref">WHI01/1D · Paper 1 · 25 marks</span>
+<div class="top"><div><h1>Britain essay marker</h1>
+<p class="sub">Pick a past-paper question, type or photograph your answer, and get it marked against that paper's own mark scheme and examiner report.</p></div>
+<span class="ref">WHI01/1D · Paper 1 · 25 marks</span></div>
+<nav aria-label="Sections"><button data-v="vMark" aria-current="true">Mark an essay</button><button data-v="vProg" aria-current="false">My progress</button><button data-v="vSrc" aria-current="false">Sources</button></nav>
 </div></header>
 
 <main class="wrap">
+<div class="view" id="vMark">
 <aside class="side">
-<p class="lbl">Question slot</p>
-<div class="chips" id="fslot"></div>
-<p class="lbl">Question type</p>
-<div class="chips" id="ftype"></div>
+<p class="lbl">Question slot</p><div class="chips" id="fslot"></div>
+<p class="lbl">Question type</p><div class="chips" id="ftype"></div>
 <div class="chips"><button class="chip" id="fkey" aria-pressed="true">★ Key 16 only</button></div>
 <ul id="list" aria-label="Questions"><li style="padding:12px;color:var(--mute)">Loading 72 questions…</li></ul>
 </aside>
 
-<section>
-<div class="sheet" id="sheet">
+<section><div class="sheet" id="sheet">
 <div class="qhead"><b id="qsess"></b><span id="qslot"></span><span class="tag" id="qtype"></span></div>
 <p class="claim" id="qclaim"></p>
 <p class="ctx" id="qctx"></p>
@@ -139,19 +174,21 @@ details ul{font-size:15px}
 <div class="tip" id="qtip"></div>
 
 <div class="tabs" role="tablist">
-<button role="tab" id="tType" aria-selected="true">Type or paste</button>
-<button role="tab" id="tPhoto" aria-selected="false">Photo of handwriting</button>
+<button role="tab" data-t="pWrite" aria-selected="true">Your answer</button>
+<button role="tab" data-t="pModel" aria-selected="false">Model answer</button>
+<button role="tab" data-t="pHist" aria-selected="false" id="histTab">Your attempts</button>
 </div>
-<div id="pType"><textarea id="ans" placeholder="Paste or type your full essay here: introduction, paragraphs and conclusion."></textarea></div>
-<div id="pPhoto" hidden>
+
+<div id="pWrite">
+<div class="sw"><button class="chip" id="mType" aria-pressed="true">Type or paste</button><button class="chip" id="mPhoto" aria-pressed="false">Photo of handwriting</button></div>
+<div id="boxType"><textarea id="ans" placeholder="Paste or type your full essay here: introduction, paragraphs and conclusion."></textarea></div>
+<div id="boxPhoto" hidden>
 <div class="drop" id="drop">Drop photos of your pages here, in order, or <label for="files">choose files</label>.
 <input type="file" id="files" accept="image/jpeg,image/png,image/webp" multiple hidden>
 <div class="thumbs" id="thumbs"></div>
-<div class="row" style="justify-content:center"><button class="btn q" id="transcribe" disabled>Read my handwriting</button></div>
+<div class="row" style="justify-content:center"><button class="btn q" id="transcribe" disabled>Read my handwriting</button></div></div>
+<p class="wc" style="margin-top:8px">Claude writes out your handwriting first and puts it in the typed box, so you can fix misread words before marking.</p>
 </div>
-<p class="wc" style="margin-top:8px">Claude writes out your handwriting first and drops it into the typed box, so you can fix any misread words before marking.</p>
-</div>
-
 <div class="row">
 <button class="btn" id="mark">Mark my answer</button>
 <label class="chk"><input type="checkbox" id="timed"> Written timed, closed book</label>
@@ -160,7 +197,23 @@ details ul{font-size:15px}
 <p class="status" id="status" aria-live="polite"></p>
 <div id="result"></div>
 </div>
-</section>
+
+<div id="pModel" hidden></div>
+<div id="pHist" hidden></div>
+
+<p class="note" id="qsrc"></p>
+</div></section>
+</div>
+
+<div class="view" id="vProg" hidden></div>
+
+<div class="view" id="vSrc" hidden>
+<h3 class="sec" style="margin-top:0">Where the marking comes from</h3>
+<p style="max-width:70ch">Every mark is an estimate made by Claude from the official Pearson material below, not an official Pearson mark. The page sends Claude the material for the one question you answered, plus the general rules that apply to every question.</p>
+<ul class="src" id="srcList"></ul>
+<h4>Recurring examiner points used on every question</h4>
+<ul class="fb" id="srcRec"></ul>
+</div>
 </main>
 
 <script>
@@ -168,10 +221,10 @@ details ul{font-size:15px}
 const SLOTS={1:"Labour 1964–70",2:"The 1970s",3:"Thatcher 1979–90",4:"Society 1964–90"};
 const TYPES={cause:"Main reason",significance:"Most significant / main…",extent:"How far / extent",compare:"Two factors compared"};
 const TIPS={
-cause:"<b>Main reason.</b> Give the stated factor its own developed section first, then weigh two or three other causes against it. Your criterion should explain what makes one cause outrank another (for example, which one made the outcome happen rather than just likely), and the conclusion must say whether the stated factor was the main one.",
+cause:"<b>Main reason.</b> Give the stated factor its own developed section first, then weigh two or three other causes against it. Your criterion should explain what makes one cause outrank another, and the conclusion must say whether the stated factor was the main one.",
 significance:"<b>Most significant.</b> Test the stated change, problem or achievement against two or three rivals inside the exact dates. Examiners keep saying you can't just call something the most 'significant': state the basis (how many people it affected, how long it lasted, how much it changed policy) and apply it every time.",
-extent:"<b>How far.</b> Weigh the evidence for and against the claim and pin down its key word ('terminal', 'limited', 'major', 'successfully'). Examiners rewarded answers that judged that word directly, across the whole date range.",
-compare:"<b>Two factors compared.</b> Keep both named factors at the centre. A January 2022 report said that writing mostly about other issues 'did limit their consideration of the issue raised by the question'."
+extent:"<b>How far.</b> Weigh evidence for and against the claim and pin down its key word ('terminal', 'limited', 'major', 'successfully'). Examiners rewarded answers that judged that word directly, across the whole date range.",
+compare:"<b>Two factors compared.</b> Keep both named factors at the centre. The January 2022 report said that writing mostly about other issues 'did limit their consideration of the issue raised by the question'."
 };
 const GENERIC=`Generic level descriptors for WHI01 Paper 1 (25 marks; AO1 knowledge/analysis + AO3 interpretations). Mark holistically on three strands: Strand 1 analysis of the stated view; Strand 2 selection and deployment of knowledge; Strand 3 substantiated evaluation and judgement.
 Level 0 (0): No rewardable material.
@@ -180,55 +233,79 @@ Level 2 (7-12): Some understanding of the issue raised by the question is shown 
 Level 3 (13-18): Understanding and some analysis of the issue raised by the question is shown by selecting and explaining some key points of view that are relevant. Knowledge is included to demonstrate some understanding of the issues raised by the question, but material lacks range or depth. Attempts are made to establish criteria for judgement on the view and to relate the overall judgement to them, although with weak substantiation.
 Level 4 (19-25): Key issues relevant to the question are explored by analysing and explaining the issues of interpretation raised by the claim. Sufficient knowledge is deployed to demonstrate understanding of the issues raised by the question and to meet most of its demands. Valid criteria by which the view can be judged are established and applied in the process of coming to a judgement. Although some of the evaluations may only be partly substantiated, the overall judgement is supported.
 General marking guidance (Pearson): mark positively, rewarding what is shown rather than penalising omissions; all marks are designed to be awarded, including full marks where the descriptor is met; indicative content is not prescriptive, candidates need not include all of it, and other relevant material must be credited.`;
-const EXAMINER=`Recurring Principal Examiner points for WHI01 1D (reports 2016-2025):
-- It is a depth study AND a study of interpretations. Ignoring the stated view, or only referring to it in the conclusion, and narrating information does not fully meet even Level 1.
-- Planning (about 10 minutes per answer) produced answers at the top of Level 3 and into Level 4; unplanned answers meandered, judgements were stated rather than supported by valid criteria, and they often sat at the Level 2/3 boundary or below.
-- Read the question carefully; don't write all you know or answer a nearby question. Cover the whole date range (answers that only covered the 1960s for a 1964-79 question limited access to higher levels).
-- Judgements need criteria: it is not sufficient to state that a factor or consequence is the most 'important' or 'significant' without explaining the basis for that judgement.
-- No historiography is needed: candidates must understand there are different explanations and use them to judge the stated view.
-- Mid/high Level 4 exemplar commentary: focus on the impact of the given factor rather than describing it; compare factors explicitly ('more important than... because...') rather than calling each 'another main reason'; establish relative importance with a consistent criterion and revisit it in the conclusion. Level 4 allows some partly substantiated evaluation, so full marks do not require perfection.`;
+const RECUR=[
+"It is a depth study and a study of interpretations. Ignoring the stated view, or only mentioning it in the conclusion, and narrating information does not fully meet even Level 1.",
+"Planning (about 10 minutes per answer) produced answers at the top of Level 3 and into Level 4. Unplanned answers meandered, stated judgements without valid criteria, and often sat at the Level 2/3 boundary or below.",
+"Read the question carefully. Don't write all you know or answer a nearby question. Cover the whole date range: answers covering only the 1960s for a 1964–79 question limited their access to the higher levels.",
+"Judgements need criteria. It is not enough to call a factor or consequence the most 'important' or 'significant' without explaining the basis for that judgement.",
+"No historiography is needed. You must understand that there are different explanations and use them to judge the stated view.",
+"From the exemplar commentaries: focus on the impact of the given factor rather than describing it; compare factors explicitly ('more important than… because…') rather than calling each one 'another main reason'; and keep one criterion from the introduction through to the conclusion. Level 4 allows some partly substantiated evaluation, so full marks do not need perfection."];
+const EXAMINER="Recurring Principal Examiner points for WHI01 1D (reports 2016-2025) and exemplar commentaries:\n- "+RECUR.join("\n- ");
+const FEEDBACK_RULE="Feedback rule set by the student (15 November 2026): give the actual number of worthwhile corrections and important omissions, specific to this attempt and grounded in the criteria above. Do not pad, group artificially or hold back to fit a number. Explain each repair and why it would raise the mark. Keep official requirements separate from optional advice, and never invent fixed mark penalties or examiner preferences that the material does not support.";
 
-let Q=[],cur=null,fs={slot:0,type:"",key:true},imgs=[],sample=null,limits=null,ctl=null;
+let Q=[],cur=null,fs={slot:0,type:"",key:true},imgs=[],sample=null,limits=null,db=null,canWrite=false,dl=null;
+let ATT=[],MODELS={},INS=null,EVID=null,viewAtt=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const arr=a=>Array.isArray(a)?a:[];
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const lvlOf=m=>m===0?0:m<=6?1:m<=12?2:m<=18?3:4;
+const fmtD=iso=>{const d=new Date(iso);return isNaN(d)?"":d.toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"})};
+const qAtt=id=>ATT.filter(a=>a.qid===id).sort((a,b)=>a.created<b.created?-1:1);
+
+/* ---------- storage ---------- */
+async function saveAttempt(a){
+ if(db&&canWrite){try{await db.collection("attempts").doc(a.id).set(a);return "db"}catch(e){}}
+ const l=ls.get("attempts")||[];l.push(a);ls.set("attempts",l);ATT=l;refresh();return "local";
+}
+function refresh(){list();if(cur){histTab();if(!$("pHist").hidden)renderHist()}if(!$("vProg").hidden)renderProg()}
+
+/* ---------- views ---------- */
+document.querySelector("nav").onclick=e=>{const b=e.target.closest("[data-v]");if(b)show(b.dataset.v)};
+function show(v){document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.v===v));["vMark","vProg","vSrc"].forEach(x=>$(x).hidden=x!==v);if(v==="vProg")renderProg();}
 
 function chips(){
  $("fslot").innerHTML=[0,1,2,3,4].map(n=>`<button class="chip" data-s="${n}" aria-pressed="${fs.slot===n}">${n?"Q"+n+" · "+SLOTS[n]:"All"}</button>`).join("");
- $("ftype").innerHTML=[["","All"],...Object.entries(TYPES)].map(([k,v])=>`<button class="chip" data-t="${k}" aria-pressed="${fs.type===k}">${v}</button>`).join("");
+ $("ftype").innerHTML=[["","All"],...Object.entries(TYPES)].map(([k,v])=>`<button class="chip" data-ty="${k}" aria-pressed="${fs.type===k}">${v}</button>`).join("");
  $("fkey").setAttribute("aria-pressed",fs.key);
 }
 function list(){
  const rows=Q.filter(q=>(!fs.slot||q.num===fs.slot)&&(!fs.type||q.type===fs.type)&&(!fs.key||q.key));
- $("list").innerHTML=rows.length?rows.map(q=>{const done=store.get("mk:"+q.id);return `<li><button data-id="${q.id}" aria-current="${cur&&cur.id===q.id}"><span class="qn">Q${q.num}</span><span class="qm">${esc(q.session)}${q.key?' <span class="star">★</span>':''}${done?' · <span class="pen">'+done.mark+'/25</span>':''}</span><span class="qc">${esc(q.claim)}</span></button></li>`}).join(""):'<li style="padding:12px;color:var(--mute)">No questions match. Turn off "Key 16 only".</li>';
+ $("list").innerHTML=rows.length?rows.map(q=>{const at=qAtt(q.id),last=at[at.length-1];return `<li><button data-id="${q.id}" aria-current="${cur&&cur.id===q.id}"><span class="qn">Q${q.num}</span><span class="qm">${esc(q.session)}${q.key?' <span class="star">★</span>':''}${last?' · <span class="pen">'+last.mark+'/25</span>'+(at.length>1?' ('+at.length+' tries)':''):''}</span><span class="qc">${esc(q.claim)}</span></button></li>`}).join(""):'<li style="padding:12px;color:var(--mute)">No questions match. Turn off "Key 16 only".</li>';
 }
 function pick(id,scroll){
- cur=Q.find(q=>q.id===id)||Q[0];
+ cur=Q.find(q=>q.id===id)||Q[0];viewAtt=null;
  $("qsess").textContent=cur.session+", Question "+cur.num;
  $("qslot").textContent=SLOTS[cur.num];
  $("qtype").textContent=TYPES[cur.type];
  $("qclaim").textContent="‘"+cur.claim+"’";
  $("qctx").textContent=cur.context;
  $("qtip").innerHTML=TIPS[cur.type]+" Aim for about 50 minutes of writing after 10 minutes of planning.";
- const d=store.get("draft:"+cur.id);$("ans").value=d||"";count();
- const prev=store.get("mk:"+cur.id);$("result").innerHTML=prev?render(prev,true):"";$("status").textContent="";
- list();
+ $("qsrc").textContent=`Marked using: the ${cur.session} WHI01/1D mark scheme (levels and Question ${cur.num} indicative content), ${cur.report?`the ${cur.session} examiner report on Question ${cur.num}`:`no question-level examiner report (Pearson published none for this question), so the recurring examiner points`}, and the Pearson Unit 1 exemplar commentaries.`;
+ $("ans").value=ls.get("draft:"+cur.id)||"";count();
+ $("result").innerHTML="";say("");
+ tab("pWrite");histTab();list();
  try{history.replaceState(null,"","#"+cur.id.replace("_","-").toLowerCase())}catch(e){}
  if(scroll&&innerWidth<=860)$("sheet").scrollIntoView({behavior:"smooth"});
 }
-function count(){const n=($("ans").value.match(/\S+/g)||[]).length;$("wc").textContent=n+" words";}
+function histTab(){const n=qAtt(cur.id).length;$("histTab").textContent="Your attempts"+(n?" ("+n+")":"")}
+function tab(t){document.querySelectorAll(".tabs [data-t]").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));["pWrite","pModel","pHist"].forEach(x=>$(x).hidden=x!==t);if(t==="pModel")renderModel();if(t==="pHist")renderHist();}
+document.querySelector(".tabs").onclick=e=>{const b=e.target.closest("[data-t]");if(b)tab(b.dataset.t)};
+function count(){$("wc").textContent=($("ans").value.match(/\S+/g)||[]).length+" words"}
 
 document.addEventListener("click",e=>{
- const s=e.target.closest("[data-s]"),t=e.target.closest("[data-t]"),b=e.target.closest("#list button");
+ const s=e.target.closest("[data-s]"),t=e.target.closest("[data-ty]"),b=e.target.closest("#list button"),o=e.target.closest("[data-open]");
  if(s){fs.slot=+s.dataset.s;chips();list()}
- if(t){fs.type=t.dataset.t;chips();list()}
+ if(t){fs.type=t.dataset.ty;chips();list()}
  if(b)pick(b.dataset.id,true);
+ if(o){const a=ATT.find(x=>x.id===o.dataset.open);if(a){show("vMark");if(!cur||cur.id!==a.qid)pick(a.qid,false);viewAtt=a.id;tab("pHist");$("sheet").scrollIntoView({behavior:"smooth"})}}
 });
 $("fkey").onclick=()=>{fs.key=!fs.key;chips();list()};
-$("ans").addEventListener("input",()=>{count();if(cur)store.set("draft:"+cur.id,$("ans").value)});
-function tab(photo){$("tType").setAttribute("aria-selected",!photo);$("tPhoto").setAttribute("aria-selected",photo);$("pType").hidden=photo;$("pPhoto").hidden=!photo}
-$("tType").onclick=()=>tab(false);$("tPhoto").onclick=()=>tab(true);
+$("ans").addEventListener("input",()=>{count();if(cur)ls.set("draft:"+cur.id,$("ans").value)});
+function mode(photo){$("mType").setAttribute("aria-pressed",!photo);$("mPhoto").setAttribute("aria-pressed",photo);$("boxType").hidden=photo;$("boxPhoto").hidden=!photo}
+$("mType").onclick=()=>mode(false);$("mPhoto").onclick=()=>mode(true);
 
+/* ---------- photos ---------- */
 function addFiles(fl){for(const f of fl)if(/^image\//.test(f.type))imgs.push(f);thumbs()}
 function thumbs(){
  $("thumbs").innerHTML=imgs.map((f,i)=>`<figure><img alt="Page ${i+1}" data-i="${i}"><figcaption>Page ${i+1}</figcaption><button aria-label="Remove page ${i+1}" data-rm="${i}">×</button></figure>`).join("");
@@ -241,12 +318,12 @@ const dz=$("drop");
 dz.ondragover=e=>{e.preventDefault();dz.classList.add("over")};
 dz.ondragleave=()=>dz.classList.remove("over");
 dz.ondrop=e=>{e.preventDefault();dz.classList.remove("over");addFiles(e.dataTransfer.files)};
-
-function say(t,err){$("status").textContent=t;$("status").className="status"+(err?" err":"")}
-function why(e){return({not_granted:"Claude access wasn't allowed for this page, so marking is off.",rate_limited:"You've hit a usage limit. Try again a little later.",image_rejected:"One of the photos couldn't be read. Try a clearer JPEG or PNG.",refused:"Claude declined this one. Check the text and try again.",invalid_json:"The marking came back garbled. Press Mark again.",prompt_too_large:"That answer is too long to send in one go.",session_expired:"Please sign in to Claude again.",cancelled:"Stopped."})[e&&e.code]||"Something went wrong reaching Claude. Press the button to try again.";}
+let fromPhoto=false;
+function say(t,err,el){const x=el||$("status");x.textContent=t;x.className="status"+(err?" err":"")}
+function why(e){return({not_granted:"Claude access wasn't allowed for this page, so this is off.",rate_limited:"You've hit a usage limit. Try again a little later.",image_rejected:"One of the photos couldn't be read. Try a clearer JPEG or PNG.",refused:"Claude declined this one. Check the text and try again.",invalid_json:"The reply came back garbled. Press the button again.",prompt_too_large:"That's too long to send in one go.",session_expired:"Please sign in to Claude again.",cancelled:"Stopped."})[e&&e.code]||"Something went wrong reaching Claude. Press the button to try again.";}
 
 $("transcribe").onclick=async()=>{
- if(!sample){say("Marking needs this page open inside Claude.",1);return}
+ if(!sample){say("This needs the page open inside Claude.",1);return}
  const max=limits?.images?.maxCount||5,b=$("transcribe");b.disabled=true;let out=[];
  try{
   for(let i=0;i<imgs.length;i+=max){
@@ -254,12 +331,23 @@ $("transcribe").onclick=async()=>{
    const r=await sample(`These images are pages ${i+1} to ${i+part.length}, in order, of a handwritten A-level History essay. Transcribe the handwriting exactly as written into plain text, keeping the student's own wording, spelling, dates and paragraph breaks. Do not correct facts or improve the writing. Leave out crossed-out text unless nothing replaced it. Mark any word you cannot read as [?]. If a page holds a plan before the essay, put it first under the line "PLAN:" and start the essay under "ESSAY:". Reply with the transcription only.`,{images:part,modelTier:"default"});
    out.push(r.text.trim());
   }
-  $("ans").value=out.join("\n\n");store.set("draft:"+cur.id,$("ans").value);count();tab(false);
+  $("ans").value=out.join("\n\n");ls.set("draft:"+cur.id,$("ans").value);count();mode(false);fromPhoto=true;
   say("Done. Check the text for misread words (shown as [?]), then press Mark my answer.");
  }catch(e){say(why(e),1)}finally{b.disabled=!imgs.length}
 };
 
-function prompt(text){
+/* ---------- marking ---------- */
+function msBlock(q){return `INDICATIVE CONTENT FROM THE ${q.session.toUpperCase()} MARK SCHEME
+Candidates are expected to ${q.judgement.replace(/^Reach/,"reach")}
+Evidence supporting the view (relevant points may include):
+${q.support.map(s=>"- "+s).join("\n")}
+Evidence countering or modifying the view (relevant points may include):
+${q.counter.map(s=>"- "+s).join("\n")}
+Other relevant material must be credited.
+
+EXAMINER REPORT ON THIS QUESTION
+${q.report||"Pearson published no question-specific comment for this question. Use the recurring points below."}`}
+function markPrompt(text){
  const q=cur;
  return `You are a senior Pearson Edexcel examiner marking an International A Level History answer for WHI01/1D (Paper 1: Depth Study with Interpretations, Option 1D: Britain, 1964–90). Mark exactly as a standardised examiner would: apply the official generic levels and this paper's mark scheme, use the examiner reports for what examiners rewarded and criticised, and be neither generous nor harsh.
 
@@ -270,96 +358,265 @@ Assess this view using your own knowledge of the issue.
 
 ${GENERIC}
 
-INDICATIVE CONTENT FROM THE ${q.session.toUpperCase()} MARK SCHEME
-Candidates are expected to ${q.judgement.replace(/^Reach/,"reach")}
-Evidence supporting the view (relevant points may include):
-${q.support.map(s=>"- "+s).join("\n")}
-Evidence countering or modifying the view (relevant points may include):
-${q.counter.map(s=>"- "+s).join("\n")}
-Other relevant material must be credited.
-
-EXAMINER REPORT ON THIS QUESTION
-${q.report||"Pearson published no question-specific comment for this series (small entry). Use the recurring points below."}
+${msBlock(q)}
 
 ${EXAMINER}
 
 HOW TO MARK
 1. Decide the level for each strand, then the best-fit level overall and a mark within it. Place it low, mid or high in the level according to how securely the descriptors are met. Check the level above and below before settling.
 2. Check historical accuracy. List every factual error worth correcting (dates, names, figures, legislation, sequence) with the correct version. If you are not certain something is wrong, leave it out.
-3. Feedback rule set by the student: give the actual number of worthwhile corrections and important omissions, specific to this attempt and grounded in the criteria above. Do not pad, group artificially or hold back to fit a number. Explain each repair and why it would raise the mark. Keep official requirements separate from optional advice, and never invent fixed mark penalties or examiner preferences that the material above does not support.
+3. ${FEEDBACK_RULE}
 4. Missing indicative content is not penalised in itself; only mention points that would genuinely have strengthened this argument, as options.
 5. ${$("timed").checked?"The student says this was written timed and closed book.":"Conditions were not stated; do not assume any."} The mark is an indicative estimate, not an official Pearson mark.
 6. If the text includes a PLAN, read it for intent but mark the ESSAY. If it contains [?] transcription gaps, don't penalise them.
+7. For each improvement and accuracy item, add a short "tag" naming the general skill or topic (for example "criteria for judgement", "stated factor neglected", "date range", "chronology 1970s economy", "Heath industrial relations") so mistakes can be tracked across essays.
 
 Reply with ONLY one JSON object, no other text, in this shape:
-{"level":3,"mark":16,"position":"mid Level 3","headline":"one sentence verdict naming the main reason for the mark","strands":[{"name":"Analysis of the stated view","level":"Level 3","comment":"2-3 sentences quoting or pointing to the answer"},{"name":"Knowledge: range and depth","level":"...","comment":"..."},{"name":"Criteria and judgement","level":"...","comment":"..."}],"why_not_lower":"1-2 sentences","why_not_higher":"1-2 sentences","strengths":["specific strengths, each tied to the answer"],"accuracy":[{"wrote":"what the student wrote","correct":"the accurate version"}],"improvements":[{"fix":"exact repair to make","why":"which descriptor it meets and why it lifts the mark","kind":"official requirement or optional advice"}],"could_have_used":["indicative points from the mark scheme or other knowledge that would have strengthened the argument"],"examiner_watch":"1-2 sentences on how this answer compares with what the examiner report says about this question","caveat":"any uncertainty, e.g. transcription gaps or very short answer; empty string if none"}
+{"level":3,"mark":16,"position":"mid Level 3","headline":"one sentence verdict naming the main reason for the mark","strands":[{"name":"Analysis of the stated view","level":"Level 3","comment":"2-3 sentences pointing to the answer"},{"name":"Knowledge: range and depth","level":"...","comment":"..."},{"name":"Criteria and judgement","level":"...","comment":"..."}],"why_not_lower":"1-2 sentences","why_not_higher":"1-2 sentences","strengths":["specific strengths tied to the answer"],"accuracy":[{"wrote":"what the student wrote","correct":"the accurate version","tag":"topic"}],"improvements":[{"fix":"exact repair to make","why":"which descriptor it meets and why it lifts the mark","kind":"official requirement or optional advice","tag":"skill"}],"could_have_used":["points that would have strengthened the argument"],"examiner_watch":"1-2 sentences comparing this answer with the examiner report for this question","caveat":"uncertainty such as transcription gaps; empty string if none"}
 
 THE ANSWER TO MARK
 """
 ${text}
 """`;
 }
-
 $("mark").onclick=async()=>{
- const text=$("ans").value.trim();
+ const text=$("ans").value.trim(),words=(text.match(/\S+/g)||[]).length;
  if(!sample){say("Marking needs this page open inside Claude.",1);return}
- if((text.match(/\S+/g)||[]).length<60){say("Write or paste at least a paragraph first (60 words or more).",1);return}
- const b=$("mark");b.disabled=true;ctl=new AbortController();
+ if(words<60){say("Write or paste at least a paragraph first (60 words or more).",1);return}
+ const b=$("mark");b.disabled=true;
  say("Marking against the "+cur.session+" mark scheme… this usually takes 30–90 seconds.");
  $("result").innerHTML="";
  try{
-  const r=await sample.json(prompt(text),{modelTier:"complex",signal:ctl.signal,cache:false});
+  const r=await sample.json(markPrompt(text),{modelTier:"complex",cache:false});
   if(typeof r!=="object"||r===null||typeof r.mark!=="number")throw{code:"invalid_json"};
-  r.mark=Math.max(0,Math.min(25,Math.round(r.mark)));r.q=cur.id;r.when=new Date().toLocaleDateString();r.answer=text;
-  store.set("mk:"+cur.id,r);$("result").innerHTML=render(r,false);list();say("");
+  r.mark=Math.max(0,Math.min(25,Math.round(r.mark)));
+  const a={id:"a"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),qid:cur.id,session:cur.session,num:cur.num,claim:cur.claim,type:cur.type,created:new Date().toISOString(),words,timed:$("timed").checked,source:fromPhoto?"photo":"typed",mark:r.mark,level:lvlOf(r.mark),result:r,answer:text};
+  const where=await saveAttempt(a);
+  $("result").innerHTML=renderResult(a,false);
+  say(where==="db"?"Saved to your attempts.":"Saved in this browser only (your saved history isn't available in this view).");
   requestAnimationFrame(()=>{const p=$("result").querySelector(".pin");if(p)p.style.left=p.dataset.l});
+  fromPhoto=false;
  }catch(e){say(why(e),1)}finally{b.disabled=false}
 };
 
-function render(r,old){
- const m=r.mark,lvl=m===0?0:m<=6?1:m<=12?2:m<=18?3:4,L=(m/25*100).toFixed(1)+"%";
- const arr=a=>Array.isArray(a)?a:[];
- return `${old?`<p class="wc">Your last marked attempt (${esc(r.when)}). Edit your answer and mark again any time.</p>`:""}
- <div class="verdict"><div class="ring"><div><span class="m">${m}</span><span class="o">/25</span></div></div>
- <div><h2>Level ${lvl}${r.position?" · "+esc(r.position):""}</h2><p>${esc(r.headline)}</p></div></div>
+function renderResult(a,old){
+ const r=a.result||{},m=a.mark,lvl=lvlOf(m),L=(m/25*100).toFixed(1)+"%",q=Q.find(x=>x.id===a.qid)||cur;
+ return `<div class="verdict"><div class="ring"><div><span class="m">${m}</span><span class="o">/25</span></div></div>
+ <div><h2>Level ${lvl}${r.position?" · "+esc(r.position):""}</h2><p>${esc(r.headline)}</p>${old?`<p class="wc">Marked ${esc(fmtD(a.created))} · ${a.words} words · ${a.timed?"timed, closed book":"conditions not stated"}</p>`:""}</div></div>
  <div class="ruler"><div class="bands">${["L1 · 1–6","L2 · 7–12","L3 · 13–18","L4 · 19–25"].map((t,i)=>`<div class="${i+1===lvl?"on":""}">${t}</div>`).join("")}<span class="pin" data-l="calc(${L} - 1.5px)" style="left:${old?`calc(${L} - 1.5px)`:"0"}"></span></div>
  <div class="ticks"><span>0</span><span>6</span><span>12</span><span>18</span><span>25</span></div></div>
  <div class="strands">${arr(r.strands).map(s=>`<div class="strand"><div><h3>${esc(s.name)}</h3><span class="lv">${esc(s.level)}</span></div><p>${esc(s.comment)}</p></div>`).join("")}</div>
  <div class="why"><div><b>Why not lower</b>${esc(r.why_not_lower)}</div><div><b>Why not higher</b>${esc(r.why_not_higher)}</div></div>
  ${arr(r.improvements).length?`<h4>To move up</h4>${arr(r.improvements).map((f,i)=>`<div class="fix"><p><b>${i+1}. ${esc(f.fix)}</b></p><p class="w">${esc(f.why)}${f.kind?` <span class="tag">${esc(f.kind)}</span>`:""}</p></div>`).join("")}`:""}
- ${arr(r.accuracy).length?`<h4>Accuracy repairs</h4><div class="scroll"><table class="stack"><thead><tr><th>You wrote</th><th>Accurate version</th></tr></thead><tbody>${arr(r.accuracy).map(a=>`<tr><td class="x" data-l="You wrote">${esc(a.wrote)}</td><td data-l="Accurate">${esc(a.correct)}</td></tr>`).join("")}</tbody></table></div>`:""}
+ ${arr(r.accuracy).length?`<h4>Accuracy repairs</h4><div class="scroll"><table class="stack"><thead><tr><th>You wrote</th><th>Accurate version</th></tr></thead><tbody>${arr(r.accuracy).map(x=>`<tr><td class="x" data-l="You wrote">${esc(x.wrote)}</td><td data-l="Accurate">${esc(x.correct)}</td></tr>`).join("")}</tbody></table></div>`:""}
  ${arr(r.strengths).length?`<h4>What earned marks</h4><ul class="fb">${arr(r.strengths).map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`:""}
  ${r.examiner_watch?`<h4>Against the examiner report</h4><p>${esc(r.examiner_watch)}</p>`:""}
  ${arr(r.could_have_used).length?`<details><summary>Material you could have used (optional, not penalised)</summary><ul>${arr(r.could_have_used).map(s=>`<li>${esc(s)}</li>`).join("")}</ul></details>`:""}
- <details><summary>The official mark scheme points for this question</summary>${ms()}</details>
+ ${old?`<details><summary>Your answer as marked</summary><p style="white-space:pre-wrap">${esc(a.answer)}</p></details>`:""}
+ <details><summary>The official mark scheme points for this question</summary>${msHtml(q)}</details>
  ${r.caveat?`<p class="note">${esc(r.caveat)}</p>`:""}
- <div class="acts"><button class="btn q" data-copy>Copy feedback</button></div>
- <p class="note">Indicative mark from Claude, applying the official ${esc(cur.session)} mark scheme and examiner reports. It is not an official Pearson mark.</p>`;
+ <div class="acts"><button class="btn q s" data-copy="${a.id}">Copy answer + feedback</button></div>`;
 }
-function ms(){const q=cur;return `<p><b>Supporting the view</b></p><ul>${q.support.map(s=>`<li>${esc(s)}</li>`).join("")}</ul><p><b>Countering or modifying it</b></p><ul>${q.counter.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>${q.report?`<p><b>Examiner report</b><br>${esc(q.report)}</p>`:""}`}
+function msHtml(q){return `<p><b>Supporting the view</b></p><ul>${q.support.map(s=>`<li>${esc(s)}</li>`).join("")}</ul><p><b>Countering or modifying it</b></p><ul>${q.counter.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>${q.report?`<p><b>Examiner report</b><br>${esc(q.report)}</p>`:""}`}
 
-function plain(r){
- const a=x=>Array.isArray(x)?x:[];
- return [`BRITAIN WHI01/1D - ${cur.session.toUpperCase()} QUESTION ${cur.num} (25 marks)`,`'${cur.claim}' Assess this view.`,``,`MARK: LEVEL ${r.level} - ${r.mark}/25 (${r.position||""})`,r.headline,``,...a(r.strands).map(s=>`${s.name}: ${s.level}. ${s.comment}`),``,`Why not lower: ${r.why_not_lower}`,`Why not higher: ${r.why_not_higher}`,``,`TO MOVE UP`,...a(r.improvements).map((f,i)=>`${i+1}. ${f.fix} (${f.why})`),``,`ACCURACY REPAIRS`,...a(r.accuracy).map(x=>`- ${x.wrote} -> ${x.correct}`),``,`STRENGTHS`,...a(r.strengths).map(s=>"- "+s),``,`Indicative mark by Claude, not an official Pearson mark. Marked ${r.when}.`].join("\n");
+function plain(a){
+ const r=a.result||{},q=Q.find(x=>x.id===a.qid)||{};
+ return [`## ${a.session} Question ${a.num}: ${a.mark}/25 (Level ${a.level})`,``,`Question: ${q.context||""} '${a.claim}' Assess this view using your own knowledge of the issue.`,`Marked: ${fmtD(a.created)} · ${a.words} words · ${a.timed?"timed, closed book":"conditions not stated"} · ${a.source==="photo"?"handwritten (transcribed)":"typed"}`,``,`**Verdict:** ${r.position||""}. ${r.headline||""}`,``,...arr(r.strands).map(s=>`- **${s.name}** (${s.level}): ${s.comment}`),``,`Why not lower: ${r.why_not_lower||""}`,`Why not higher: ${r.why_not_higher||""}`,``,`**To move up**`,...arr(r.improvements).map((f,i)=>`${i+1}. ${f.fix} (${f.why}) [${f.kind||""}]`),``,`**Accuracy repairs**`,...arr(r.accuracy).map(x=>`- ${x.wrote} → ${x.correct}`),``,`**Strengths**`,...arr(r.strengths).map(s=>"- "+s),``,`**Against the examiner report:** ${r.examiner_watch||""}`,``,`### My answer`,``,a.answer,``,`_Indicative mark by Claude using the official ${a.session} WHI01/1D mark scheme and examiner report; not an official Pearson mark._`,``].join("\n");
 }
-$("result").addEventListener("click",async e=>{
- if(!e.target.closest("[data-copy]"))return;
- const r=store.get("mk:"+cur.id);if(!r)return;
- try{await navigator.clipboard.writeText(plain(r));e.target.textContent="Copied"}catch(err){e.target.textContent="Copy blocked here"}
-});
+async function copy(txt,btn){try{await navigator.clipboard.writeText(txt);btn.textContent="Copied"}catch(e){btn.textContent="Copy blocked here"}}
+document.addEventListener("click",e=>{const c=e.target.closest("[data-copy]");if(c){const a=ATT.find(x=>x.id===c.dataset.copy);if(a)copy(plain(a),c)}});
 
+/* ---------- per-question history ---------- */
+function renderHist(){
+ const at=qAtt(cur.id),P=$("pHist");
+ if(!at.length){P.innerHTML=`<div class="empty" style="margin-top:16px">No attempts at this question yet. Mark an answer and it appears here, with your score each time.</div>`;return}
+ const sel=at.find(a=>a.id===viewAtt)||at[at.length-1];
+ P.innerHTML=`<div class="fig sm" id="hfig"></div>
+ <div class="scroll hist"><table><thead><tr><th>Date</th><th>Mark</th><th>Level</th><th>Words</th><th></th></tr></thead><tbody>${at.map((a,i)=>`<tr><td class="n">${esc(fmtD(a.created))}</td><td class="n pen">${a.mark}/25</td><td class="n">L${a.level}</td><td class="n">${a.words}</td><td>${a.id===sel.id?"<b>Showing</b>":`<button data-show="${a.id}">Show</button>`}</td></tr>`).join("")}</tbody></table></div>
+ ${renderResult(sel,true)}`;
+ chart($("hfig"),at,{small:true});
+}
+$("pHist").addEventListener("click",e=>{const s=e.target.closest("[data-show]");if(s){viewAtt=s.dataset.show;renderHist()}});
+
+/* ---------- chart ---------- */
+const COL={1:"var(--blue)",2:"var(--red)",3:"light-dark(#0f7b5a,#5fd3a5)",4:"light-dark(#8a5a00,#f0b84a)"};
+const charts=new Map();
+function chart(el,pts,o={}){
+ const draw=()=>{
+  const W=el.clientWidth,H=el.clientHeight;if(!W)return;
+  const ml=34,mr=14,mt=10,mb=28,iw=W-ml-mr,ih=H-mt-mb,y=v=>mt+ih-(v/25)*ih,n=pts.length,x=i=>ml+(n<2?iw/2:i*(iw/(n-1)));
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Marks over time">`;
+  [[0,6,"var(--l1)"],[6,12,"var(--l2)"],[12,18,"var(--l3)"],[18,25,"var(--l4)"]].forEach(([a,b,c],i)=>{s+=`<rect x="${ml}" y="${y(b)}" width="${iw}" height="${y(a)-y(b)}" fill="${c}"/><text x="${ml+iw-4}" y="${y(b)+15}" text-anchor="end">L${i+1}</text>`});
+  [0,6,12,18,25].forEach(v=>{s+=`<text x="${ml-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
+  if(o.slots){[1,2,3,4].forEach(k=>{const idx=pts.map((p,i)=>[p,i]).filter(([p])=>p.num===k);if(idx.length>1)s+=`<polyline fill="none" stroke="${COL[k]}" stroke-width="2" opacity=".55" points="${idx.map(([p,i])=>x(i)+","+y(p.mark)).join(" ")}"/>`})}
+  else if(n>1)s+=`<polyline fill="none" stroke="var(--red)" stroke-width="2.5" points="${pts.map((p,i)=>x(i)+","+y(p.mark)).join(" ")}"/>`;
+  pts.forEach((p,i)=>{s+=`<circle cx="${x(i)}" cy="${y(p.mark)}" r="${o.small?6:5.5}" fill="${o.slots?COL[p.num]:"var(--red)"}" stroke="var(--paper)" stroke-width="2"><title>${esc(fmtD(p.created))}: ${esc(p.session)} Q${p.num}, ${p.mark}/25</title></circle>`;if(o.small||n<=12)s+=`<text x="${x(i)}" y="${y(p.mark)-10}" text-anchor="middle" style="fill:var(--ink)">${p.mark}</text>`});
+  const step=Math.max(1,Math.ceil(n/(W<520?4:8)));
+  pts.forEach((p,i)=>{if(i%step===0||i===n-1)s+=`<text x="${x(i)}" y="${H-8}" text-anchor="${n<2?"middle":i===0?"start":i===n-1?"end":"middle"}">${esc(new Date(p.created).toLocaleDateString(undefined,{day:"numeric",month:"short"}))}</text>`});
+  el.innerHTML=s+"</svg>";
+ };
+ if(charts.has(el))charts.get(el).disconnect();
+ const ro=new ResizeObserver(draw);ro.observe(el);charts.set(el,ro);draw();
+}
+
+/* ---------- progress ---------- */
+function renderProg(){
+ const P=$("vProg"),at=[...ATT].sort((a,b)=>a.created<b.created?-1:1);
+ const store=db&&canWrite?"Your attempts are saved to your account, so they follow you to any device.":"Your attempts are being kept in this browser only.";
+ if(!at.length){P.innerHTML=`<h3 class="sec" style="margin-top:0">My progress</h3><div class="empty">No marked essays yet. Mark your first answer and your scores, history and recurring mistakes build up here.<br><br>${store}</div>`;return}
+ const avg=(at.reduce((s,a)=>s+a.mark,0)/at.length).toFixed(1),best=Math.max(...at.map(a=>a.mark)),last=at[at.length-1];
+ const slot=k=>{const s=at.filter(a=>a.num===k);return s.length?`<div class="slot"><h5 style="color:${COL[k]}">Q${k} · ${SLOTS[k]}</h5><p>${s.length} attempt${s.length>1?"s":""} · average ${(s.reduce((t,a)=>t+a.mark,0)/s.length).toFixed(1)} · best ${Math.max(...s.map(a=>a.mark))} · latest ${s[s.length-1].mark}</p></div>`:`<div class="slot"><h5 style="color:${COL[k]}">Q${k} · ${SLOTS[k]}</h5><p>Not attempted yet</p></div>`};
+ P.innerHTML=`<h3 class="sec" style="margin-top:0">My progress</h3>
+ <div class="stats"><div><b>${at.length}</b><span>essays marked</span></div><div><b>${avg}</b><span>average mark</span></div><div><b>${best}</b><span>best mark</span></div><div><b>L${last.level}</b><span>latest level (${last.mark}/25)</span></div></div>
+ <h4>Marks over time, coloured by question slot</h4>
+ <div class="fig" id="pfig"></div>
+ <div class="slots" style="margin-top:14px">${[1,2,3,4].map(slot).join("")}</div>
+ <h3 class="sec">Recurring mistakes</h3>
+ <div id="insights"></div>
+ <h3 class="sec">Every attempt</h3>
+ <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Question</th><th>Mark</th><th></th></tr></thead><tbody>${[...at].reverse().map(a=>`<tr><td class="n" data-l="Date">${esc(fmtD(a.created))}</td><td data-l="Question">${esc(a.session)} Q${a.num}: ${esc(a.claim)}</td><td class="n pen" data-l="Mark">${a.mark}/25 · L${a.level}</td><td><button class="btn q s" data-open="${a.id}">Open</button></td></tr>`).join("")}</tbody></table></div>
+ <h3 class="sec">Export</h3>
+ <p style="max-width:70ch">One document with every question, your full answer, the mark and all the feedback, oldest first. Paste it into ChatGPT or save it to your folder.</p>
+ <div class="acts"><button class="btn q" id="expCopy">Copy everything</button><button class="btn q" id="expSave">Save as a file</button></div>
+ <p class="note">${store}</p>`;
+ chart($("pfig"),at,{slots:true});
+ renderIns();
+ $("expCopy").onclick=e=>copy(exportMd(),e.target);
+ $("expSave").onclick=async e=>{if(!dl){e.target.textContent="Saving isn't available here; use Copy";return}try{const r=await dl.save({filename:"Britain essay marker - all attempts.md",data:exportMd()});e.target.textContent=r&&r.status==="saved"?"Saved":"Save as a file"}catch(err){e.target.textContent="Couldn't save; use Copy"}};
+}
+function exportMd(){const at=[...ATT].sort((a,b)=>a.created<b.created?-1:1);return `# Britain WHI01/1D essay attempts\n\nExported ${new Date().toLocaleString()} · ${at.length} marked essays\n\n`+at.map(plain).join("\n---\n\n")}
+
+function tagTally(){
+ const t={};ATT.forEach(a=>{const r=a.result||{};[...arr(r.improvements),...arr(r.accuracy)].forEach(x=>{const k=String(x.tag||"").toLowerCase().trim();if(k)t[k]=(t[k]||0)+1})});
+ return Object.entries(t).sort((a,b)=>b[1]-a[1]).slice(0,10);
+}
+function renderIns(){
+ const el=$("insights");if(!el)return;const tally=tagTally(),stale=INS&&INS.count!==ATT.length;
+ el.innerHTML=`${tally.length?`<p>Most frequent feedback tags so far: ${tally.map(([k,n])=>`<span class="tag">${esc(k)} <span class="cnt">×${n}</span></span>`).join(" ")}</p>`:""}
+ ${INS?`<p class="wc">Analysis of ${INS.count} essay${INS.count>1?"s":""}, ${esc(fmtD(INS.created))}${stale?" · new attempts since, so run it again":""}</p>${arr(INS.patterns).map(p=>`<div class="pat"><h5>${esc(p.title)} <span class="cnt">${esc(p.count)}</span></h5><p>${esc(p.detail)}</p><p><b>Fix:</b> ${esc(p.fix)}</p>${p.drill?`<p><b>Practice:</b> ${esc(p.drill)}</p>`:""}</div>`).join("")}${INS.next_focus?`<p><b>Next focus:</b> ${esc(INS.next_focus)}</p>`:""}`:`<p style="max-width:70ch">Claude reads all your marked essays together and lists the mistakes that keep coming back, with a fix for each.</p>`}
+ <div class="acts"><button class="btn${INS?" q":""}" id="insBtn" ${ATT.length<2?"disabled":""}>${INS?"Run the analysis again":"Find my recurring mistakes"}</button></div>${ATT.length<2?`<p class="note">Needs at least two marked essays.</p>`:""}<p class="status" id="insStatus"></p>`;
+ const b=$("insBtn");if(b)b.onclick=analyse;
+}
+async function analyse(){
+ if(!sample){say("This needs the page open inside Claude.",1,$("insStatus"));return}
+ const b=$("insBtn");b.disabled=true;say("Reading all your marked essays… about a minute.",0,$("insStatus"));
+ const at=[...ATT].sort((a,b)=>a.created<b.created?-1:1).slice(-30);
+ const dump=at.map(a=>{const r=a.result||{};return `[${fmtD(a.created)}] ${a.session} Q${a.num} '${a.claim}' = ${a.mark}/25 (${r.position||""})\nStrands: ${arr(r.strands).map(s=>s.name+": "+s.level).join("; ")}\nImprovements: ${arr(r.improvements).map(f=>f.fix+(f.tag?" {"+f.tag+"}":"")).join(" | ")}\nAccuracy: ${arr(r.accuracy).map(x=>x.wrote+" -> "+x.correct).join(" | ")}`}).join("\n\n");
+ try{
+  const r=await sample.json(`You are an experienced Edexcel IAL History teacher reviewing one student's marked WHI01/1D Britain 1964–90 essays (25-mark 'Assess this view' questions). Below is the feedback from each marking, oldest first. Identify the mistakes and weaknesses that RECUR across two or more essays: skills (use of the stated view, criteria for judgement, date range, balance, structure) and knowledge (repeated factual errors or thin topics). Ignore one-off slips. Note whether each pattern is improving or persisting in later essays. ${FEEDBACK_RULE.replace("this attempt","these attempts")}
+
+Reply with ONLY JSON: {"patterns":[{"title":"short name","count":"in 3 of 5 essays","detail":"what keeps happening, with examples from named essays, and whether it is improving","fix":"the exact repair","drill":"one short practice task"}],"next_focus":"one or two sentences"}
+
+${dump}`,{modelTier:"complex",cache:false});
+  INS={patterns:arr(r.patterns),next_focus:r.next_focus||"",count:ATT.length,created:new Date().toISOString()};
+  if(db&&canWrite){try{await db.doc("insights/latest").set(INS)}catch(e){}}else ls.set("insights",INS);
+  renderIns();
+ }catch(e){say(why(e),1,$("insStatus"));b.disabled=false}
+}
+
+/* ---------- model answers ---------- */
+function renderModel(){
+ const P=$("pModel"),m=MODELS[cur.id];
+ if(m){P.innerHTML=modelHtml(m);return}
+ P.innerHTML=`<div class="empty" style="margin-top:16px"><p style="margin-top:0">An annotated model answer, written as a strong student could in 50 minutes, using facts from your own <b>Essential evidence bank</b> wherever possible. Each paragraph has red-pen notes explaining which part of the mark scheme it earns. Once written, it's saved here for next time.</p>
+ ${canWrite||!db?`<button class="btn" id="mkModel">Write the model answer</button>`:`<p>No model answer has been written for this question yet.</p>`}<p class="status" id="mStatus"></p></div>`;
+ const b=$("mkModel");if(b)b.onclick=writeModel;
+}
+async function writeModel(){
+ if(!sample){say("This needs the page open inside Claude.",1,$("mStatus"));return}
+ const b=$("mkModel"),q=cur;b.disabled=true;say("Loading your evidence bank…",0,$("mStatus"));
+ try{
+  if(!EVID)EVID=await fetch("evidence.txt").then(r=>{if(!r.ok)throw 0;return r.text()});
+  say("Writing the model answer… this takes one to two minutes.",0,$("mStatus"));
+  const r=await sample.json(`Write a model answer to this Edexcel IAL History WHI01/1D question that would earn high Level 4 (24-25/25), then annotate it.
+
+QUESTION (${q.session}, Question ${q.num})
+${q.context}
+'${q.claim}'
+Assess this view using your own knowledge of the issue.
+
+${GENERIC}
+
+${msBlock(q)}
+
+${EXAMINER}
+
+RULES
+- Write it as a strong 17-year-old could in about 50 minutes after a 10-minute plan: about 900-1100 words, clear British English, no historiography or named historians needed.
+- Structure: introduction that sets out the argument and the criterion for judgement; a developed section on the stated view; two or three sections weighing other factors directly against it; a conclusion that applies the same criterion.
+- Use facts from the student's Essential evidence bank below wherever possible, citing packet ids (like 1.1-04) in "evidence". If you need a fact that is not in the bank, you may use it only if it is standard and certain, and list it in "outside_bank".
+- Stay strictly inside the question's dates.
+- For each paragraph give 2-4 annotations. Each annotation quotes a short exact phrase (3-12 words) from that paragraph and explains in one sentence what it earns (which strand or descriptor, or which examiner-report point it meets).
+
+Reply with ONLY JSON: {"plan":["4-6 short planning bullets"],"paragraphs":[{"role":"Introduction","text":"...","notes":[{"quote":"exact phrase","note":"why it earns marks"}],"evidence":["1.1-04"]}],"why_top":"2-3 sentences on why this reaches the top of Level 4","outside_bank":["any fact used that is not in the evidence bank"]}
+
+STUDENT'S ESSENTIAL EVIDENCE BANK
+${EVID}`,{modelTier:"complex",cache:false});
+  if(!r||!Array.isArray(r.paragraphs))throw{code:"invalid_json"};
+  const m={qid:q.id,plan:arr(r.plan),paragraphs:arr(r.paragraphs),why_top:r.why_top||"",outside_bank:arr(r.outside_bank),created:new Date().toISOString()};
+  MODELS[q.id]=m;
+  if(db&&canWrite){try{await db.doc("models/"+q.id).set(m)}catch(e){}}else ls.set("model:"+q.id,m);
+  if(cur.id===q.id)renderModel();
+ }catch(e){say(why(e),1,$("mStatus"));b.disabled=false}
+}
+function annotate(text,notes){
+ const hits=[];notes.forEach((n,i)=>{const p=text.indexOf(n.quote||"\u0000");if(p>=0&&!hits.some(h=>p<h.e&&p+n.quote.length>h.s))hits.push({s:p,e:p+n.quote.length,i})});
+ hits.sort((a,b)=>a.s-b.s);let out="",at=0;
+ hits.forEach(h=>{out+=esc(text.slice(at,h.s))+`<mark>${esc(text.slice(h.s,h.e))}<sup>${h.i+1}</sup></mark>`;at=h.e});
+ return out+esc(text.slice(at));
+}
+function modelHtml(m){
+ const words=m.paragraphs.reduce((s,p)=>s+(String(p.text||"").match(/\S+/g)||[]).length,0);
+ return `<p class="wc" style="margin-top:14px">Model answer · about ${words} words · written ${esc(fmtD(m.created))} from your evidence bank and the ${esc(cur.session)} mark scheme. Red numbers link each underlined phrase to its note.</p>
+ ${m.plan.length?`<h4>The 10-minute plan</h4><ul class="fb">${m.plan.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}
+ <h4>The essay</h4>
+ <div class="model">${m.paragraphs.map(p=>{const notes=arr(p.notes);return `<div class="mrow"><div><div class="mrole">${esc(p.role)}</div><p class="para">${annotate(String(p.text||""),notes)}</p>${arr(p.evidence).length?`<p class="wc" style="margin:6px 0 0">Evidence bank: ${arr(p.evidence).map(esc).join(", ")}</p>`:""}</div><div>${notes.map((n,i)=>`<p class="mnote"><sup>${i+1}</sup>${esc(n.note)}</p>`).join("")}</div></div>`}).join("")}</div>
+ ${m.why_top?`<h4>Why this reaches the top of Level 4</h4><p>${esc(m.why_top)}</p>`:""}
+ ${m.outside_bank.length?`<details><summary>Facts used that aren't in your evidence bank</summary><ul>${m.outside_bank.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:""}
+ ${canWrite||!db?`<div class="acts"><button class="btn q s" id="reModel">Write a new version</button></div><p class="status" id="mStatus"></p>`:""}`;
+}
+$("pModel").addEventListener("click",e=>{if(e.target.id==="reModel"){delete MODELS[cur.id];renderModel()}});
+
+/* ---------- sources ---------- */
+function renderSources(){
+ const noRep=[...new Set(Q.filter(q=>!q.report).map(q=>q.session))];
+ $("srcList").innerHTML=`<li><b>Pearson WHI01/1D question papers, mark schemes and examiner reports, June 2016 to June 2025</b> (18 exam series, 72 questions). Each question uses its own series' mark scheme: the generic Paper 1 level descriptors and that question's indicative content. In your folder: <code>01 Unit 1 - Britain 1964-90/04 Past Papers and Mark Schemes</code>.</li>
+ <li><b>Examiner reports.</b> Each question's own comment is used where Pearson published one. Pearson gave no question-by-question comment for ${noRep.map(esc).join(", ")} (small entries; there is no January 2019 report at all), so those questions use only the recurring points below.</li>
+ <li><b>Pearson IAL History Exemplars, Unit 1 WHI01 (Issue 1, January 2018).</b> The examiner commentaries on what separates Level 3 from mid and high Level 4. In your folder: <code>01 Unit 1 - Britain 1964-90/06 Specification and Exemplars</code>.</li>
+ <li><b>Your Essential evidence bank (6 November 2026, 225 packets).</b> Model answers draw their facts from it and cite packet numbers. In your folder: <code>01 Unit 1 - Britain 1964-90/02 Revision Banks/02 Essential Evidence Bank</code>.</li>
+ <li><b>Your feedback rule (15 November 2026).</b> Every worthwhile correction, with no cap and no padding, and official requirements kept separate from optional advice.</li>
+ <li><b>Who marks.</b> Claude marks on your own Claude account each time you press Mark. Handwriting is transcribed by Claude first, so check the text before marking.</li>`;
+ $("srcRec").innerHTML=RECUR.map(r=>`<li>${esc(r)}</li>`).join("");
+}
+
+/* ---------- boot ---------- */
 fetch("questions.json").then(r=>r.json()).then(d=>{
- Q=d;chips();
+ Q=d;chips();renderSources();
  const h=location.hash.slice(1).toLowerCase(),hit=Q.find(q=>q.id.replace("_","-").toLowerCase()===h);
- if(hit&&!hit.key)fs.key=false,chips();
+ if(hit&&!hit.key){fs.key=false;chips()}
  pick(hit?hit.id:Q.find(q=>q.key).id,false);
 }).catch(()=>{$("list").innerHTML='<li style="padding:12px">The question bank failed to load. Reload the page.</li>'});
 
+ATT=ls.get("attempts")||[];INS=ls.get("insights");
 (async()=>{
- try{sample=await window.claude?.use?.("sample")}catch(e){sample=null}
- if(!sample){say("Marking works when this page is opened inside Claude. You can still browse the questions and mark schemes.");$("mark").disabled=false;return}
- try{limits=await sample.limits()}catch(e){limits=null}
- if(!limits?.images){$("tPhoto").hidden=true}
+ const c=window.claude;
+ const [s,d,u,w]=await Promise.all(["sample","db","user","downloads"].map(n=>c?.use?.(n).catch(()=>null)??null));
+ sample=s;db=d;dl=w;
+ try{canWrite=!!(u&&await u.canEdit())}catch(e){canWrite=false}
+ if(sample){try{limits=await sample.limits()}catch(e){limits=null}if(!limits?.images)$("mPhoto").hidden=true}
+ else say("Marking works when this page is opened inside Claude. You can still browse the questions and mark schemes.");
+ if(db&&canWrite){
+  const local=ls.get("attempts")||[];
+  db.collection("attempts").onSnapshot(sn=>{ATT=sn.docs.map(x=>x.data());refresh()},()=>{});
+  db.collection("models").onSnapshot(sn=>{sn.docs.forEach(x=>{MODELS[x.id]=x.data()});if(cur&&!$("pModel").hidden)renderModel()},()=>{});
+  db.doc("insights/latest").onSnapshot(sn=>{if(sn.exists){INS=sn.data();renderIns()}},()=>{});
+  for(const a of local){try{await db.collection("attempts").doc(a.id).set(a)}catch(e){break}}
+  if(local.length)ls.set("attempts",[]);
+ }else if(db){
+  db.collection("models").onSnapshot(sn=>{sn.docs.forEach(x=>{MODELS[x.id]=x.data()});if(cur&&!$("pModel").hidden)renderModel()},()=>{});
+ }
+ if(!db||!canWrite){try{Object.keys(localStorage).forEach(k=>{if(k.startsWith("model:")){const m=ls.get(k);if(m)MODELS[k.slice(6)]=m}})}catch(e){}}
+ refresh();
 })();
 }
 </script>

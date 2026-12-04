@@ -9,7 +9,20 @@ This folder is a clone of `chinua339/history-ial` (branch `main`). Chinua does n
 - **At the start of every session**, before reading or editing anything, run `git pull --rebase origin main` in the project root.
 - **At the end of any session that changed files**, run `git add -A`, commit with a short plain description of what changed, then `git push origin main`.
 - Never force-push, never rewrite pushed history, and never resolve a conflict by discarding either side. If a pull or push conflicts, stop and tell Chinua in plain words.
+<<<<<<< Updated upstream
 - A Windows scheduled task, "History IAL GitHub sync", runs `99 Project Records/Working files/github-sync/auto-sync.ps1` every 30 minutes and at sign-in. Its log is `sync-log.txt` in that folder (laptop only).
+=======
+- A Windows scheduled task, "History IAL GitHub sync", runs `99 Project Records/Working files/github-sync/auto-sync.ps1` every 30 minutes and at sign-in as a safety net. Its notes go to `sync-log.txt` in that folder (kept on the laptop only). Check it if anything looks out of step.
+## Britain essay marker and cleaner study log — 4 December 2026
+
+At Chinua's request, Claude Code built the **Britain essay marker**, a live page at https://claude.ai/artifact/T6UhCunYxv9m5F3fU8ewQC: all 72 WHI01/1D past-paper questions (16 starred as key), marking of typed or photographed answers against each question's own mark scheme and examiner report, annotated model answers from the Essential evidence bank, saved attempts with score charts, a recurring-mistakes analysis and an export. Source and notes: `99 Project Records/Working files/exam-markers/britain/README.md`. Marks are Claude's estimates, not Pearson marks.
+
+Marked essays are copied every evening by a Claude scheduled task into `01 Unit 1 - Britain 1964-90/03 My Answers and Feedback/Essay marker/` (one Markdown file each: answer, mark and full feedback) and into `05 Shared Guides and Study Log/03 Study Session Log/marker-attempts.json`. Read those files when tutoring or updating the study log.
+
+**The study log is now generated.** Edit `sessions.json` in `05 Shared Guides and Study Log/03 Study Session Log/`, then run `python "99 Project Records/Working files/study-log-cleanup-20261204/build_log.py"` to rebuild the HTML and PDF. Do not hand-edit the HTML. The summary comes first and the full per-session detail sits in the second half; nothing was removed. The previous narrative log is preserved in `study-log-cleanup-20261204/before/`.
+
+## USA Civil Rights course built — 4 December 2026
+>>>>>>> Stashed changes
 
 ## 2. The learner and the exams
 
