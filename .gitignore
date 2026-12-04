@@ -11,6 +11,8 @@ __pycache__/
 # Runtime file rewritten each time the study reader starts.
 /99 Project Records/Working files/start-here-browser-20261107/server.pid
 
+# Podcast audio stays on the laptop (published to Spotify); scripts and covers are kept.
+/99 Project Records/Working files/booklet-podcasts-*/*.wav
 
 # Laptop-only files written by the automatic GitHub sync.
 /99 Project Records/Working files/github-sync/sync-log.txt
