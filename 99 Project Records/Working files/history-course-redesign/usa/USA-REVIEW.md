@@ -31,3 +31,9 @@ Author and reviewer: Claude Code (this is a Claude self-review, not a Codex, sub
 ## Chapter 07 — The five themes 1865–2009
 - READ 14 pages; TEST 13 pages. A synthesis chapter for Section B: how questions use date ranges, each theme across the five key topics with patterns and judgements, official questions grouped by theme, turning points. TEST: mark-scheme level targets; complete plans for January 2021 Q2 (tension mainly in the South, 1883–2009) and January 2017 Q3 (presidents hindered more than helped, 1865–2009). No Section A walkthrough (Section A method is covered by guide 00).
 - Corrections recorded: January 2017 MS (EO 8802 did not cover the armed forces; Andrew Johnson's "literacy tests" overstated; post-2009 Obama points); January 2021 MS (90 per cent in "former confederate states" in 1900; New Deal "racial quotas" and migration). January 2019 Q2 wording taken from the MS (question paper is a scan).
+
+## Guide 00 — Source questions: using two sources together
+- 11 pages. Built from the generic Section A mark scheme, the "Sources 1 and 2" sections of the mark schemes, examiner reports (June 2018, January 2021, January 2024) and the tutor's three-paragraph structure. Lists all 17 official Section A enquiries, 2017–25, by key topic. The one-hour timing is labelled as an authored suggestion.
+
+## Course totals
+- 99 reading + 89 companion + 11 guide pages = 199 pages (4 December 2026).
