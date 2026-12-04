@@ -1,8 +1,8 @@
 {
   "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/Source questions - using two sources together.html",
-  "source_sha256": "946880b9166835630a4ad1d3f47a5ccc2f2eb48f1a029af61311149b9c80c2f3",
-  "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/Source questions - using two sources together.pdf",
-  "output_sha256": "1797f5cc0abaed43b68360228630c4ac4bcbeef597454f58bee8d2b118e08e01",
+  "source_sha256": "4dfc82fd425b828054202d066786b2d697071a4c70ee7148ae7c6832940ee245",
+  "output": "/tmp/claude-0/render/usg.pdf",
+  "output_sha256": "e3cbf548383760730e3134d467cddc5da73ef9cf260551a171e1871bb4af8551",
   "pages": 11,
   "title": "Source questions - using two sources together",
   "browser": "158.0.8127.36",
@@ -57,7 +57,7 @@
   "structure_tree_preserved": true,
   "text_characters_per_page": [
     1526,
-    1385,
+    1448,
     1616,
     1592,
     1536,
@@ -66,8 +66,7 @@
     1261,
     1479,
     1184,
-    2268
+    2298
   ],
-  "visual_review": "99 Project Records/Working files/history-course-redesign/usa/USA-REVIEW.md",
-  "format_version": "1.4.2"
+  "visual_review": "Required separately; successful rendering is not visual clearance."
 }
