@@ -9,20 +9,7 @@ This folder is a clone of `chinua339/history-ial` (branch `main`). Chinua does n
 - **At the start of every session**, before reading or editing anything, run `git pull --rebase origin main` in the project root.
 - **At the end of any session that changed files**, run `git add -A`, commit with a short plain description of what changed, then `git push origin main`.
 - Never force-push, never rewrite pushed history, and never resolve a conflict by discarding either side. If a pull or push conflicts, stop and tell Chinua in plain words.
-<<<<<<< Updated upstream
 - A Windows scheduled task, "History IAL GitHub sync", runs `99 Project Records/Working files/github-sync/auto-sync.ps1` every 30 minutes and at sign-in. Its log is `sync-log.txt` in that folder (laptop only).
-=======
-- A Windows scheduled task, "History IAL GitHub sync", runs `99 Project Records/Working files/github-sync/auto-sync.ps1` every 30 minutes and at sign-in as a safety net. Its notes go to `sync-log.txt` in that folder (kept on the laptop only). Check it if anything looks out of step.
-## Britain essay marker and cleaner study log — 4 December 2026
-
-At Chinua's request, Claude Code built the **Britain essay marker**, a live page at https://claude.ai/artifact/T6UhCunYxv9m5F3fU8ewQC: all 72 WHI01/1D past-paper questions (16 starred as key), marking of typed or photographed answers against each question's own mark scheme and examiner report, annotated model answers from the Essential evidence bank, saved attempts with score charts, a recurring-mistakes analysis and an export. Source and notes: `99 Project Records/Working files/exam-markers/britain/README.md`. Marks are Claude's estimates, not Pearson marks.
-
-Marked essays are copied every evening by a Claude scheduled task into `01 Unit 1 - Britain 1964-90/03 My Answers and Feedback/Essay marker/` (one Markdown file each: answer, mark and full feedback) and into `05 Shared Guides and Study Log/03 Study Session Log/marker-attempts.json`. Read those files when tutoring or updating the study log.
-
-**The study log is now generated.** Edit `sessions.json` in `05 Shared Guides and Study Log/03 Study Session Log/`, then run `python "99 Project Records/Working files/study-log-cleanup-20261204/build_log.py"` to rebuild the HTML and PDF. Do not hand-edit the HTML. The summary comes first and the full per-session detail sits in the second half; nothing was removed. The previous narrative log is preserved in `study-log-cleanup-20261204/before/`.
-
-## USA Civil Rights course built — 4 December 2026
->>>>>>> Stashed changes
 
 ## 2. The learner and the exams
 
@@ -45,6 +32,8 @@ Clock times are deferred by Chinua; don't ask about them or create reminders.
 - **Dashboard sources:** `99 Project Records/Working files/start-here-browser-20261107/dashboard-pages/` (`home`, `britain`, `russia`, `usa`, `superpowers`, `shared`, plus `legacy-home`). The reader maps old HTTP paths to these, so old browser addresses and PDF links keep working.
 - **Units:** `01 Unit 1 - Britain 1964-90`, `02 Unit 2 - Russia 1917-91`, `03 Unit 3 - USA Civil Rights 1865-2009`, `04 Unit 4 - Superpower Relations 1943-90`. Each has `01 Lessons and Practice` (daily READ/TEST PDFs), `02 Revision Banks`, `03 My Answers and Feedback`, `04 Past Papers and Mark Schemes`, `05 Textbooks and Reading`, `06 Specification and Exemplars`, `99 Reading Views and Course Sources` (editable HTML, PDFs, course home).
 - **Shared:** `05 Shared Guides and Study Log` (exam method, specification and official guides, study session log, full exam archive index and manifest).
+- **Study log is generated (4 Dec):** edit `05 Shared Guides and Study Log/03 Study Session Log/sessions.json`, then run `python "99 Project Records/Working files/study-log-cleanup-20261204/build_log.py"` to rebuild the HTML and PDF. Don't hand-edit the HTML. Summary first, full per-session detail in the second half; the earlier narrative log is in `study-log-cleanup-20261204/before/`.
+- **Britain essay marker (4 Dec):** live page https://claude.ai/artifact/T6UhCunYxv9m5F3fU8ewQC marks typed or photographed answers to all 72 WHI01/1D questions against each question's own mark scheme and examiner report, saves attempts with score history, and writes annotated model answers from the evidence bank. A Claude scheduled task copies marked essays each evening into `01 Unit 1 - Britain 1964-90/03 My Answers and Feedback/Essay marker/` (answer, mark, full feedback) and `marker-attempts.json` beside the study log. Read those when tutoring. Source: `99 Project Records/Working files/exam-markers/britain/README.md`. Marks are Claude's estimates.
 - **Old versions:** `90 Previous Versions` (older start pages, old recall notes, the pre-rebuild Russia booklets).
 - **Records:** `99 Project Records/Shared Handover/` holds `CURRENT-STATUS.md` (short, current), `HANDOVER.md` (long dated history and learner-session record), the teaching skill and the archive. `99 Project Records/Working files/` holds build scripts, review records and the reader.
 - **Folder clean-up, 4 December 2026:** the old root folders (`00 Start Here`, `01 Official Specification and Guides`, `02 Textbooks and Reading`, `03 Past Papers`, `04 Revision Booklets`, `05 Recall and Workbooks`, `06 My Answers and Feedback`, `08 Previous History Resources`) and the `07 Shared Handover` and `work` aliases were removed; every file in them was a copy of one in the unit folders. Build images, release candidates, old PDF snapshots and bundled fonts/packages were removed from Working files. All of it remains in git history. Old notes that cite `work/…` mean `99 Project Records/Working files/…`.
