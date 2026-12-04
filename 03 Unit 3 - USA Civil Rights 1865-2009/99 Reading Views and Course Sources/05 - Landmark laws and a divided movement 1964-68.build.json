@@ -1,0 +1,74 @@
+{
+  "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/05 - Landmark laws and a divided movement 1964-68.html",
+  "source_sha256": "272d0ef417f03027830289c5704c96ff322370481cdd5edfc191e5f484d05945",
+  "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/05 - Landmark laws and a divided movement 1964-68.pdf",
+  "output_sha256": "586ca8c569168e7759569f8166d2633f8b84df6f9a4d020cf30114e887b5e2f3",
+  "pages": 12,
+  "title": "05 - Landmark laws and a divided movement 1964-68",
+  "browser": "158.0.8127.36",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1712,
+    1536,
+    1499,
+    1690,
+    1601,
+    1407,
+    1666,
+    1490,
+    1418,
+    1540,
+    1576,
+    2331
+  ],
+  "visual_review": "99 Project Records/Working files/history-course-redesign/usa/USA-REVIEW.md",
+  "format_version": "1.4.2"
+}

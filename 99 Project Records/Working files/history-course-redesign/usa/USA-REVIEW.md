@@ -18,3 +18,7 @@ Author and reviewer: Claude Code (this is a Claude self-review, not a Codex, sub
 ## Chapter 04 — The pressure for change 1954–65
 - READ 13 pages; TEST 12 pages. Section A walkthrough: June 2025 Q1 (Birmingham clergymen's letter and King's letter; mark scheme used, as Source 2's text did not extract from the paper). Essay: June 2024 Q3 (King's contribution, 1933–68), with mark scheme.
 - Corrections recorded: tutor notes call Parks an SCLC activist (NAACP; SCLC founded 1957) and date Kennedy's death to December 1963 (November); textbook "Selma to Alabama".
+
+## Chapter 05 — Landmark laws and a divided movement 1964–68
+- READ 12 pages; TEST 13 pages. Section A walkthrough: June 2018 Q1 (Malcolm X, 12 March 1964; Sir Patrick Dean, 5 August 1966), with mark scheme and examiners' report warnings. Essay: January 2024 Q3 (Johnson vs Roosevelt), with mark scheme and report.
+- Corrections recorded: tutor notes "Al Lewis" (John Lewis) and "rise of black panthers" before August 1966 (Panthers founded October 1966); June 2018 MS "SCNC", over-reading of Black Power, and Panthers used as context for an earlier letter; January 2024 MS overstates the 1964 Act on de facto segregation and says the VRA "outlawed" literacy tests (suspended in covered areas; nationwide ban 1970); MS "239 outbreaks" and WPA "one million" flagged as unchecked. Textbook calls the VRA the "Civil Rights Act of 1965".
