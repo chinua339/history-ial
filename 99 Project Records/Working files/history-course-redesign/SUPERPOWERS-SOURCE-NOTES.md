@@ -41,6 +41,8 @@ Tutor notes = D. Swift, "Chinua: The World Divided: Superpower Relations 1943-90
 | 09 | Carter "formed an alliance with China and Israel" for the mujahideen | CIA aid through Pakistan, with Saudi funding and Chinese arms | Standard |
 | 09 | Amin "entered into discussions with the US" | Given as a Soviet suspicion | Not established |
 | 09 | 16,000 Soviet dead in Afghanistan | About 15,000 (official figure) | Standard |
+| 10 | Gorbachev "initiated" START; 1987 deal "to limit the production" of intermediate missiles | START talks began under Reagan in 1982; the INF Treaty (8 December 1987) eliminated all ground-launched missiles of 500–5,500 km range | Standard |
+| 10 | Chernobyl cover-up "denied there had been any radiation leak" | The authorities delayed for some days before admitting the disaster | Standard |
 | 10 | Chernobyl cost "eighteen million roubles" | Gorbachev's own estimate of about 18 billion roubles; flagged as an estimate | Standard |
 | 10 | Jaruzelski "forced to give up power in 1989 to Lech Walesa" | Jaruzelski became president in July 1989; first non-communist PM Mazowiecki August 1989; Wałęsa elected president December 1990 | Standard |
 | 10 | Husák "leader of Czechoslovakia" in 1989 | Party leader until December 1987 (then Miloš Jakeš); state president until December 1989 | Standard |

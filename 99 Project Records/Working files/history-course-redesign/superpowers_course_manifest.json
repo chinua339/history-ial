@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "9 of 10 chapters are available (232 pages).",
+  "summary": "10 of 10 chapters are available (255 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -69,7 +69,9 @@
     {
       "chapter": "10",
       "title": "The end of the Cold War, 1985–90",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 12,
+      "companion_pages": 11
     }
   ]
 }
