@@ -1,0 +1,32 @@
+# Superpower Relations — source notes and corrections to the tutor notes
+
+Tutor notes = D. Swift, "Chinua: The World Divided: Superpower Relations 1943-90" (Google Doc `1zcrr3nR9QrQWrKee7TOApD0PEbw0aDLdLX39JPvIPT0`), read in full on 4 December 2026. The notes are lesson notes, not a published text; the slips below are normal for working notes and do not reflect on the teaching. Each correction is also given in the relevant chapter's endnotes.
+
+| Chapter | Tutor notes say | Used in the booklet | Basis |
+|---|---|---|---|
+| 01 | Tehran is "in Persia" | Tehran, Iran | Persia renamed Iran in 1935 |
+| 01 | Up to 30 million Soviet deaths | About 27 million (usual modern estimate), tutor figure noted | Standard estimate |
+| 01 | Truman "tired of babying the Soviets" / "how many divisions" said at Potsdam | Letter to Byrnes, 5 January 1946 | Standard dating |
+| 02 | Marshall Plan dated 1948 | Announced June 1947; aid from April 1948 | Standard |
+| 02 | Comecon 1949, Cominform 1947 | Kept | Correct |
+| 02 | Warsaw Pact "in response to NATO" in a 1949 paragraph | Placed in 1955 | Correct date already given in notes |
+| 03 | NSC-68 "trebling"; Red Army 2.8m → 5.6m | Given as approximate | Estimates vary |
+| 05 | Secret Speech "January 1956" | 25 February 1956 | Standard |
+| 05 | Hungarian protests "June 1956", Gerő then Nagy | Rákosi removed July 1956; rising began 23 October; Nagy PM 24 October | Standard |
+| 05 | Hungary: "1,000 tanks / 30,000 troops" and elsewhere "200,000 troops" | "Around 1,000 tanks and many tens of thousands of troops" | Estimates vary; notes inconsistent |
+| 05 | 1959 Geneva "summit" of Khrushchev and Eisenhower | Geneva foreign ministers' conference (May–August 1959); leaders met at Camp David (September 1959) | Standard |
+| 05 | U-2 pilot "Gary Power" | Francis Gary Powers | Standard |
+| 06 | Castro announced he was a communist "in 1960" | Declared the revolution socialist in April 1961 and himself a Marxist-Leninist in December 1961 | Standard |
+| 06 | China developed its first warhead "in 1960" | First Chinese nuclear test 16 October 1964 (the specification's "China's first nuclear test") | Standard |
+| 06 | "Moscow Conference of 1958" | Moscow conference of communist parties, November 1957; Khrushchev visits to Beijing 1958 and 1959 | Standard |
+| 06/07 | Both sides tested MIRVs in 1968 | USA tested 1968, deployed 1970; USSR deployed mid-1970s | Standard |
+| 07 | Geneva Accords "1955" | July 1954 | Standard |
+| 07 | NLF "included the NVA" | NLF (Viet Cong) founded December 1960 in the South; the North Vietnamese Army was separate | Standard |
+| 08 | Non-Proliferation Treaty signed by "USA, USSR, UK, France and China" | Signed 1968 by the USA, USSR and UK; France and China joined in 1992 | Standard |
+| 08 | SALT I limited "submarine-launched cruise missiles" | Submarine-launched ballistic missiles (SLBMs) | Standard |
+| 08 | "Nixon visited China May 1972" (détente section) | Nixon in China 21–28 February 1972; Moscow summit May 1972 | Notes give the correct date elsewhere |
+| 10 | Chernobyl cost "eighteen million roubles" | Gorbachev's own estimate of about 18 billion roubles; flagged as an estimate | Standard |
+| 10 | Jaruzelski "forced to give up power in 1989 to Lech Walesa" | Jaruzelski became president in July 1989; first non-communist PM Mazowiecki August 1989; Wałęsa elected president December 1990 | Standard |
+| 10 | Husák "leader of Czechoslovakia" in 1989 | Party leader until December 1987 (then Miloš Jakeš); state president until December 1989 | Standard |
+
+Rows for later chapters are confirmed when each chapter is written; any further corrections are added there.

@@ -1,0 +1,59 @@
+{
+  "course": "WHI04/1C Superpower Relations 1943-90",
+  "format_version": "1.4.2",
+  "summary": "1 of 10 chapters are available (29 pages).",
+  "chapters": [
+    {
+      "chapter": "01",
+      "title": "From allies to rivals, 1941–45",
+      "status": "available",
+      "reading_pages": 16,
+      "companion_pages": 13
+    },
+    {
+      "chapter": "02",
+      "title": "The division of Europe, 1945–49",
+      "status": "pending"
+    },
+    {
+      "chapter": "03",
+      "title": "The Cold War goes global, 1949–53",
+      "status": "pending"
+    },
+    {
+      "chapter": "04",
+      "title": "Explaining the Cold War: the historians' debate",
+      "status": "pending"
+    },
+    {
+      "chapter": "05",
+      "title": "Peaceful coexistence and the Iron Curtain, 1953–64",
+      "status": "pending"
+    },
+    {
+      "chapter": "06",
+      "title": "The bomb, Cuba and the Sino-Soviet split, 1953–64",
+      "status": "pending"
+    },
+    {
+      "chapter": "07",
+      "title": "Stalemate: the balance of terror and war by proxy, 1964–79",
+      "status": "pending"
+    },
+    {
+      "chapter": "08",
+      "title": "Détente, 1969–79",
+      "status": "pending"
+    },
+    {
+      "chapter": "09",
+      "title": "Renewed confrontation, 1979–85",
+      "status": "pending"
+    },
+    {
+      "chapter": "10",
+      "title": "The end of the Cold War, 1985–90",
+      "status": "pending"
+    }
+  ]
+}
