@@ -29,6 +29,9 @@ Tutor notes = D. Swift, "Chinua: The World Divided: Superpower Relations 1943-90
 | 06/07 | Both sides tested MIRVs in 1968 | USA tested 1968, deployed 1970; USSR deployed mid-1970s | Standard |
 | 07 | Geneva Accords "1955" | July 1954 | Standard |
 | 07 | NLF "included the NVA" | NLF (Viet Cong) founded December 1960 in the South; the North Vietnamese Army was separate | Standard |
+| 07 | Prague Spring: 500,000 troops | Initial force smaller, grew to about half a million | Estimates vary |
+| 07 | Brezhnev quoted "even if it meant a third World War" | Not used; no reliable source found. Doctrine set out in Pravda (September 1968) and Brezhnev's Warsaw speech (November 1968) | Standard |
+| 07 | Husák installed in August 1968 | Replaced Dubček in April 1969 | Standard |
 | 08 | Non-Proliferation Treaty signed by "USA, USSR, UK, France and China" | Signed 1968 by the USA, USSR and UK; France and China joined in 1992 | Standard |
 | 08 | SALT I limited "submarine-launched cruise missiles" | Submarine-launched ballistic missiles (SLBMs) | Standard |
 | 08 | "Nixon visited China May 1972" (détente section) | Nixon in China 21–28 February 1972; Moscow summit May 1972 | Notes give the correct date elsewhere |

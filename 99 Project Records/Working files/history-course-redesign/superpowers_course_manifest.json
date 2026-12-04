@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "6 of 10 chapters are available (159 pages).",
+  "summary": "7 of 10 chapters are available (183 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -48,7 +48,9 @@
     {
       "chapter": "07",
       "title": "Stalemate: the balance of terror and war by proxy, 1964–79",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 13,
+      "companion_pages": 11
     },
     {
       "chapter": "08",
