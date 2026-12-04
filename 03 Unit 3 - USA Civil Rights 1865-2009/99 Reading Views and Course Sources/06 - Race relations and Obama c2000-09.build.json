@@ -1,0 +1,76 @@
+{
+  "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/06 - Race relations and Obama c2000-09.html",
+  "source_sha256": "8b6330ad24286ee54a964cd5c7d5120b7d71c061460f43636d4b3cc575cb14f0",
+  "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/06 - Race relations and Obama c2000-09.pdf",
+  "output_sha256": "895eba512ec53e9a43669e9f6ee0798c8fb2dcca451700e735dc72c3a67b136d",
+  "pages": 14,
+  "title": "06 - Race relations and Obama c2000-09",
+  "browser": "158.0.8127.36",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1807,
+    1660,
+    1675,
+    1462,
+    1769,
+    1229,
+    1656,
+    1601,
+    1541,
+    1666,
+    1505,
+    1176,
+    2318,
+    2807
+  ],
+  "visual_review": "99 Project Records/Working files/history-course-redesign/usa/USA-REVIEW.md",
+  "format_version": "1.4.2"
+}
