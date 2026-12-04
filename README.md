@@ -3,7 +3,7 @@ History IAL revision workspace
 
 ## Open your lessons
 
-These course materials open directly in private GitHub, even when the study dashboard is asleep.
+Use this GitHub page for everyday revision. Choose a unit below to open its lessons or topic guide from any device. The Surface can be switched off.
 
 - [Britain, 1964–90](01%20Unit%201%20-%20Britain%201964-90/01%20Lessons%20and%20Practice)
 - [Russia, 1917–91](02%20Unit%202%20-%20Russia%201917-91/01%20Lessons%20and%20Practice)
@@ -12,7 +12,7 @@ These course materials open directly in private GitHub, even when the study dash
 
 ## Study with a tutor
 
-Open this folder in Codex or Claude Code to use the History IAL tutor. Ask it to quiz you on a topic, analyse a source with you, or give feedback on a timed answer using your mark scheme.
+For course updates, ask Codex to edit `chinua339/history-ial` on GitHub. Changes saved to `main` are available here on every device. For tutoring, open the repository in a Codex cloud session or a Claude Code checkout. Ask it to quiz you on a topic, analyse a source with you, or give feedback on a timed answer using your mark scheme.
 
 Try “Use the History IAL tutor to find the mark scheme for this essay and show me one change that would improve my judgement.” Supply the essay question and your answer.
 
@@ -26,4 +26,4 @@ On a fresh Linux checkout, run `python3 setup/restore-study-hardlinks.py` before
 
 On a compatible Debian cloud computer, run `bash setup/install-google-chrome.sh` to install or update Google Chrome for the current user. The installer verifies Google's package and tests the browser before adding it to the application menu.
 
-For future tasks, attach the private repository to a saved Codex cloud environment. Your Dot can then start a task in that environment by name. Commit and push the project files you want the next task to receive.
+For future tasks, attach this repository to a saved Codex cloud environment. Your Dot can then start a task in that environment by name. Commit and push the project files you want the next task to receive.

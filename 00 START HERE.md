@@ -1,6 +1,12 @@
 # History IAL — open in the browser
 
-[Open START HERE in this app's browser](http://127.0.0.1:8765/study-898bbf4f848558ac20601641dac13fa2/)
+[Open the course on GitHub](README.md#open-your-lessons)
+
+Choose a unit from the course index. The GitHub lessons work with the Surface switched off.
+
+## Optional dashboard on the Surface
+
+[Open the Windows study dashboard](http://127.0.0.1:8765/study-898bbf4f848558ac20601641dac13fa2/)
 
 This is the link to the browser dashboard. The separate HTML entry files have been removed from the study folders.
 
