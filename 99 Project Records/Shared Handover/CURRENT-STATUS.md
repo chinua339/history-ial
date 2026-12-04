@@ -1,3 +1,7 @@
+## Live study app — 4 December 2026
+
+Chinua asked Claude for a live study app (Claude Design canvas "History IAL — Live Study App", private to him: https://claude.ai/artifact/UQudkwoyos569cvz8bmug5). It has Today, Units, Chapter, Recall and Study log screens built from the current course state. At his explicit request it **saves Britain/Russia section ticks and the in-app blurt between visits** (one private document in the app's own store). This is a narrow, user-approved exception to "no new tracking fields": it does not record study time, marks or mastery, and the session log remains the record of study. Chapter buttons open the READ/TEST PDFs from the GitHub repository (main branch), which works on any device signed in to GitHub, instead of the local 127.0.0.1 reader. Study continuation is unchanged.
+
 ## Russia chapters 10–13 completed — 1 December 2026
 
 At Chinua's request ("Yes, finish them"), Claude Code finished and released Russia chapters **10 Culture and the boundaries of expression, 11 Work, housing and security, 12 Women and family and 13 Education and young people**, each with its recall/reasoning companion. **All 13 Russia chapters are now available: 196 reading + 198 companion + 15 source-guide pages = 409 pages.** Daily copies are `10a`–`13b` in `02 Unit 2 - Russia 1917-91/01 Lessons and Practice`; course sources, the course home, the browser dashboard and `russia_course_manifest.json` are updated.
