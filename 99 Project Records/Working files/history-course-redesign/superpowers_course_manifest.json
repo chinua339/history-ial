@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "1 of 10 chapters are available (29 pages).",
+  "summary": "2 of 10 chapters are available (58 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -13,7 +13,9 @@
     {
       "chapter": "02",
       "title": "The division of Europe, 1945–49",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 16,
+      "companion_pages": 13
     },
     {
       "chapter": "03",
