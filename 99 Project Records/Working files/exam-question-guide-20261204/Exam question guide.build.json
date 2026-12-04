@@ -1,0 +1,85 @@
+{
+  "source": "/home/claude/history-ial/99 Project Records/Working files/exam-question-guide-20261204/Exam question guide.html",
+  "source_sha256": "96cea2f114ed7dce1dc24cb3e879ab3aa491b1e179a27fe885a5ab5b1a9bbeb4",
+  "output": "/home/claude/history-ial/99 Project Records/Working files/exam-question-guide-20261204/Exam question guide.pdf",
+  "output_sha256": "99d2172f90814ee53e7919c322cf0e3838b1a5b0ec4b0597cb4f0704e2861985",
+  "pages": 24,
+  "title": "Every question type, paper by paper",
+  "browser": "158.0.8127.36",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1810,
+    1720,
+    2069,
+    1861,
+    1468,
+    728,
+    2273,
+    2017,
+    1844,
+    1839,
+    1697,
+    1384,
+    1849,
+    2030,
+    2391,
+    1558,
+    1791,
+    2013,
+    189,
+    2542,
+    649,
+    1432,
+    2568,
+    1024
+  ],
+  "visual_review": "Required separately; successful rendering is not visual clearance."
+}
