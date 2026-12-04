@@ -1,0 +1,79 @@
+{
+  "source": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/01 - Free at last 1865-77.html",
+  "source_sha256": "13a6ef65660bcfca08fb92c090da19133160e59d092a6557cacffaf74726f60a",
+  "output": "/home/claude/history-ial/03 Unit 3 - USA Civil Rights 1865-2009/99 Reading Views and Course Sources/01 - Free at last 1865-77.pdf",
+  "output_sha256": "3c01cae4d658ff81890a47c59e22e58bb5d41b0fddf299ef92f00fcf983d640f",
+  "pages": 17,
+  "title": "01 - Free at last 1865-77",
+  "browser": "158.0.8127.36",
+  "background": "rgb(251, 243, 228)",
+  "fonts": [
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "SS4",
+      "status": "loaded"
+    },
+    {
+      "family": "SS4",
+      "status": "unloaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    },
+    {
+      "family": "InterW",
+      "status": "loaded"
+    }
+  ],
+  "outline_preserved": true,
+  "structure_tree_preserved": true,
+  "text_characters_per_page": [
+    1931,
+    1809,
+    1948,
+    1727,
+    1814,
+    1648,
+    1569,
+    2006,
+    1277,
+    1815,
+    1638,
+    1438,
+    1631,
+    1478,
+    1749,
+    1814,
+    3724
+  ],
+  "visual_review": "99 Project Records/Working files/history-course-redesign/usa/USA-REVIEW.md",
+  "format_version": "1.4.2"
+}
