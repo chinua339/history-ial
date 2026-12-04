@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "3 of 10 chapters are available (82 pages).",
+  "summary": "4 of 10 chapters are available (106 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -27,7 +27,9 @@
     {
       "chapter": "04",
       "title": "Explaining the Cold War: the historians' debate",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 10,
+      "companion_pages": 14
     },
     {
       "chapter": "05",
