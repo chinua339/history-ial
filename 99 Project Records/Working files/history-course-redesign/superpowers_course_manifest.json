@@ -1,7 +1,7 @@
 {
   "course": "WHI04/1C Superpower Relations 1943-90",
   "format_version": "1.4.2",
-  "summary": "5 of 10 chapters are available (135 pages).",
+  "summary": "6 of 10 chapters are available (159 pages).",
   "chapters": [
     {
       "chapter": "01",
@@ -41,7 +41,9 @@
     {
       "chapter": "06",
       "title": "The bomb, Cuba and the Sino-Soviet split, 1953–64",
-      "status": "pending"
+      "status": "available",
+      "reading_pages": 13,
+      "companion_pages": 11
     },
     {
       "chapter": "07",

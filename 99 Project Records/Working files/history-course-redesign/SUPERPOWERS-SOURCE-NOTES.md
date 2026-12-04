@@ -22,6 +22,10 @@ Tutor notes = D. Swift, "Chinua: The World Divided: Superpower Relations 1943-90
 | 06 | Castro announced he was a communist "in 1960" | Declared the revolution socialist in April 1961 and himself a Marxist-Leninist in December 1961 | Standard |
 | 06 | China developed its first warhead "in 1960" | First Chinese nuclear test 16 October 1964 (the specification's "China's first nuclear test") | Standard |
 | 06 | "Moscow Conference of 1958" | Moscow conference of communist parties, November 1957; Khrushchev visits to Beijing 1958 and 1959 | Standard |
+| 06 | Hydrogen bomb "2,500 times" the Hiroshima bomb | About 700 times (1952 test, about 10 megatons) | Standard |
+| 06 | Both sides tested ICBMs in 1957 | USSR August 1957; first successful full-range US flights 1958–59 | Standard |
+| 06 | Soviet hydrogen bomb 1953 | Limited thermonuclear test August 1953; full two-stage bomb November 1955 | Standard |
+| 06 | Hot-line described as a telephone | Teletype link, agreed 20 June 1963, working 30 August 1963 | Standard |
 | 06/07 | Both sides tested MIRVs in 1968 | USA tested 1968, deployed 1970; USSR deployed mid-1970s | Standard |
 | 07 | Geneva Accords "1955" | July 1954 | Standard |
 | 07 | NLF "included the NVA" | NLF (Viet Cong) founded December 1960 in the South; the North Vietnamese Army was separate | Standard |
