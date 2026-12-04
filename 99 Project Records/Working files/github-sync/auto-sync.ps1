@@ -11,6 +11,10 @@ $Log    = Join-Path $Here 'sync-log.txt'
 $Lock   = Join-Path $Here 'sync.lock'
 $Branch = 'main'
 $MaxMB  = 95   # GitHub refuses files over 100 MB
+$MaxFiles = 400  # more changed files than this in one go needs a look first
+# Note: the old-name folder aliases (work, 07 Shared Handover, etc.) are Windows junctions,
+# tracked on GitHub as symlinks. On the laptop they are marked skip-worktree and listed in
+# .git/info/exclude so git never reads them as thousands of duplicate files.
 
 $env:GIT_TERMINAL_PROMPT = '0'
 $env:GCM_INTERACTIVE     = 'never'
@@ -52,6 +56,12 @@ try {
     if ((Invoke-Git diff --cached --quiet) -ne 0) {
         $null = Invoke-Git diff --cached --name-only
         $count = ($GitOut -split "`r?`n" | Where-Object { $_ }).Count
+        # Guard: a huge change usually means a folder alias (junction) was read as real files.
+        if ($count -gt $MaxFiles) {
+            $null = Invoke-Git reset -q
+            Write-Log "STOPPED: $count files changed at once (limit $MaxFiles). Nothing saved or uploaded; an agent should check what happened."
+            exit 1
+        }
         if ((Invoke-Git commit -q -m "Automatic sync from laptop: $count file(s) changed") -ne 0) {
             Write-Log "STOPPED: commit failed. $GitOut"; exit 1
         }
