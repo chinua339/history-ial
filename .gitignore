@@ -7,3 +7,9 @@ __pycache__/
 /99 Project Records/Working files/history-course-redesign/russia-developed-points-20261107/deps/
 /99 Project Records/Working files/history-course-redesign/britain-developed-points-20261106/vendor/
 /99 Project Records/Working files/history-teaching-update-20261119/validation-deps/
+
+# Runtime file rewritten each time the study reader starts.
+/99 Project Records/Working files/start-here-browser-20261107/server.pid
+
+# Podcast audio stays on the laptop (published to Spotify); scripts and covers are kept.
+/99 Project Records/Working files/booklet-podcasts-*/*.wav

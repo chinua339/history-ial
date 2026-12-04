@@ -1,3 +1,9 @@
+## Russia booklet podcast — 3 December 2026
+
+At Chinua's request, Claude made one private spoken lesson for the current Russia continuation point, **Chapter 03 section 4, "The Secret Speech and de-Stalinisation"** (03a READ booklet, printed pp. 5–8). It runs 2:49, has a recall question with a seven-second pause, then a possible answer. Every date, name and example was taken from the booklet section; no material from sections 5–11 is used. Voices: Microsoft George and Susan, synthesised locally. The episode is `Russia 03 | 04 - The Secret Speech and de-Stalinisation` in the private Spotify show "Chinua's IAL booklet podcasts" (spotify:episode:7xSjOaaEhW9m1SIRWucUkw), and Spotify reported it READY. MP3, playlist and section guide: `Documents\Codex\2026-12-03\…\Booklet podcasts\Russia 03 - Reform, stability and stagnation\`. Script, cover and build files: `99 Project Records/Working files/booklet-podcasts-20261203/`. Future booklet podcast requests continue in this project and the same show, avoiding duplicate titles.
+
+This is a revision resource. It adds no study time, and no learner progress is implied. Continuation unchanged: Britain Chapter 08 section 1; Russia Chapter 03 section 4.
+
 ## START HERE at Windows sign-in — 3 December 2026
 
 The current user's Windows Startup shortcut `History IAL study reader.lnk` runs the existing launcher at sign-in. To test it, Codex verified and stopped the running reader process, invoked the shortcut, then confirmed a new listener on `127.0.0.1:8765` and an HTTP 200 response from the dashboard. The test used the running Windows session. The first message in a new or resumed History chat still opens the dashboard tab.
